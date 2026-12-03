@@ -835,9 +835,12 @@ body::after {
   margin-bottom: 10px;
   color: #334155;
   background: #f8fafc;
-  padding: 10px 14px;
+  padding: 14px 18px;
   border-radius: 6px;
   border: 1px solid #e2e8f0;
+}
+.doatap-exp-text p {
+  font-weight: inherit;
 }
 .doatap-exp-link {
   margin-bottom: 10px;
