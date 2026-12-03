@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>ΧΕΙΡΟΥΡΓΙΚΗ - Ερωτήσεις Πολλαπλής Επιλογής - By TseLkos</title>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-  <link rel="stylesheet" href="style.css?v=20261203.v5">
+  <link rel="stylesheet" href="style.css?v=20261203.v6">
   <link rel="stylesheet" href="image_zoom_viewer.css">
 </head>
 <body>
@@ -141,19 +141,8 @@
         <!-- Dynamically rendered -->
       </div>
 
-      <!-- Instant Feedback Box -->
-      <div class="feedback-box" id="feedbackBox">
-        <div class="feedback-icon" id="feedbackIcon">
-          <i class="fa-solid fa-circle-check"></i>
-        </div>
-        <div class="feedback-content">
-          <h4 id="feedbackTitle">Σωστή Απάντηση!</h4>
-          <p id="feedbackText">Επιλέξατε τη σωστή απάντηση.</p>
-        </div>
-      </div>
-
-      <!-- Navigation Toolbar -->
-      <div class="card-nav-bar">
+      <!-- Top Navigation Toolbar (always right below question/options) -->
+      <div class="card-nav-bar" style="margin-bottom: 14px;">
         <button class="nav-btn" id="prevBtn">
           <i class="fa-solid fa-arrow-left"></i>
           <span>Προηγούμενη</span>
@@ -175,6 +164,41 @@
           <i class="fa-solid fa-arrow-right"></i>
         </button>
       </div>
+
+      <!-- Instant Feedback Box -->
+      <div class="feedback-box" id="feedbackBox">
+        <div class="feedback-icon" id="feedbackIcon">
+          <i class="fa-solid fa-circle-check"></i>
+        </div>
+        <div class="feedback-content">
+          <h4 id="feedbackTitle">Σωστή Απάντηση!</h4>
+          <p id="feedbackText">Επιλέξατε τη σωστή απάντηση.</p>
+        </div>
+      </div>
+
+      <!-- Sticky Bottom Navigation Toolbar (fixed at bottom of card/viewport) -->
+      <div class="card-nav-bar nav-bottom-sticky" id="bottomNavBar">
+        <button class="nav-btn" id="prevBtnBottom">
+          <i class="fa-solid fa-arrow-left"></i>
+          <span>Προηγούμενη</span>
+        </button>
+
+        <div class="nav-center-group">
+          <button class="nav-btn" id="randomBtnBottom" title="Μετάβαση σε τυχαία ερώτηση">
+            <i class="fa-solid fa-shuffle"></i>
+            <span>Τυχαία</span>
+          </button>
+          <button class="nav-btn" onclick="window.scrollToQuestionTop()" title="Επιστροφή στην κορυφή της ερώτησης">
+            <i class="fa-solid fa-arrow-up"></i>
+            <span>Κορυφή</span>
+          </button>
+        </div>
+
+        <button class="nav-btn" id="nextBtnBottom">
+          <span>Επόμενη</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </button>
+      </div>
     </article>
 
   </main>
@@ -190,7 +214,7 @@
   <script src="surgery_questions.js?v=20261203.v5"></script>
   <script src="xeirourgiki_doatap.js?v=20261113"></script>
   <script src="anatomia_doatap.js?v=20261114"></script>
-  <script src="app.js"></script>
+  <script src="app.js?v=20261203.v6"></script>
   <script src="image_zoom_viewer.js"></script>
 </body>
 </html>

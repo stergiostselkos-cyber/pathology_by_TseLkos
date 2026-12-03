@@ -86,6 +86,9 @@
   const prevBtn = document.getElementById('prevBtn');
   const nextBtn = document.getElementById('nextBtn');
   const randomBtn = document.getElementById('randomBtn');
+  const prevBtnBottom = document.getElementById('prevBtnBottom');
+  const nextBtnBottom = document.getElementById('nextBtnBottom');
+  const randomBtnBottom = document.getElementById('randomBtnBottom');
   const jumpInput = document.getElementById('jumpInput');
 
   // Initialize
@@ -272,6 +275,12 @@
     prevBtn.addEventListener('click', () => navigate(-1));
     nextBtn.addEventListener('click', () => navigate(1));
     randomBtn.addEventListener('click', goToRandom);
+    if (prevBtnBottom) prevBtnBottom.addEventListener('click', () => navigate(-1));
+    if (nextBtnBottom) nextBtnBottom.addEventListener('click', () => navigate(1));
+    if (randomBtnBottom) randomBtnBottom.addEventListener('click', goToRandom);
+    if (localStorage.getItem('surgery_hide_citations') === '1') {
+      document.body.classList.add('hide-citations');
+    }
 
     // Jump Input
     jumpInput.addEventListener('keydown', (e) => {
@@ -385,6 +394,8 @@
       feedbackBox.className = 'feedback-box';
       prevBtn.disabled = true;
       nextBtn.disabled = true;
+      if (prevBtnBottom) prevBtnBottom.disabled = true;
+      if (nextBtnBottom) nextBtnBottom.disabled = true;
       starBtn.classList.remove('starred');
       return;
     }
@@ -529,19 +540,22 @@
         expHtml += '</div>';
       }
 
+      const isHidden = document.body.classList.contains('hide-citations');
       const retryBtn = `<button type="button" class="retry-q-btn" onclick="window.retryCurrentQuestion()"><i class="fa-solid fa-rotate-left"></i> ${answerState.isCorrect ? 'Επαναφορά Επιλογής' : 'Δοκιμή Ξανά'}</button>`;
+      const citBtn = `<button type="button" class="toggle-citations-btn${isHidden ? ' active' : ''}" id="toggleCitationsBtn" onclick="window.toggleSurgeryCitations()"><i class="fa-solid fa-book-medical"></i> <span>${isHidden ? 'Εμφάνιση Παραθέσεων' : 'Απόκρυψη Παραθέσεων'}</span></button>`;
 
       if (answerState.isCorrect) {
         feedbackBox.className = 'feedback-box correct';
         feedbackIcon.innerHTML = '<i class="fa-solid fa-circle-check"></i>';
         feedbackTitle.textContent = 'Σωστή Απάντηση! Μπράβο!';
-        feedbackText.innerHTML = `Μπράβο, επιλέξατε τη σωστή απάντηση <strong>(${correctLetter})</strong>${answerSnippet}.<br>${retryBtn}${expHtml}`;
+        feedbackText.innerHTML = `Μπράβο, επιλέξατε τη σωστή απάντηση <strong>(${correctLetter})</strong>${answerSnippet}.<br><div class="feedback-action-row">${retryBtn}${citBtn}</div>${expHtml}`;
       } else {
         feedbackBox.className = 'feedback-box incorrect';
         feedbackIcon.innerHTML = '<i class="fa-solid fa-circle-xmark"></i>';
         feedbackTitle.textContent = 'Λανθασμένη Επιλογή';
-        feedbackText.innerHTML = `Η σωστή απάντηση είναι η <strong>(${correctLetter})</strong>${answerSnippet}.<br>${retryBtn}${expHtml}`;
+        feedbackText.innerHTML = `Η σωστή απάντηση είναι η <strong>(${correctLetter})</strong>${answerSnippet}.<br><div class="feedback-action-row">${retryBtn}${citBtn}</div>${expHtml}`;
       }
+      tagCitationBlocks(feedbackText);
     } else {
       feedbackBox.className = 'feedback-box';
       feedbackIcon.innerHTML = '';
@@ -552,7 +566,49 @@
     // Navigation buttons state
     prevBtn.disabled = (currentIndex === 0);
     nextBtn.disabled = (currentIndex === filteredQuestions.length - 1);
+    if (prevBtnBottom) prevBtnBottom.disabled = (currentIndex === 0);
+    if (nextBtnBottom) nextBtnBottom.disabled = (currentIndex === filteredQuestions.length - 1);
   }
+
+  function tagCitationBlocks(container) {
+    if (!container) return;
+    const expTexts = container.querySelectorAll('.doatap-exp-text');
+    expTexts.forEach(box => {
+      let inBibSection = false;
+      Array.from(box.children).forEach(el => {
+        const txt = (el.textContent || '').trim();
+        const isHeading = el.classList.contains('nb-section-title');
+        if (isHeading) {
+          if (txt.includes('📚') || /ΤΕΚΜΗΡΙΩΣΗ|ΒΙΒΛΙΟΓΡΑΦΙΑ/i.test(txt)) {
+            inBibSection = true;
+            el.classList.add('surgery-citation-block');
+          } else {
+            inBibSection = false;
+          }
+          return;
+        }
+        if (inBibSection || /Αυτούσια Παράθεση:|Πηγή\s*\d+\s*:/i.test(txt)) {
+          el.classList.add('surgery-citation-block');
+        }
+      });
+    });
+  }
+
+  window.toggleSurgeryCitations = function () {
+    const hidden = document.body.classList.toggle('hide-citations');
+    localStorage.setItem('surgery_hide_citations', hidden ? '1' : '0');
+    const btn = document.getElementById('toggleCitationsBtn');
+    if (btn) {
+      btn.classList.toggle('active', hidden);
+      const sp = btn.querySelector('span');
+      if (sp) sp.textContent = hidden ? 'Εμφάνιση Παραθέσεων' : 'Απόκρυψη Παραθέσεων';
+    }
+  };
+
+  window.scrollToQuestionTop = function () {
+    const card = document.getElementById('questionCard');
+    if (card) card.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  };
 
   function selectOption(selectedIndex) {
     if (filteredQuestions.length === 0) return;

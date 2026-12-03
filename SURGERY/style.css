@@ -789,6 +789,51 @@ body::after {
   cursor: pointer;
   transition: all 0.2s ease;
 }
+.feedback-action-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin-top: 6px;
+}
+.toggle-citations-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 10px;
+  background: #ffffff;
+  border: 1.5px solid #475569;
+  color: #334155;
+  padding: 5px 14px;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.toggle-citations-btn:hover {
+  background: #f1f5f9;
+}
+.toggle-citations-btn.active {
+  background: #0f766e;
+  border-color: #0f766e;
+  color: #ffffff;
+}
+body.hide-citations .surgery-citation-block {
+  display: none !important;
+}
+.card-nav-bar.nav-bottom-sticky {
+  position: sticky;
+  bottom: 8px;
+  z-index: 40;
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(8px);
+  padding: 10px 14px;
+  border-radius: 12px;
+  border: 1px solid #cbd5e1;
+  box-shadow: 0 -2px 14px rgba(15, 23, 42, 0.08);
+  margin-top: 16px;
+}
 
 .retry-q-btn:hover {
   background: var(--surg-primary, #0f766e);
