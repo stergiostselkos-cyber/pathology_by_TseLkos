@@ -702,7 +702,7 @@
     'cameron_fig1_ata_nodule_sonographic_patterns.png': 'FIG. 1 · p. 27 · 2023_Current Surgical Therapy Cameron 14th Ed - PART 3 of 4.pdf',
     'fischers_fig39_2_cervical_lymph_node_levels.png': 'Figure 39.2 · p. 320 · 2019_Fischer’s Mastery of Surgery ( PDFDrive ) (1) - PART 1D of 2.pdf',
     'sabiston_fig37_23_advanced_thyroid_cancer_ct.png': 'FIG. 37.23 · p. 206 · 2022_Sabiston_21η - PART 1C of 2.pdf',
-    'cameron_fig2_acr_tirads_classification.png': 'FIG. 2 · p. 28 · 2023_Current Surgical Therapy Cameron 14th Edition - PART 3 of 4.pdf',
+    'cameron_fig2_acr_tirads_classification.png': 'ACR TI-RADS 2017 · Διάγραμμα Ταξινόμησης & Οδηγιών FNA',
     'fischers_fig40_2_ectopic_parathyroid_distribution.png': 'Figure 40.2 · p. 357 · 2019_Fischer’s Mastery of Surgery ( PDFDrive ) (1) - PART 1D of 2.pdf',
     'sabiston_table38_2_hyperparathyroidism_genetics.png': 'TABLE 38.2 · p. 230 · 2022_Sabiston_21η - PART 1C of 2.pdf',
     'rapid_review_radiology_fig183d_pepper_pot_skull_xray.png': 'Case 183d · p. 336 · Rapid Review of Radiology 2nd edition 2026.pdf',
@@ -715,7 +715,7 @@
     'mind_maps_table_map5_7_hyperparathyroidism_labs.png': 'Map 5.7 · p. 107-108 (94-95) · mind-maps-for-medical-students-2nd-edition.pdf',
     'fischers_fig39_1_ultrasound_guided_fnab_technique.png': 'Figure 39.1 · p. 314 · 2019_Fischer’s Mastery of Surgery ( PDFDrive ) (1) - PART 1D of 2.pdf',
     'cameron_fig1_ata_thyroid_ultrasound_risk_patterns.png': 'FIG. 1 · p. 27 · 2023_Current Surgical Therapy Cameron 14th Edition - PART 3 of 4.pdf',
-    'cameron_fig2_acr_tirads_classification_system.png': 'FIG. 2 · p. 28 · 2023_Current Surgical Therapy Cameron 14th Edition - PART 3 of 4.pdf',
+    'cameron_fig2_acr_tirads_classification_system.png': 'ACR TI-RADS 2017 · Διάγραμμα Ταξινόμησης & Οδηγιών FNA',
     'cameron_fig1_ct_substernal_multinodular_goiter.png': 'FIG. 1 · p. 30 · 2023_Current Surgical Therapy Cameron 14th Edition - PART 3 of 4.pdf',
     'davidsons_fig20_4_scintigraphy_thyrotoxicosis_ddx.png': 'Fig. 20.4 · p. 66 · 2014_Davidsons Principles and Practice of Medicine ( PDFDrive ) - PART 2A of 2.pdf',
     'cameron_fig1_thyrotoxicosis_algorithm_cameron.png': 'FIG. 1 · p. 40 · 2023_Current Surgical Therapy Cameron 14th Ed - PART 3 of 4.pdf',
@@ -741,7 +741,24 @@
     'das_fig27_26_cardinal_signs_primary_toxic_goitre.png': 'Fig. 27.26 · p. 62 (384) · 2011_Clinical Surgery by s Das - PART 3 of 4.pdf',
     'das_fig27_26_thyrotoxicosis_cardinal_signs.png': 'Fig. 27.26 · p. 62 (384) · 2011_Clinical Surgery by s Das - PART 3 of 4.pdf',
     'fischers_table42_1_secondary_hpt_differential.png': 'TABLE 42.1 · p. 2 (1634) · 2019_Fischer’s Mastery of Surgery - PART 1E of 2.pdf',
-    'absite_review_table_ch13_thyroiditis_classification.png': 'Table IV · p. 198 (177) · 2023_Review of Surgery for ABSITE and Boards 3rd Ed.pdf'
+    'absite_review_table_ch13_thyroiditis_classification.png': 'Table IV · p. 198 (177) · 2023_Review of Surgery for ABSITE and Boards 3rd Ed.pdf',
+    'sabiston_fig42_21_zenker_barium_swallow.png': 'FIG. 42.21 · p. 332 (1028) · 2022_Sabiston_21η - PART 1C of 2.pdf',
+    'sabiston_fig37_11_hashimoto_ultrasound.png': 'FIG. 37.11 · p. 188 (885) · 2022_Sabiston_21η - PART 1C of 2.pdf',
+    'sabiston_fig37_12_graves_extrathyroidal.png': 'FIG. 37.12 · p. 190 (887) · 2022_Sabiston_21η - PART 1C of 2.pdf',
+    'sabiston_box37_2_causes_hyperthyroidism.png': 'BOX 37.2 · p. 190 (887) · 2022_Sabiston_21η - PART 1C of 2.pdf',
+    'sabiston_fig37_17_thyroid_fnab_bethesda_cytology.png': 'FIG. 37.17 · p. 199 (896) · 2022_Sabiston_21η - PART 1C of 2.pdf',
+    'robbins_fig24_10_hashimoto_pathogenesis.png': 'Fig. 24.10 · p. 198 (1079) · 2020_Robbins Pathology PART 3.pdf',
+    'robbins_fig24_11_hashimoto_histology.png': 'Fig. 24.11 · p. 198 (1079) · 2020_Robbins Pathology PART 3.pdf',
+    'robbins_fig24_12_granulomatous_thyroiditis.png': 'Fig. 24.12 · p. 199 (1080) · 2020_Robbins Pathology PART 3.pdf',
+    'robbins_fig24_19_papillary_thyroid_carcinoma.png': 'Fig. 24.19 · p. 207 (1088) · 2020_Robbins Pathology PART 3.pdf',
+    'robbins_fig24_20_follicular_thyroid_carcinoma.png': 'Fig. 24.20 · p. 209 (1090) · 2020_Robbins Pathology PART 3.pdf',
+    'robbins_fig24_21_follicular_capsular_invasion.png': 'Fig. 24.21 · p. 209 (1090) · 2020_Robbins Pathology PART 3.pdf',
+    'robbins_fig24_22_medullary_thyroid_carcinoma.png': 'Fig. 24.22 · p. 210 (1091) · 2020_Robbins Pathology PART 3.pdf',
+    'robbins_fig26_13_brown_tumor_rib.png': 'Fig. 26.13 · p. 300 (1181) · 2020_Robbins Pathology PART 3.pdf',
+    'robbins_fig26_14_renal_osteodystrophy_mechanisms.png': 'Fig. 26.14 · p. 301 (1182) · 2020_Robbins Pathology PART 3.pdf',
+    'robbins_fig20_43_adpkd_bilateral_renal_parenchymal.png': 'Fig. 20.43 · p. 63 (943) · 2020_Robbins Pathology PART 3.pdf',
+    'huether_fig17_12_thyroid_follicle_c_cells.png': 'FIGURE 17-12 · p. 60 (436) · 2012_Huether Pathophysiology PART 2.pdf',
+    'cameron_fig5_us_fnab_needle_mass.png': 'FIG. 5 · p. 122 (930) · 2023_Current Surgical Therapy Cameron 14th Ed - PART 3 of 4.pdf'
   };
 
   function normalizeExplanation(container) {
