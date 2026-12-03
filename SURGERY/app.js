@@ -738,6 +738,25 @@
       });
       flushFromLevel(1);
 
+      // 4b. Wrap 💡 CLINICAL PEARL section in .surgery-pearl-box (yellow bg + slightly bolder text)
+      const pearlEls = [];
+      let inPearl = false;
+      Array.from(box.querySelectorAll('p')).forEach(p => {
+        const txt = (p.textContent || '').trim();
+        if (p.classList.contains('nb-section-title')) {
+          inPearl = txt.includes('💡') || /CLINICAL PEARL/i.test(txt);
+          if (inPearl) pearlEls.push(p);
+          return;
+        }
+        if (inPearl) pearlEls.push(p);
+      });
+      if (pearlEls.length > 0 && !pearlEls[0].closest('.surgery-pearl-box')) {
+        const pearlDiv = document.createElement('div');
+        pearlDiv.className = 'surgery-pearl-box';
+        pearlEls[0].parentNode.insertBefore(pearlDiv, pearlEls[0]);
+        pearlEls.forEach(el => pearlDiv.appendChild(el));
+      }
+
       // 3. Bold consistency per sibling group
       const verbRe = /\b(είναι|αποτελεί|προκαλεί|οδηγεί|εμφανίζει|παρουσιάζει|σχετίζεται|μπορεί|πρέπει|is|are|causes)\b/i;
       completedGroups.forEach(group => {
