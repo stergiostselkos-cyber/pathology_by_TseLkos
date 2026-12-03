@@ -600,7 +600,27 @@
     'davidson_fig20_8_transient_thyroiditis_curve.png': 'Fig. 20.8 · p. 75 · 2014_Davidsons Principles - PART 2A of 2.pdf',
     'huether_fig18_7_evaluation_hyperthyroidism.png': 'FIGURE 18-7 · p. 79 · 2012_PART 2 Understanding-Pathophysiology-Sue-Huether.pdf',
     'alexander_fig16_2_thyroid_cross_section.png': 'FIG. 16.2 · p. 148 · 2023_Alexander s Care of the Patient in Surgery - PART 2 of 3.pdf',
-    'alexander_fig16_7_safe_thyroid_principles.png': 'FIG. 16.7 · p. 159 · 2023_Alexander s Care of the Patient in Surgery - PART 2 of 3.pdf'
+    'alexander_fig16_7_safe_thyroid_principles.png': 'FIG. 16.7 · p. 159 · 2023_Alexander s Care of the Patient in Surgery - PART 2 of 3.pdf',
+    'sabiston_thyroid_nodule_sonographic_patterns_ata_risk.png': 'FIG. 37.15 · p. 196 · 2022_Sabiston_21η - PART 1C of 2.pdf',
+    'sabiston_multinodular_goiter_ct_gross_pathology.png': 'FIG. 37.13 · p. 194 · 2022_Sabiston_21η - PART 1C of 2.pdf',
+    'apth_thyroid_ultrasound_patterns_malignancy_risk.png': 'Εικ. 36.3 · p. 183 (816) · 2017_ΑΠΘ Γενική Χειρουργική - PART 3 of 3.pdf',
+    'cmdt_2025_clinical_evaluation_thyroid_nodules_table.png': 'Table 28-6 · p. 126 (1114) · Current Medical Diagnosis and Treatment 2025_part06.pdf',
+    'davidsons_malignant_thyroid_tumours_table.png': 'Box 20.17 · p. 78 · 2014_Davidsons Principles - PART 2A of 2.pdf',
+    'davidsons_malignant_thyroid_tumours_frequency_table.png': 'Box 20.17 · p. 78 · 2014_Davidsons Principles - PART 2A of 2.pdf',
+    'sabiston_papillary_thyroid_cancer_histology.png': 'FIG. 37.18 · p. 202 · 2022_Sabiston_21η - PART 1C of 2.pdf',
+    'sabiston_anaplastic_thyroid_cancer_histology.png': 'FIG. 37.27 · p. 212 · 2022_Sabiston_21η - PART 1C of 2.pdf',
+    'cmdt_2025_thyroid_cancer_characteristics_table.png': 'Table 28-7 · p. 129 (1117) · Current Medical Diagnosis and Treatment 2025_part06.pdf',
+    'apth_bethesda_system_fnab_table.png': 'Πίνακας 36.4 · p. 184 (817) · 2017_ΑΠΘ Γενική Χειρουργική - PART 3 of 3.pdf',
+    'apth_bethesda_fnab_system_table.png': 'Πίνακας 36.4 · p. 184 (817) · 2017_ΑΠΘ Γενική Χειρουργική - PART 3 of 3.pdf',
+    'sabiston_follicular_hurthle_cell_cancer_histology.png': 'FIG. 37.20 · p. 204 · 2022_Sabiston_21η - PART 1C of 2.pdf',
+    'cmdt_2025_causes_of_secondary_hypertension_table.png': 'Table 13-2 · p. 127 (433) · Current Medical Diagnosis and Treatment 2025_part04.pdf',
+    'sabiston_primary_aldosteronism_management_algorithm.png': 'FIG. 40.9 · p. 279 · 2022_Sabiston_21η - PART 1C of 2.pdf',
+    'davis_advantage_pheochromocytoma_illustration.png': 'FIGURE 42.3 · p. 329 · 2020_Davis-Advantage - PART 5 of 9.pdf',
+    'fischers_renal_artery_stenosis_atrophy_figure.png': 'Figure 180.9 · p. 289 · 2019_Fischer’s Mastery of Surgery part 3 - PART 1 of 6.pdf',
+    'sabiston_pheochromocytoma_anatomic_imaging_mri_t2_ct.png': 'FIG. 40.16 · p. 288 · 2022_Sabiston_21η - PART 1C of 2.pdf',
+    'sabiston_pheochromocytoma_functional_mibg_scan.png': 'FIG. 40.17 · p. 289 · 2022_Sabiston_21η - PART 1C of 2.pdf',
+    'cameron_pheochromocytoma_mri_t2_hyperintensity_ct.png': 'FIG. 1 · p. 19 · 2023_Current Surgical Therapy Cameron 14th Ed - PART 3 of 4.pdf',
+    'davidsons_large_left_adrenal_pheochromocytoma_ct.png': 'Fig. 20.23 · p. 106 · 2014_Davidsons Principles - PART 2A of 2.pdf'
   };
 
   function normalizeExplanation(container) {
