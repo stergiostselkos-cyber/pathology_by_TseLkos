@@ -607,6 +607,7 @@
     'cmdt_2025_clinical_evaluation_thyroid_nodules_table.png': 'Table 28-6 · p. 126 (1114) · Current Medical Diagnosis and Treatment 2025_part06.pdf',
     'davidsons_malignant_thyroid_tumours_table.png': 'Box 20.17 · p. 78 · 2014_Davidsons Principles - PART 2A of 2.pdf',
     'davidsons_malignant_thyroid_tumours_frequency_table.png': 'Box 20.17 · p. 78 · 2014_Davidsons Principles - PART 2A of 2.pdf',
+    'sabiston_fap_gardner_extraintestinal_manifestations.png': 'TABLE 52.7 · p. 311 (1369) · 2022_Sabiston_21η - PART 2A of 2.pdf',
     'sabiston_papillary_thyroid_cancer_histology.png': 'FIG. 37.18 · p. 202 · 2022_Sabiston_21η - PART 1C of 2.pdf',
     'sabiston_anaplastic_thyroid_cancer_histology.png': 'FIG. 37.27 · p. 212 · 2022_Sabiston_21η - PART 1C of 2.pdf',
     'cmdt_2025_thyroid_cancer_characteristics_table.png': 'Table 28-7 · p. 129 (1117) · Current Medical Diagnosis and Treatment 2025_part06.pdf',
