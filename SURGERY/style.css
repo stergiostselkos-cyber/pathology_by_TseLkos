@@ -180,10 +180,10 @@ body::after {
 .surgery-main {
   position: relative;
   z-index: 5;
-  max-width: 1060px;
+  max-width: 1280px;
   width: 100%;
-  margin: 24px auto;
-  padding: 0 18px 40px 18px;
+  margin: 20px auto;
+  padding: 0 10px 40px 10px;
   flex: 1;
 }
 
@@ -835,12 +835,14 @@ body::after {
   margin-bottom: 10px;
   color: #334155;
   background: #f8fafc;
-  padding: 14px 18px;
+  padding: 12px 10px;
   border-radius: 6px;
   border: 1px solid #e2e8f0;
+  text-align: justify;
 }
 .doatap-exp-text p {
   font-weight: inherit;
+  text-align: justify;
 }
 .doatap-exp-link {
   margin-bottom: 10px;
