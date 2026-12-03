@@ -540,22 +540,21 @@
         expHtml += '</div>';
       }
 
-      const isHidden = document.body.classList.contains('hide-citations');
       const retryBtn = `<button type="button" class="retry-q-btn" onclick="window.retryCurrentQuestion()"><i class="fa-solid fa-rotate-left"></i> ${answerState.isCorrect ? 'Επαναφορά Επιλογής' : 'Δοκιμή Ξανά'}</button>`;
-      const citBtn = `<button type="button" class="toggle-citations-btn${isHidden ? ' active' : ''}" id="toggleCitationsBtn" onclick="window.toggleSurgeryCitations()"><i class="fa-solid fa-book-medical"></i> <span>${isHidden ? 'Εμφάνιση Παραθέσεων' : 'Απόκρυψη Παραθέσεων'}</span></button>`;
 
       if (answerState.isCorrect) {
         feedbackBox.className = 'feedback-box correct';
         feedbackIcon.innerHTML = '<i class="fa-solid fa-circle-check"></i>';
         feedbackTitle.textContent = 'Σωστή Απάντηση! Μπράβο!';
-        feedbackText.innerHTML = `Μπράβο, επιλέξατε τη σωστή απάντηση <strong>(${correctLetter})</strong>${answerSnippet}.<br><div class="feedback-action-row">${retryBtn}${citBtn}</div>${expHtml}`;
+        feedbackText.innerHTML = `Μπράβο, επιλέξατε τη σωστή απάντηση <strong>(${correctLetter})</strong>${answerSnippet}.<br><div class="feedback-action-row">${retryBtn}</div>${expHtml}`;
       } else {
         feedbackBox.className = 'feedback-box incorrect';
         feedbackIcon.innerHTML = '<i class="fa-solid fa-circle-xmark"></i>';
         feedbackTitle.textContent = 'Λανθασμένη Επιλογή';
-        feedbackText.innerHTML = `Η σωστή απάντηση είναι η <strong>(${correctLetter})</strong>${answerSnippet}.<br><div class="feedback-action-row">${retryBtn}${citBtn}</div>${expHtml}`;
+        feedbackText.innerHTML = `Η σωστή απάντηση είναι η <strong>(${correctLetter})</strong>${answerSnippet}.<br><div class="feedback-action-row">${retryBtn}</div>${expHtml}`;
       }
       tagCitationBlocks(feedbackText);
+      normalizeExplanation(feedbackText);
     } else {
       feedbackBox.className = 'feedback-box';
       feedbackIcon.innerHTML = '';
@@ -570,39 +569,290 @@
     if (nextBtnBottom) nextBtnBottom.disabled = (currentIndex === filteredQuestions.length - 1);
   }
 
+  function normalizeExplanation(container) {
+    if (!container) return;
+    const boxes = container.querySelectorAll('.doatap-exp-text');
+    boxes.forEach(box => {
+      // 1. Hide any HD Inspector / Zoom buttons inside .doatap-exp-text
+      box.querySelectorAll('button').forEach(btn => {
+        if (/Αναλυτικό Ζουμ|HD Inspector/i.test(btn.textContent || '') || btn.classList.contains('fig-zoom-btn')) {
+          btn.style.setProperty('display', 'none', 'important');
+        }
+      });
+
+      // Ensure onerror hides missing image containers & click opens zoom
+      box.querySelectorAll('.notebook-img-container img, .fig-img-wrap img').forEach(img => {
+        img.addEventListener('error', function () {
+          const wrap = this.closest('.notebook-img-container, .fig-img-wrap');
+          if (wrap) wrap.style.display = 'none';
+        });
+        if (!img.getAttribute('onclick')) {
+          img.addEventListener('click', function () {
+            if (typeof window.openMedZoom === 'function') window.openMedZoom(this);
+          });
+        }
+      });
+
+      // 2, 4, 5. Normalize paragraphs, lists, headings, fonts, spacing & alignment
+      const allPs = Array.from(box.querySelectorAll('p'));
+      let inBib = false;
+      let prevListLevel = 0;
+      let prevTextEndedColon = false;
+      let prevWasNumbered = false;
+      let firstVisibleSeen = false;
+
+      // Track sibling groups for Section 3 (Bold consistency)
+      // Key: stack of active groups by level; reset when level decreases or non-list p appears
+      const levelGroups = {}; // level -> [p, ...]
+      const completedGroups = [];
+      const flushFromLevel = (minLvl) => {
+        Object.keys(levelGroups).forEach(k => {
+          const lvl = Number(k);
+          if (lvl >= minLvl && levelGroups[k].length > 0) {
+            completedGroups.push(levelGroups[k]);
+            delete levelGroups[k];
+          }
+        });
+      };
+
+      allPs.forEach(p => {
+        if (p.style.display === 'none' || p.classList.contains('blank')) return;
+
+        // Monospace diagrams: do NOT change font-size, only line-height 1.15
+        const ff = (p.style.fontFamily || '').toLowerCase();
+        if (ff.includes('monospace') || ff.includes('courier') || p.querySelector('pre, code')) {
+          p.style.setProperty('line-height', '1.15', 'important');
+          flushFromLevel(1);
+          prevListLevel = 0;
+          prevTextEndedColon = false;
+          prevWasNumbered = false;
+          firstVisibleSeen = true;
+          return;
+        }
+
+        const txt = (p.textContent || '').trim();
+        const isFirst = !firstVisibleSeen;
+        firstVisibleSeen = true;
+
+        // Card titles with emoji
+        if (p.classList.contains('nb-section-title')) {
+          flushFromLevel(1);
+          prevListLevel = 0;
+          prevTextEndedColon = false;
+          prevWasNumbered = false;
+          inBib = txt.includes('📚') || /ΤΕΚΜΗΡΙΩΣΗ|ΒΙΒΛΙΟΓΡΑΦΙΑ/i.test(txt);
+          p.style.setProperty('font-size', '1.1rem', 'important');
+          p.style.setProperty('text-align', 'left', 'important');
+          p.style.setProperty('margin', isFirst ? '0 0 4pt' : '10pt 0 4pt', 'important');
+          return;
+        }
+
+        const padLeftMatch = (p.style.paddingLeft || '').match(/([\d.]+)pt/i);
+        const padLeftPt = padLeftMatch ? parseFloat(padLeftMatch[1]) : 0;
+        const textIndentPt = parseFloat((p.style.textIndent || '0').replace('pt', '')) || 0;
+        const firstSpan = p.firstElementChild && p.firstElementChild.tagName === 'SPAN' ? p.firstElementChild : null;
+        const sym = firstSpan ? (firstSpan.textContent || '').trim() : '';
+        const symIsBullet = /^[•○▪–\-]$/.test(sym);
+        const symIsNumOrLetter = /^(\d+\.|[α-ωΑ-Ωa-zA-Z]+\)|[ivxlcdm]+\))$/i.test(sym);
+        const isListItem = (textIndentPt < 0 || padLeftPt >= 20) && (symIsBullet || symIsNumOrLetter);
+
+        if (isListItem) {
+          let level = 1;
+          if (padLeftPt >= 60) level = 4;
+          else if (padLeftPt >= 46) level = 3;
+          else if (padLeftPt >= 33) level = 2;
+          else level = 1;
+
+          // Parent-child nesting guard: α) or ○ directly under ":" or numbered item
+          const isSubSym = sym === '○' || /^[α-ωa-z]\)$/i.test(sym);
+          if (isSubSym && (prevTextEndedColon || prevWasNumbered) && prevListLevel >= 1) {
+            level = Math.min(4, Math.max(level, prevListLevel + 1));
+          } else if (prevTextEndedColon && prevListLevel >= 1 && level <= prevListLevel) {
+            level = Math.min(4, prevListLevel + 1);
+          }
+
+          flushFromLevel(level + 1);
+          if (!levelGroups[level]) levelGroups[level] = [];
+          levelGroups[level].push(p);
+
+          const minW = symIsNumOrLetter ? 14 : 10;
+          const indentPt = minW + 3;
+          p.setAttribute('data-list-level', String(level));
+          p.style.setProperty('--exp-indent', `${indentPt}pt`);
+          p.style.setProperty('padding-left', `var(--exp-lvl${level})`, 'important');
+          p.style.setProperty('text-indent', `-${indentPt}pt`, 'important');
+          p.style.setProperty('text-align', 'left', 'important');
+          p.style.setProperty('line-height', '1.45', 'important');
+          p.style.setProperty('margin', '0 0 4pt', 'important');
+
+          const origSizePt = parseFloat((p.style.fontSize || '12pt').replace('pt', '')) || 12;
+          const targetSize = (inBib || origSizePt <= 10.5) ? '11pt' : '13pt';
+          p.style.setProperty('font-size', targetSize, 'important');
+
+          if (firstSpan) {
+            firstSpan.style.setProperty('display', 'inline-block', 'important');
+            firstSpan.style.setProperty('min-width', `${minW}pt`, 'important');
+            firstSpan.style.setProperty('margin-right', '3pt', 'important');
+            firstSpan.style.setProperty('text-indent', '0', 'important');
+            if (sym === '○' || sym === '▪') {
+              firstSpan.style.setProperty('font-size', '0.62em', 'important');
+              firstSpan.style.setProperty('vertical-align', '0.15em', 'important');
+            } else if (sym === '•') {
+              firstSpan.style.setProperty('font-size', '0.85em', 'important');
+            } else if (sym === '–' || sym === '-') {
+              firstSpan.style.setProperty('font-size', '0.9em', 'important');
+            } else if (symIsNumOrLetter) {
+              firstSpan.style.setProperty('font-weight', '700', 'important');
+            }
+          }
+
+          prevListLevel = level;
+          prevTextEndedColon = txt.endsWith(':');
+          prevWasNumbered = /^\d+\.$/.test(sym);
+          return;
+        }
+
+        // Non-list paragraph
+        flushFromLevel(1);
+        prevListLevel = 0;
+        prevWasNumbered = false;
+        prevTextEndedColon = txt.endsWith(':');
+
+        const origSizePt = parseFloat((p.style.fontSize || '12pt').replace('pt', '')) || 12;
+        const isBold = p.style.fontWeight === 'bold' || parseInt(p.style.fontWeight || '400', 10) >= 600;
+
+        if (isBold && origSizePt >= 12.5) {
+          // Paragraph title (13pt bold -> 14pt)
+          p.style.setProperty('font-size', '14pt', 'important');
+          p.style.setProperty('margin', isFirst ? '0 0 4pt' : '10pt 0 4pt', 'important');
+          p.style.setProperty('text-align', 'left', 'important');
+        } else {
+          // Normal text paragraph or bibliography paragraph
+          const isCit = inBib || origSizePt <= 10.5 || p.classList.contains('surgery-citation-block');
+          if (!isCit) p.setAttribute('data-exp-kind', 'text');
+          p.style.setProperty('font-size', isCit ? '11pt' : '13pt', 'important');
+          p.style.setProperty('line-height', '1.5', 'important');
+          p.style.setProperty('margin', '0 0 7pt', 'important');
+          p.style.setProperty('text-align', 'justify', 'important');
+        }
+      });
+      flushFromLevel(1);
+
+      // 3. Bold consistency per sibling group
+      const verbRe = /\b(είναι|αποτελεί|προκαλεί|οδηγεί|εμφανίζει|παρουσιάζει|σχετίζεται|μπορεί|πρέπει|is|are|causes)\b/i;
+      completedGroups.forEach(group => {
+        if (group.length < 2) return;
+        const hasBoldColonLabel = group.some(p => {
+          const children = Array.from(p.childNodes).filter(n => n !== p.firstElementChild);
+          for (const node of children) {
+            if (node.nodeType === 3 && !(node.textContent || '').trim()) continue;
+            if (node.nodeType === 1) {
+              const fw = node.style && node.style.fontWeight;
+              const isB = node.tagName === 'STRONG' || node.tagName === 'B' || fw === 'bold' || parseInt(fw || '400', 10) >= 600;
+              if (isB && (node.textContent || '').trim().endsWith(':')) return true;
+            }
+            break;
+          }
+          return false;
+        });
+        if (!hasBoldColonLabel) return;
+
+        group.forEach(p => {
+          const firstSpan = p.firstElementChild;
+          let restNodes = Array.from(p.childNodes).filter(n => n !== firstSpan);
+          // Skip leading whitespace text nodes
+          while (restNodes.length && restNodes[0].nodeType === 3 && !(restNodes[0].textContent || '').trim()) {
+            restNodes.shift();
+          }
+          if (!restNodes.length) return;
+          const firstNode = restNodes[0];
+          // Already bold? Skip
+          if (firstNode.nodeType === 1) {
+            const fw = firstNode.style && firstNode.style.fontWeight;
+            if (firstNode.tagName === 'STRONG' || firstNode.tagName === 'B' || fw === 'bold' || parseInt(fw || '400', 10) >= 600) {
+              return;
+            }
+          }
+          // Find ":" within first 120 chars of body text
+          const bodyText = restNodes.map(n => n.textContent || '').join('');
+          const colonIdx = bodyText.indexOf(':');
+          if (colonIdx <= 0 || colonIdx > 120) return;
+          const prefix = bodyText.slice(0, colonIdx + 1).trim();
+          if (verbRe.test(prefix)) return;
+
+          // Wrap text up to colonIdx + 1 in <strong>
+          if (firstNode.nodeType === 3) {
+            const t = firstNode.textContent || '';
+            const cPos = t.indexOf(':');
+            if (cPos > 0 && cPos <= 120) {
+              const strong = document.createElement('strong');
+              strong.textContent = t.slice(0, cPos + 1);
+              const after = document.createTextNode(t.slice(cPos + 1));
+              p.insertBefore(strong, firstNode);
+              p.insertBefore(after, firstNode);
+              p.removeChild(firstNode);
+            }
+          }
+        });
+      });
+    });
+  }
+
   function tagCitationBlocks(container) {
     if (!container) return;
     const expTexts = container.querySelectorAll('.doatap-exp-text');
     expTexts.forEach(box => {
       let inBibSection = false;
+      let bibItems = [];
+      let bibTitleEl = null;
+
+      const attachBibBtn = () => {
+        if (!bibTitleEl || bibItems.length === 0) return;
+        // Start closed by default
+        bibItems.forEach(el => el.classList.add('surgery-citation-block'));
+        if (!bibTitleEl.querySelector('.inline-cit-toggle-btn')) {
+          bibTitleEl.classList.add('bib-title-with-toggle');
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'inline-cit-toggle-btn';
+          btn.innerHTML = '<i class="fa-solid fa-chevron-down"></i> <span>Εμφάνιση Παραθέσεων</span>';
+          const itemsRef = bibItems.slice();
+          btn.addEventListener('click', () => {
+            const isOpen = btn.classList.toggle('open');
+            itemsRef.forEach(el => el.classList.toggle('open', isOpen));
+            btn.innerHTML = isOpen
+              ? '<i class="fa-solid fa-chevron-up"></i> <span>Απόκρυψη Παραθέσεων</span>'
+              : '<i class="fa-solid fa-chevron-down"></i> <span>Εμφάνιση Παραθέσεων</span>';
+          });
+          bibTitleEl.appendChild(btn);
+        }
+      };
+
       box.querySelectorAll('p').forEach(p => {
         const txt = (p.textContent || '').trim();
         if (p.classList.contains('nb-section-title')) {
+          if (inBibSection) {
+            attachBibBtn();
+            bibItems = [];
+            bibTitleEl = null;
+          }
           if (txt.includes('📚') || /ΤΕΚΜΗΡΙΩΣΗ|ΒΙΒΛΙΟΓΡΑΦΙΑ/i.test(txt)) {
             inBibSection = true;
-            p.classList.add('surgery-citation-block');
+            bibTitleEl = p;
           } else {
             inBibSection = false;
           }
           return;
         }
-        if (inBibSection || /Αυτούσια\s+Παράθεση\s*:/i.test(txt)) {
-          p.classList.add('surgery-citation-block');
+        if (inBibSection) {
+          bibItems.push(p);
         }
       });
+      if (inBibSection) {
+        attachBibBtn();
+      }
     });
   }
-
-  window.toggleSurgeryCitations = function () {
-    const hidden = document.body.classList.toggle('hide-citations');
-    localStorage.setItem('surgery_hide_citations', hidden ? '1' : '0');
-    const btn = document.getElementById('toggleCitationsBtn');
-    if (btn) {
-      btn.classList.toggle('active', hidden);
-      const sp = btn.querySelector('span');
-      if (sp) sp.textContent = hidden ? 'Εμφάνιση Παραθέσεων' : 'Απόκρυψη Παραθέσεων';
-    }
-  };
 
   window.scrollToQuestionTop = function () {
     const card = document.getElementById('questionCard');

@@ -819,8 +819,40 @@ body::after {
   border-color: #0f766e;
   color: #ffffff;
 }
-body.hide-citations .surgery-citation-block {
+.bib-title-with-toggle {
+  display: flex !important;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.inline-cit-toggle-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #f1f5f9;
+  border: 1px solid #94a3b8;
+  color: #0f172a;
+  padding: 4px 12px;
+  border-radius: 8px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.inline-cit-toggle-btn:hover {
+  background: #e2e8f0;
+}
+.inline-cit-toggle-btn.open {
+  background: #0f766e;
+  border-color: #0f766e;
+  color: #ffffff;
+}
+.surgery-citation-block {
   display: none !important;
+}
+.surgery-citation-block.open {
+  display: block !important;
 }
 .card-nav-bar.nav-bottom-sticky {
   position: sticky;
@@ -877,17 +909,121 @@ body.hide-citations .surgery-citation-block {
   color: #0f172a;
 }
 .doatap-exp-text {
+  --exp-lvl1: 20pt;
+  --exp-lvl2: 42pt;
+  --exp-lvl3: 64pt;
+  --exp-lvl4: 86pt;
   margin-bottom: 10px;
   color: #334155;
   background: #f8fafc;
-  padding: 12px 10px;
+  padding: 6px 8px;
   border-radius: 6px;
   border: 1px solid #e2e8f0;
   text-align: justify;
 }
 .doatap-exp-text p {
   font-weight: inherit;
-  text-align: justify;
+}
+.doatap-exp-text .expl-card {
+  padding: 12px 14px !important;
+  margin-bottom: 10px !important;
+}
+.doatap-exp-text .nb-section-title {
+  font-size: 1.1rem !important;
+  text-align: left !important;
+}
+.doatap-exp-text .notebook-img-container {
+  padding: 8px !important;
+  margin: 10px auto !important;
+  max-width: 360px !important;
+  text-align: center !important;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+}
+.doatap-exp-text .notebook-img-container img {
+  max-width: 320px !important;
+  max-height: 200px !important;
+  width: auto !important;
+  height: auto !important;
+  object-fit: contain !important;
+  margin: 0 auto !important;
+  display: block !important;
+  cursor: zoom-in !important;
+}
+.doatap-exp-text .notebook-img-container > div {
+  font-size: 0.8rem !important;
+  line-height: 1.35 !important;
+  margin-top: 6px !important;
+  color: #475569;
+}
+.doatap-exp-text .fig-img-wrap {
+  padding: 8px !important;
+  margin: 10px auto !important;
+  max-width: 560px !important;
+  text-align: center !important;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+}
+.doatap-exp-text .fig-img-wrap img {
+  max-width: 520px !important;
+  max-height: 320px !important;
+  width: auto !important;
+  height: auto !important;
+  object-fit: contain !important;
+  margin: 0 auto !important;
+  display: block !important;
+  cursor: zoom-in !important;
+}
+.doatap-exp-text .fig-zoom-btn,
+.doatap-exp-text .btn-med-zoom-table,
+.doatap-exp-text .btn-med-zoom-trigger,
+.doatap-exp-text .med-table-zoom-pill,
+.doatap-exp-text .btn-table-zoom-trigger {
+  display: none !important;
+}
+.doatap-exp-text p[data-list-level="2"],
+.doatap-exp-text p[data-list-level="3"],
+.doatap-exp-text p[data-list-level="4"] {
+  position: relative;
+}
+.doatap-exp-text p[data-list-level="2"]::before,
+.doatap-exp-text p[data-list-level="3"]::before,
+.doatap-exp-text p[data-list-level="4"]::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: #e2e8f0;
+  pointer-events: none;
+}
+.doatap-exp-text p[data-list-level="2"]::before {
+  left: calc(var(--exp-lvl2) - var(--exp-indent, 13pt) - 8pt);
+}
+.doatap-exp-text p[data-list-level="3"]::before {
+  left: calc(var(--exp-lvl3) - var(--exp-indent, 13pt) - 8pt);
+}
+.doatap-exp-text p[data-list-level="4"]::before {
+  left: calc(var(--exp-lvl4) - var(--exp-indent, 13pt) - 8pt);
+}
+.doatap-exp-text .pgap {
+  display: block;
+  height: 4pt !important;
+  margin: 0 !important;
+}
+@media (max-width: 600px) {
+  .doatap-exp-text {
+    --exp-lvl1: 14pt;
+    --exp-lvl2: 30pt;
+    --exp-lvl3: 46pt;
+    --exp-lvl4: 62pt;
+  }
+  .doatap-exp-text p[data-exp-kind="text"],
+  .doatap-exp-text p[data-list-level] {
+    font-size: 12pt !important;
+  }
 }
 .doatap-exp-link {
   margin-bottom: 10px;
