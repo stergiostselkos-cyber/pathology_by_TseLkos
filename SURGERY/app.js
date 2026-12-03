@@ -574,9 +574,19 @@
     if (!container) return;
     const expTexts = container.querySelectorAll('.doatap-exp-text');
     expTexts.forEach(box => {
+      let inBibSection = false;
       box.querySelectorAll('p').forEach(p => {
         const txt = (p.textContent || '').trim();
-        if (/Αυτούσια\s+Παράθεση\s*:/i.test(txt)) {
+        if (p.classList.contains('nb-section-title')) {
+          if (txt.includes('📚') || /ΤΕΚΜΗΡΙΩΣΗ|ΒΙΒΛΙΟΓΡΑΦΙΑ/i.test(txt)) {
+            inBibSection = true;
+            p.classList.add('surgery-citation-block');
+          } else {
+            inBibSection = false;
+          }
+          return;
+        }
+        if (inBibSection || /Αυτούσια\s+Παράθεση\s*:/i.test(txt)) {
           p.classList.add('surgery-citation-block');
         }
       });
