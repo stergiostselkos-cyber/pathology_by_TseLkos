@@ -971,6 +971,14 @@ body::after {
   color: #475569;
   text-align: center !important;
 }
+.doatap-exp-text .notebook-img-container > div.img-source-corner {
+  font-size: 0.68rem !important;
+  color: #64748b !important;
+  text-align: right !important;
+  margin-top: 3px !important;
+  opacity: 0.85;
+  word-break: break-word;
+}
 .doatap-exp-text .fig-zoom-btn,
 .doatap-exp-text .btn-med-zoom-table,
 .doatap-exp-text .btn-med-zoom-trigger,

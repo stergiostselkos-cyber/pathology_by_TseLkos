@@ -569,6 +569,40 @@
     if (nextBtnBottom) nextBtnBottom.disabled = (currentIndex === filteredQuestions.length - 1);
   }
 
+  const FIGURE_SOURCES = {
+    'sabiston_fig39_10_necrolytic_migratory_erythema.png': 'FIG. 39.10 · p. 115 · 2022_Sabiston_21η - PART 3 of 5.pdf',
+    'mayo_fig26_16_glucagonoma_erythema.png': 'Fig. 26.16 · p. 337 · Mayo Clinic Internal Medicine Board Review-12th-Edition.pdf',
+    'secondary_hpt_pathogenesis_flowchart.png': 'FIG. 1 · p. 65 · 2023_Cameron_14η - PART 2 of 3 - PART 2 of 2.pdf',
+    'calciphylaxis_ischemic_skin_necrosis.png': 'FIG. 38.10 · Ch. 38 · 2022_Sabiston_21η - PART 1C of 2.pdf',
+    'salt_and_pepper_skull_hyperparathyroidism.png': 'Case 183d · p. 336 · Rapid Review of Radiology 2nd edition 2026.pdf',
+    'subtotal_parathyroidectomy_remnant_technique.png': 'Fig. 121.4 · Ch. 121 · 2014_Chassin s Operative Strategy - PART 3 of 3.pdf',
+    'cervical_lymph_node_levels_diagram.png': 'Fig. 1.16 · p. 27 · 2022_Norhafiza_Mat_Lazim_Head.pdf',
+    'necrotic_cervical_lymph_node_ct.png': 'FIG. 4 · p. 120 · 2023_Cameron_14η - PART 2 of 3 - PART 2 of 2.pdf',
+    'cervical_lymphadenopathy_necrosis_ene.png': 'Fig. C9.1 · p. 173 · 2014_Introduction-to-Diagnostic-Radiology - PART 2 of 2.pdf',
+    'fischer_fig25_20_neck_dissection_anatomy.png': 'Figure 25.20 · p. 291 · 2019_Fischer’s Mastery of Surgery - PART 1C of 2.pdf',
+    'fischer_fig25_9_cystic_level2_metastasis.png': 'Figure 25.9 · p. 279 · 2019_Fischer’s Mastery of Surgery - PART 1C of 2.pdf',
+    'neck_mass_diagnostic_algorithm_cameron.png': 'FIG. 1 · p. 116 · 2023_Cameron_14η - PART 2 of 3 - PART 2 of 2.pdf',
+    'solitary_neck_mass_differential_wheel.png': 'FIG. 3 · p. 117 · 2023_Cameron_14η - PART 2 of 3 - PART 2 of 2.pdf',
+    'cystic_metastatic_lymph_node_level2_ct.png': 'FIG. 4A · p. 120 · 2023_Cameron_14η - PART 2 of 3 - PART 2 of 2.pdf',
+    'secondary_carcinoma_cervical_nodes_das.png': 'Fig. 26.6 · p. 44 · 2026_Clinical-Surgery-by-s-Das - PART 2 of 2.pdf',
+    'primary_hpt_symptoms_table_fischer.png': 'TABLE 40.1 · p. 358 · 2019_Fischer’s Mastery of Surgery - PART 1D of 2.pdf',
+    'parathyroid_sestamibi_adenoma_scan.png': 'FIG. 16.6 · Ch. 16 · 2023_Alexander s Care of the Patient in Surgery - PART 2 of 3.pdf',
+    'hyperparathyroidism_pepper_pot_skull_xray.png': 'Case 183d · p. 336 · Rapid Review of Radiology 2nd edition 2026.pdf',
+    'hyperparathyroidism_mindmap_summary.png': 'Map 5.7 · p. 107-108 (94-95) · mind-maps-for-medical-students-2nd-edition.pdf',
+    'davidson_fig20_4_scintigraphy_patterns.png': 'Fig. 20.4 · p. 66 · 2014_Davidsons Principles - PART 2A of 2.pdf',
+    'davidson_table20_6_causes_frequency.png': 'Table 20.6 · p. 64 · 2014_Davidsons Principles - PART 2A of 2.pdf',
+    'huether_fig18_5_common_causes_hyperthyroidism.png': 'FIGURE 18-5 · p. 78 · 2012_PART 2 Understanding-Pathophysiology-Sue-Huether.pdf',
+    'cameron_fig2_i123_graves_vs_adenoma.png': 'FIG. 2 · p. 40 · 2023_Cameron_14η - PART 2 of 3 - PART 2 of 2.pdf',
+    'davis_fig66_7_testicular_cancer_mass.png': 'FIGURE 66.7 · p. 299 · 2020_Davis-Advantage - PART 8 of 9.pdf',
+    'davidson_table20_6_extrathyroidal_causes.png': 'Table 20.6 · p. 64 · 2014_Davidsons Principles - PART 2A of 2.pdf',
+    'clinical_exam_fig10_2_thyroid_anatomy.png': 'Figure 10.2 · p. 310 · 2010_Clinical Examination - PART 2 of 3.pdf',
+    'fischer_fig38_2_thyroid_anatomy_relations.png': 'Figure 38.2 · p. 266 · 2019_Fischer’s Mastery of Surgery - PART 1D of 2.pdf',
+    'davidson_fig20_8_transient_thyroiditis_curve.png': 'Fig. 20.8 · p. 75 · 2014_Davidsons Principles - PART 2A of 2.pdf',
+    'huether_fig18_7_evaluation_hyperthyroidism.png': 'FIGURE 18-7 · p. 79 · 2012_PART 2 Understanding-Pathophysiology-Sue-Huether.pdf',
+    'alexander_fig16_2_thyroid_cross_section.png': 'FIG. 16.2 · p. 148 · 2023_Alexander s Care of the Patient in Surgery - PART 2 of 3.pdf',
+    'alexander_fig16_7_safe_thyroid_principles.png': 'FIG. 16.7 · p. 159 · 2023_Alexander s Care of the Patient in Surgery - PART 2 of 3.pdf'
+  };
+
   function normalizeExplanation(container) {
     if (!container) return;
     const boxes = container.querySelectorAll('.doatap-exp-text');
@@ -597,6 +631,16 @@
           img.addEventListener('click', function () {
             if (typeof window.openMedZoom === 'function') window.openMedZoom(this);
           });
+        }
+        const wrap = img.closest('.notebook-img-container');
+        if (wrap && !wrap.querySelector('.img-source-corner')) {
+          const fname = (img.getAttribute('src') || '').split('/').pop().split('?')[0];
+          if (FIGURE_SOURCES[fname]) {
+            const srcTag = document.createElement('div');
+            srcTag.className = 'img-source-corner';
+            srcTag.textContent = FIGURE_SOURCES[fname];
+            wrap.appendChild(srcTag);
+          }
         }
       });
 
