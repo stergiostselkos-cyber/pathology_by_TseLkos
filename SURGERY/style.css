@@ -180,10 +180,10 @@ body::after {
 .surgery-main {
   position: relative;
   z-index: 5;
-  max-width: 1280px;
+  max-width: 1100px;
   width: 100%;
   margin: 20px auto;
-  padding: 0 10px 40px 10px;
+  padding: 0 16px 32px;
   flex: 1;
 }
 
@@ -594,35 +594,32 @@ body::after {
 .feedback-box {
   display: none;
   border-radius: var(--radius-md);
-  padding: 18px 22px;
-  margin-bottom: 24px;
+  padding: 10px 12px;
+  margin-bottom: 20px;
   animation: fadeIn 0.3s ease;
 }
 .feedback-box.correct {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  background: linear-gradient(135deg, #ecfdf5 0%, #d1fae5 100%);
-  border: 1px solid var(--surg-correct-border);
-  color: var(--surg-correct-text);
+  display: block;
+  background: #f0fdf4;
+  border: 1px solid #86efac;
+  border-left: 4px solid #16a34a;
+  color: #166534;
 }
 .feedback-box.incorrect {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  background: linear-gradient(135deg, #fef2f2 0%, #fee2e2 100%);
-  border: 1px solid var(--surg-wrong-border);
-  color: var(--surg-wrong-text);
+  display: block;
+  background: #fef2f2;
+  border: 1px solid #fca5a5;
+  border-left: 4px solid #dc2626;
+  color: #991b1b;
 }
 
 .feedback-icon {
-  font-size: 1.8rem;
-  flex-shrink: 0;
+  display: none !important;
 }
 .feedback-content h4 {
-  font-size: 1.05rem;
+  font-size: 0.95rem;
   font-weight: 800;
-  margin-bottom: 3px;
+  margin-bottom: 4px;
 }
 .feedback-content p {
   font-size: 0.92rem;
@@ -915,11 +912,12 @@ body::after {
   --exp-lvl4: 86pt;
   margin-bottom: 10px;
   color: #334155;
-  background: #f8fafc;
-  padding: 6px 8px;
+  background: transparent;
+  padding: 4px 6px;
   border-radius: 6px;
-  border: 1px solid #e2e8f0;
+  border: none;
   text-align: justify;
+  max-width: 100%;
 }
 .doatap-exp-text p {
   font-weight: inherit;
@@ -928,53 +926,50 @@ body::after {
   padding: 12px 14px !important;
   margin-bottom: 10px !important;
 }
+.doatap-exp-text table,
+.doatap-exp-text pre {
+  max-width: 100%;
+  overflow-x: auto;
+  display: block;
+}
 .doatap-exp-text .nb-section-title {
   font-size: 1.1rem !important;
   text-align: left !important;
 }
-.doatap-exp-text .notebook-img-container {
-  padding: 8px !important;
+.doatap-exp-text .notebook-img-container,
+.doatap-exp-text .fig-img-wrap {
+  display: table !important;
+  width: auto !important;
+  max-width: 100% !important;
+  padding: 6px !important;
   margin: 10px auto !important;
-  max-width: 360px !important;
   text-align: center !important;
   background: #ffffff;
   border: 1px solid #cbd5e1;
   border-radius: 10px;
 }
-.doatap-exp-text .notebook-img-container img {
-  max-width: 320px !important;
-  max-height: 200px !important;
+.doatap-exp-text .notebook-img-container img,
+.doatap-exp-text .fig-img-wrap img {
   width: auto !important;
+  max-width: 100% !important;
+  max-height: 360px !important;
   height: auto !important;
   object-fit: contain !important;
   margin: 0 auto !important;
   display: block !important;
   cursor: zoom-in !important;
 }
+.doatap-exp-text .fig-img-wrap img {
+  max-height: 460px !important;
+}
 .doatap-exp-text .notebook-img-container > div {
+  display: table-caption !important;
+  caption-side: bottom !important;
   font-size: 0.8rem !important;
   line-height: 1.35 !important;
   margin-top: 6px !important;
   color: #475569;
-}
-.doatap-exp-text .fig-img-wrap {
-  padding: 8px !important;
-  margin: 10px auto !important;
-  max-width: 560px !important;
   text-align: center !important;
-  background: #ffffff;
-  border: 1px solid #cbd5e1;
-  border-radius: 10px;
-}
-.doatap-exp-text .fig-img-wrap img {
-  max-width: 520px !important;
-  max-height: 320px !important;
-  width: auto !important;
-  height: auto !important;
-  object-fit: contain !important;
-  margin: 0 auto !important;
-  display: block !important;
-  cursor: zoom-in !important;
 }
 .doatap-exp-text .fig-zoom-btn,
 .doatap-exp-text .btn-med-zoom-table,
@@ -1031,7 +1026,32 @@ body::after {
   height: 4pt !important;
   margin: 0 !important;
 }
+@media (max-width: 1024px) {
+  .surgery-main {
+    padding: 0 10px 24px;
+  }
+  .question-card {
+    padding: 16px 16px;
+  }
+}
 @media (max-width: 600px) {
+  .surgery-main {
+    padding: 0 6px 20px;
+  }
+  .question-card {
+    padding: 12px 10px;
+  }
+  .feedback-box {
+    padding: 8px 8px;
+  }
+  .doatap-exp-text .expl-card {
+    padding: 10px 10px !important;
+  }
+  .doatap-exp-text .notebook-img-container img,
+  .doatap-exp-text .fig-img-wrap img {
+    max-height: 260px !important;
+    max-width: 100% !important;
+  }
   .doatap-exp-text {
     --exp-lvl1: 14pt;
     --exp-lvl2: 30pt;

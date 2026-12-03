@@ -544,12 +544,12 @@
 
       if (answerState.isCorrect) {
         feedbackBox.className = 'feedback-box correct';
-        feedbackIcon.innerHTML = '<i class="fa-solid fa-circle-check"></i>';
-        feedbackTitle.textContent = 'Σωστή Απάντηση! Μπράβο!';
-        feedbackText.innerHTML = `Μπράβο, επιλέξατε τη σωστή απάντηση <strong>(${correctLetter})</strong>${answerSnippet}.<br><div class="feedback-action-row">${retryBtn}</div>${expHtml}`;
+        feedbackIcon.innerHTML = '';
+        feedbackTitle.textContent = 'Σωστή Απάντηση!';
+        feedbackText.innerHTML = `Επιλέξατε τη σωστή απάντηση <strong>(${correctLetter})</strong>${answerSnippet}.<br><div class="feedback-action-row">${retryBtn}</div>${expHtml}`;
       } else {
         feedbackBox.className = 'feedback-box incorrect';
-        feedbackIcon.innerHTML = '<i class="fa-solid fa-circle-xmark"></i>';
+        feedbackIcon.innerHTML = '';
         feedbackTitle.textContent = 'Λανθασμένη Επιλογή';
         feedbackText.innerHTML = `Η σωστή απάντηση είναι η <strong>(${correctLetter})</strong>${answerSnippet}.<br><div class="feedback-action-row">${retryBtn}</div>${expHtml}`;
       }
@@ -573,6 +573,13 @@
     if (!container) return;
     const boxes = container.querySelectorAll('.doatap-exp-text');
     boxes.forEach(box => {
+      // Enforce expl-card padding via setProperty('important')
+      const isMob = window.innerWidth <= 600;
+      box.querySelectorAll('.expl-card').forEach(card => {
+        card.style.setProperty('padding', isMob ? '10px 10px' : '12px 14px', 'important');
+        card.style.setProperty('margin-bottom', '10px', 'important');
+      });
+
       // 1. Hide any HD Inspector / Zoom buttons inside .doatap-exp-text
       box.querySelectorAll('button').forEach(btn => {
         if (/Αναλυτικό Ζουμ|HD Inspector/i.test(btn.textContent || '') || btn.classList.contains('fig-zoom-btn')) {
