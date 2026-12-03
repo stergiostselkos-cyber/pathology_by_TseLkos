@@ -728,7 +728,20 @@
     'cameron_fig1b_mri_pheochromocytoma_t2_hyperintense.png': 'FIG. 1 · p. 19 · 2023_Current Surgical Therapy Cameron 14th Edition - PART 3 of 4.pdf',
     'sabiston_fig40_17_mibg_scan_pheochromocytoma.png': 'FIG. 40.17 · p. 289 · 2022_Sabiston_21η - PART 1C of 2.pdf',
     'davidsons_fig24_31_myeloma_lytic_bone_lesions_skull_xray.png': 'Fig. 24.31 · p. 21 (1046) · 2014_Davidsons Principles - PART 2B of 2.pdf',
-    'sabiston_fig41_7_pheochromocytoma_men2_ct.png': 'FIG. 41.7 · p. 313 (1009) · 2022_Sabiston_21η - PART 1C of 2.pdf'
+    'sabiston_fig41_7_pheochromocytoma_men2_ct.png': 'FIG. 41.7 · p. 313 (1009) · 2022_Sabiston_21η - PART 1C of 2.pdf',
+    'das_fig26_5_situation_of_neck_swellings_diagram.png': 'Fig. 26.5 · p. 43 (365) · 2011_Clinical Surgery by s Das - PART 3 of 4.pdf',
+    'das_fig3_63_cystic_hygroma_development_diagram.png': 'Fig. 3.63 · p. 55 (51) · 2011_Clinical Surgery by s Das - PART 1 of 4.pdf',
+    'das_fig3_65_cystic_hygroma_neck_baby_photo.png': 'Fig. 3.65 · p. 57 (53) · 2011_Clinical Surgery by s Das - PART 1 of 4.pdf',
+    'ultrasound_carotid_transverse_longitudinal_doppler.png': 'Εικ. 13.1 · p. 298 · 2022_Υπερηχογραφία Επείγουσας Ιατρικής.pdf',
+    'ultrasound_thyroid_lobe_and_carotid_cross_section.png': 'Εικ. 13.1 · p. 298 · 2022_Υπερηχογραφία Επείγουσας Ιατρικής.pdf',
+    'professional_guide_diseases_pituitary_adenoma_coronal_mri.png': 'MRI of the Pituitary · p. 144 · 2020_Professional-Guide-to-Diseases-11th-Ed - PART 3 of 4.pdf',
+    'cameron_fig1c_submandibular_pleomorphic_adenoma_ct.png': 'FIG. 4C · p. 121 (929) · 2023_Current Surgical Therapy Cameron 14th Ed - PART 3 of 4.pdf',
+    'das_clinical_surgery_fig25_17_salivary_ultrasound.png': 'Fig. 25.17 · p. 40 (362) · 2011_Clinical Surgery by s Das - PART 3 of 4.pdf',
+    'das_clinical_surgery_fig27_11_thyroid_nodule_swallowing_sign.png': 'Fig. 27.11 · p. 57 (379) · 2011_Clinical Surgery by s Das - PART 3 of 4.pdf',
+    'das_fig27_26_cardinal_signs_primary_toxic_goitre.png': 'Fig. 27.26 · p. 62 (384) · 2011_Clinical Surgery by s Das - PART 3 of 4.pdf',
+    'das_fig27_26_thyrotoxicosis_cardinal_signs.png': 'Fig. 27.26 · p. 62 (384) · 2011_Clinical Surgery by s Das - PART 3 of 4.pdf',
+    'fischers_table42_1_secondary_hpt_differential.png': 'TABLE 42.1 · p. 2 (1634) · 2019_Fischer’s Mastery of Surgery - PART 1E of 2.pdf',
+    'absite_review_table_ch13_thyroiditis_classification.png': 'Table IV · p. 198 (177) · 2023_Review of Surgery for ABSITE and Boards 3rd Ed.pdf'
   };
 
   function normalizeExplanation(container) {
