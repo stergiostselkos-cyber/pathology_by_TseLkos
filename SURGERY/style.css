@@ -820,6 +820,9 @@ body::after {
   line-height: 1.6;
   text-align: left;
 }
+.doatap-explanation-container p {
+  font-weight: 400;
+}
 .doatap-exp-note {
   background: #f0fdfa;
   border-left: 4px solid #0f766e;
