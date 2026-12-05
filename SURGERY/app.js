@@ -758,7 +758,22 @@
     'robbins_fig26_14_renal_osteodystrophy_mechanisms.png': 'Fig. 26.14 · p. 301 (1182) · 2020_Robbins Pathology PART 3.pdf',
     'robbins_fig20_43_adpkd_bilateral_renal_parenchymal.png': 'Fig. 20.43 · p. 63 (943) · 2020_Robbins Pathology PART 3.pdf',
     'huether_fig17_12_thyroid_follicle_c_cells.png': 'FIGURE 17-12 · p. 60 (436) · 2012_Huether Pathophysiology PART 2.pdf',
-    'cameron_fig5_us_fnab_needle_mass.png': 'FIG. 5 · p. 122 (930) · 2023_Current Surgical Therapy Cameron 14th Ed - PART 3 of 4.pdf'
+    'cameron_fig5_us_fnab_needle_mass.png': 'FIG. 5 · p. 122 (930) · 2023_Current Surgical Therapy Cameron 14th Ed - PART 3 of 4.pdf',
+    'sabiston_fig38_8_us_parathyroid_adenoma.png': 'FIG. 38.8 · p. 931 · 2022_Sabiston_21η - PART 1C of 2.pdf',
+    'sabiston_fig38_8_us_left_parathyroid_adenoma.png': 'FIG. 38.8 · p. 931 · 2022_Sabiston_21η - PART 1C of 2.pdf',
+    'fischer_fig40_4_4dct_parathyroid_adenoma.png': 'Figure 40.4 · p. 367 · 2019_Fischer’s Mastery of Surgery - PART 1D of 2.pdf',
+    'rapid_review_radiology_183e_humerus_brown_tumours.png': 'Case 183e · p. 321 · Rapid Review of Radiology 2nd edition 2026_part16.pdf',
+    'cameron_fig3_ct_mediastinal_parathyroid_adenoma.png': 'FIG. 3 · p. 155 (963) · 2023_Current Surgical Therapy Cameron 14th Ed - PART 3 of 4.pdf',
+    'rapid_review_radiology_183h_sestamibi_parathyroid_adenoma.png': 'Case 183h · p. 321 · Rapid Review of Radiology 2nd edition 2026_part16.pdf',
+    'rapid_review_radiology_183g_clavicle_erosion.png': 'Case 183g · p. 321 · Rapid Review of Radiology 2nd edition 2026_part16.pdf',
+    'davidsons_fig20_11_ct_retrosternal_goitre_trachea.png': 'Fig. 20.11B · p. 77 · 2014_Davidsons Principles - PART 2A of 2.pdf',
+    'sabiston_fig37_8_us_thyroid_gland.png': 'FIG. 37.8 · p. 185 (882) · 2022_Sabiston_21η - PART 1C of 2.pdf',
+    'sabiston_fig37_8_us_normal_thyroid.png': 'FIG. 37.8 · p. 185 (882) · 2022_Sabiston_21η - PART 1C of 2.pdf',
+    'cameron_fig1_ct_massive_retrosternal_goiter.png': 'FIG. 1 · p. 30 · 2023_Current Surgical Therapy Cameron 14th Ed - PART 3 of 4.pdf',
+    'norhafiza_fig1_6_xray_lateral_neck_thyroid.png': 'Fig. 1.6 · p. 21 (6) · 2022_Norhafiza_Mat_Lazim_Head.pdf',
+    'cameron_fig3_us_hashimoto_thyroiditis.png': 'FIG. 37.11 · p. 188 (885) · 2022_Sabiston_21η - PART 1C of 2.pdf',
+    'sabiston_fig37_13a_ct_goiter_tracheal_displacement.png': 'FIG. 37.13A · p. 194 (891) · 2022_Sabiston_21η - PART 1C of 2.pdf',
+    'davidsons_fig20_4_scintigraphy_thyroiditis_ddx.png': 'Fig. 20.4 · p. 66 (742) · 2014_Davidsons Principles - PART 2A of 2.pdf'
   };
 
   function normalizeExplanation(container) {
