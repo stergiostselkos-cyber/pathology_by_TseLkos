@@ -622,6 +622,7 @@
     'sabiston_pheochromocytoma_functional_mibg_scan.png': 'FIG. 40.17 · p. 289 · 2022_Sabiston_21η - PART 1C of 2.pdf',
     'cameron_pheochromocytoma_mri_t2_hyperintensity_ct.png': 'FIG. 1 · p. 19 · 2023_Current Surgical Therapy Cameron 14th Ed - PART 3 of 4.pdf',
     'davidsons_large_left_adrenal_pheochromocytoma_ct.png': 'Fig. 20.23 · p. 106 · 2014_Davidsons Principles - PART 2A of 2.pdf',
+    'modified_radical_neck_dissection_technique.png': 'Fig. 25.7 · p. 268 · 2019_Fischer’s Mastery of Surgery - PART 1C of 2.pdf',
     'snell_fig12_114_thyroglossal_cyst_and_fistula_pathway.png': 'Figure 12.114 · p. 97 · 2019_Snell’s Clinical Anatomy by Regions ( PDFDrive ) - PART 2C of 2.pdf',
     'fischer_fig26_2_thyroglossal_duct_cyst_clinical_photo.png': 'Figure 26.2 · p. 306 · 2019_Fischer’s Mastery of Surgery ( PDFDrive ) (1) - PART 1C of 2.pdf',
     'sabiston_fig37_1_thyroid_embryology_ectopic_masses.png': 'FIG. 37.1 · p. 178 · 2022_Sabiston_21η - PART 1C of 2.pdf',
