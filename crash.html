@@ -1,398 +1,798 @@
 <!DOCTYPE html>
 <html lang="el">
 <head>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-GSSKTV6FKE"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-GSSKTV6FKE');
-</script>
-
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Σφάλμα Συστήματος 503 • Πλατφόρμα Εκτός Λειτουργίας</title>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <title>Επιτέλους ανοίγουμε! — Ιατρικό Escape Room</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
     <style>
-        :root {
-            --bg-color: #080c14;
-            --card-bg: rgba(15, 23, 42, 0.78);
-            --card-border: rgba(239, 68, 68, 0.22);
-            --text-primary: #f8fafc;
-            --text-secondary: #94a3b8;
-            --text-muted: #64748b;
-            --danger: #ef4444;
-            --danger-glow: rgba(239, 68, 68, 0.25);
-            --accent-glow: rgba(14, 165, 233, 0.1);
-        }
-
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-            -webkit-tap-highlight-color: transparent;
-        }
-
-        body {
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html, body {
             min-height: 100vh;
-            background-color: var(--bg-color);
-            background-image: 
-                radial-gradient(circle at 50% 15%, rgba(239, 68, 68, 0.12) 0%, transparent 60%),
-                radial-gradient(circle at 85% 85%, rgba(30, 41, 59, 0.5) 0%, transparent 50%),
-                radial-gradient(circle at 15% 85%, rgba(15, 23, 42, 0.6) 0%, transparent 50%);
-            color: var(--text-primary);
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: linear-gradient(135deg, #fef3c7 0%, #fde68a 30%, #dbeafe 70%, #ede9fe 100%);
+            color: #1e293b;
             display: flex;
             flex-direction: column;
             align-items: center;
             justify-content: center;
-            padding: 24px 16px;
-            position: relative;
+            padding: 16px;
             overflow-x: hidden;
+            user-select: none;
+            -webkit-user-select: none;
         }
-
-        /* Subtle ambient grid pattern */
-        body::before {
-            content: '';
-            position: fixed;
-            inset: 0;
-            background-image: linear-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 1px),
-                              linear-gradient(90deg, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
-            background-size: 40px 40px;
-            pointer-events: none;
-            z-index: 0;
-        }
-
-        .crash-container {
+        .page-wrap {
             width: 100%;
-            max-width: 740px;
-            background: var(--card-bg);
-            border: 1px solid var(--card-border);
-            border-radius: 24px;
-            padding: 36px 32px;
-            backdrop-filter: blur(20px);
-            box-shadow: 0 30px 60px -15px rgba(0, 0, 0, 0.8),
-                        0 0 50px -10px var(--danger-glow);
+            max-width: 1120px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 14px;
+        }
+        .header-bar {
             text-align: center;
-            position: relative;
-            z-index: 10;
-            animation: fadeIn 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 6px;
         }
-
-        @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(24px) scale(0.98); }
-            to { opacity: 1; transform: translateY(0) scale(1); }
-        }
-
-        /* Error Header Pill */
-        .error-badge {
+        .status-pill {
             display: inline-flex;
             align-items: center;
             gap: 8px;
-            background: rgba(239, 68, 68, 0.14);
-            border: 1px solid rgba(239, 68, 68, 0.35);
-            padding: 6px 14px;
-            border-radius: 9999px;
-            font-size: 0.78rem;
-            font-weight: 700;
-            letter-spacing: 0.08em;
-            text-transform: uppercase;
-            color: #fca5a5;
-            margin-bottom: 20px;
-        }
-
-        .error-dot {
-            width: 8px;
-            height: 8px;
-            background-color: var(--danger);
-            border-radius: 50%;
-            box-shadow: 0 0 10px var(--danger);
-            animation: pulseDot 2s infinite ease-in-out;
-        }
-
-        @keyframes pulseDot {
-            0%, 100% { opacity: 1; transform: scale(1); }
-            50% { opacity: 0.4; transform: scale(0.8); }
-        }
-
-        h1 {
-            font-size: 1.85rem;
+            background: rgba(255, 255, 255, 0.9);
+            border: 2px solid #f59e0b;
+            color: #92400e;
+            padding: 5px 14px;
+            border-radius: 999px;
+            font-size: 0.82rem;
             font-weight: 800;
-            line-height: 1.25;
-            margin-bottom: 14px;
-            background: linear-gradient(135deg, #ffffff 0%, #cbd5e1 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
+            letter-spacing: 0.4px;
+            box-shadow: 0 4px 12px rgba(245, 158, 11, 0.18);
+        }
+        .status-dot {
+            width: 9px; height: 9px;
+            border-radius: 50%;
+            background: #22c55e;
+            animation: pulse 1.6s infinite;
+        }
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); opacity: 1; }
+            50% { transform: scale(1.35); opacity: 0.65; }
+        }
+        h1 {
+            font-size: clamp(1.35rem, 3vw, 2.05rem);
+            font-weight: 900;
+            color: #0f172a;
+            letter-spacing: -0.02em;
+        }
+        .subtitle {
+            font-size: clamp(0.88rem, 1.6vw, 1rem);
+            color: #475569;
+            font-weight: 600;
+            max-width: 720px;
         }
 
-        .crash-description {
-            color: var(--text-secondary);
-            font-size: 0.96rem;
-            line-height: 1.6;
-            margin-bottom: 24px;
-            max-width: 600px;
-            margin-left: auto;
-            margin-right: auto;
-        }
-
-        /* Main Illustration Frame */
-        .illustration-wrapper {
+        /* Scene container — cursor MUST stay default everywhere so nothing betrays hotzones */
+        .scene-frame {
             position: relative;
-            border-radius: 18px;
-            overflow: hidden;
-            margin-bottom: 24px;
-            box-shadow: 0 16px 36px rgba(0, 0, 0, 0.6);
-            border: 1px solid rgba(255, 255, 255, 0.08);
-            background: #0b1120;
-        }
-
-        .illustration-img {
             width: 100%;
-            height: auto;
-            max-height: 380px;
+            aspect-ratio: 1376 / 768;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 22px 50px rgba(15, 23, 42, 0.18), 0 0 0 4px rgba(255,255,255,0.85);
+            background: #fdf2f8;
+            cursor: default !important;
+        }
+        .scene-frame *, .scene-svg, .scene-svg * {
+            cursor: default !important;
+        }
+        .scene-bg {
+            width: 100%;
+            height: 100%;
             object-fit: cover;
             display: block;
-            filter: contrast(1.05) saturate(1.05);
-            transition: transform 0.3s ease;
+            pointer-events: none;
         }
-
-        .illustration-overlay {
+        .scene-svg {
             position: absolute;
             inset: 0;
-            background: linear-gradient(to top, rgba(8, 12, 20, 0.85) 0%, transparent 45%),
-                        radial-gradient(circle at center, transparent 60%, rgba(8, 12, 20, 0.4) 100%);
+            width: 100%;
+            height: 100%;
             pointer-events: none;
         }
 
-        /* Technical Log Console */
-        .terminal-box {
-            background: rgba(2, 6, 23, 0.75);
-            border: 1px solid rgba(255, 255, 255, 0.07);
-            border-radius: 12px;
-            padding: 14px 18px;
-            text-align: left;
-            font-family: 'JetBrains Mono', monospace;
-            font-size: 0.78rem;
-            color: #94a3b8;
-            margin-bottom: 12px;
-            overflow-x: auto;
+        /* Dark UV mode when negatoscope is turned on */
+        .dark-overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(4, 9, 24, 0.86);
+            opacity: 0;
+            transition: opacity 0.45s ease;
+            pointer-events: none;
+        }
+        .scene-frame.lights-off .dark-overlay {
+            opacity: 1;
+        }
+        .uv-layer {
+            opacity: 0;
+            transition: opacity 0.45s ease;
+        }
+        .scene-frame.lights-off .uv-layer {
+            opacity: 1;
         }
 
-        .terminal-row {
-            display: flex;
+        /* Room subtle shake/flash when entry combo succeeds */
+        @keyframes roomUnlockPulse {
+            0% { box-shadow: 0 22px 50px rgba(15, 23, 42, 0.18), 0 0 0 4px rgba(255,255,255,0.85); }
+            40% { box-shadow: 0 0 45px rgba(16, 185, 129, 0.75), 0 0 0 6px #34d399; }
+            100% { box-shadow: 0 22px 50px rgba(15, 23, 42, 0.18), 0 0 0 4px rgba(255,255,255,0.85); }
+        }
+        .scene-frame.entry-unlocked {
+            animation: roomUnlockPulse 0.9s ease;
+        }
+
+        /* Chart zoom modal (just for reading the doctor's handwriting comfortably on mobile) */
+        .modal-backdrop {
+            position: fixed;
+            inset: 0;
+            background: rgba(15, 23, 42, 0.65);
+            backdrop-filter: blur(4px);
+            display: none;
             align-items: center;
-            gap: 10px;
-            margin-bottom: 4px;
+            justify-content: center;
+            padding: 16px;
+            z-index: 60;
         }
+        .modal-backdrop.open { display: flex; }
 
-        .terminal-row:last-child {
-            margin-bottom: 0;
+        .chart-card {
+            background: #fffdf5;
+            border: 3px solid #78350f;
+            border-radius: 16px;
+            max-width: 440px;
+            width: 100%;
+            padding: 22px 24px;
+            box-shadow: 0 24px 48px rgba(0,0,0,0.35);
+            position: relative;
         }
-
-        .term-tag {
-            color: #f87171;
+        .chart-clip {
+            width: 96px; height: 18px;
+            background: #94a3b8;
+            border: 2px solid #475569;
+            border-radius: 8px;
+            margin: -32px auto 14px;
+        }
+        .chart-title {
+            font-size: 0.78rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #92400e;
+            font-weight: 800;
+            border-bottom: 1px dashed #d97706;
+            padding-bottom: 6px;
+            margin-bottom: 10px;
+        }
+        .chart-text {
+            font-family: 'Caveat', cursive;
+            font-size: 1.42rem;
+            line-height: 1.35;
+            color: #1e3a8a;
             font-weight: 700;
         }
-
-        .term-msg {
-            color: #cbd5e1;
-        }
-
-        .term-time {
-            color: #475569;
-            margin-left: auto;
-        }
-
-        .status-footer {
-            font-size: 0.8rem;
-            color: var(--text-muted);
+        .btn-close-small {
             margin-top: 14px;
+            width: 100%;
+            padding: 9px 14px;
+            border: none;
+            border-radius: 10px;
+            background: #f59e0b;
+            color: #fff;
+            font-weight: 800;
+            font-size: 0.9rem;
+            cursor: pointer;
         }
 
-        /* 
-           SECRET REFLEX HAMMER (EASTER EGG)
-           Positioned specifically in the BOTTOM-LEFT INSIDE THE IMAGE (on the floor).
-           Looks exactly like an authentic medical tool (Taylor neurological hammer)
-           scattered on the floor. NO button borders, NO backgrounds, cursor default.
-        */
-        .secret-trigger-in-image {
-            position: absolute;
-            bottom: 16px;
-            left: 18px;
-            z-index: 25;
-            cursor: default; /* Discrete: looks like an instrument lying on the floor */
-            user-select: none;
-            -webkit-user-select: none;
-            transition: opacity 0.2s ease, transform 0.15s ease;
-            opacity: 0.85;
-            padding: 8px;
-            border-radius: 50%;
+        /* Lock / PIN modal (Stage 2: Escape Room) */
+        .lock-card {
+            background: #ffffff;
+            border-radius: 22px;
+            max-width: 460px;
+            width: 100%;
+            padding: 26px 24px 22px;
+            box-shadow: 0 25px 60px rgba(15, 23, 42, 0.4);
+            text-align: center;
+            border: 2px solid #e2e8f0;
         }
-
-        .secret-trigger-in-image:hover {
-            opacity: 0.98;
+        .lock-badge {
+            display: inline-block;
+            background: #ecfdf5;
+            color: #065f46;
+            border: 1px solid #a7f3d0;
+            padding: 4px 12px;
+            border-radius: 999px;
+            font-size: 0.76rem;
+            font-weight: 800;
+            margin-bottom: 8px;
         }
-
-        .secret-trigger-in-image:active {
-            transform: scale(0.92);
+        .lock-card h2 {
+            font-size: 1.25rem;
+            font-weight: 900;
+            color: #0f172a;
+            margin-bottom: 6px;
         }
-
-        .reflex-hammer-svg {
-            width: 54px;
+        .lock-sub {
+            font-size: 0.88rem;
+            color: #475569;
+            margin-bottom: 16px;
+            line-height: 1.45;
+        }
+        .pin-row {
+            display: flex;
+            justify-content: center;
+            gap: 8px;
+            margin-bottom: 14px;
+        }
+        .pin-box {
+            width: 46px;
             height: 54px;
-            display: block;
-            filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.92));
-            transform: rotate(35deg);
+            border: 2px solid #cbd5e1;
+            border-radius: 12px;
+            text-align: center;
+            font-size: 1.45rem;
+            font-weight: 900;
+            color: #0f172a;
+            background: #f8fafc;
+            outline: none;
+            transition: border-color 0.2s, box-shadow 0.2s;
+        }
+        .pin-box:focus {
+            border-color: #6366f1;
+            box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.2);
+            background: #fff;
+        }
+        .pin-feedback {
+            min-height: 22px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: #dc2626;
+            margin-bottom: 12px;
+        }
+        .pin-feedback.ok { color: #059669; }
+        .lock-actions {
+            display: flex;
+            gap: 10px;
+        }
+        .btn-unlock {
+            flex: 1;
+            padding: 11px 16px;
+            border: none;
+            border-radius: 12px;
+            background: linear-gradient(135deg, #4f46e5, #7c3aed);
+            color: #fff;
+            font-weight: 800;
+            font-size: 0.95rem;
+            cursor: pointer;
+        }
+        .btn-back-room {
+            padding: 11px 14px;
+            border: 1px solid #cbd5e1;
+            border-radius: 12px;
+            background: #f8fafc;
+            color: #334155;
+            font-weight: 700;
+            font-size: 0.88rem;
+            cursor: pointer;
+        }
+        .hint-box {
+            display: none;
+            margin-top: 12px;
+            padding: 10px 12px;
+            background: #fffbeb;
+            border: 1px solid #fde68a;
+            border-radius: 10px;
+            font-size: 0.83rem;
+            color: #92400e;
+            font-weight: 600;
+            text-align: left;
+        }
+        .hint-box.visible { display: block; }
+        .hint-btn {
+            display: none;
+            margin: 10px auto 0;
+            background: none;
+            border: none;
+            color: #d97706;
+            font-weight: 800;
+            font-size: 0.84rem;
+            cursor: pointer;
+            text-decoration: underline;
+        }
+        .hint-btn.visible { display: inline-block; }
+
+        /* Floating reopen button once Stage 1 is unlocked */
+        .reopen-lock-btn {
+            display: none;
+            padding: 9px 18px;
+            border-radius: 999px;
+            border: 2px solid #6366f1;
+            background: #ffffff;
+            color: #4338ca;
+            font-weight: 800;
+            font-size: 0.88rem;
+            box-shadow: 0 8px 20px rgba(79, 70, 229, 0.2);
+            cursor: pointer;
+        }
+        .reopen-lock-btn.visible { display: inline-flex; align-items: center; gap: 6px; }
+
+        .confetti-canvas {
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            z-index: 99;
         }
 
         @media (max-width: 640px) {
-            .crash-container {
-                padding: 24px 18px;
-            }
-            h1 {
-                font-size: 1.45rem;
-            }
-            .crash-description {
-                font-size: 0.88rem;
-            }
-            .illustration-img {
-                max-height: 280px;
-            }
-            .secret-trigger-in-image {
-                bottom: 12px;
-                left: 12px;
-            }
-            .reflex-hammer-svg {
-                width: 44px;
-                height: 44px;
-            }
+            .pin-box { width: 40px; height: 48px; font-size: 1.25rem; }
+            .page-wrap { gap: 10px; }
         }
     </style>
-  <link rel="stylesheet" href="image_zoom_viewer.css">
 </head>
 <body>
+    <canvas class="confetti-canvas" id="confettiCanvas"></canvas>
 
-    <div class="crash-container">
-        <!-- Error Status Badge -->
-        <div class="error-badge">
-            <span class="error-dot"></span>
-            CRITICAL_SERVER_CRASH • ERROR 503
+    <div class="page-wrap">
+        <div class="header-bar">
+            <div class="status-pill">
+                <span class="status-dot"></span>
+                ΠΡΟΕΤΟΙΜΑΣΙΑ ΕΝΑΡΞΗΣ • ΕΠΙΤΕΛΟΥΣ ΑΝΟΙΓΟΥΜΕ!
+            </div>
+            <h1>🎉 Το δωμάτιο είναι άνω-κάτω, αλλά ξεκινάμε διάβασμα!</h1>
+            <p class="subtitle">Όλα τα στοιχεία βρίσκονται κρυμμένα μέσα στο ιατρικό χάος. Παρατήρησε προσεκτικά… (ο κέρσορας δεν πρόκειται να σε βοηθήσει 😉)</p>
         </div>
 
-        <!-- Main Title -->
-        <h1>Η Πλατφόρμα Τέθηκε Εκτός Λειτουργίας</h1>
-        
-        <!-- Explanation (Technical Complications, Not Maintenance) -->
-        <p class="crash-description">
-            Παρουσιάστηκαν κρίσιμες τεχνικές επιπλοκές στην απόκριση των διακομιστών και στη βάση δεδομένων. 
-            Η λειτουργία όλων των ιατρικών εφαρμογών έχει ανασταλεί εκτάκτως λόγω ανεπανόρθωτης βλάβης συστήματος.
-        </p>
+        <div class="scene-frame" id="sceneFrame">
+            <img src="assets/images/happy_study_room.jpg" alt="Χαρούμενο ανακατεμένο δωμάτιο" class="scene-bg">
 
-        <!-- Illustration: Crying student with tablet & scattered medical items -->
-        <div class="illustration-wrapper">
-            <img src="assets/images/failed_student_crash.jpg" 
-                 alt="Σφάλμα Συστήματος" 
-                 class="illustration-img"
-                 onerror="this.src='https://images.unsplash.com/photo-1584467735871-8e85353a8413?q=80&w=1000&auto=format&fit=crop'">
-            <div class="illustration-overlay"></div>
+            <!-- Dark mode overlay when negatoscope switch is flipped -->
+            <div class="dark-overlay"></div>
 
-            <!-- 
-                SECRET TRIGGER IN BOTTOM-LEFT INSIDE THE IMAGE:
-                Small Neurological Reflex Hammer (Taylor hammer with triangular rubber head & stainless steel shaft)
-                Lying on the floor among books & bones inside the picture. Clicking it opens access.html.
-            -->
-            <div class="secret-trigger-in-image" id="secret-reflex-hammer" title="" onclick="openAccess()" role="button" tabindex="0">
-                <svg class="reflex-hammer-svg" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <defs>
-                        <!-- Metallic gradient for the chrome handle -->
-                        <linearGradient id="metalHandle" x1="0%" y1="0%" x2="100%" y2="100%">
-                            <stop offset="0%" stop-color="#cbd5e1" />
-                            <stop offset="35%" stop-color="#f8fafc" />
-                            <stop offset="70%" stop-color="#94a3b8" />
-                            <stop offset="100%" stop-color="#64748b" />
-                        </linearGradient>
-                        <!-- Rubber head gradient (classic Taylor maroon/dark red rubber) -->
-                        <linearGradient id="rubberHead" x1="0%" y1="0%" x2="100%" y2="100%">
-                            <stop offset="0%" stop-color="#991b1b" />
-                            <stop offset="50%" stop-color="#7f1d1d" />
-                            <stop offset="100%" stop-color="#450a0a" />
-                        </linearGradient>
-                        <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
-                            <feDropShadow dx="2" dy="4" stdDeviation="3" flood-color="#000000" flood-opacity="0.85"/>
-                        </filter>
-                    </defs>
+            <!-- Transparent SVG overlay with medical clues, posters, X-ray, and UV glow -->
+            <svg class="scene-svg" viewBox="0 0 1376 768" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <filter id="uvGlow" x="-30%" y="-30%" width="160%" height="160%">
+                        <feGaussianBlur stdDeviation="3.5" result="blur"/>
+                        <feMerge>
+                            <feMergeNode in="blur"/>
+                            <feMergeNode in="SourceGraphic"/>
+                        </feMerge>
+                    </filter>
+                </defs>
 
-                    <!-- Taylor Reflex Hammer -->
-                    <g filter="url(#shadow)">
-                        <!-- Chrome Metal Handle (slender tapered flat rod) -->
-                        <!-- Bottom Babinski pointed tip -->
-                        <path d="M78 82 L75 87 L71 85 L73 80 Z" fill="#94a3b8" />
-                        <!-- Main Stem -->
-                        <path d="M38 34 L74 81 L71 84 L35 37 Z" fill="url(#metalHandle)" stroke="#475569" stroke-width="0.8" />
-                        
-                        <!-- Collar / Ferrule clasp holding head -->
-                        <rect x="29" y="27" width="12" height="6" rx="2" transform="rotate(45 35 30)" fill="#e2e8f0" stroke="#475569" stroke-width="0.8" />
+                <!-- 1. Speech bubble above-left of the girl's head -->
+                <g>
+                    <path d="M415 58 C415 36, 440 26, 515 26 C595 26, 622 38, 622 66 C622 95, 595 108, 520 108 L496 108 L475 130 L476 108 C432 106, 415 90, 415 58 Z"
+                          fill="#ffffff" stroke="#334155" stroke-width="2.6"/>
+                    <text x="518" y="61" text-anchor="middle" font-family="Inter, sans-serif" font-weight="800" font-size="16" fill="#0f172a">Επιτέλους θα ανοίξει!</text>
+                    <text x="518" y="84" text-anchor="middle" font-family="Inter, sans-serif" font-weight="800" font-size="15" fill="#4f46e5">Ξεκινάμε διάβασμα! 📚</text>
+                </g>
 
-                        <!-- Triangular Rubber Percussion Head (Taylor Hammer) -->
-                        <!-- Rounded Triangular Rubber Bumper -->
-                        <path d="M22 10 
-                                 C25 8, 38 18, 44 26 
-                                 C46 29, 39 42, 33 46 
-                                 C29 48, 14 36, 12 30 
-                                 C10 26, 18 12, 22 10 Z" 
-                              fill="url(#rubberHead)" 
-                              stroke="#450a0a" 
-                              stroke-width="1.2" />
+                <!-- 2. Skeleton anatomical left ear contour (subtle, blends with illustration) -->
+                <g opacity="0.82">
+                    <path d="M188 164 C199 162, 203 176, 195 186 C191 190, 187 186, 188 179" fill="#f5e6d3" stroke="#57534e" stroke-width="2"/>
+                    <path d="M191 171 C195 172, 195 178, 191 180" fill="none" stroke="#57534e" stroke-width="1.5"/>
+                </g>
 
-                        <!-- Rubber Head Apex highlight -->
-                        <path d="M22 12 C24 10, 34 19, 40 26" stroke="#f87171" stroke-width="1" stroke-linecap="round" opacity="0.6" />
-                        
-                        <!-- Center metal retaining pin on rubber head -->
-                        <circle cx="28" cy="27" r="2.5" fill="#e2e8f0" stroke="#475569" stroke-width="0.6" />
+                <!-- 3. Eye Anatomy Poster inside the blank frame (x:868..1052, y:92..334) -->
+                <g transform="translate(874, 98)">
+                    <text x="86" y="18" text-anchor="middle" font-family="Inter, sans-serif" font-weight="900" font-size="11" fill="#1e293b">ΟΦΘΑΛΜΙΚΟΣ ΚΟΓΧΟΣ</text>
+                    <!-- Levator palpebrae superioris (7th muscle - trap, doesn't move eyeball) -->
+                    <path d="M40 52 Q86 34 130 50 L126 57 Q86 43 44 58 Z" fill="#fca5a5" stroke="#991b1b" stroke-width="1.3"/>
+                    <text x="86" y="42" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="7" fill="#7f1d1d">ανελκτήρας βλεφάρου</text>
+                    <!-- Superior oblique -->
+                    <path d="M24 72 L78 62 L92 84 L82 88 L68 70 L24 78 Z" fill="#ef4444" stroke="#7f1d1d" stroke-width="1.4"/>
+                    <!-- Superior rectus -->
+                    <path d="M22 92 L95 78 L98 89 L22 100 Z" fill="#dc2626" stroke="#7f1d1d" stroke-width="1.4"/>
+                    <!-- Medial rectus (behind) -->
+                    <path d="M22 114 L78 112 L78 122 L22 122 Z" fill="#b91c1c" stroke="#7f1d1d" stroke-width="1.4"/>
+                    <!-- Eyeball -->
+                    <circle cx="108" cy="116" r="34" fill="#ffffff" stroke="#334155" stroke-width="2.2"/>
+                    <circle cx="131" cy="116" r="14" fill="#93c5fd" stroke="#1e40af" stroke-width="1.6"/>
+                    <circle cx="134" cy="116" r="6" fill="#0f172a"/>
+                    <!-- Lateral rectus (VI - right/outer side) -->
+                    <path d="M24 126 Q86 122 132 126 L130 138 Q86 134 24 134 Z" fill="#ef4444" stroke="#7f1d1d" stroke-width="1.8"/>
+                    <!-- Inferior rectus -->
+                    <path d="M24 146 L96 150 L94 160 L24 154 Z" fill="#dc2626" stroke="#7f1d1d" stroke-width="1.4"/>
+                    <!-- Inferior oblique -->
+                    <path d="M74 168 Q106 164 124 148 L130 155 Q110 174 76 177 Z" fill="#ef4444" stroke="#7f1d1d" stroke-width="1.4"/>
+                    <text x="86" y="198" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="8.5" fill="#475569">Μύες βολβού + βλέφαρο</text>
+                    <text x="86" y="214" text-anchor="middle" font-family="Caveat, cursive" font-weight="700" font-size="13" fill="#b91c1c">«Δεν απάγει έξω → VI»</text>
+                </g>
+
+                <!-- 4. Hand X-ray inside the negatoscope (centered inside white screen, x:1150..1326, y:162..300) -->
+                <g transform="translate(1156, 162) skewY(-4) scale(0.95, 0.77)">
+                    <rect x="0" y="0" width="174" height="182" rx="4" fill="#0f172a" opacity="0.92"/>
+                    <!-- Radius & Ulna -->
+                    <path d="M56 178 L62 146 L78 146 L82 178 Z" fill="#cbd5e1" opacity="0.75"/>
+                    <path d="M90 178 L92 148 L104 148 L108 178 Z" fill="#cbd5e1" opacity="0.75"/>
+                    <!-- 8 Carpal bones (2 rows of 4) — glow brightly when lights are off -->
+                    <g class="carpal-bones">
+                        <!-- Proximal row: scaphoid, lunate, triquetrum, pisiform -->
+                        <ellipse cx="62" cy="134" rx="8" ry="6" fill="#e2e8f0" stroke="#64748b" stroke-width="1"/>
+                        <ellipse cx="78" cy="133" rx="7" ry="6" fill="#e2e8f0" stroke="#64748b" stroke-width="1"/>
+                        <ellipse cx="94" cy="134" rx="7" ry="5.5" fill="#e2e8f0" stroke="#64748b" stroke-width="1"/>
+                        <circle  cx="106" cy="136" r="4.5" fill="#f1f5f9" stroke="#64748b" stroke-width="1"/>
+                        <!-- Distal row: trapezium, trapezoid, capitate, hamate -->
+                        <ellipse cx="56" cy="120" rx="7" ry="5.5" fill="#e2e8f0" stroke="#64748b" stroke-width="1"/>
+                        <ellipse cx="71" cy="119" rx="6" ry="5.5" fill="#e2e8f0" stroke="#64748b" stroke-width="1"/>
+                        <ellipse cx="86" cy="118" rx="7.5" ry="7" fill="#e2e8f0" stroke="#64748b" stroke-width="1"/>
+                        <ellipse cx="101" cy="120" rx="7" ry="6" fill="#e2e8f0" stroke="#64748b" stroke-width="1"/>
                     </g>
-                </svg>
-            </div>
+                    <!-- 5 Metacarpals -->
+                    <g fill="#cbd5e1" opacity="0.72">
+                        <rect x="40" y="90" width="7" height="24" rx="3" transform="rotate(-24 43 102)"/>
+                        <rect x="64" y="76" width="6.5" height="36" rx="3" transform="rotate(-6 67 94)"/>
+                        <rect x="80" y="72" width="6.5" height="38" rx="3"/>
+                        <rect x="95" y="76" width="6" height="36" rx="3" transform="rotate(6 98 94)"/>
+                        <rect x="108" y="82" width="5.5" height="32" rx="3" transform="rotate(14 110 98)"/>
+                    </g>
+                    <!-- Phalanges -->
+                    <g fill="#cbd5e1" opacity="0.68">
+                        <rect x="27" y="64" width="5.5" height="20" rx="2.5" transform="rotate(-28 30 74)"/>
+                        <rect x="60" y="34" width="5.5" height="36" rx="2.5" transform="rotate(-6 62 52)"/>
+                        <rect x="80" y="24" width="5.5" height="42" rx="2.5"/>
+                        <rect x="98" y="32" width="5" height="38" rx="2.5" transform="rotate(6 100 51)"/>
+                        <rect x="115" y="48" width="4.5" height="30" rx="2" transform="rotate(14 117 63)"/>
+                    </g>
+                    <text x="87" y="16" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="8" fill="#94a3b8">R HAND AP</text>
+                </g>
+
+                <!-- 5. Medical Red Herrings: Cervical spine note & ECG strip V1-V6 & Skull "12 ζεύγη" -->
+                <g>
+                    <!-- Post-it on desk books: 7 Αυχενικοί -->
+                    <rect x="498" y="365" width="72" height="38" rx="3" fill="#fef08a" stroke="#ca8a04" stroke-width="1.3" transform="rotate(-5 534 384)"/>
+                    <text x="534" y="381" text-anchor="middle" font-family="Caveat, cursive" font-weight="700" font-size="13" fill="#854d0e" transform="rotate(-5 534 384)">C1–C7 (7 αυχ.)</text>
+                    <text x="534" y="396" text-anchor="middle" font-family="Caveat, cursive" font-weight="700" font-size="11" fill="#a16207" transform="rotate(-5 534 384)">PIN: 777777?</text>
+
+                    <!-- Post-it near skeleton: 12 ζεύγη -->
+                    <rect x="236" y="274" width="66" height="34" rx="3" fill="#fbcfe8" stroke="#db2777" stroke-width="1.2" transform="rotate(6 269 291)"/>
+                    <text x="269" y="295" text-anchor="middle" font-family="Caveat, cursive" font-weight="700" font-size="13" fill="#9d174d" transform="rotate(6 269 291)">12 ζεύγη 🧠</text>
+
+                    <!-- ECG strip V1-V6 on floor paper -->
+                    <g transform="translate(362, 692) rotate(-8)">
+                        <rect x="0" y="0" width="94" height="34" rx="2" fill="#fff1f2" stroke="#fda4af" stroke-width="1.2"/>
+                        <polyline points="6,20 18,20 22,12 26,26 30,6 34,24 38,20 52,20 56,14 60,26 64,8 68,23 72,20 88,20" fill="none" stroke="#e11d48" stroke-width="1.4"/>
+                        <text x="47" y="11" text-anchor="middle" font-family="Inter, sans-serif" font-weight="800" font-size="7.5" fill="#be123c">ΗΚΓ: V1–V6</text>
+                    </g>
+                </g>
+
+                <!-- 6. Clipboard on the bed (centered on white paper below metal clip) -->
+                <g transform="translate(1142, 570) rotate(-14)">
+                    <text x="0" y="-12" text-anchor="middle" font-family="Inter, sans-serif" font-weight="900" font-size="8.5" fill="#92400e">ΚΛΙΝΗ 8-6</text>
+                    <text x="0" y="1" text-anchor="middle" font-family="Caveat, cursive" font-weight="700" font-size="11.5" fill="#1e3a8a">Βαρηκοΐα &amp; ίλιγγος,</text>
+                    <text x="0" y="14" text-anchor="middle" font-family="Caveat, cursive" font-weight="700" font-size="11.5" fill="#1e3a8a">μετά διπλωπία έξω.</text>
+                    <text x="0" y="27" text-anchor="middle" font-family="Caveat, cursive" font-weight="700" font-size="10.5" fill="#b91c1c">Νεύρα με τη σειρά!</text>
+                </g>
+
+                <!-- 7. UV / DARK MODE LAYER (only visible when lights are off via negatoscope switch) -->
+                <g class="uv-layer">
+                    <!-- Bright glowing negatoscope frame + highlighted 8 carpal bones -->
+                    <g transform="translate(1156, 162) skewY(-4) scale(0.95, 0.77)">
+                    <rect x="-4" y="-4" width="182" height="190" rx="6" fill="#020617" stroke="#38bdf8" stroke-width="3" filter="url(#uvGlow)"/>
+                    <g>
+                        <!-- Faint rest of hand -->
+                        <g fill="#334155" opacity="0.45">
+                            <path d="M56 178 L62 146 L78 146 L82 178 Z"/>
+                            <path d="M90 178 L92 148 L104 148 L108 178 Z"/>
+                            <rect x="40" y="90" width="7" height="24" rx="3" transform="rotate(-24 43 102)"/>
+                            <rect x="64" y="76" width="6.5" height="36" rx="3" transform="rotate(-6 67 94)"/>
+                            <rect x="80" y="72" width="6.5" height="38" rx="3"/>
+                            <rect x="95" y="76" width="6" height="36" rx="3" transform="rotate(6 98 94)"/>
+                            <rect x="108" y="82" width="5.5" height="32" rx="3" transform="rotate(14 110 98)"/>
+                        </g>
+                        <!-- ONLY the 8 carpal bones glow neon cyan! -->
+                        <g filter="url(#uvGlow)" fill="#22d3ee" stroke="#ecfeff" stroke-width="1.3">
+                            <ellipse cx="62" cy="134" rx="8" ry="6"/>
+                            <ellipse cx="78" cy="133" rx="7" ry="6"/>
+                            <ellipse cx="94" cy="134" rx="7" ry="5.5"/>
+                            <circle  cx="106" cy="136" r="4.5"/>
+                            <ellipse cx="56" cy="120" rx="7" ry="5.5"/>
+                            <ellipse cx="71" cy="119" rx="6" ry="5.5"/>
+                            <ellipse cx="86" cy="118" rx="7.5" ry="7"/>
+                            <ellipse cx="101" cy="120" rx="7" ry="6"/>
+                        </g>
+                        <text x="87" y="22" text-anchor="middle" font-family="Inter, sans-serif" font-weight="900" font-size="11" fill="#67e8f9" filter="url(#uvGlow)">ΚΑΡΠΟΣ (UV)</text>
+                    </g>
+                    </g>
+
+                    <!-- Glowing eye muscles (only the 6 that move the eyeball, NOT levator!) -->
+                    <g transform="translate(874, 98)" filter="url(#uvGlow)">
+                        <rect x="-4" y="-4" width="180" height="232" rx="8" fill="#020617" opacity="0.6" stroke="#a78bfa" stroke-width="2"/>
+                        <path d="M24 72 L78 62 L92 84 L82 88 L68 70 L24 78 Z" fill="#34d399"/>
+                        <path d="M22 92 L95 78 L98 89 L22 100 Z" fill="#34d399"/>
+                        <path d="M22 114 L78 112 L78 122 L22 122 Z" fill="#34d399"/>
+                        <path d="M24 126 Q86 122 132 126 L130 138 Q86 134 24 134 Z" fill="#34d399"/>
+                        <path d="M24 146 L96 150 L94 160 L24 154 Z" fill="#34d399"/>
+                        <path d="M74 168 Q106 164 124 148 L130 155 Q110 174 76 177 Z" fill="#34d399"/>
+                        <circle cx="108" cy="116" r="32" fill="none" stroke="#a7f3d0" stroke-width="2"/>
+                    </g>
+
+                    <!-- UV Riddle glowing on the center wall -->
+                    <g filter="url(#uvGlow)">
+                        <rect x="435" y="146" width="380" height="92" rx="14" fill="rgba(2, 6, 23, 0.78)" stroke="#22d3ee" stroke-width="2"/>
+                        <text x="625" y="176" text-anchor="middle" font-family="Inter, sans-serif" font-weight="900" font-size="14.5" fill="#67e8f9">
+                            «Μέτρησε τα οστά του καρπού μου.»
+                        </text>
+                        <text x="625" y="200" text-anchor="middle" font-family="Inter, sans-serif" font-weight="800" font-size="13.5" fill="#a7f3d0">
+                            Γράψε τον αριθμό τόσες φορές όσοι
+                        </text>
+                        <text x="625" y="222" text-anchor="middle" font-family="Inter, sans-serif" font-weight="800" font-size="13.5" fill="#a7f3d0">
+                            οι εξωφθάλμιοι μύες που κινούν τον βολβό!
+                        </text>
+                    </g>
+                </g>
+            </svg>
         </div>
 
-        <!-- Real-looking System Crash Diagnostics Console -->
-        <div class="terminal-box">
-            <div class="terminal-row">
-                <span class="term-tag">[CRITICAL_FAULT]</span>
-                <span class="term-msg">Cluster connection pool timeout: 0x88F02C</span>
-                <span class="term-time">FAULT_ID: #9942</span>
-            </div>
-            <div class="terminal-row">
-                <span class="term-tag">[SYSTEM_KERNEL]</span>
-                <span class="term-msg">Fatal deadlock in internal query runner engine</span>
-                <span class="term-time">PID: 8888</span>
-            </div>
-            <div class="terminal-row">
-                <span class="term-tag">[STATUS]</span>
-                <span class="term-msg">All services offline. Unresolved runtime exception.</span>
-                <span class="term-time">STATE: TERMINATED</span>
-            </div>
-        </div>
+        <button class="reopen-lock-btn" id="reopenLockBtn" type="button" onclick="openLockModal()">
+            🔓 Άνοιγμα λουκέτου κωδικού (6 ψηφία)
+        </button>
+    </div>
 
-        <div class="status-footer">
-            Κωδικός αναφοράς σφάλματος: <strong>ERR_NODE_IO_SUBSYSTEM_FAILED_88</strong>
+    <!-- Patient chart zoom modal (just for reading convenience) -->
+    <div class="modal-backdrop" id="chartModal" onclick="if(event.target===this) closeChartModal()">
+        <div class="chart-card">
+            <div class="chart-clip"></div>
+            <div class="chart-title">📋 Φάκελος Ασθενούς — Κλίνη 8-6</div>
+            <div class="chart-text">
+                «Ασθενής με <u>βαρηκοΐα &amp; ίλιγγο</u>, που αργότερα εμφάνισε <u>διπλωπία στο πλάγιο βλέμμα</u> (δεν απάγει το μάτι).<br><br>
+                Εξέτασε τα κρανιακά νεύρα <u>με τη σειρά</u> που εμφανίστηκαν τα συμπτώματα!»
+            </div>
+            <button class="btn-close-small" type="button" onclick="closeChartModal()">Κλείσιμο φακέλου</button>
+        </div>
+    </div>
+
+    <!-- Stage 2: 6-digit Escape Room Lock Modal -->
+    <div class="modal-backdrop" id="lockModal" onclick="if(event.target===this) closeLockModal()">
+        <div class="lock-card">
+            <div class="lock-badge">✅ ΚΡΑΝΙΑΚΑ ΝΕΥΡΑ VIII → VI ΕΠΙΤΥΧΙΑ!</div>
+            <h2>🔐 Ο κωδικός κρύβεται στο δωμάτιο</h2>
+            <p class="lock-sub">Βρήκες τη μυστική είσοδο! Τώρα λύσε τον ιατρικό γρίφο μέσα στο δωμάτιο (κάτι ανάβει και σβήνει…) για να ξεκλειδώσεις την πλατφόρμα.</p>
+
+            <div class="pin-row" id="pinRow">
+                <input class="pin-box" type="text" inputmode="numeric" maxlength="1" id="d0" autocomplete="off">
+                <input class="pin-box" type="text" inputmode="numeric" maxlength="1" id="d1" autocomplete="off">
+                <input class="pin-box" type="text" inputmode="numeric" maxlength="1" id="d2" autocomplete="off">
+                <input class="pin-box" type="text" inputmode="numeric" maxlength="1" id="d3" autocomplete="off">
+                <input class="pin-box" type="text" inputmode="numeric" maxlength="1" id="d4" autocomplete="off">
+                <input class="pin-box" type="text" inputmode="numeric" maxlength="1" id="d5" autocomplete="off">
+            </div>
+
+            <div class="pin-feedback" id="pinFeedback"></div>
+
+            <div class="lock-actions">
+                <button class="btn-back-room" type="button" onclick="closeLockModal()">👀 Πίσω στο δωμάτιο</button>
+                <button class="btn-unlock" type="button" onclick="checkPin()">Ξεκλείδωμα</button>
+            </div>
+
+            <button class="hint-btn" id="hintBtn" type="button" onclick="showNextHint()">💡 Θέλω μια ιατρική βοήθεια</button>
+            <div class="hint-box" id="hintBox"></div>
         </div>
     </div>
 
     <script>
-        function openAccess() {
-            window.location.href = 'access.html';
+        // Obfuscated verification (no plain-text code in source)
+        const TARGET_HASH = 0x77d017dd;
+        function fnv1a(str) {
+            let h = 0x811c9dc5;
+            const bytes = new TextEncoder().encode('ΠΑΘ#' + str);
+            for (const b of bytes) {
+                h ^= b;
+                h = Math.imul(h, 0x01000193) >>> 0;
+            }
+            return h;
         }
 
-        // Also allow keyboard accessibility (Enter / Space on hidden focus)
-        document.getElementById('secret-reflex-hammer').addEventListener('keydown', function(e) {
-            if (e.key === 'Enter' || e.key === ' ') {
-                e.preventDefault();
-                openAccess();
+        // If user already unlocked earlier, let them straight in
+        (function checkExistingAccess() {
+            const saved = localStorage.getItem('pathologia_access_granted');
+            if (saved && fnv1a(saved) === TARGET_HASH) {
+                window.location.replace('index.html');
             }
+        })();
+
+        // Coordinate-based click detection (zero DOM hotzone elements -> cursor & inspect reveal nothing)
+        const sceneFrame = document.getElementById('sceneFrame');
+        let firstClickTime = 0;
+        let stage1Unlocked = false;
+
+        function inBox(xPct, yPct, x1, y1, x2, y2) {
+            return xPct >= x1 && xPct <= x2 && yPct >= y1 && yPct <= y2;
+        }
+
+        sceneFrame.addEventListener('click', function (e) {
+            const rect = sceneFrame.getBoundingClientRect();
+            const xPct = ((e.clientX - rect.left) / rect.width) * 100;
+            const yPct = ((e.clientY - rect.top) / rect.height) * 100;
+
+            // Negatoscope switch or lightbox area -> toggles room lights (UV mode)
+            if (inBox(xPct, yPct, 81.5, 13.5, 97.5, 44.5)) {
+                sceneFrame.classList.toggle('lights-off');
+                return;
+            }
+
+            // Clipboard on bed -> open readable chart modal
+            if (inBox(xPct, yPct, 77.0, 65.5, 91.0, 81.0)) {
+                document.getElementById('chartModal').classList.add('open');
+                return;
+            }
+
+            // Stage 1: Ordered 2-click combo within 4 seconds
+            // 1) Skeleton's left ear (CN VIII)
+            if (inBox(xPct, yPct, 9.0, 17.0, 16.5, 26.5)) {
+                firstClickTime = Date.now();
+                return;
+            }
+
+            // 2) Lateral rectus on Eye Anatomy Poster (CN VI)
+            if (inBox(xPct, yPct, 69.0, 21.0, 76.5, 34.5)) {
+                const elapsed = Date.now() - firstClickTime;
+                if (firstClickTime > 0 && elapsed <= 4000) {
+                    firstClickTime = 0;
+                    unlockStage1();
+                } else {
+                    firstClickTime = 0;
+                }
+                return;
+            }
+
+            // Any other click resets combo silently
+            firstClickTime = 0;
         });
+
+        function unlockStage1() {
+            stage1Unlocked = true;
+            sceneFrame.classList.add('entry-unlocked');
+            document.getElementById('reopenLockBtn').classList.add('visible');
+            setTimeout(() => {
+                sceneFrame.classList.remove('entry-unlocked');
+                openLockModal();
+            }, 420);
+        }
+
+        function closeChartModal() {
+            document.getElementById('chartModal').classList.remove('open');
+        }
+
+        function openLockModal() {
+            document.getElementById('lockModal').classList.add('open');
+            document.getElementById('d0').focus();
+        }
+
+        function closeLockModal() {
+            document.getElementById('lockModal').classList.remove('open');
+        }
+
+        // PIN inputs auto-advance & backspace
+        const pinInputs = Array.from(document.querySelectorAll('.pin-box'));
+        let wrongAttempts = 0;
+        let hintStep = 0;
+        const HINTS = [
+            '💡 1/3: Κάποια ακτινολογικά φιλμ στον τοίχο διαβάζονται μόνο όταν σβήσεις τα φώτα του δωματίου (πάτα το διαφανοσκόπιο δεξιά πάνω)…',
+            '💡 2/3: Ο καρπός (proximal + distal row) έχει 8 οστά, όχι 5 (αυτά είναι τα μετακάρπια!).',
+            '💡 3/3: Οι μύες που κινούν τον βολβό είναι 6 (4 ορθοί + 2 λοξοί). Ο ανελκτήρας του βλεφάρου δεν μετράει!'
+        ];
+
+        pinInputs.forEach((inp, idx) => {
+            inp.addEventListener('input', () => {
+                inp.value = inp.value.replace(/\D/g, '').slice(0, 1);
+                if (inp.value && idx < pinInputs.length - 1) {
+                    pinInputs[idx + 1].focus();
+                }
+                if (pinInputs.every(p => p.value.length === 1)) {
+                    checkPin();
+                }
+            });
+            inp.addEventListener('keydown', (e) => {
+                if (e.key === 'Backspace' && !inp.value && idx > 0) {
+                    pinInputs[idx - 1].focus();
+                } else if (e.key === 'Enter') {
+                    checkPin();
+                }
+            });
+            inp.addEventListener('paste', (e) => {
+                e.preventDefault();
+                const digits = (e.clipboardData.getData('text') || '').replace(/\D/g, '').slice(0, 6);
+                digits.split('').forEach((ch, i) => {
+                    if (pinInputs[i]) pinInputs[i].value = ch;
+                });
+                if (digits.length === 6) checkPin();
+            });
+        });
+
+        function checkPin() {
+            const code = pinInputs.map(p => p.value).join('');
+            const fb = document.getElementById('pinFeedback');
+            if (code.length < 6) {
+                fb.className = 'pin-feedback';
+                fb.textContent = 'Συμπλήρωσε και τα 6 ψηφία!';
+                return;
+            }
+
+            if (fnv1a(code) === TARGET_HASH) {
+                fb.className = 'pin-feedback ok';
+                fb.textContent = '🎉 Μπράβο γιατρέ! Η πλατφόρμα ανοίγει…';
+                localStorage.setItem('pathologia_access_granted', code);
+                launchConfetti();
+                setTimeout(() => {
+                    window.location.href = 'index.html';
+                }, 1300);
+                return;
+            }
+
+            wrongAttempts++;
+            fb.className = 'pin-feedback';
+            if (code === '555555') {
+                fb.textContent = '🖐️ Μέτρησες τα 5 μετακάρπια, όχι τα οστά του καρπού!';
+            } else if (code === '777777') {
+                fb.textContent = '🦴 7 αυχενικοί σπόνδυλοι — αλλά το διαφανοσκόπιο δεν ρωτάει για σπονδύλους!';
+            } else if (code === '121212') {
+                fb.textContent = '🧠 Τα 12 κρανιακά νεύρα τα χρησιμοποίησες ήδη στην πόρτα!';
+            } else if (code === '666666') {
+                fb.textContent = '💓 Καλό το 6 (ΗΚΓ V1–V6 / μύες), αλλά λάθος ψηφίο στον καρπό!';
+            } else if (code.startsWith('88888')) {
+                fb.textContent = '😉 Ο ανελκτήρας σηκώνει το βλέφαρο, δεν κινεί τον βολβό — είσαι πάρα πολύ κοντά!';
+            } else {
+                fb.textContent = '🩺 Όχι ακόμα! Δοκίμασε το διαφανοσκόπιο στο δωμάτιο.';
+            }
+
+            if (wrongAttempts >= 3) {
+                document.getElementById('hintBtn').classList.add('visible');
+            }
+        }
+
+        function showNextHint() {
+            const box = document.getElementById('hintBox');
+            box.classList.add('visible');
+            box.textContent = HINTS[hintStep % HINTS.length];
+            hintStep++;
+        }
+
+        function launchConfetti() {
+            const canvas = document.getElementById('confettiCanvas');
+            const ctx = canvas.getContext('2d');
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+            const colors = ['#f59e0b', '#10b981', '#6366f1', '#ec4899', '#06b6d4'];
+            const pieces = Array.from({ length: 110 }, () => ({
+                x: Math.random() * canvas.width,
+                y: -20 - Math.random() * 140,
+                w: 7 + Math.random() * 6,
+                h: 5 + Math.random() * 6,
+                vy: 3 + Math.random() * 4.5,
+                vx: (Math.random() - 0.5) * 3,
+                c: colors[Math.floor(Math.random() * colors.length)],
+                r: Math.random() * Math.PI
+            }));
+            function tick() {
+                ctx.clearRect(0, 0, canvas.width, canvas.height);
+                pieces.forEach(p => {
+                    p.x += p.vx;
+                    p.y += p.vy;
+                    p.r += 0.08;
+                    ctx.save();
+                    ctx.translate(p.x, p.y);
+                    ctx.rotate(p.r);
+                    ctx.fillStyle = p.c;
+                    ctx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h);
+                    ctx.restore();
+                });
+                requestAnimationFrame(tick);
+            }
+            tick();
+        }
     </script>
-  <script src="image_zoom_viewer.js"></script>
 </body>
 </html>
