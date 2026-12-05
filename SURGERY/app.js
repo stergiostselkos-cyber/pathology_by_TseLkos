@@ -773,7 +773,17 @@
     'norhafiza_fig1_6_xray_lateral_neck_thyroid.png': 'Fig. 1.6 · p. 21 (6) · 2022_Norhafiza_Mat_Lazim_Head.pdf',
     'cameron_fig3_us_hashimoto_thyroiditis.png': 'FIG. 37.11 · p. 188 (885) · 2022_Sabiston_21η - PART 1C of 2.pdf',
     'sabiston_fig37_13a_ct_goiter_tracheal_displacement.png': 'FIG. 37.13A · p. 194 (891) · 2022_Sabiston_21η - PART 1C of 2.pdf',
-    'davidsons_fig20_4_scintigraphy_thyroiditis_ddx.png': 'Fig. 20.4 · p. 66 (742) · 2014_Davidsons Principles - PART 2A of 2.pdf'
+    'davidsons_fig20_4_scintigraphy_thyroiditis_ddx.png': 'Fig. 20.4 · p. 66 (742) · 2014_Davidsons Principles - PART 2A of 2.pdf',
+    'robbins_fig26_12_dissecting_osteitis_hpt.png': 'Fig. 26.12 · p. 300 (1181) · 2020_Robbins Pathology PART 3.pdf',
+    'sabiston_fig41_3_parathyroid_adenoma_hyperplasia.png': 'FIG. 41.3 · p. 304 · 2022_Sabiston_21η - PART 1C of 2.pdf',
+    'cameron_fig3_parathyroid_anatomy.png': 'FIG. 3 · p. 49 · 2023_Current Surgical Therapy Cameron 14th Ed - PART 3 of 4.pdf',
+    'alexander_fig16_3_parathyroid_adenoma_insitu.png': 'FIG. 16.3 · p. 149 (529) · 2023_Alexander s Care of the Patient in Surgery - PART 2 of 3.pdf',
+    'robbins_fig24_25_parathyroid_adenoma_histology.png': 'Fig. 24.25 · p. 213 (1094) · 2020_Robbins Pathology PART 3.pdf',
+    'trousseau_vs_hyperparathyroidism_diagram.png': 'Συγκριτικό Σχεδιάγραμμα · Σημείο Trousseau vs Πρωτοπαθής HPT',
+    'sabiston_fig37_33_rln_injury_thyroidectomy.png': 'FIG. 37.33 · p. 217 (914) · 2022_Sabiston_21η - PART 1C of 2.pdf',
+    'fischers_fig38_6_parathyroid_vessels_thyroidectomy.png': 'Figure 38.6 · p. 272 (1496) · 2019_Fischer’s Mastery of Surgery - PART 1D of 2.pdf',
+    'norhafiza_fig9_7_ct_retrosternal_thyroid.png': 'Fig. 9.7 · p. 243 (234) · 2022_Norhafiza_Mat_Lazim_Head.pdf',
+    'robbins_fig24_15_multinodular_goiter.png': 'Fig. 24.15 · p. 203 · 2020_Robbins Pathology PART 3.pdf'
   };
 
   function normalizeExplanation(container) {
