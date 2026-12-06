@@ -710,6 +710,8 @@
     'q2883_cystic_pheochromocytoma_ct.png': "PubMed Central · PMC13330606 Fig. 1 (Cystic Pheochromocytoma CT)",
     'q2883_adrenal_tumors_incidence.png': "Wikimedia Commons · Incidences and prognoses of adrenal tumors.png",
     'q2885_myeloma_skull_xray.png': "Wikimedia Commons · MMPlainSkull.png",
+    'q2887_warthin_parotid_ct_us.png': "PubMed Central · PMC13382173 Fig. 1 (Parotid Warthin Tumor CT & Color Doppler US)",
+    'q2888_parathyroid_sestamibi_pet.png': "Wikimedia Commons · Ga-68-Trivehexin Parathyroid Adenoma Compared to Tc-99m-Sestamibi EJNMMI 2024.png",
     'snell_fig12_114_thyroglossal_cyst_and_fistula_pathway.png': 'Figure 12.114 · p. 97 · 2019_Snell’s Clinical Anatomy by Regions ( PDFDrive ) - PART 2C of 2.pdf',
     'fischer_fig26_2_thyroglossal_duct_cyst_clinical_photo.png': 'Figure 26.2 · p. 306 · 2019_Fischer’s Mastery of Surgery ( PDFDrive ) (1) - PART 1C of 2.pdf',
     'sabiston_fig37_1_thyroid_embryology_ectopic_masses.png': 'FIG. 37.1 · p. 178 · 2022_Sabiston_21η - PART 1C of 2.pdf',
