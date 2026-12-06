@@ -670,7 +670,7 @@
     'pkg5_q2927_2.png': "Wikimedia Commons · Ultrasound invasive ductal carcinoma axillary lymph node 0517134746921.jpg",
     'pkg5_q2927_3.png': "Wikimedia Commons · RectalCancerStagingInPETCT+arrow.jpg",
     'pkg5_q2927_4.png': "Wikimedia Commons · Lymphoscintigraphy and sentinel node with CT in breast cancer.png",
-    'pkg5_q2928_1.png': "Wikimedia Commons · Ultrasound of parathyroid ademomas 0602085921859.jpg",
+    'pkg5_q2928_1.png': "Wikimedia Commons · Ultrasound of parathyroid ademomas 0602085852843.jpg (Color Doppler)",
     'pkg5_q2928_2.png': "FIG. 38.9 · p. 235 (932) · 2022_Sabiston_21η - PART 1C of 2.pdf",
     'pkg5_q2928_3.png': "Wikimedia Commons · Parathyroid Sestamibi SPECT-CT.jpg",
     'pkg5_q2928_4.png': "Wikimedia Commons (SVC/Brachiocephalic Venogram) + Sabiston FIG. 38.5 (p. 227 / 924)",
