@@ -689,6 +689,8 @@
     'q2866_phpt_skeletal_xray.png': "PubMed Central · PMC13802938 Fig. 1 (Hand X-ray Subperiosteal Resorption & Brown Tumor in pHPT)",
     'q2867_graves_scintigraphy.png': "PubMed Central · PMC13322744 Fig. 1 (99mTc-Pertechnetate Thyroid Scan in Graves' Disease)",
     'q2867_causes_incidence.png': "Wikimedia Commons · Causes of hyperthyroidism.png",
+    'q2870_tirads_us.png': "PubMed Central · PMC13367467 Fig. 1 (Suspicious Thyroid Nodule US, ACR TI-RADS 5)",
+    'q2870_nodule_workup.png': "PubMed Central · PMC13600963 Fig. 1 (Thyroid Nodule Diagnostic Workflow: US → US-FNA → Molecular)",
     'snell_fig12_114_thyroglossal_cyst_and_fistula_pathway.png': 'Figure 12.114 · p. 97 · 2019_Snell’s Clinical Anatomy by Regions ( PDFDrive ) - PART 2C of 2.pdf',
     'fischer_fig26_2_thyroglossal_duct_cyst_clinical_photo.png': 'Figure 26.2 · p. 306 · 2019_Fischer’s Mastery of Surgery ( PDFDrive ) (1) - PART 1C of 2.pdf',
     'sabiston_fig37_1_thyroid_embryology_ectopic_masses.png': 'FIG. 37.1 · p. 178 · 2022_Sabiston_21η - PART 1C of 2.pdf',
