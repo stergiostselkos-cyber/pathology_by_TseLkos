@@ -906,25 +906,16 @@ body::after {
   color: #0f172a;
 }
 .doatap-exp-text {
-  --exp-lvl1: 24pt;
-  --exp-lvl2: 36pt;
-  --exp-lvl3: 50pt;
-  --exp-lvl4: 64pt;
   margin-bottom: 10px;
   color: #334155;
   background: transparent;
   padding: 4px 6px;
   border-radius: 6px;
   border: none;
-  text-align: justify;
   max-width: 100%;
 }
 .doatap-exp-text p {
   font-weight: inherit;
-}
-.doatap-exp-text .expl-card {
-  padding: 12px 14px !important;
-  margin-bottom: 10px !important;
 }
 .doatap-exp-text table,
 .doatap-exp-text pre {
@@ -1052,23 +1043,10 @@ body::after {
   .feedback-box {
     padding: 8px 8px;
   }
-  .doatap-exp-text .expl-card {
-    padding: 10px 10px !important;
-  }
   .doatap-exp-text .notebook-img-container img,
   .doatap-exp-text .fig-img-wrap img {
     max-height: 260px !important;
     max-width: 100% !important;
-  }
-  .doatap-exp-text {
-    --exp-lvl1: 14pt;
-    --exp-lvl2: 30pt;
-    --exp-lvl3: 46pt;
-    --exp-lvl4: 62pt;
-  }
-  .doatap-exp-text p[data-exp-kind="text"],
-  .doatap-exp-text p[data-list-level] {
-    font-size: 12pt !important;
   }
 }
 .doatap-exp-link {

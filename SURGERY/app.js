@@ -878,13 +878,6 @@
     if (!container) return;
     const boxes = container.querySelectorAll('.doatap-exp-text');
     boxes.forEach(box => {
-      // Enforce expl-card padding via setProperty('important')
-      const isMob = window.innerWidth <= 600;
-      box.querySelectorAll('.expl-card').forEach(card => {
-        card.style.setProperty('padding', isMob ? '10px 10px' : '12px 14px', 'important');
-        card.style.setProperty('margin-bottom', '10px', 'important');
-      });
-
       // 1. Hide any HD Inspector / Zoom buttons inside .doatap-exp-text
       box.querySelectorAll('button').forEach(btn => {
         if (/Αναλυτικό Ζουμ|HD Inspector/i.test(btn.textContent || '') || btn.classList.contains('fig-zoom-btn')) {
@@ -915,140 +908,17 @@
         }
       });
 
-      // 2, 4, 5. Normalize paragraphs, lists, headings, fonts, spacing & alignment
-      const allPs = Array.from(box.querySelectorAll('p'));
-      let inBib = false;
-      let prevListLevel = 0;
-      let prevTextEndedColon = false;
-      let prevWasNumbered = false;
-      let firstVisibleSeen = false;
-
-      // Track sibling groups for Section 3 (Bold consistency)
-      // Key: stack of active groups by level; reset when level decreases or non-list p appears
-      const levelGroups = {}; // level -> [p, ...]
-      const completedGroups = [];
-      const flushFromLevel = (minLvl) => {
-        Object.keys(levelGroups).forEach(k => {
-          const lvl = Number(k);
-          if (lvl >= minLvl && levelGroups[k].length > 0) {
-            completedGroups.push(levelGroups[k]);
-            delete levelGroups[k];
-          }
-        });
-      };
-
-      allPs.forEach(p => {
+      // 2. Preserve 100% of original text layout, indentations, fonts & margins from surgery_questions.js;
+      // only enforce 1.5 line-height on text paragraphs (monospace ASCII diagrams stay at 1.15).
+      box.querySelectorAll('p').forEach(p => {
         if (p.style.display === 'none' || p.classList.contains('blank')) return;
-
-        // Monospace diagrams: do NOT change font-size, only line-height 1.15
         const ff = (p.style.fontFamily || '').toLowerCase();
         if (ff.includes('monospace') || ff.includes('courier') || p.querySelector('pre, code')) {
           p.style.setProperty('line-height', '1.15', 'important');
-          flushFromLevel(1);
-          prevListLevel = 0;
-          prevTextEndedColon = false;
-          prevWasNumbered = false;
-          firstVisibleSeen = true;
           return;
         }
-
-        const txt = (p.textContent || '').trim();
-        const isFirst = !firstVisibleSeen;
-        firstVisibleSeen = true;
-
-        // Card titles with emoji
-        if (p.classList.contains('nb-section-title')) {
-          flushFromLevel(1);
-          prevListLevel = 0;
-          prevTextEndedColon = false;
-          prevWasNumbered = false;
-          inBib = txt.includes('📚') || /ΤΕΚΜΗΡΙΩΣΗ|ΒΙΒΛΙΟΓΡΑΦΙΑ/i.test(txt);
-          p.style.setProperty('font-size', '1.1rem', 'important');
-          p.style.setProperty('text-align', 'left', 'important');
-          p.style.setProperty('margin', isFirst ? '0 0 4pt' : '10pt 0 4pt', 'important');
-          return;
-        }
-
-        const padLeftMatch = (p.style.paddingLeft || '').match(/([\d.]+)pt/i);
-        const padLeftPt = padLeftMatch ? parseFloat(padLeftMatch[1]) : 0;
-        const textIndentPt = parseFloat((p.style.textIndent || '0').replace('pt', '')) || 0;
-        const firstSpan = p.firstElementChild && p.firstElementChild.tagName === 'SPAN' ? p.firstElementChild : null;
-        const sym = firstSpan ? (firstSpan.textContent || '').trim() : '';
-        const symIsBullet = /^[•○▪–\-]$/.test(sym);
-        const symIsNumOrLetter = /^(\d+\.|[α-ωΑ-Ωa-zA-Z]+\)|[ivxlcdm]+\))$/i.test(sym);
-        const isListItem = (textIndentPt < 0 || padLeftPt >= 20) && (symIsBullet || symIsNumOrLetter);
-
-        if (isListItem) {
-          let level = 1;
-          if (padLeftPt >= 60) level = 4;
-          else if (padLeftPt >= 46) level = 3;
-          else if (padLeftPt >= 33) level = 2;
-          else level = 1;
-
-          flushFromLevel(level + 1);
-          if (!levelGroups[level]) levelGroups[level] = [];
-          levelGroups[level].push(p);
-
-          const minW = symIsNumOrLetter ? 14 : 10;
-          p.setAttribute('data-list-level', String(level));
-          // Preserve original padding-left and text-indent from the text so all indentation levels show clearly
-          p.style.setProperty('text-align', 'left', 'important');
-          p.style.setProperty('line-height', '1.5', 'important');
-          p.style.setProperty('margin', '0 0 4pt', 'important');
-
-          const origSizePt = parseFloat((p.style.fontSize || '12pt').replace('pt', '')) || 12;
-          const targetSize = (inBib || origSizePt <= 10.5) ? '11pt' : '13pt';
-          p.style.setProperty('font-size', targetSize, 'important');
-
-          if (firstSpan) {
-            firstSpan.style.setProperty('display', 'inline-block', 'important');
-            firstSpan.style.setProperty('min-width', `${minW}pt`, 'important');
-            firstSpan.style.setProperty('margin-right', '3pt', 'important');
-            firstSpan.style.setProperty('text-indent', '0', 'important');
-            if (sym === '○' || sym === '▪') {
-              firstSpan.style.setProperty('font-size', '0.62em', 'important');
-              firstSpan.style.setProperty('vertical-align', '0.15em', 'important');
-            } else if (sym === '•') {
-              firstSpan.style.setProperty('font-size', '0.85em', 'important');
-            } else if (sym === '–' || sym === '-') {
-              firstSpan.style.setProperty('font-size', '0.9em', 'important');
-            } else if (symIsNumOrLetter) {
-              firstSpan.style.setProperty('font-weight', '700', 'important');
-            }
-          }
-
-          prevListLevel = level;
-          prevTextEndedColon = txt.endsWith(':');
-          prevWasNumbered = /^\d+\.$/.test(sym);
-          return;
-        }
-
-        // Non-list paragraph
-        flushFromLevel(1);
-        prevListLevel = 0;
-        prevWasNumbered = false;
-        prevTextEndedColon = txt.endsWith(':');
-
-        const origSizePt = parseFloat((p.style.fontSize || '12pt').replace('pt', '')) || 12;
-        const isBold = p.style.fontWeight === 'bold' || parseInt(p.style.fontWeight || '400', 10) >= 600;
-
-        if (isBold && origSizePt >= 12.5) {
-          // Paragraph title (13pt bold -> 14pt)
-          p.style.setProperty('font-size', '14pt', 'important');
-          p.style.setProperty('line-height', '1.5', 'important');
-          p.style.setProperty('margin', isFirst ? '0 0 4pt' : '10pt 0 4pt', 'important');
-          p.style.setProperty('text-align', 'left', 'important');
-        } else {
-          // Normal text paragraph or bibliography paragraph
-          const isCit = inBib || origSizePt <= 10.5 || p.classList.contains('surgery-citation-block');
-          if (!isCit) p.setAttribute('data-exp-kind', 'text');
-          p.style.setProperty('font-size', isCit ? '11pt' : '13pt', 'important');
-          p.style.setProperty('line-height', '1.5', 'important');
-          p.style.setProperty('margin', '0 0 7pt', 'important');
-          p.style.setProperty('text-align', 'justify', 'important');
-        }
+        p.style.setProperty('line-height', '1.5', 'important');
       });
-      flushFromLevel(1);
 
       // 4b. Wrap 💡 CLINICAL PEARL section in .surgery-pearl-box (yellow bg + slightly bolder text)
       const pearlEls = [];
@@ -1069,63 +939,6 @@
         pearlEls.forEach(el => pearlDiv.appendChild(el));
       }
 
-      // 3. Bold consistency per sibling group
-      const verbRe = /\b(είναι|αποτελεί|προκαλεί|οδηγεί|εμφανίζει|παρουσιάζει|σχετίζεται|μπορεί|πρέπει|is|are|causes)\b/i;
-      completedGroups.forEach(group => {
-        if (group.length < 2) return;
-        const hasBoldColonLabel = group.some(p => {
-          const children = Array.from(p.childNodes).filter(n => n !== p.firstElementChild);
-          for (const node of children) {
-            if (node.nodeType === 3 && !(node.textContent || '').trim()) continue;
-            if (node.nodeType === 1) {
-              const fw = node.style && node.style.fontWeight;
-              const isB = node.tagName === 'STRONG' || node.tagName === 'B' || fw === 'bold' || parseInt(fw || '400', 10) >= 600;
-              if (isB && (node.textContent || '').trim().endsWith(':')) return true;
-            }
-            break;
-          }
-          return false;
-        });
-        if (!hasBoldColonLabel) return;
-
-        group.forEach(p => {
-          const firstSpan = p.firstElementChild;
-          let restNodes = Array.from(p.childNodes).filter(n => n !== firstSpan);
-          // Skip leading whitespace text nodes
-          while (restNodes.length && restNodes[0].nodeType === 3 && !(restNodes[0].textContent || '').trim()) {
-            restNodes.shift();
-          }
-          if (!restNodes.length) return;
-          const firstNode = restNodes[0];
-          // Already bold? Skip
-          if (firstNode.nodeType === 1) {
-            const fw = firstNode.style && firstNode.style.fontWeight;
-            if (firstNode.tagName === 'STRONG' || firstNode.tagName === 'B' || fw === 'bold' || parseInt(fw || '400', 10) >= 600) {
-              return;
-            }
-          }
-          // Find ":" within first 120 chars of body text
-          const bodyText = restNodes.map(n => n.textContent || '').join('');
-          const colonIdx = bodyText.indexOf(':');
-          if (colonIdx <= 0 || colonIdx > 120) return;
-          const prefix = bodyText.slice(0, colonIdx + 1).trim();
-          if (verbRe.test(prefix)) return;
-
-          // Wrap text up to colonIdx + 1 in <strong>
-          if (firstNode.nodeType === 3) {
-            const t = firstNode.textContent || '';
-            const cPos = t.indexOf(':');
-            if (cPos > 0 && cPos <= 120) {
-              const strong = document.createElement('strong');
-              strong.textContent = t.slice(0, cPos + 1);
-              const after = document.createTextNode(t.slice(cPos + 1));
-              p.insertBefore(strong, firstNode);
-              p.insertBefore(after, firstNode);
-              p.removeChild(firstNode);
-            }
-          }
-        });
-      });
     });
   }
 
