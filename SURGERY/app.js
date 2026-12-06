@@ -883,7 +883,7 @@
     'q2968_insulinoma_ct_mri_dotatate.png': "PubMed Central · PMC12691267 (Pancreatic Neuroendocrine Tumor CT, T2-MRI & 68Ga-DOTATATE PET/CT)",
     'q2968_insulinoma_laparoscopic_enucleation.png': "PubMed Central · PMC5749208 (Laparoscopic Enucleation of Pancreatic Insulinoma)",
     'q2969_cushing_syndrome_clinical_striae_hump.png': "PubMed Central · PMC4900127 (Clinical Features of Cushing Syndrome Buffalo Hump & Violaceous Striae)",
-    'q2969_adrenal_cushing_ct_chemical_shift_mri.png': "PubMed Central · PMC4287786 (Abdominal CT & Chemical-Shift MRI Cortisol-Producing Adrenal Adenoma)",
+    'q2969_adrenal_cushing_ct_chemical_shift_mri.png': "PubMed Central · PMC11850109 (Multiphasic Abdominal CT & Chemical-Shift In-Phase/Opposed-Phase MRI of Lipid-Rich Adrenal Adenoma)",
     'q2969_cushing_disease_pituitary_microadenoma_spgr.png': "PubMed Central · PMC3687643 (Coronal T1 SPGR Pituitary MRI ACTH-Secreting Microadenoma)",
     'q2969_cushing_microadenoma_resected_pathology.png': "PubMed Central · PMC3687643 (Resected Pituitary Microadenoma Gross, H&E & ACTH Immunohistochemistry)",
     'q2970_conn_adenoma_ct_pet_ihc.png': "PubMed Central · PMC12303502 (Conn Adenoma: Abdominal CT, 3D Reconstruction, Functional PET & CYP11B2 IHC)",
