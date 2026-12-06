@@ -906,10 +906,10 @@ body::after {
   color: #0f172a;
 }
 .doatap-exp-text {
-  --exp-lvl1: 20pt;
-  --exp-lvl2: 42pt;
-  --exp-lvl3: 64pt;
-  --exp-lvl4: 86pt;
+  --exp-lvl1: 24pt;
+  --exp-lvl2: 36pt;
+  --exp-lvl3: 50pt;
+  --exp-lvl4: 64pt;
   margin-bottom: 10px;
   color: #334155;
   background: transparent;

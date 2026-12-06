@@ -985,26 +985,15 @@
           else if (padLeftPt >= 33) level = 2;
           else level = 1;
 
-          // Parent-child nesting guard: α) or ○ directly under ":" or numbered item
-          const isSubSym = sym === '○' || /^[α-ωa-z]\)$/i.test(sym);
-          if (isSubSym && (prevTextEndedColon || prevWasNumbered) && prevListLevel >= 1) {
-            level = Math.min(4, Math.max(level, prevListLevel + 1));
-          } else if (prevTextEndedColon && prevListLevel >= 1 && level <= prevListLevel) {
-            level = Math.min(4, prevListLevel + 1);
-          }
-
           flushFromLevel(level + 1);
           if (!levelGroups[level]) levelGroups[level] = [];
           levelGroups[level].push(p);
 
           const minW = symIsNumOrLetter ? 14 : 10;
-          const indentPt = minW + 3;
           p.setAttribute('data-list-level', String(level));
-          p.style.setProperty('--exp-indent', `${indentPt}pt`);
-          p.style.setProperty('padding-left', `var(--exp-lvl${level})`, 'important');
-          p.style.setProperty('text-indent', `-${indentPt}pt`, 'important');
+          // Preserve original padding-left and text-indent from the text so all indentation levels show clearly
           p.style.setProperty('text-align', 'left', 'important');
-          p.style.setProperty('line-height', '1.45', 'important');
+          p.style.setProperty('line-height', '1.5', 'important');
           p.style.setProperty('margin', '0 0 4pt', 'important');
 
           const origSizePt = parseFloat((p.style.fontSize || '12pt').replace('pt', '')) || 12;
@@ -1046,6 +1035,7 @@
         if (isBold && origSizePt >= 12.5) {
           // Paragraph title (13pt bold -> 14pt)
           p.style.setProperty('font-size', '14pt', 'important');
+          p.style.setProperty('line-height', '1.5', 'important');
           p.style.setProperty('margin', isFirst ? '0 0 4pt' : '10pt 0 4pt', 'important');
           p.style.setProperty('text-align', 'left', 'important');
         } else {
