@@ -838,7 +838,7 @@
     'q2957_sestamibi_early_delayed_washout.png': "PubMed Central · PMC9797179 (CEUS & 99mTc-Sestamibi Early/Delayed Scan Persistent Parathyroid Adenoma Uptake)",
     'q2958_ectopic_acth_lung_tumor_ct.png': "PubMed Central · PMC8495718 (Chest & Abdominal CT Ectopic ACTH-Secreting Lung Tumor & Bilateral Adrenal Hyperplasia)",
     'q2958_bilateral_adrenal_hyperplasia_ectopic_acth.png': "PubMed Central · PMC10578378 (Abdominal CT & PET/CT Bilateral Diffuse Adrenal Hyperplasia in Ectopic ACTH Syndrome)",
-    'q2958_bronchial_carcinoid_dotatate_pet_ct.png': "PubMed Central · PMC12372642 (68Ga-DOTATATE PET/CT Occult Bronchial Carcinoid Causing Ectopic ACTH Syndrome)",
+    'q2958_bronchial_carcinoid_dotatate_pet_ct.png': "PubMed Central · PMC5317069 (68Ga-DOTATATE PET/CT vs FDG PET/CT & CXR/CT — Αφανές Βρογχικό Καρκινοειδές)",
     'q2958_bilateral_adrenalectomy_vascular_anatomy.png': "PubMed Central · PMC7192258 (Surgical Vascular Anatomy of Bilateral Adrenalectomy, IVC & Adrenal Veins)",
     'q2959_men1_dotatate_pet_ct_pnet.png': "PubMed Central · PMC10940262 (68Ga-DOTATATE PET/CT Pancreatic Neuroendocrine Tumor in MEN1)",
     'q2959_men1_multiphasic_ct_pnet.png': "PubMed Central · PMC12143420 (Multiphasic Abdominal CT Hypervascular Pancreatic Neuroendocrine Tumor in MEN1)",
