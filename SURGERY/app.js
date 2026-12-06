@@ -995,6 +995,34 @@
       if (inBibSection) {
         attachBibBtn();
       }
+
+      // Also handle .expl-card bibliography blocks (e.g. Q2931-Q2979)
+      box.querySelectorAll('.expl-card').forEach(card => {
+        const headerEl = card.firstElementChild;
+        const bodyEl = card.children[1];
+        if (!headerEl || !bodyEl) return;
+        const hTxt = (headerEl.textContent || '').trim();
+        if (hTxt.includes('📚') || /ΤΕΚΜΗΡΙΩΣΗ|ΒΙΒΛΙΟΓΡΑΦΙΑ/i.test(hTxt)) {
+          bodyEl.classList.add('surgery-citation-block');
+          if (!headerEl.querySelector('.inline-cit-toggle-btn')) {
+            headerEl.style.justifyContent = 'space-between';
+            headerEl.style.flexWrap = 'wrap';
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = 'inline-cit-toggle-btn';
+            btn.style.marginLeft = 'auto';
+            btn.innerHTML = '<i class="fa-solid fa-chevron-down"></i> <span>Εμφάνιση Βιβλιογραφίας</span>';
+            btn.addEventListener('click', () => {
+              const isOpen = btn.classList.toggle('open');
+              bodyEl.classList.toggle('open', isOpen);
+              btn.innerHTML = isOpen
+                ? '<i class="fa-solid fa-chevron-up"></i> <span>Απόκρυψη Βιβλιογραφίας</span>'
+                : '<i class="fa-solid fa-chevron-down"></i> <span>Εμφάνιση Βιβλιογραφίας</span>';
+            });
+            headerEl.appendChild(btn);
+          }
+        }
+      });
     });
   }
 
