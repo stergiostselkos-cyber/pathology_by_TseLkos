@@ -9,12 +9,15 @@
 (function() {
   'use strict';
 
-  let modal, stage, imgEl, customEl, titleEl, badgeEl, zoomIndEl, resEl;
+  let modal, stage, imgEl, customEl, titleEl, badgeEl, zoomIndEl, resEl, sliderEl;
   let presetBtns = {};
   
   let scale = 1;
   let tx = 0, ty = 0;
   let isDragging = false;
+  let dragMoved = false;
+  let downX = 0, downY = 0;
+  let lastDragEnd = 0;
   let startX = 0, startY = 0;
   let activeType = 'image'; // 'image' | 'custom'
   
@@ -22,7 +25,7 @@
   let initialPinchDist = null;
   let initialPinchScale = 1;
 
-  const MIN_SCALE = 0.5;
+  const MIN_SCALE = 0.25;
   const MAX_SCALE = 8.0;
 
   function buildModal() {
@@ -42,10 +45,12 @@
         </div>
 
         <div class="med-zoom-actions">
-          <button type="button" class="med-zoom-btn" id="mzv-btn-out" title="Σμίκρυνση (Πλήκτρο -)">
+          <button type="button" class="med-zoom-btn" id="mzv-btn-out" title="Σμίκρυνση / Αρνητικό Ζουμ (Πλήκτρο - ή Δεξί κλικ)">
             <svg width="18" height="18" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="2.5" d="M5 12h14"/></svg>
             <span>−</span>
           </button>
+
+          <input type="range" id="mzv-slider" class="med-zoom-slider" min="25" max="500" step="5" value="100" title="Ρύθμιση Ζουμ (25% – 500%)" aria-label="Επίπεδο Ζουμ" />
           
           <span class="med-zoom-indicator" id="mzv-indicator">100%</span>
 
@@ -55,6 +60,8 @@
           </button>
 
           <!-- Presets -->
+          <button type="button" class="med-zoom-btn btn-preset" data-preset="0.5" title="Αρνητικό Ζουμ 50%">50%</button>
+          <button type="button" class="med-zoom-btn btn-preset" data-preset="0.75" title="Αρνητικό Ζουμ 75%">75%</button>
           <button type="button" class="med-zoom-btn btn-preset" data-preset="fit" title="Προσαρμογή στην Οθόνη">Fit</button>
           <button type="button" class="med-zoom-btn btn-preset" data-preset="1" title="Φυσικό Μέγεθος (100%)">100%</button>
           <button type="button" class="med-zoom-btn btn-preset" data-preset="1.5" title="Μεγέθυνση 150%">150%</button>
@@ -87,6 +94,7 @@
       <div class="med-zoom-footer">
         <div class="med-zoom-hints">
           <span>🖱️ <b>Ροδέλα:</b> Ζουμ</span>
+          <span>🖱️ <b>Δεξί Κλικ / Slider / −:</b> Σμίκρυνση</span>
           <span>👆 <b>Σύρσιμο:</b> Μετακίνηση</span>
           <span>⚡ <b>Διπλό Κλικ:</b> 200% / Fit</span>
           <span>⌨️ <kbd>+</kbd> <kbd>−</kbd> <kbd>0</kbd> <kbd>Esc</kbd></span>
@@ -106,6 +114,7 @@
     badgeEl = document.getElementById('mzv-badge');
     zoomIndEl = document.getElementById('mzv-indicator');
     resEl = document.getElementById('mzv-res-info');
+    sliderEl = document.getElementById('mzv-slider');
 
     // Button Listeners
     document.getElementById('mzv-btn-in').addEventListener('click', () => zoomBy(1.25));
@@ -113,6 +122,15 @@
     document.getElementById('mzv-btn-reset').addEventListener('click', resetTransform);
     document.getElementById('mzv-btn-close').addEventListener('click', closeZoom);
     document.getElementById('mzv-btn-fullscreen').addEventListener('click', toggleFullscreen);
+
+    if (sliderEl) {
+      sliderEl.addEventListener('input', (e) => {
+        const targetScale = Math.min(MAX_SCALE, Math.max(MIN_SCALE, parseFloat(e.target.value) / 100));
+        if (targetScale !== scale) {
+          zoomAt(targetScale / scale, 0, 0);
+        }
+      });
+    }
 
     modal.querySelectorAll('.btn-preset').forEach(btn => {
       const p = btn.dataset.preset;
@@ -126,11 +144,24 @@
       });
     });
 
-    // Close on background click
+    // Close on true background click only (never after dragging/panning!)
     modal.addEventListener('click', (e) => {
+      if (dragMoved || (Date.now() - lastDragEnd < 250)) {
+        dragMoved = false;
+        return;
+      }
       if (e.target === stage || e.target === modal) {
         closeZoom();
       }
+    });
+
+    // Right-click on stage/image = instant negative zoom (zoom out) on desktop
+    stage.addEventListener('contextmenu', (e) => {
+      e.preventDefault();
+      const rect = stage.getBoundingClientRect();
+      const px = e.clientX - rect.left - rect.width / 2;
+      const py = e.clientY - rect.top - rect.height / 2;
+      zoomAt(1 / 1.3, px, py);
     });
 
     // Mouse Wheel Zoom centered on pointer
@@ -159,6 +190,9 @@
     stage.addEventListener('pointerdown', (e) => {
       if (e.button !== 0) return;
       isDragging = true;
+      dragMoved = false;
+      downX = e.clientX;
+      downY = e.clientY;
       startX = e.clientX - tx;
       startY = e.clientY - ty;
       stage.setPointerCapture(e.pointerId);
@@ -166,12 +200,24 @@
 
     stage.addEventListener('pointermove', (e) => {
       if (!isDragging) return;
+      if (!dragMoved && Math.hypot(e.clientX - downX, e.clientY - downY) > 4) {
+        dragMoved = true;
+      }
       tx = e.clientX - startX;
       ty = e.clientY - startY;
       applyTransform();
     });
 
-    const stopDrag = () => { isDragging = false; };
+    const stopDrag = (e) => {
+      if (!isDragging) return;
+      if (dragMoved) lastDragEnd = Date.now();
+      isDragging = false;
+      try {
+        if (e && e.pointerId !== undefined && stage.hasPointerCapture?.(e.pointerId)) {
+          stage.releasePointerCapture(e.pointerId);
+        }
+      } catch (_) {}
+    };
     stage.addEventListener('pointerup', stopDrag);
     stage.addEventListener('pointercancel', stopDrag);
 
@@ -226,6 +272,9 @@
     }
     if (zoomIndEl) {
       zoomIndEl.textContent = `${Math.round(scale * 100)}%`;
+    }
+    if (sliderEl) {
+      sliderEl.value = String(Math.min(500, Math.max(25, Math.round(scale * 100))));
     }
     
     // Update preset button active states

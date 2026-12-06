@@ -115,6 +115,13 @@
   color: white;
 }
 
+.med-zoom-slider {
+  width: 110px;
+  accent-color: #38bdf8;
+  cursor: pointer;
+  margin: 0 2px;
+}
+
 .med-zoom-btn.btn-close {
   background: rgba(239, 68, 68, 0.25);
   border-color: rgba(239, 68, 68, 0.6);
