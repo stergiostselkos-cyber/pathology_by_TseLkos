@@ -843,7 +843,7 @@
     'q2959_men1_dotatate_pet_ct_pnet.png': "PubMed Central · PMC10940262 (68Ga-DOTATATE PET/CT Pancreatic Neuroendocrine Tumor in MEN1)",
     'q2959_men1_multiphasic_ct_pnet.png': "PubMed Central · PMC12143420 (Multiphasic Abdominal CT Hypervascular Pancreatic Neuroendocrine Tumor in MEN1)",
     'q2959_men1_pituitary_macroadenoma_mri.png': "PubMed Central · PMC12574325 (Coronal & Sagittal Brain MRI Pituitary Macroadenoma Compressing Optic Chiasm in MEN1)",
-    'q2959_men1_parathyroid_hyperplasia_histology.png': "Wikimedia Commons · Parathyroid hyperplasia -- low mag (Multiglandular Parathyroid Hyperplasia in MEN1)",
+    'q2959_men1_parathyroid_hyperplasia_histology.png': "PubMed Central · PMC10151417 (Διεγχειρητική Αμφοτερόπλευρη Διερεύνηση Τραχήλου, 4 Παραθυρεοειδείς Αδένες & Ιστολογία Υπερπλασίας)",
     'q2960_pheochromocytoma_ct_central_necrosis.png': "PubMed Central · PMC5297490 (Contrast-Enhanced Abdominal CT Right Adrenal Pheochromocytoma with Central Necrosis)",
     'q2960_pheochromocytoma_mri_right_adrenal.png': "PubMed Central · PMC10040260 (Axial & Coronal Abdominal MRI Right Adrenal Pheochromocytoma)",
     'q2960_pheochromocytoma_mibg_dotatate_pet_ct.png': "PubMed Central · PMC5576090 (123I-MIBG & 68Ga-DOTATATE PET/CT Pheochromocytoma & Extra-Adrenal Paraganglioma)",
