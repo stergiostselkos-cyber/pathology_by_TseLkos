@@ -641,7 +641,7 @@
     'pkg5_q2920_1.png': "Wikimedia Commons · Hashimoto Thyroiditis.jpg",
     'pkg5_q2920_2.png': "Wikimedia Commons · Hashimoto thyroiditis -- intermed mag.jpg",
     'pkg5_q2920_3.png': "FIG. 37.10 A · p. 186 (883) · 2022_Sabiston_21η - PART 1C of 2.pdf",
-    'pkg5_q2920_4.png': "Wikimedia Commons · Affective psychosis, Hashimoto's thyroiditis, and brain perfusion abnormali",
+    'pkg5_q2920_4.png': "Wikimedia Commons · Follicular Adenoma of the Thyroid Gland (Gross)",
     'pkg5_q2921_1.png': "Wikimedia Commons · CT and ultrasound of thyroid colloid nodule.jpg",
     'pkg5_q2921_2.png': "Wikimedia Commons · CT of thyroid colloid nodule with calcification.jpg",
     'pkg5_q2921_3.png': "FIG. 2 · p. 31 (839) · 2023_Cameron_14η - PART 3 of 4.pdf",
