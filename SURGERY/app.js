@@ -893,7 +893,7 @@
     'q2971_men1_dotatate_pet_sestamibi_pituitary.png': "PubMed Central · PMC11828640 (MEN1 Multimodal Imaging: 68Ga-DOTATATE PET/CT, 99mTc-Sestamibi & Pituitary MRI)",
     'q2971_men1_pituitary_microadenoma_mri.png': "PubMed Central · PMC11944600 (Pituitary Microadenoma: Coronal & Sagittal T1 Contrast-Enhanced MRI)",
     'q2971_men1_parathyroid_sestamibi_spect_ct.png': "PubMed Central · PMC6758704 (99mTc-Sestamibi Dual-Phase Planar & SPECT/CT Parathyroid Imaging)",
-    'q2971_men1_pancreatic_net_arterial_ct.png': "PubMed Central · PMC11750319 (Hypervascular Pancreatic Neuroendocrine Tumor & Hepatic Metastases on Arterial CT)",
+    'q2971_men1_pancreatic_net_arterial_ct.png': "PubMed Central · PMC9088025 (MEN1 Multimodal Imaging: Hepatic Neuroendocrine Metastases on MRI, Chest CT & 99mTc-Sestamibi Parathyroid Scan)",
     'q2972_pheochromocytoma_contrast_ct.png': "PubMed Central · PMC8175409 (Adrenal Pheochromocytoma on Contrast-Enhanced Abdominal CT)",
     'q2972_pheochromocytoma_axial_coronal_ct.png': "PubMed Central · PMC8063253 (Left Adrenal Pheochromocytoma: Axial & Coronal Abdominal CT)",
     'q2972_pheochromocytoma_dotatate_fdg_pet.png': "PubMed Central · PMC4989291 (Whole-Body 68Ga-DOTATATE & 18F-FDG PET/CT in Pheochromocytoma)",
