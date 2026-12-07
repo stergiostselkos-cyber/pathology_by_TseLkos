@@ -286,35 +286,70 @@
             color: #0f172a;
         }
 
-        /* Source Filter Pills */
+        /* Source Filter Pills (5 Category Rows) */
         .source-filters {
             display: flex;
-            flex-wrap: wrap;
-            gap: 8px;
-            margin-top: 25px;
+            flex-direction: column;
+            gap: 10px;
+            margin-top: 24px;
             margin-bottom: 20px;
             padding-top: 20px;
             border-top: 1px solid #e2e8f0;
         }
+        .filter-all-row {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .filter-category-row {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px;
+            padding: 10px 12px;
+            border-radius: 14px;
+            border: 1px solid rgba(15, 23, 42, 0.06);
+        }
+        .filter-row-patho { background: rgba(2, 132, 199, 0.05);   border-color: rgba(2, 132, 199, 0.16); }
+        .filter-row-surg  { background: rgba(22, 163, 74, 0.05);   border-color: rgba(22, 163, 74, 0.16); }
+        .filter-row-pedia { background: rgba(234, 88, 12, 0.05);   border-color: rgba(234, 88, 12, 0.16); }
+        .filter-row-proto { background: rgba(220, 38, 38, 0.05);   border-color: rgba(220, 38, 38, 0.16); }
+        .filter-row-tools { background: rgba(124, 58, 237, 0.05);  border-color: rgba(124, 58, 237, 0.16); }
+        .filter-row-label {
+            font-size: 0.76rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.6px;
+            padding: 5px 11px;
+            border-radius: 10px;
+            min-width: 112px;
+            text-align: center;
+            flex-shrink: 0;
+        }
+        .filter-row-patho .filter-row-label { background: rgba(2, 132, 199, 0.14); color: #0369a1; }
+        .filter-row-surg  .filter-row-label { background: rgba(22, 163, 74, 0.14); color: #15803d; }
+        .filter-row-pedia .filter-row-label { background: rgba(234, 88, 12, 0.14); color: #c2410c; }
+        .filter-row-proto .filter-row-label { background: rgba(220, 38, 38, 0.14); color: #b91c1c; }
+        .filter-row-tools .filter-row-label { background: rgba(124, 58, 237, 0.14); color: #6d28d9; }
         .filter-pill {
             --pill-color: #0f172a;
             --pill-rgb: 15, 23, 42;
-            background: rgba(255, 255, 255, 0.85);
-            border: 1.5px solid rgba(var(--pill-rgb), 0.22);
+            background: rgba(255, 255, 255, 0.9);
+            border: 1.5px solid rgba(var(--pill-rgb), 0.25);
             color: #334155;
-            padding: 8px 15px;
+            padding: 6px 13px;
             border-radius: 999px;
-            font-size: 0.86rem;
+            font-size: 0.82rem;
             font-weight: 700;
             cursor: pointer;
             transition: all 0.25s ease;
             display: inline-flex;
             align-items: center;
-            gap: 7px;
+            gap: 6px;
             user-select: none;
         }
         .filter-pill:hover {
-            background: rgba(var(--pill-rgb), 0.1);
+            background: rgba(var(--pill-rgb), 0.12);
             border-color: var(--pill-color);
             color: var(--pill-color);
             transform: translateY(-1px);
@@ -325,18 +360,36 @@
             color: white;
             box-shadow: 0 6px 16px rgba(var(--pill-rgb), 0.3);
         }
-        /* Category-matched Filter Pill Colors */
+        /* Category-matched Filter Pill Colors (All Banks) */
         .filter-pill[data-source="ALL"]          { --pill-color: #0f172a; --pill-rgb: 15, 23, 42; }
-        .filter-pill[data-source="mcq"]          { --pill-color: #2563eb; --pill-rgb: 37, 99, 235; }
-        .filter-pill[data-source="larnaka"]      { --pill-color: #0284c7; --pill-rgb: 2, 132, 199; }
+        /* 1. Παθολογία (Blues) */
         .filter-pill[data-source="essay"]        { --pill-color: #06b6d4; --pill-rgb: 6, 182, 212; }
+        .filter-pill[data-source="mcq_main"]     { --pill-color: #2563eb; --pill-rgb: 37, 99, 235; }
+        .filter-pill[data-source="mcq_bank1"]    { --pill-color: #0ea5e9; --pill-rgb: 14, 165, 233; }
+        .filter-pill[data-source="larnaka"]      { --pill-color: #0284c7; --pill-rgb: 2, 132, 199; }
+        .filter-pill[data-source="patho_doatap"] { --pill-color: #1d4ed8; --pill-rgb: 29, 78, 216; }
+        .filter-pill[data-source="farma_doatap"] { --pill-color: #3b82f6; --pill-rgb: 59, 130, 246; }
+        .filter-pill[data-source="fysio_doatap"] { --pill-color: #1e40af; --pill-rgb: 30, 64, 175; }
         .filter-pill[data-source="new_book"]     { --pill-color: #1e3a8a; --pill-rgb: 30, 58, 138; }
-        .filter-pill[data-source="surgery"]      { --pill-color: #16a34a; --pill-rgb: 22, 163, 74; }
-        .filter-pill[data-source="pediatrics"]   { --pill-color: #ea580c; --pill-rgb: 234, 88, 12; }
-        .filter-pill[data-source="primary_care"] { --pill-color: #dc2626; --pill-rgb: 220, 38, 38; }
+        /* 2. Χειρουργική (Greens) */
+        .filter-pill[data-source="surg_4004"]     { --pill-color: #65a30d; --pill-rgb: 101, 163, 13; }
+        .filter-pill[data-source="surg_doatap"]   { --pill-color: #16a34a; --pill-rgb: 22, 163, 74; }
+        .filter-pill[data-source="surg_anatomia"] { --pill-color: #0f766e; --pill-rgb: 15, 118, 110; }
+        /* 3. Παιδιατρική (Oranges) */
+        .filter-pill[data-source="pedia_essay"]   { --pill-color: #f59e0b; --pill-rgb: 245, 158, 11; }
+        .filter-pill[data-source="pedia_mcq"]     { --pill-color: #f97316; --pill-rgb: 249, 115, 22; }
+        .filter-pill[data-source="pedia_doatap"]  { --pill-color: #c2410c; --pill-rgb: 194, 65, 12; }
+        /* 4. Πρωτοβάθμια (Reds) */
+        .filter-pill[data-source="proto_mcq"]     { --pill-color: #dc2626; --pill-rgb: 220, 38, 38; }
+        .filter-pill[data-source="proto_open"]    { --pill-color: #e11d48; --pill-rgb: 225, 29, 72; }
+        .filter-pill[data-source="proto_book"]    { --pill-color: #991b1b; --pill-rgb: 153, 27, 27; }
+        /* 5. Εργαλεία (Purples) */
         .filter-pill[data-source="pharma"]       { --pill-color: #be185d; --pill-rgb: 190, 24, 93; }
         .filter-pill[data-source="case"]         { --pill-color: #9333ea; --pill-rgb: 147, 51, 234; }
         .filter-pill[data-source="book"]         { --pill-color: #6d28d9; --pill-rgb: 109, 40, 217; }
+        @media (max-width: 640px) {
+            .filter-row-label { width: 100%; text-align: left; }
+        }
         .filter-pill .pill-count {
             background: rgba(0, 0, 0, 0.08);
             padding: 2px 8px;
@@ -1117,52 +1170,119 @@
             
         </form>
 
-        <!-- Source Filter Pills (Always Available) -->
+        /* Source Filter Pills (5 Category Rows) */
         <div class="source-filters" id="source-filters">
-            <div class="filter-pill active" data-source="ALL" onclick="filterBySource('ALL')">
-                <i class="fa-solid fa-layer-group"></i>
-                <span>Όλα</span>
-                <span class="pill-count" id="count-ALL">0</span>
+            <div class="filter-all-row">
+                <div class="filter-pill active" data-source="ALL" onclick="filterBySource('ALL')">
+                    <i class="fa-solid fa-layer-group"></i>
+                    <span>Όλες οι Τράπεζες &amp; Είδη</span>
+                    <span class="pill-count" id="count-ALL">0</span>
+                </div>
             </div>
-            <div class="filter-pill" data-source="mcq" onclick="filterBySource('mcq')">
-                <span>🎯 Πολλαπλής Επιλογής (MCQ)</span>
-                <span class="pill-count" id="count-mcq">0</span>
+
+            <!-- ΣΕΙΡΑ 1: ΠΑΘΟΛΟΓΙΑ (Μπλε) -->
+            <div class="filter-category-row filter-row-patho">
+                <span class="filter-row-label">Παθολογία</span>
+                <div class="filter-pill" data-source="essay" onclick="filterBySource('essay')">
+                    <span>✍️ Θέματα Ανάπτυξης</span>
+                    <span class="pill-count" id="count-essay">0</span>
+                </div>
+                <div class="filter-pill" data-source="mcq_main" onclick="filterBySource('mcq_main')">
+                    <span>🎯 Παθολογία 1.402</span>
+                    <span class="pill-count" id="count-mcq_main">0</span>
+                </div>
+                <div class="filter-pill" data-source="mcq_bank1" onclick="filterBySource('mcq_bank1')">
+                    <span>📋 Τράπεζα Θεμάτων 1</span>
+                    <span class="pill-count" id="count-mcq_bank1">0</span>
+                </div>
+                <div class="filter-pill" data-source="larnaka" onclick="filterBySource('larnaka')">
+                    <span>🏛️ ΛΑΡΝΑΚΑ</span>
+                    <span class="pill-count" id="count-larnaka">0</span>
+                </div>
+                <div class="filter-pill" data-source="patho_doatap" onclick="filterBySource('patho_doatap')">
+                    <span>🩺 Παθολογία ΔΟΑΤΑΠ</span>
+                    <span class="pill-count" id="count-patho_doatap">0</span>
+                </div>
+                <div class="filter-pill" data-source="farma_doatap" onclick="filterBySource('farma_doatap')">
+                    <span>💊 Φαρμακολογία ΔΟΑΤΑΠ</span>
+                    <span class="pill-count" id="count-farma_doatap">0</span>
+                </div>
+                <div class="filter-pill" data-source="fysio_doatap" onclick="filterBySource('fysio_doatap')">
+                    <span>🧬 Φυσιολογία ΔΟΑΤΑΠ</span>
+                    <span class="pill-count" id="count-fysio_doatap">0</span>
+                </div>
+                <div class="filter-pill" data-source="new_book" onclick="filterBySource('new_book')">
+                    <span>📘 Νέο Βιβλίο 2026</span>
+                    <span class="pill-count" id="count-new_book">0</span>
+                </div>
             </div>
-            <div class="filter-pill" data-source="larnaka" onclick="filterBySource('larnaka')">
-                <span>🏛️ Τράπεζα ΛΑΡΝΑΚΑ</span>
-                <span class="pill-count" id="count-larnaka">0</span>
+
+            <!-- ΣΕΙΡΑ 2: ΧΕΙΡΟΥΡΓΙΚΗ (Πράσινο) -->
+            <div class="filter-category-row filter-row-surg">
+                <span class="filter-row-label">Χειρουργική</span>
+                <div class="filter-pill" data-source="surg_4004" onclick="filterBySource('surg_4004')">
+                    <span>📖 Τράπεζα 4004</span>
+                    <span class="pill-count" id="count-surg_4004">0</span>
+                </div>
+                <div class="filter-pill" data-source="surg_doatap" onclick="filterBySource('surg_doatap')">
+                    <span>🏥 Χειρουργική ΔΟΑΤΑΠ</span>
+                    <span class="pill-count" id="count-surg_doatap">0</span>
+                </div>
+                <div class="filter-pill" data-source="surg_anatomia" onclick="filterBySource('surg_anatomia')">
+                    <span>🦴 Ανατομία ΔΟΑΤΑΠ</span>
+                    <span class="pill-count" id="count-surg_anatomia">0</span>
+                </div>
             </div>
-            <div class="filter-pill" data-source="surgery" onclick="filterBySource('surgery')">
-                <span>🏥 Χειρουργική (4004)</span>
-                <span class="pill-count" id="count-surgery">0</span>
+
+            <!-- ΣΕΙΡΑ 3: ΠΑΙΔΙΑΤΡΙΚΗ (Πορτοκαλί) -->
+            <div class="filter-category-row filter-row-pedia">
+                <span class="filter-row-label">Παιδιατρική</span>
+                <div class="filter-pill" data-source="pedia_essay" onclick="filterBySource('pedia_essay')">
+                    <span>🧸 Θέματα Ανάπτυξης</span>
+                    <span class="pill-count" id="count-pedia_essay">0</span>
+                </div>
+                <div class="filter-pill" data-source="pedia_mcq" onclick="filterBySource('pedia_mcq')">
+                    <span>🧩 Παιδιατρική MCQs</span>
+                    <span class="pill-count" id="count-pedia_mcq">0</span>
+                </div>
+                <div class="filter-pill" data-source="pedia_doatap" onclick="filterBySource('pedia_doatap')">
+                    <span>🎓 Παιδιατρική ΔΟΑΤΑΠ</span>
+                    <span class="pill-count" id="count-pedia_doatap">0</span>
+                </div>
             </div>
-            <div class="filter-pill" data-source="pediatrics" onclick="filterBySource('pediatrics')">
-                <span>🧸 Παιδιατρική</span>
-                <span class="pill-count" id="count-pediatrics">0</span>
+
+            <!-- ΣΕΙΡΑ 4: ΠΡΩΤΟΒΑΘΜΙΑ ΦΡΟΝΤΙΔΑ (Κόκκινο) -->
+            <div class="filter-category-row filter-row-proto">
+                <span class="filter-row-label">Πρωτοβάθμια</span>
+                <div class="filter-pill" data-source="proto_mcq" onclick="filterBySource('proto_mcq')">
+                    <span>🩺 ΠΦΥ MCQs</span>
+                    <span class="pill-count" id="count-proto_mcq">0</span>
+                </div>
+                <div class="filter-pill" data-source="proto_open" onclick="filterBySource('proto_open')">
+                    <span>✍️ ΠΦΥ Ανάπτυξης</span>
+                    <span class="pill-count" id="count-proto_open">0</span>
+                </div>
+                <div class="filter-pill" data-source="proto_book" onclick="filterBySource('proto_book')">
+                    <span>📘 Βιβλιοθήκη ΠΦΥ</span>
+                    <span class="pill-count" id="count-proto_book">0</span>
+                </div>
             </div>
-            <div class="filter-pill" data-source="new_book" onclick="filterBySource('new_book')">
-                <span>📘 Νέο Βιβλίο 2026</span>
-                <span class="pill-count" id="count-new_book">0</span>
-            </div>
-            <div class="filter-pill" data-source="essay" onclick="filterBySource('essay')">
-                <span>✍️ Θέματα Ανάπτυξης</span>
-                <span class="pill-count" id="count-essay">0</span>
-            </div>
-            <div class="filter-pill" data-source="case" onclick="filterBySource('case')">
-                <span>🩺 Κλινικά Σενάρια</span>
-                <span class="pill-count" id="count-case">0</span>
-            </div>
-            <div class="filter-pill" data-source="book" onclick="filterBySource('book')">
-                <span>📚 Βιβλιοθήκη</span>
-                <span class="pill-count" id="count-book">0</span>
-            </div>
-            <div class="filter-pill" data-source="pharma" onclick="filterBySource('pharma')">
-                <span>💊 Φάρμακα &amp; Ουσίες</span>
-                <span class="pill-count" id="count-pharma">0</span>
-            </div>
-            <div class="filter-pill" data-source="primary_care" onclick="filterBySource('primary_care')">
-                <span>🩺 Πρωτοβάθμια Φροντίδα</span>
-                <span class="pill-count" id="count-primary_care">0</span>
+
+            <!-- ΣΕΙΡΑ 5: ΚΛΙΝΙΚΑ ΕΡΓΑΛΕΙΑ & ΒΙΒΛΙΟΘΗΚΗ (Μωβ) -->
+            <div class="filter-category-row filter-row-tools">
+                <span class="filter-row-label">Εργαλεία</span>
+                <div class="filter-pill" data-source="pharma" onclick="filterBySource('pharma')">
+                    <span>💊 Φάρμακα &amp; Ουσίες</span>
+                    <span class="pill-count" id="count-pharma">0</span>
+                </div>
+                <div class="filter-pill" data-source="case" onclick="filterBySource('case')">
+                    <span>🔬 Κλινικά Σενάρια</span>
+                    <span class="pill-count" id="count-case">0</span>
+                </div>
+                <div class="filter-pill" data-source="book" onclick="filterBySource('book')">
+                    <span>📚 Χρήσιμα Βιβλία</span>
+                    <span class="pill-count" id="count-book">0</span>
+                </div>
             </div>
         </div>
 
@@ -1200,27 +1320,27 @@
 
     <!-- Scripts: Load All Databases -->
     <script src="marked.min.js"></script>
-    <script src="data/questions_v3.js?v=20261114.v6"></script>
-    <script src="data/questions_bank_1.js?v=20261114.v6"></script>
-    <script src="LARNAKA/larnaka_1.js?v=20261207.v132"></script>
-    <script src="LARNAKA/larnaka_2.js?v=20261207.v132"></script>
-    <script src="SURGERY/surgery_questions.js?v=20261112"></script>
-    <script src="SURGERY/xeirourgiki_doatap.js?v=20261113"></script>
-    <script src="SURGERY/anatomia_doatap.js?v=20261114"></script>
-    <script src="data/pathologia_doatap.js?v=20261113"></script>
-    <script src="data/farmakologia_doatap.js?v=20261113"></script>
-    <script src="data/fysiologia_doatap.js?v=20261114"></script>
-    <script src="data/new_book_questions.js?v=20261122.fix1"></script>
-    <script src="data/anaptyxi_2026.js?v=20261207.v132"></script>
-    <script src="PEDIATRICS/questions.js?v=20261119"></script>
-    <script src="PEDIATRICS/data/flashcard_questions.js?v=20261122.fix1"></script>
-    <script src="PEDIATRICS/data/paidiatriki_questions_daotap.js"></script>
-    <script src="data/cases_klinika_100.js?v=20261021"></script>
-    <script src="data/cases_em_70.js?v=20261021"></script>
-    <script src="books.js?v=20261122.fix1"></script>
-    <script src="data/pharma_database.js?v=20261115.amk2"></script>
-    <script src="PROTOVATHMIA/data/themata_protovathmias.js?v=20261207.v132"></script>
-    <script src="PROTOVATHMIA/books_manifest.js?v=20261127.v2"></script>
+    <script src="data/questions_v3.js?v=20261208.v1"></script>
+    <script src="data/questions_bank_1.js?v=20261208.v1"></script>
+    <script src="LARNAKA/larnaka_1.js?v=20261208.v1"></script>
+    <script src="LARNAKA/larnaka_2.js?v=20261208.v1"></script>
+    <script src="SURGERY/surgery_questions.js?v=20261208.v1"></script>
+    <script src="SURGERY/xeirourgiki_doatap.js?v=20261208.v1"></script>
+    <script src="SURGERY/anatomia_doatap.js?v=20261208.v1"></script>
+    <script src="data/pathologia_doatap.js?v=20261208.v1"></script>
+    <script src="data/farmakologia_doatap.js?v=20261208.v1"></script>
+    <script src="data/fysiologia_doatap.js?v=20261208.v1"></script>
+    <script src="data/new_book_questions.js?v=20261208.v1"></script>
+    <script src="data/anaptyxi_2026.js?v=20261208.v1"></script>
+    <script src="PEDIATRICS/questions.js?v=20261208.v1"></script>
+    <script src="PEDIATRICS/data/flashcard_questions.js?v=20261208.v1"></script>
+    <script src="PEDIATRICS/data/paidiatriki_questions_daotap.js?v=20261208.v1"></script>
+    <script src="data/cases_klinika_100.js?v=20261208.v1"></script>
+    <script src="data/cases_em_70.js?v=20261208.v1"></script>
+    <script src="books.js?v=20261208.v1"></script>
+    <script src="data/pharma_database.js?v=20261208.v1"></script>
+    <script src="PROTOVATHMIA/data/themata_protovathmias.js?v=20261208.v1"></script>
+    <script src="PROTOVATHMIA/books_manifest.js?v=20261208.v1"></script>
 
     <!-- Master Unified Search Logic -->
     <script>
@@ -1482,8 +1602,8 @@
 
                     index.push({
                         id: 'mcq-' + (q.id || (idx + 1)),
-                        source: 'mcq',
-                        sourceLabel: 'Πολλαπλής Επιλογής',
+                        source: 'mcq_main',
+                        sourceLabel: 'Παθολογία 1.402',
                         badgeClass: 'badge-mcq',
                         badgeIcon: '🎯',
                         chapter: q.chapter || q.category || 'Κεφάλαιο',
@@ -1516,7 +1636,7 @@
 
                     index.push({
                         id: 'bank1-' + (q.id || (idx + 1)),
-                        source: 'mcq',
+                        source: 'mcq_bank1',
                         sourceLabel: 'Τράπεζα Θεμάτων 1',
                         badgeClass: 'badge-mcq',
                         badgeIcon: '🎯',
@@ -1592,7 +1712,7 @@
 
                     index.push({
                         id: 'patho-doatap-' + qId,
-                        source: 'mcq',
+                        source: 'patho_doatap',
                         sourceLabel: 'Παθολογία ΔΟΑΤΑΠ',
                         badgeClass: 'badge-mcq',
                         badgeIcon: '🏛️',
@@ -1633,7 +1753,7 @@
 
                     index.push({
                         id: 'pharma-doatap-' + qId,
-                        source: 'mcq',
+                        source: 'farma_doatap',
                         sourceLabel: 'Φαρμακολογία ΔΟΑΤΑΠ',
                         badgeClass: 'badge-mcq',
                         badgeIcon: '💊',
@@ -1669,7 +1789,7 @@
                     }
                     index.push({
                         id: 'physio-doatap-' + qId,
-                        source: 'mcq',
+                        source: 'fysio_doatap',
                         sourceLabel: 'Φυσιολογία ΔΟΑΤΑΠ',
                         badgeClass: 'badge-mcq',
                         badgeIcon: '🔬',
@@ -1708,7 +1828,7 @@
 
                     index.push({
                         id: 'surgery-doatap-' + qId,
-                        source: 'surgery',
+                        source: 'surg_doatap',
                         sourceLabel: 'Χειρουργική ΔΟΑΤΑΠ',
                         badgeClass: 'badge-surgery',
                         badgeIcon: '🏛️',
@@ -1744,7 +1864,7 @@
                     }
                     index.push({
                         id: 'surgery-anatomia-' + qId,
-                        source: 'surgery',
+                        source: 'surg_anatomia',
                         sourceLabel: 'Ανατομία ΔΟΑΤΑΠ',
                         badgeClass: 'badge-surgery',
                         badgeIcon: '🏛️',
@@ -1781,7 +1901,7 @@
 
                     index.push({
                         id: 'surgery-' + (q.id || (idx + 1)),
-                        source: 'surgery',
+                        source: 'surg_4004',
                         sourceLabel: 'Χειρουργική (4004)',
                         badgeClass: 'badge-surgery',
                         badgeIcon: '🏥',
@@ -2026,7 +2146,7 @@
 
                     index.push({
                         id: 'pedia-mcq-' + qId,
-                        source: 'pediatrics',
+                        source: 'pedia_mcq',
                         sourceLabel: 'Παιδιατρική MCQ',
                         badgeClass: 'badge-pediatrics',
                         badgeIcon: '🧸',
@@ -2055,7 +2175,7 @@
 
                     index.push({
                         id: 'pedia-fc-' + qId,
-                        source: 'pediatrics',
+                        source: 'pedia_essay',
                         sourceLabel: 'Παιδιατρική Ανάπτυξη',
                         badgeClass: 'badge-pediatrics',
                         badgeIcon: '🧸',
@@ -2082,7 +2202,7 @@
 
                     index.push({
                         id: 'pedia-daotap-' + qId,
-                        source: 'pediatrics',
+                        source: 'pedia_doatap',
                         sourceLabel: 'Παιδιατρική ΔΟΑΤΑΠ MCQ',
                         badgeClass: 'badge-pediatrics',
                         badgeIcon: '🎓',
@@ -2104,7 +2224,7 @@
                     const fullText = ["Πρωτοβάθμια Βιβλιοθήκη PDF", b.edition || "", b.category || "", b.title || "", b.description || "", b.file || ""].join(" ");
                     index.push({
                         id: 'proto-book-' + (idx + 1),
-                        source: 'primary_care',
+                        source: 'proto_book',
                         sourceLabel: 'ΠΦΥ Βιβλιοθήκη PDF',
                         badgeClass: 'badge-primarycare',
                         badgeIcon: '📘',
@@ -2137,7 +2257,7 @@
 
                     index.push({
                         id: 'proto-mcq-' + qSeq,
-                        source: 'primary_care',
+                        source: 'proto_mcq',
                         sourceLabel: 'Πρωτοβάθμια MCQ',
                         badgeClass: 'badge-primarycare',
                         badgeIcon: '🩺',
@@ -2163,7 +2283,7 @@
 
                     index.push({
                         id: 'proto-open-' + qSeq,
-                        source: 'primary_care',
+                        source: 'proto_open',
                         sourceLabel: 'Πρωτοβάθμια Ανάπτυξη',
                         badgeClass: 'badge-primarycare',
                         badgeIcon: '✍️',
@@ -2278,16 +2398,16 @@
             renderFilteredResults();
         }
 
-        // Update Counts for Filter Pills
+        // Update Counts for Filter Pills (All Banks)
         function updateCountsPills(matches) {
-            const counts = { ALL: matches.length, mcq: 0, larnaka: 0, surgery: 0, pediatrics: 0, new_book: 0, essay: 0, case: 0, book: 0, pharma: 0, primary_care: 0 };
+            const counts = { ALL: matches.length };
             matches.forEach(m => {
-                if (counts[m.source] !== undefined) counts[m.source]++;
+                counts[m.source] = (counts[m.source] || 0) + 1;
             });
-            for (let src in counts) {
-                const el = document.getElementById('count-' + src);
-                if (el) el.textContent = counts[src];
-            }
+            document.querySelectorAll('[id^="count-"]').forEach(el => {
+                const key = el.id.replace('count-', '');
+                el.textContent = counts[key] || 0;
+            });
         }
 
         // Filter results by Source (Pill click)
