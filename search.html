@@ -57,7 +57,7 @@
             color: #0f172a;
         }
         .top-nav-title i {
-            color: #f97316;
+            color: #b45309;
             font-size: 1.25rem;
         }
         .nav-home-btn {
@@ -97,7 +97,7 @@
         }
         .search-header h2 {
             font-family: 'Poppins', sans-serif;
-            color: #ea580c;
+            color: #b45309;
             font-size: 1.85rem;
             font-weight: 800;
             margin-bottom: 6px;
@@ -1155,8 +1155,8 @@
     <script src="marked.min.js"></script>
     <script src="data/questions_v3.js?v=20261114.v6"></script>
     <script src="data/questions_bank_1.js?v=20261114.v6"></script>
-    <script src="LARNAKA/larnaka_1.js?v=20261120.part14full"></script>
-    <script src="LARNAKA/larnaka_2.js?v=20261120.part14full"></script>
+    <script src="LARNAKA/larnaka_1.js?v=20261207.v132"></script>
+    <script src="LARNAKA/larnaka_2.js?v=20261207.v132"></script>
     <script src="SURGERY/surgery_questions.js?v=20261112"></script>
     <script src="SURGERY/xeirourgiki_doatap.js?v=20261113"></script>
     <script src="SURGERY/anatomia_doatap.js?v=20261114"></script>
@@ -1164,16 +1164,16 @@
     <script src="data/farmakologia_doatap.js?v=20261113"></script>
     <script src="data/fysiologia_doatap.js?v=20261114"></script>
     <script src="data/new_book_questions.js?v=20261122.fix1"></script>
-    <script src="data/anaptyxi_2026.js?v=20261122.fix1"></script>
+    <script src="data/anaptyxi_2026.js?v=20261207.v132"></script>
     <script src="PEDIATRICS/questions.js?v=20261119"></script>
     <script src="PEDIATRICS/data/flashcard_questions.js?v=20261122.fix1"></script>
     <script src="PEDIATRICS/data/paidiatriki_questions_daotap.js"></script>
-    <script src="PEDIATRICS/data/table_analyses.js?v=20261119"></script>
     <script src="data/cases_klinika_100.js?v=20261021"></script>
     <script src="data/cases_em_70.js?v=20261021"></script>
     <script src="books.js?v=20261122.fix1"></script>
     <script src="data/pharma_database.js?v=20261115.amk2"></script>
-    <script src="PROTOVATHMIA/data/themata_protovathmias.js?v=20261123.v1"></script>
+    <script src="PROTOVATHMIA/data/themata_protovathmias.js?v=20261207.v132"></script>
+    <script src="PROTOVATHMIA/books_manifest.js?v=20261127.v2"></script>
 
     <!-- Master Unified Search Logic -->
     <script>
@@ -2050,32 +2050,24 @@
                 });
             }
 
-            // 7d. Pediatrics Interactive Table Analyses (window.pediatricsTableAnalysesData)
-            const pediaTbSource = (typeof window !== 'undefined' && Array.isArray(window.pediatricsTableAnalysesData)) ? window.pediatricsTableAnalysesData : null;
-            if (pediaTbSource) {
-                pediaTbSource.forEach((t, idx) => {
-                    const tId = t.tableId || (idx + 1);
-                    let rowsText = "";
-                    if (Array.isArray(t.rows)) {
-                        rowsText = t.rows.map(r => Array.isArray(r) ? r.map(c => (typeof c === 'object' ? ((c.text || "") + " " + (c.hoverText || "")) : String(c))).join(" ") : "").join(" ");
-                    }
-                    let headersText = Array.isArray(t.headers) ? t.headers.join(" ") : "";
-                    let cleanAnalysis = (t.detailedAnalysis || "").replace(/<[^>]*>?/gm, ' ');
-                    let fullText = ["Παιδιατρική Πίνακας", t.chapter || "", t.title || "", headersText, rowsText, cleanAnalysis].join(" ");
-
+            // 8b. Primary Health Care Library PDFs (window.protovathmiaBooks - 56 files)
+            const protoBooksSource = (typeof window !== 'undefined' && Array.isArray(window.protovathmiaBooks)) ? window.protovathmiaBooks : [];
+            if (protoBooksSource.length > 0) {
+                protoBooksSource.forEach((b, idx) => {
+                    const fullText = ["Πρωτοβάθμια Βιβλιοθήκη PDF", b.edition || "", b.category || "", b.title || "", b.description || "", b.file || ""].join(" ");
                     index.push({
-                        id: 'pedia-table-' + tId,
-                        source: 'pediatrics',
-                        sourceLabel: 'Παιδιατρική Πίνακας',
-                        badgeClass: 'badge-pediatrics',
-                        badgeIcon: '📊',
-                        chapter: t.chapter || 'Πίνακες Παιδιατρικής',
-                        title: t.title || ('Πίνακας ' + tId),
+                        id: 'proto-book-' + (idx + 1),
+                        source: 'primary_care',
+                        sourceLabel: 'ΠΦΥ Βιβλιοθήκη PDF',
+                        badgeClass: 'badge-primarycare',
+                        badgeIcon: '📘',
+                        chapter: b.category || 'Βιβλιοθήκη ΠΦΥ',
+                        title: b.title || b.file || 'Αρχείο PDF',
                         cleanText: fullText,
                         normText: removeAccents(fullText),
-                        originalItem: t,
-                        appUrl: 'PEDIATRICS/study.html#table-analysis',
-                        type: 'pedia_table'
+                        originalItem: b,
+                        appUrl: 'PROTOVATHMIA/books.html',
+                        type: 'book'
                     });
                 });
             }
@@ -2195,7 +2187,15 @@
             const qParam = urlParams.get('q');
             const srcParam = urlParams.get('source');
             if (qParam) {
-                document.querySelector('input[name="term1"]').value = qParam;
+                const terms = qParam.split(',').map(s => s.trim()).filter(Boolean);
+                const advInputs = document.querySelectorAll('.adv-search-input');
+                if (terms.length > 0) {
+                    terms.slice(0, advInputs.length).forEach((t, idx) => {
+                        if (advInputs[idx]) advInputs[idx].value = t;
+                    });
+                } else if (advInputs[0]) {
+                    advInputs[0].value = qParam;
+                }
                 if (srcParam) activeSourceFilter = srcParam;
                 doSearch();
             } else if (srcParam) {

@@ -68,17 +68,19 @@
         /* HEADER */
         header {
             text-align: center;
-            padding: 45px 20px 25px;
+            padding: 32px 20px 18px;
             position: relative;
             z-index: 10;
         }
 
         .main-title {
-            font-size: clamp(2.2rem, 5vw, 3.4rem);
+            --title-grad: linear-gradient(90deg, #1e3a8a 0%, #2563eb 33%, #06b6d4 66%, #1e3a8a 100%);
+            --title-glint: rgba(251, 146, 60, 0.72);
+            font-size: clamp(2.5rem, 5.4vw, 3.85rem);
             font-weight: 900;
             letter-spacing: -1px;
             color: #0f172a;
-            margin-bottom: 8px;
+            margin-bottom: 14px;
             display: flex;
             align-items: center;
             justify-content: center;
@@ -86,143 +88,259 @@
             gap: 10px;
         }
 
-        .main-title .quiz {
-            color: #0284c7;
-            position: relative;
-        }
-
-        .glow-name {
-            background: linear-gradient(135deg, #2563eb, #06b6d4, #10b981);
+        .title-accent-phrase {
+            display: inline-flex;
+            align-items: baseline;
+            gap: 10px;
+            background: var(--title-grad);
+            background-size: 200% 100%;
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
-            font-size: clamp(1.4rem, 3.5vw, 2.2rem);
-            font-weight: 900;
-            text-shadow: 0 0 25px rgba(37, 99, 235, 0.25);
-            display: inline-block;
+            animation: titleShadeFlow 14s linear infinite, titleSparkle 5s ease-in-out infinite;
         }
 
-        .subtitle {
-            font-size: 1.1rem;
-            color: #64748b;
-            font-weight: 600;
-            letter-spacing: 0.5px;
-            margin-bottom: 25px;
+        .title-accent-phrase .glow-name {
+            font-size: clamp(1.65rem, 3.8vw, 2.45rem);
+            font-weight: 900;
+        }
+
+        @keyframes titleShadeFlow {
+            0%   { background-position: 0% 50%; }
+            100% { background-position: 200% 50%; }
+        }
+        @keyframes titleSparkle {
+            0%, 100% { filter: drop-shadow(0 0 2px transparent); }
+            50%      { filter: drop-shadow(0 0 14px var(--title-glint)); }
         }
 
         /* SEARCH HERO CARD (Popup Window / Ctrl + K) */
         .search-hero-wrapper {
-            max-width: 860px;
-            margin: 0 auto 30px;
-            padding: 0 10px;
+            max-width: 1240px;
+            margin: 18px auto 0;
+            padding: 0;
+            position: relative;
+            z-index: 40;
         }
-        .search-hero-card {
-            background: rgba(255, 255, 255, 0.92);
+        .search-spotlight-form {
+            --search-color: #0284c7;
+            --search-rgb: 2, 132, 199;
+            position: relative;
+            background: rgba(255, 255, 255, 0.94);
             backdrop-filter: blur(20px);
             -webkit-backdrop-filter: blur(20px);
-            border: 2px solid rgba(56, 189, 248, 0.35);
-            border-radius: 18px;
-            padding: 16px 24px;
+            border: 2px solid rgba(var(--search-rgb), 0.28);
+            border-radius: 16px;
+            padding: 7px 8px 7px 18px;
             display: flex;
             align-items: center;
-            justify-content: space-between;
-            gap: 20px;
-            cursor: pointer;
-            box-shadow: 0 12px 35px rgba(2, 132, 199, 0.12), inset 0 0 0 1px rgba(255, 255, 255, 0.8);
-            transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+            gap: 12px;
+            box-shadow: 0 10px 28px rgba(var(--search-rgb), 0.1), inset 0 0 0 1px rgba(255, 255, 255, 0.8);
+            transition: all 0.45s ease;
         }
-        .search-hero-card:hover {
-            transform: translateY(-3px);
-            border-color: #0284c7;
-            box-shadow: 0 18px 45px rgba(2, 132, 199, 0.22);
+        .search-spotlight-form > *:not(.search-spotlight-glow) {
+            position: relative;
+            z-index: 2;
         }
-        .search-hero-left {
-            display: flex;
-            align-items: center;
-            gap: 16px;
-            text-align: left;
+        .search-spotlight-glow {
+            position: absolute;
+            inset: 0;
+            border-radius: inherit;
+            overflow: hidden;
+            pointer-events: none;
+            z-index: 1;
         }
-        .search-hero-icon-box {
-            width: 52px;
-            height: 52px;
-            border-radius: 14px;
-            background: linear-gradient(135deg, #0284c7, #06b6d4);
-            color: #fff;
-            display: flex;
+        .search-spotlight-glow::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -30%;
+            width: 160%;
+            height: 200%;
+            background: radial-gradient(
+                ellipse 38% 70% at 35% 50%,
+                rgba(251, 191, 36, 0.20) 0%,
+                rgba(var(--search-rgb), 0.14) 45%,
+                transparent 75%
+            );
+            animation: searchGlowDrift 8s ease-in-out infinite alternate;
+        }
+        @keyframes searchGlowDrift {
+            0%   { transform: translateX(-22%) translateY(-4%); opacity: 0.75; }
+            50%  { transform: translateX(8%) translateY(4%); opacity: 1; }
+            100% { transform: translateX(26%) translateY(-3%); opacity: 0.8; }
+        }
+        .search-info-wrap {
+            position: relative;
+            z-index: 30;
+            display: inline-flex;
             align-items: center;
             justify-content: center;
-            font-size: 1.4rem;
-            box-shadow: 0 8px 20px rgba(2, 132, 199, 0.35);
             flex-shrink: 0;
         }
-        .search-hero-info {
-            display: flex;
-            flex-direction: column;
-            gap: 3px;
-        }
-        .search-hero-title-row {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            flex-wrap: wrap;
-        }
-        .search-hero-title {
-            font-size: 1.15rem;
-            font-weight: 800;
-            color: #0f172a;
-        }
-        .search-hero-count-badge {
-            background: rgba(2, 132, 199, 0.12);
-            color: #0284c7;
+        .search-info-icon {
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            background: rgba(var(--search-rgb), 0.1);
+            border: 1px solid rgba(var(--search-rgb), 0.25);
+            color: var(--search-color);
             font-size: 0.75rem;
             font-weight: 800;
-            padding: 3px 10px;
-            border-radius: 20px;
-            letter-spacing: 0.5px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            cursor: help;
+            transition: all 0.3s ease;
         }
-        .search-hero-desc {
-            font-size: 0.85rem;
-            color: #64748b;
+        .search-info-wrap:hover .search-info-icon,
+        .search-info-wrap:focus-within .search-info-icon {
+            background: var(--search-color);
+            color: #fff;
+            transform: scale(1.08);
+        }
+        .search-info-tooltip {
+            position: absolute;
+            bottom: calc(100% + 10px);
+            right: -12px;
+            width: 270px;
+            background: #0f172a;
+            color: #f8fafc;
+            font-size: 0.78rem;
             font-weight: 500;
+            line-height: 1.45;
+            padding: 10px 12px;
+            border-radius: 10px;
+            box-shadow: 0 12px 28px rgba(15, 23, 42, 0.25);
+            border: 1px solid rgba(251, 191, 36, 0.35);
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(6px);
+            transition: all 0.25s ease;
+            pointer-events: none;
+            z-index: 50;
+            text-align: left;
         }
-        .search-hero-right {
-            display: flex;
-            flex-direction: column;
-            align-items: flex-end;
-            gap: 6px;
+        .search-info-tooltip strong {
+            color: #fcd34d;
+        }
+        .search-info-tooltip::after {
+            content: '';
+            position: absolute;
+            top: 100%;
+            right: 18px;
+            border-width: 6px;
+            border-style: solid;
+            border-color: #0f172a transparent transparent transparent;
+        }
+        .search-info-wrap:hover .search-info-tooltip,
+        .search-info-wrap:focus-within .search-info-tooltip {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+        .search-spotlight-form:focus-within,
+        .search-spotlight-form:hover {
+            border-color: var(--search-color);
+            box-shadow: 0 12px 34px rgba(var(--search-rgb), 0.2);
+        }
+        .search-spotlight-icon {
+            color: var(--search-color);
+            font-size: 1.15rem;
+            flex-shrink: 0;
+            transition: color 0.45s ease;
+        }
+        .search-spotlight-input {
+            flex: 1;
+            min-width: 0;
+            border: none;
+            outline: none;
+            background: transparent;
+            font-family: inherit;
+            font-size: 0.96rem;
+            font-weight: 500;
+            color: #0f172a;
+        }
+        .search-spotlight-input::placeholder {
+            color: #64748b;
+        }
+        .search-spotlight-kbd {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
             flex-shrink: 0;
         }
-        .search-hero-launch-btn {
-            background: #0284c7;
-            color: #fff;
+        .search-spotlight-kbd kbd {
+            background: rgba(var(--search-rgb), 0.1);
+            border: 1px solid rgba(var(--search-rgb), 0.25);
+            color: var(--search-color);
+            padding: 3px 7px;
+            border-radius: 6px;
+            font-family: inherit;
             font-weight: 700;
+            font-size: 0.72rem;
+            transition: all 0.45s ease;
+        }
+        .search-spotlight-btn {
+            position: relative;
+            overflow: hidden;
+            background: #ffffff;
+            color: #ffffff;
+            border: 2px solid var(--search-color);
+            border-radius: 11px;
+            padding: 8px 20px;
+            font-family: inherit;
             font-size: 0.9rem;
-            padding: 9px 18px;
-            border-radius: 10px;
+            font-weight: 700;
+            cursor: pointer;
             display: inline-flex;
             align-items: center;
             gap: 8px;
-            transition: all 0.2s;
-            box-shadow: 0 4px 14px rgba(2, 132, 199, 0.35);
+            flex-shrink: 0;
+            box-shadow: 0 4px 14px rgba(var(--search-rgb), 0.28);
+            transition: color 0.45s ease-in-out, transform 0.35s ease, box-shadow 0.45s ease, border-color 0.45s ease;
         }
-        .search-hero-launch-btn:hover {
-            background: #0369a1;
+        .search-spotlight-btn > * {
+            position: relative;
+            z-index: 2;
         }
-        .search-hero-window-hint {
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            font-size: 0.75rem;
-            color: #64748b;
+        .search-spotlight-btn::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 24px;
+            height: 24px;
+            margin-top: -12px;
+            margin-left: -12px;
+            border-radius: 6px;
+            background: var(--search-color);
+            z-index: 1;
+            transform: scale(10) rotate(0deg);
+            transition: transform 0.6s ease-in-out, opacity 0.45s ease-in-out, border-radius 0.6s ease-in-out, background 0.45s ease;
+            pointer-events: none;
         }
-        .search-hero-kbd kbd {
-            background: #f1f5f9;
-            border: 1px solid #cbd5e1;
-            padding: 2px 6px;
-            border-radius: 4px;
-            font-family: inherit;
-            font-weight: 700;
-            font-size: 0.7rem;
-            color: #334155;
+        .search-spotlight-btn:hover {
+            color: var(--search-color);
+            transform: translateY(-1px);
+            box-shadow: 0 6px 18px rgba(var(--search-rgb), 0.25);
+        }
+        .search-spotlight-btn:hover::before {
+            transform: scale(0) rotate(225deg);
+            border-radius: 50%;
+            opacity: 0;
+        }
+        @media (max-width: 640px) {
+            .search-spotlight-form {
+                border-radius: 14px;
+                padding: 8px 10px 8px 14px;
+            }
+            .search-spotlight-kbd {
+                display: none;
+            }
+            .search-spotlight-btn {
+                padding: 9px 14px;
+                font-size: 0.85rem;
+            }
         }
 
         /* ============================================================ */
@@ -267,45 +385,96 @@
             background: transparent;
             border: 2px solid transparent;
             border-radius: 16px;
-            padding: 14px 10px;
+            padding: 13px 12px;
             display: flex;
             flex-direction: column;
-            align-items: center;
-            text-align: center;
+            align-items: flex-start;
+            text-align: left;
             gap: 6px;
             cursor: pointer;
-            transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+            transition: all 0.38s ease-in-out;
             position: relative;
+            overflow: hidden;
             outline: none;
             user-select: none;
             min-width: 0;
             max-width: 100%;
         }
+        .tab-btn > * {
+            position: relative;
+            z-index: 10;
+        }
+        .tab-btn::before {
+            content: '';
+            position: absolute;
+            z-index: 2;
+            top: 24px;
+            left: 23px;
+            width: 20px;
+            height: 20px;
+            border-radius: 6px;
+            background: var(--tab-color, #0284c7);
+            opacity: 0.14;
+            transform: scale(1.6) rotate(0deg);
+            transform-origin: 50% 50%;
+            transition: transform 0.63s ease-in-out, opacity 0.38s ease-in-out, border-radius 0.63s ease-in-out;
+            pointer-events: none;
+        }
+        .tab-btn.active::before {
+            opacity: 0;
+        }
+        @media (hover: hover) {
+            .tab-btn:not(.active):hover {
+                transform: translateY(-4px) scale(1.015);
+                border-color: var(--tab-color, #0284c7);
+                box-shadow: 0 12px 28px rgba(var(--tab-rgb, 2, 132, 199), 0.25);
+            }
+            .tab-btn:not(.active):hover::before {
+                opacity: 0.96;
+                border-radius: 0;
+                transform: scale(22) rotate(45deg);
+            }
+            .tab-btn:not(.active):hover .tab-icon {
+                transform: scale(1.14) rotate(-5deg);
+                background: rgba(255, 255, 255, 0.22);
+                color: #ffffff;
+            }
+            .tab-btn:not(.active):hover .tab-title {
+                color: #ffffff;
+            }
+            .tab-btn:not(.active):hover .tab-badge {
+                background: rgba(255, 255, 255, 0.25);
+                color: #ffffff;
+            }
+        }
 
         .tab-btn .tab-top-row {
             display: flex;
             align-items: center;
-            justify-content: center;
-            flex-wrap: wrap;
-            gap: 8px;
+            justify-content: flex-start;
+            flex-wrap: nowrap;
+            gap: 9px;
+            width: 100%;
             max-width: 100%;
         }
         .tab-btn .tab-icon {
-            font-size: 1.5rem;
+            font-size: 1.4rem;
             display: inline-flex;
             align-items: center;
             justify-content: center;
-            width: 44px;
-            height: 44px;
+            width: 42px;
+            height: 42px;
+            flex-shrink: 0;
             border-radius: 12px;
-            transition: all 0.3s ease;
+            transition: all 0.38s ease-in-out;
         }
         .tab-btn .tab-title {
-            font-size: 0.96rem;
+            font-size: 0.92rem;
             font-weight: 800;
             letter-spacing: -0.3px;
             color: #334155;
-            transition: color 0.3s;
+            transition: color 0.38s ease-in-out;
+            line-height: 1.2;
             word-break: break-word;
         }
         .tab-btn .tab-badge {
@@ -314,7 +483,7 @@
             padding: 4px 10px;
             border-radius: 20px;
             letter-spacing: 0.3px;
-            transition: all 0.3s;
+            transition: all 0.38s ease-in-out;
             white-space: normal;
             line-height: 1.3;
             max-width: 100%;
@@ -322,6 +491,7 @@
 
         /* SPECIFIC TAB THEMES & HOVER / ACTIVE STATES */
         /* 1. Παθολογία (Blue) */
+        .tab-btn.tab-patho { --tab-color: #0284c7; --tab-rgb: 2, 132, 199; }
         .tab-btn.tab-patho .tab-icon {
             background: rgba(2, 132, 199, 0.12);
             color: #0284c7;
@@ -329,11 +499,6 @@
         .tab-btn.tab-patho .tab-badge {
             background: rgba(2, 132, 199, 0.1);
             color: #0284c7;
-        }
-        .tab-btn.tab-patho:hover {
-            background: rgba(2, 132, 199, 0.05);
-            border-color: rgba(2, 132, 199, 0.3);
-            transform: translateY(-2px);
         }
         .tab-btn.tab-patho.active {
             background: linear-gradient(135deg, #0284c7, #1d4ed8);
@@ -354,6 +519,7 @@
         }
 
         /* 2. Χειρουργική (Emerald Green) */
+        .tab-btn.tab-surg { --tab-color: #059669; --tab-rgb: 5, 150, 105; }
         .tab-btn.tab-surg .tab-icon {
             background: rgba(5, 150, 105, 0.12);
             color: #059669;
@@ -361,11 +527,6 @@
         .tab-btn.tab-surg .tab-badge {
             background: rgba(5, 150, 105, 0.1);
             color: #059669;
-        }
-        .tab-btn.tab-surg:hover {
-            background: rgba(5, 150, 105, 0.05);
-            border-color: rgba(5, 150, 105, 0.3);
-            transform: translateY(-2px);
         }
         .tab-btn.tab-surg.active {
             background: linear-gradient(135deg, #059669, #047857);
@@ -386,6 +547,7 @@
         }
 
         /* 3. Παιδιατρική (Joyful Warm Amber / Coral) */
+        .tab-btn.tab-pedia { --tab-color: #ea580c; --tab-rgb: 234, 88, 12; }
         .tab-btn.tab-pedia .tab-icon {
             background: rgba(234, 88, 12, 0.12);
             color: #ea580c;
@@ -393,11 +555,6 @@
         .tab-btn.tab-pedia .tab-badge {
             background: rgba(234, 88, 12, 0.1);
             color: #ea580c;
-        }
-        .tab-btn.tab-pedia:hover {
-            background: rgba(234, 88, 12, 0.05);
-            border-color: rgba(234, 88, 12, 0.3);
-            transform: translateY(-2px);
         }
         .tab-btn.tab-pedia.active {
             background: linear-gradient(135deg, #ea580c, #f59e0b);
@@ -418,6 +575,7 @@
         }
 
         /* 4. Εργαλεία & Βιβλιοθήκη (Purple / Indigo) */
+        .tab-btn.tab-tools { --tab-color: #7c3aed; --tab-rgb: 124, 58, 237; }
         .tab-btn.tab-tools .tab-icon {
             background: rgba(124, 58, 237, 0.12);
             color: #7c3aed;
@@ -425,11 +583,6 @@
         .tab-btn.tab-tools .tab-badge {
             background: rgba(124, 58, 237, 0.1);
             color: #7c3aed;
-        }
-        .tab-btn.tab-tools:hover {
-            background: rgba(124, 58, 237, 0.05);
-            border-color: rgba(124, 58, 237, 0.3);
-            transform: translateY(-2px);
         }
         .tab-btn.tab-tools.active {
             background: linear-gradient(135deg, #7c3aed, #4f46e5);
@@ -449,24 +602,20 @@
             color: #ffffff;
         }
 
-        /* 5. Πρωτοβάθμια Φροντίδα (Pink / Purple / Blue) */
+        /* 5. Πρωτοβάθμια Φροντίδα (Red / Crimson) */
+        .tab-btn.tab-proto { --tab-color: #dc2626; --tab-rgb: 220, 38, 38; }
         .tab-btn.tab-proto .tab-icon {
-            background: rgba(236, 72, 153, 0.12);
-            color: #db2777;
+            background: rgba(220, 38, 38, 0.12);
+            color: #dc2626;
         }
         .tab-btn.tab-proto .tab-badge {
-            background: rgba(236, 72, 153, 0.1);
-            color: #be185d;
-        }
-        .tab-btn.tab-proto:hover {
-            background: rgba(236, 72, 153, 0.05);
-            border-color: rgba(236, 72, 153, 0.3);
-            transform: translateY(-2px);
+            background: rgba(220, 38, 38, 0.1);
+            color: #b91c1c;
         }
         .tab-btn.tab-proto.active {
-            background: linear-gradient(135deg, #ec4899, #9333ea, #2563eb);
-            border-color: #ec4899;
-            box-shadow: 0 10px 25px rgba(236, 72, 153, 0.38);
+            background: linear-gradient(135deg, #dc2626, #b91c1c);
+            border-color: #dc2626;
+            box-shadow: 0 10px 25px rgba(220, 38, 38, 0.36);
             transform: translateY(-3px);
         }
         .tab-btn.tab-proto.active .tab-icon {
@@ -508,9 +657,14 @@
 
         .grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+            grid-template-columns: repeat(3, minmax(0, 1fr));
             gap: 28px;
             width: 100%;
+        }
+        @media (max-width: 960px) {
+            .grid {
+                grid-template-columns: 1fr;
+            }
         }
 
         /* CLASSIC TSE-LKOS GLASS CARDS */
@@ -520,83 +674,132 @@
             -webkit-backdrop-filter: blur(24px);
             border: 1px solid rgba(255, 255, 255, 0.95);
             border-radius: 22px;
-            padding: 34px 28px;
-            text-align: center;
+            padding: 28px 26px;
+            min-height: 375px;
+            height: 100%;
+            text-align: left;
+            align-items: flex-start;
             box-shadow: 0 12px 35px rgba(15, 23, 42, 0.05), inset 0 0 0 1px rgba(255, 255, 255, 0.6);
-            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            transition: all 0.38s ease-in-out;
             display: flex;
             flex-direction: column;
             position: relative;
             overflow: hidden;
             z-index: 1;
         }
+        .card > * {
+            position: relative;
+            z-index: 10;
+        }
         .card::before {
             content: '';
             position: absolute;
-            top: 0; left: 0; width: 100%; height: 5px;
-            background: var(--card-color);
-            opacity: 0.85;
-            transition: all 0.4s ease;
+            z-index: 2;
+            top: 44px;
+            left: 44px;
+            width: 28px;
+            height: 28px;
+            border-radius: 8px;
+            background: var(--card-color, #ec4899);
+            opacity: 0.14;
+            transform: scale(2.1) rotate(0deg);
+            transform-origin: 50% 50%;
+            transition: transform 0.63s ease-in-out, opacity 0.38s ease-in-out, border-radius 0.63s ease-in-out;
+            pointer-events: none;
         }
-        .card:hover {
-            transform: translateY(-8px);
-            box-shadow: 0 22px 45px rgba(15, 23, 42, 0.09), 0 12px 25px rgba(var(--card-rgb), 0.18);
-            background: rgba(255, 255, 255, 0.97);
-        }
-        .card:hover::before {
-            height: 7px;
-            opacity: 1;
-            box-shadow: 0 0 18px var(--card-color);
-        }
-
         .card-icon {
-            font-size: 2.2rem;
-            margin-bottom: 22px;
+            font-size: 1.75rem;
+            margin: 0 0 16px 0;
             display: inline-flex;
             align-items: center;
             justify-content: center;
-            width: 72px;
-            height: 72px;
-            border-radius: 20px;
-            background: rgba(var(--card-rgb), 0.12);
-            color: var(--card-color);
-            transition: all 0.4s ease;
-            margin-left: auto;
-            margin-right: auto;
-        }
-        .card:hover .card-icon {
-            transform: scale(1.1) translateY(-4px);
-            background: var(--card-color);
-            color: #fff;
-            box-shadow: 0 10px 22px rgba(var(--card-rgb), 0.35);
+            width: 60px;
+            height: 60px;
+            border-radius: 16px;
+            background: rgba(var(--card-rgb, 236, 72, 153), 0.12);
+            color: var(--card-color, #ec4899);
+            transition: all 0.38s ease-in-out;
         }
 
-        .card h2 {
-            font-size: 1.35rem;
+        .card h2, .card h3 {
+            font-size: 1.25rem;
             font-weight: 800;
             color: #1e293b;
-            margin-bottom: 12px;
-            letter-spacing: -0.4px;
+            margin-bottom: 10px;
+            letter-spacing: -0.3px;
+            transition: color 0.4s ease-in-out;
         }
         .card .version-tag {
             display: inline-block;
             background: rgba(var(--card-rgb), 0.12);
             color: var(--card-color);
-            padding: 5px 14px;
+            padding: 4px 12px;
             border-radius: 20px;
-            font-size: 0.76rem;
+            font-size: 0.74rem;
             font-weight: 800;
-            margin-bottom: 18px;
+            margin-bottom: 14px;
             text-transform: uppercase;
-            letter-spacing: 1.2px;
+            letter-spacing: 0.8px;
+            transition: all 0.4s ease-in-out;
+        }
+        .card .card-badges {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 16px;
+        }
+        .card .badge {
+            padding: 4px 11px;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            transition: all 0.4s ease-in-out;
         }
         .card p {
-            font-size: 0.94rem;
+            font-size: 0.92rem;
             color: #475569;
-            line-height: 1.65;
-            margin-bottom: 26px;
+            line-height: 1.55;
+            margin-bottom: 20px;
             flex-grow: 1;
             font-weight: 500;
+            transition: color 0.4s ease-in-out;
+        }
+
+        @media (hover: hover) {
+            .card:hover {
+                transform: translateY(-6px) scale(1.015);
+                box-shadow: 0 22px 45px rgba(15, 23, 42, 0.14), 0 12px 25px rgba(var(--card-rgb, 236, 72, 153), 0.25);
+            }
+            .card:hover::before {
+                opacity: 0.97;
+                border-radius: 0;
+                transform: scale(36) rotate(45deg);
+            }
+            .card:hover .card-icon {
+                transform: scale(1.14) translateY(-2px) rotate(-5deg);
+                background: rgba(255, 255, 255, 0.22) !important;
+                color: #fff !important;
+                box-shadow: none;
+            }
+            .card:hover h2, .card:hover h3 {
+                color: #fff;
+            }
+            .card:hover .version-tag, .card:hover .badge {
+                background: rgba(255, 255, 255, 0.22) !important;
+                color: #fff !important;
+            }
+            .card:hover p {
+                color: rgba(255, 255, 255, 0.92);
+            }
+            .card:hover .btn {
+                background: #fff !important;
+                color: var(--card-color, #ec4899) !important;
+                box-shadow: 0 8px 22px rgba(0, 0, 0, 0.16);
+            }
+            .card:hover .btn:hover {
+                color: var(--card-color, #ec4899) !important;
+                filter: brightness(0.97);
+            }
         }
 
         /* BUTTONS */
@@ -612,7 +815,7 @@
             border-radius: 12px;
             font-size: 0.95rem;
             font-weight: 700;
-            transition: all 0.3s;
+            transition: all 0.35s ease;
             box-shadow: 0 4px 16px rgba(var(--card-rgb), 0.32);
             border: none;
             cursor: pointer;
@@ -626,16 +829,17 @@
         }
 
         /* Specific Card Colors and RGB Variables */
-        .card.essay { --card-color: #10b981; --card-rgb: 16, 185, 129; }
-        .card.mcq { --card-color: #0ea5e9; --card-rgb: 14, 165, 233; }
-        .card.new-book { --card-color: #f59e0b; --card-rgb: 245, 158, 11; }
+        .card.essay { --card-color: #06b6d4; --card-rgb: 6, 182, 212; }
+        .card.mcq { --card-color: #2563eb; --card-rgb: 37, 99, 235; }
+        .card.new-book { --card-color: #1e3a8a; --card-rgb: 30, 58, 138; }
         .card.surgery { --card-color: #059669; --card-rgb: 5, 150, 105; }
         .card.pedia-essay { --card-color: #f59e0b; --card-rgb: 245, 158, 11; }
-        .card.pedia-mcq { --card-color: #ea580c; --card-rgb: 234, 88, 12; }
-        .card.pharma { --card-color: #06b6d4; --card-rgb: 6, 182, 212; }
-        .card.scenarios { --card-color: #ef4444; --card-rgb: 239, 68, 68; }
-        .card.books { --card-color: #8b5cf6; --card-rgb: 139, 92, 246; }
-        .card.links { --card-color: #eab308; --card-rgb: 234, 179, 8; }
+        .card.pedia-mcq { --card-color: #f97316; --card-rgb: 249, 115, 22; }
+        .card.pedia-daotap { --card-color: #c2410c; --card-rgb: 194, 65, 12; }
+        .card.pharma { --card-color: #be185d; --card-rgb: 190, 24, 93; }
+        .card.scenarios { --card-color: #9333ea; --card-rgb: 147, 51, 234; }
+        .card.books { --card-color: #6d28d9; --card-rgb: 109, 40, 217; }
+        .card.links { --card-color: #4338ca; --card-rgb: 67, 56, 202; }
 
         /* FANCY SELECTOR & CATEGORY BUTTONS FOR PHARMA */
         .fancy-select {
@@ -689,24 +893,25 @@
 
         /* SURGICAL MASTER CARD FULL WIDTH */
         .surgical-hero-card {
-            background: rgba(255, 255, 255, 0.92);
+            background: rgba(255, 255, 255, 0.94);
             backdrop-filter: blur(25px);
-            border-radius: 24px;
-            border: 2px solid rgba(5, 150, 105, 0.35);
-            box-shadow: 0 16px 45px rgba(5, 150, 105, 0.12);
-            padding: 40px 35px;
+            border: 2px solid rgba(5, 150, 105, 0.28);
+            box-shadow: 0 10px 30px rgba(5, 150, 105, 0.08);
             text-align: left;
             position: relative;
             overflow: hidden;
-            display: flex;
-            flex-direction: column;
-            gap: 24px;
         }
-        .surgical-hero-card::before {
-            content: '';
-            position: absolute;
-            top: 0; left: 0; width: 100%; height: 6px;
-            background: linear-gradient(90deg, #059669, #10b981, #34d399);
+        .pathology-banner, .surgical-hero-card, .pediatric-banner, .tools-banner, .proto-hero-card {
+            min-height: 92px;
+            padding: 18px 24px !important;
+            margin-bottom: 24px !important;
+            border-radius: 20px !important;
+            display: flex !important;
+            flex-direction: row !important;
+            align-items: center !important;
+            justify-content: space-between !important;
+            gap: 18px !important;
+            flex-wrap: wrap !important;
         }
         .surgical-hero-top {
             display: flex;
@@ -812,41 +1017,46 @@
             background: linear-gradient(135deg, rgba(254, 243, 199, 0.7), rgba(255, 237, 213, 0.7));
             border: 2px solid rgba(245, 158, 11, 0.3);
             border-radius: 20px;
-            padding: 24px 30px;
-            margin-bottom: 28px;
+            padding: 18px 24px;
+            min-height: 92px;
+            margin-bottom: 24px;
             display: flex;
             align-items: center;
             justify-content: space-between;
-            gap: 20px;
+            gap: 18px;
             flex-wrap: wrap;
         }
         .pediatric-banner-left {
             display: flex;
             align-items: center;
-            gap: 18px;
+            gap: 16px;
+            flex: 1;
+            min-width: 260px;
         }
         .pediatric-banner-icon {
-            width: 64px;
-            height: 64px;
-            border-radius: 18px;
+            width: 52px;
+            height: 52px;
+            border-radius: 14px;
             background: linear-gradient(135deg, #ea580c, #f59e0b);
             color: #fff;
             display: flex;
             align-items: center;
             justify-content: center;
-            font-size: 2rem;
-            box-shadow: 0 8px 20px rgba(234, 88, 12, 0.35);
+            font-size: 1.5rem;
+            flex-shrink: 0;
+            box-shadow: 0 6px 16px rgba(234, 88, 12, 0.3);
         }
         .pediatric-banner-info h2 {
-            font-size: 1.5rem;
+            font-size: 1.32rem;
             font-weight: 900;
             color: #9a3412;
-            margin-bottom: 4px;
+            margin-bottom: 2px;
         }
         .pediatric-banner-info p {
-            font-size: 0.95rem;
+            font-size: 0.88rem;
             color: #78350f;
             font-weight: 500;
+            margin: 0;
         }
 
         
@@ -873,41 +1083,46 @@
             background: linear-gradient(135deg, rgba(224, 242, 254, 0.75), rgba(219, 234, 254, 0.75));
             border: 2px solid rgba(2, 132, 199, 0.3);
             border-radius: 20px;
-            padding: 24px 30px;
-            margin-bottom: 28px;
+            padding: 18px 24px;
+            min-height: 92px;
+            margin-bottom: 24px;
             display: flex;
             align-items: center;
             justify-content: space-between;
-            gap: 20px;
+            gap: 18px;
             flex-wrap: wrap;
         }
         .pathology-banner-left {
             display: flex;
             align-items: center;
-            gap: 18px;
+            gap: 16px;
+            flex: 1;
+            min-width: 260px;
         }
         .pathology-banner-icon {
-            width: 64px;
-            height: 64px;
-            border-radius: 18px;
+            width: 52px;
+            height: 52px;
+            border-radius: 14px;
             background: linear-gradient(135deg, #0284c7, #2563eb);
             color: #fff;
             display: flex;
             align-items: center;
             justify-content: center;
-            font-size: 2rem;
-            box-shadow: 0 8px 20px rgba(2, 132, 199, 0.35);
+            font-size: 1.5rem;
+            flex-shrink: 0;
+            box-shadow: 0 6px 16px rgba(2, 132, 199, 0.3);
         }
         .pathology-banner-info h2 {
-            font-size: 1.5rem;
+            font-size: 1.32rem;
             font-weight: 900;
             color: #0369a1;
-            margin-bottom: 4px;
+            margin-bottom: 2px;
         }
         .pathology-banner-info p {
-            font-size: 0.95rem;
+            font-size: 0.88rem;
             color: #1e3a8a;
             font-weight: 500;
+            margin: 0;
         }
         .pathology-banner-badges {
             display: flex;
@@ -931,41 +1146,46 @@
             background: linear-gradient(135deg, rgba(243, 232, 255, 0.75), rgba(237, 233, 254, 0.75));
             border: 2px solid rgba(124, 58, 237, 0.3);
             border-radius: 20px;
-            padding: 24px 30px;
-            margin-bottom: 28px;
+            padding: 18px 24px;
+            min-height: 92px;
+            margin-bottom: 24px;
             display: flex;
             align-items: center;
             justify-content: space-between;
-            gap: 20px;
+            gap: 18px;
             flex-wrap: wrap;
         }
         .tools-banner-left {
             display: flex;
             align-items: center;
-            gap: 18px;
+            gap: 16px;
+            flex: 1;
+            min-width: 260px;
         }
         .tools-banner-icon {
-            width: 64px;
-            height: 64px;
-            border-radius: 18px;
+            width: 52px;
+            height: 52px;
+            border-radius: 14px;
             background: linear-gradient(135deg, #7c3aed, #4f46e5);
             color: #fff;
             display: flex;
             align-items: center;
             justify-content: center;
-            font-size: 2rem;
-            box-shadow: 0 8px 20px rgba(124, 58, 237, 0.35);
+            font-size: 1.5rem;
+            flex-shrink: 0;
+            box-shadow: 0 6px 16px rgba(124, 58, 237, 0.3);
         }
         .tools-banner-info h2 {
-            font-size: 1.5rem;
+            font-size: 1.32rem;
             font-weight: 900;
             color: #5b21b6;
-            margin-bottom: 4px;
+            margin-bottom: 2px;
         }
         .tools-banner-info p {
-            font-size: 0.95rem;
+            font-size: 0.88rem;
             color: #4c1d95;
             font-weight: 500;
+            margin: 0;
         }
 
         /* FOOTER */
@@ -1235,14 +1455,20 @@
             }
         }
 
-        /* TOOLS PANEL BALANCED 2x2 GRID */
+        /* TOOLS PANEL 3-COLUMN GRID + CENTERED 4TH CARD */
         #panel-tools .grid {
-            grid-template-columns: repeat(2, minmax(0, 1fr));
+            grid-template-columns: repeat(3, minmax(0, 1fr));
             gap: 28px;
         }
-        @media (max-width: 850px) {
+        #panel-tools .grid .card.links {
+            grid-column: 2;
+        }
+        @media (max-width: 960px) {
             #panel-tools .grid {
                 grid-template-columns: 1fr;
+            }
+            #panel-tools .grid .card.links {
+                grid-column: auto;
             }
         }
 
@@ -1276,50 +1502,12 @@
     <div class="shape shape-4"></div>
 
     <header>
-        <h1 class="main-title">Medical Portals <span class="quiz">Quiz</span> <span class="glow-name">By TseLkos</span></h1>
-        <p class="subtitle">Η απόλυτη πλατφόρμα μελέτης &amp; εξάσκησης για τις Ιατρικές Εξετάσεις</p>
-
-        <!-- Sophisticated Unified Search Bar (Dedicated Popup Window / Ctrl + K) -->
-        <div class="search-hero-wrapper">
-            <div class="search-hero-card" onclick="openGlobalSearch()" role="button" tabindex="0" title="Άνοιγμα Ενιαίας Αναζήτησης σε Νέο Παράθυρο (Ctrl + K)">
-                <div class="search-hero-left">
-                    <div class="search-hero-icon-box">
-                        <i class="fa-solid fa-magnifying-glass"></i>
-                    </div>
-                    <div class="search-hero-info">
-                        <div class="search-hero-title-row">
-                            <span class="search-hero-title">Ενιαία Μηχανή Αναζήτησης</span>
-                            <span class="search-hero-count-badge">
-                                <i class="fa-solid fa-layer-group"></i> 15.000+ ΘΕΜΑΤΑ
-                            </span>
-                        </div>
-                        <div class="search-hero-desc">
-                            Άμεση αναζήτηση &amp; μελέτη σε Παθολογία, Χειρουργική, Παιδιατρική, MCQ, Flashcards &amp; Βιβλιοθήκη
-                        </div>
-                    </div>
-                </div>
-                <div class="search-hero-right">
-                    <div class="search-hero-launch-btn">
-                        <span>Αναζήτηση</span>
-                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                    </div>
-                    <div class="search-hero-window-hint">
-                        <span class="search-hero-kbd">
-                            <kbd>Ctrl</kbd> <kbd>K</kbd>
-                        </span>
-                        <span>Νέο Παράθυρο</span>
-                    </div>
-                </div>
-            </div>
-        </div>
+        <h1 class="main-title" id="mainSiteTitle">Medical Portals <span class="title-accent-phrase"><span class="quiz">Quiz</span> <span class="glow-name">By TseLkos</span></span></h1>
 
         <!-- ============================================================ -->
         <!-- 🔥 BOLD, PROMINENT SPECIALTY COMMAND TAB BAR 🔥 -->
         <!-- ============================================================ -->
         <div class="specialty-tab-wrapper">
-            <div class="specialty-tab-header-label">
-                <i class="fa-solid fa-compass"></i> Επιλεξτε Πυλη Ειδικοτητας &amp; Εργαλειων
-            </div>
             <div class="specialty-tab-bar" role="tablist">
                 
                 <!-- TAB 1: ΠΑΘΟΛΟΓΙΑ -->
@@ -1370,6 +1558,26 @@
             </div>
         </div>
 
+        <!-- Unified Adaptive Search Bar (Ctrl + K) -->
+        <div class="search-hero-wrapper">
+            <form id="homeSearchForm" class="search-spotlight-form" onsubmit="openGlobalSearch(event)">
+                <span class="search-spotlight-glow" aria-hidden="true"></span>
+                <i class="fa-solid fa-magnifying-glass search-spotlight-icon"></i>
+                <input type="text" id="homeSearchInput" class="search-spotlight-input" placeholder="Αναζήτηση σε 18.000+ θέματα, MCQs, φάρμακα &amp; βιβλία..." autocomplete="off">
+                <span class="search-info-wrap" tabindex="0" aria-label="Οδηγία πολλαπλής αναζήτησης">
+                    <span class="search-info-icon"><i class="fa-solid fa-info"></i></span>
+                    <span class="search-info-tooltip">
+                        Μπορείς να κάνεις και <strong>πολλαπλές αναζητήσεις λέξεων</strong> χωρίζοντας τις λέξεις με <strong>κόμμα (,)</strong> — π.χ. <em>πυρετός, βήχας</em>.
+                    </span>
+                </span>
+                <span class="search-spotlight-kbd" title="Συντόμευση"><kbd>Ctrl</kbd><kbd>K</kbd></span>
+                <button type="submit" class="search-spotlight-btn">
+                    <span>Αναζήτηση</span>
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </button>
+            </form>
+        </div>
+
     </header>
 
     <main>
@@ -1403,7 +1611,7 @@
                     <div class="card-icon"><i class="fa-solid fa-pen-nib"></i></div>
                     <h2>Θέματα Ανάπτυξης Παθολογίας</h2>
                     <div><span class="version-tag">ΕΚΔΟΣΗ 2026 (609 ΘΕΜΑΤΑ ΛΑΡΝΑΚΑ)</span></div>
-                    <p>Πλήρης επιστημονική &amp; κλινική ανάλυση όλων των 609 θεμάτων εξετάσεων με διαγράμματα ροής, συγκριτικούς πίνακες, διαγνωστικούς αλγορίθμους και εκτενές κείμενο.</p>
+                    <p>Κλινική ανάλυση 609 θεμάτων εξετάσεων με αλγορίθμους &amp; συγκριτικούς πίνακες.</p>
                     <a href="study.html" class="btn"><i class="fa-solid fa-book-open"></i> Άνοιγμα Θεμάτων Ανάπτυξης</a>
                 </div>
 
@@ -1412,7 +1620,7 @@
                     <div class="card-icon"><i class="fa-solid fa-list-check"></i></div>
                     <h2>Τράπεζες Ερωτήσεων Πολλαπλής Επιλογής</h2>
                     <div><span class="version-tag">8.139+ ΕΡΩΤΗΣΕΙΣ (6 ΤΡΑΠΕΖΕΣ, 1.402 ΘΕΜΑΤΑ 2013-2023, ΔΟΑΤΑΠ, ΦΑΡΜΑΚΑ &amp; ΦΥΣΙΟΛΟΓΙΑ)</span></div>
-                    <p>Ολοκληρωμένη πλατφόρμα μελέτης &amp; εξάσκησης στην Παθολογία με 6 επίσημες τράπεζες θεμάτων (1.402 θέματα 2013-2023 σε 12 κεφάλαια, Τράπεζα 1, Λάρνακα, 1160 ερωτήσεις Παθολογίας ΔΟΑΤΑΠ, 1066 ερωτήσεις Φαρμακολογίας ΔΟΑΤΑΠ &amp; 793 ερωτήσεις Φυσιολογίας ΔΟΑΤΑΠ ανά σύστημα), οργάνωση ανά θεματικά κεφάλαια, άμεση επαλήθευση και πλήρη αιτιολόγηση.</p>
+                    <p>6 επίσημες τράπεζες Παθολογίας, Φαρμακολογίας &amp; Φυσιολογίας ΔΟΑΤΑΠ με πλήρη αιτιολόγηση.</p>
                     <a href="quiz.html" class="btn"><i class="fa-solid fa-rocket"></i> Άνοιγμα Ερωτήσεων Παθολογίας</a>
                 </div>
 
@@ -1421,7 +1629,7 @@
                     <div class="card-icon"><i class="fa-solid fa-book-medical"></i></div>
                     <h2>Νέο Βιβλίο Παθολογίας</h2>
                     <div><span class="version-tag">ΕΚΔΟΣΗ 2026 (FLASHCARDS)</span></div>
-                    <p>Το ολοκαίνουργιο βιβλίο Παθολογίας με τη μορφή διαδραστικών flashcards. Φρέσκια γνώση, σύγχρονες κατευθυντήριες οδηγίες και νέα δεδομένα.</p>
+                    <p>Το νέο βιβλίο Παθολογίας σε διαδραστικά flashcards με σύγχρονες οδηγίες.</p>
                     <a href="study_new_book.html" class="btn"><i class="fa-solid fa-layer-group"></i> Άνοιγμα Flashcards</a>
                 </div>
 
@@ -1432,52 +1640,51 @@
         <!-- PANEL 2: ΧΕΙΡΟΥΡΓΙΚΗ QUIZ BY TSELKOS (Ενιαία Εφαρμογή) -->
         <!-- ============================================================ -->
         <div id="panel-surg" class="tab-panel" role="tabpanel">
-            <div class="surgical-hero-card">
-                <div class="surgical-hero-top">
-                    <div class="surgical-hero-icon">
+            <div class="surgical-hero-card" style="background: rgba(255, 255, 255, 0.94); backdrop-filter: blur(25px); border-radius: 20px; border: 2px solid rgba(5, 150, 105, 0.28); box-shadow: 0 10px 30px rgba(5, 150, 105, 0.08); padding: 18px 24px; margin-bottom: 24px; position: relative; overflow: hidden; display: flex; align-items: center; justify-content: space-between; gap: 18px; flex-wrap: wrap;">
+                <div style="position: absolute; top: 0; left: 0; width: 100%; height: 4px; background: linear-gradient(90deg, #059669, #0d9488, #16a34a);"></div>
+                <div style="display: flex; align-items: center; gap: 16px; flex: 1; min-width: 260px;">
+                    <div style="width: 52px; height: 52px; border-radius: 14px; background: linear-gradient(135deg, #059669 0%, #0d9488 100%); color: #fff; font-size: 1.5rem; display: flex; align-items: center; justify-content: center; box-shadow: 0 6px 16px rgba(5, 150, 105, 0.28); flex-shrink: 0;">
                         <i class="fa-solid fa-hospital-user"></i>
                     </div>
-                    <div class="surgical-hero-info">
-                        <h2>Χειρουργική Quiz By TseLkos</h2>
-                        <div class="surgical-badges-row">
-                            <span class="surg-badge"><i class="fa-solid fa-circle-check"></i> Ενιαία Εφαρμογή</span>
-                            <span class="surg-badge"><i class="fa-solid fa-database"></i> 6.583+ Ερωτήσεις</span>
-                            <span class="surg-badge"><i class="fa-solid fa-bone"></i> Ανατομία &amp; ΔΟΑΤΑΠ</span>
-                        </div>
+                    <div>
+                        <h2 style="font-size: 1.32rem; font-weight: 900; color: #065f46; margin-bottom: 2px;">Χειρουργική Quiz By TseLkos</h2>
+                        <p style="font-size: 0.88rem; color: #475569; font-weight: 500; margin: 0;">6.583 ερωτήσεις πολλαπλής επιλογής σε 3 τράπεζες Χειρουργικής &amp; Ανατομίας.</p>
                     </div>
                 </div>
+                <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
+                    <a href="SURGERY/index.html" style="background: #ecfdf5; color: #065f46; border: 1.5px solid #a7f3d0; font-weight: 800; font-size: 0.88rem; padding: 9px 16px; border-radius: 11px; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; box-shadow: 0 3px 10px rgba(5, 150, 105, 0.08); transition: all 0.2s;">
+                        <i class="fa-solid fa-rocket" style="color: #059669;"></i> <span>Ενιαία Εφαρμογή</span>
+                    </a>
+                </div>
+            </div>
 
-                <div class="surgical-hero-desc">
-                    Η επίσημη, ενιαία πλατφόρμα μελέτης &amp; εξάσκησης στη Χειρουργική. Όλες οι τράπεζες (Τράπεζα 4004, 1.039 ερωτήσεις Χειρουργικής ΔΟΑΤΑΠ και 1.540 ερωτήσεις Ανατομίας ΔΟΑΤΑΠ ανά σύστημα) βρίσκονται συγκεντρωμένες σε <strong>μία ενιαία εφαρμογή</strong> με άμεση εναλλαγή τραπεζών, ταξινόμηση ανά κεφάλαιο και πλήρη αιτιολόγηση απαντήσεων.
+            <div class="grid">
+                <!-- 1. Τράπεζα 4004 Θεμάτων (Ανοιχτό Λαχανί / Lime Green) -->
+                <div class="card" style="--card-color: #65a30d; --card-rgb: 101, 163, 13;">
+                    <div class="card-icon"><i class="fa-solid fa-book-medical"></i></div>
+                    <h2>Τράπεζα 4004 Θεμάτων</h2>
+                    <div><span class="version-tag">4.004 ΕΡΩΤΗΣΕΙΣ</span></div>
+                    <p>Πλήρες αρχείο πολλαπλής επιλογής Χειρουργικής (Β. Ν. Παπαδόπουλος) ανά κεφάλαιο.</p>
+                    <a href="SURGERY/index.html?bank=bank_4004" class="btn"><i class="fa-solid fa-play"></i> Έναρξη Κουίζ</a>
                 </div>
 
-                <div class="surg-features-grid">
-                    <div class="surg-feature-box">
-                        <i class="fa-solid fa-book-medical"></i>
-                        <div>
-                            <strong>Τράπεζα 4004 Θεμάτων</strong>
-                            <span>Πλήρες αρχείο ερωτήσεων Χειρουργικής</span>
-                        </div>
-                    </div>
-                    <div class="surg-feature-box">
-                        <i class="fa-solid fa-file-shield"></i>
-                        <div>
-                            <strong>ΔΟΑΤΑΠ Χειρουργική</strong>
-                            <span>1.039 Επίσημες ερωτήσεις εξετάσεων</span>
-                        </div>
-                    </div>
-                    <div class="surg-feature-box">
-                        <i class="fa-solid fa-bone"></i>
-                        <div>
-                            <strong>Ανατομία Χειρουργικής</strong>
-                            <span>1.540 Ερωτήσεις ταξινομημένες ανά σύστημα</span>
-                        </div>
-                    </div>
+                <!-- 2. Χειρουργική ΔΟΑΤΑΠ (Ζωντανό Πράσινο / Emerald Green) -->
+                <div class="card" style="--card-color: #16a34a; --card-rgb: 22, 163, 74;">
+                    <div class="card-icon"><i class="fa-solid fa-file-shield"></i></div>
+                    <h2>Χειρουργική ΔΟΑΤΑΠ</h2>
+                    <div><span class="version-tag">1.039 ΕΡΩΤΗΣΕΙΣ</span></div>
+                    <p>Επίσημες ερωτήσεις πολλαπλής επιλογής Χειρουργικής ΔΟΑΤΑΠ με αιτιολόγηση.</p>
+                    <a href="SURGERY/index.html?bank=bank_doatap" class="btn"><i class="fa-solid fa-play"></i> Έναρξη ΔΟΑΤΑΠ</a>
                 </div>
 
-                <a href="SURGERY/index.html" class="btn-surg-hero">
-                    <i class="fa-solid fa-rocket"></i> Άνοιγμα Ενιαίας Εφαρμογής Χειρουργικής
-                </a>
+                <!-- 3. Ανατομία ΔΟΑΤΑΠ (Βαθύ Πετρόλ-Πράσινο / Deep Teal) -->
+                <div class="card" style="--card-color: #0f766e; --card-rgb: 15, 118, 110;">
+                    <div class="card-icon"><i class="fa-solid fa-bone"></i></div>
+                    <h2>Ανατομία ΔΟΑΤΑΠ</h2>
+                    <div><span class="version-tag">1.540 ΕΡΩΤΗΣΕΙΣ</span></div>
+                    <p>Ερωτήσεις πολλαπλής επιλογής Ανατομίας ΔΟΑΤΑΠ ταξινομημένες ανά σύστημα.</p>
+                    <a href="SURGERY/index.html?bank=bank_anatomia" class="btn"><i class="fa-solid fa-play"></i> Έναρξη Ανατομίας</a>
+                </div>
             </div>
         </div>
 
@@ -1511,7 +1718,7 @@
                     <div class="card-icon"><i class="fa-solid fa-baby-carriage"></i></div>
                     <h2>Θέματα Ανάπτυξης Παιδιατρικής</h2>
                     <div><span class="version-tag">ΕΚΔΟΣΗ 2026 (375 ΘΕΜΑΤΑ &amp; FLASHCARDS)</span></div>
-                    <p>Πλήρης κλινική μελέτη με flashcards γρήγορης ανάκλησης (σύντομες &amp; αναλυτικές απαντήσεις), κλινικά στάδια ανάπτυξης του παιδιού, παιδιατρικές παθήσεις, θεραπευτική διαχείριση και διαγνωστικά σημεία SOS.</p>
+                    <p>Κλινική μελέτη με flashcards γρήγορης ανάκλησης, στάδια ανάπτυξης &amp; σημεία SOS.</p>
                     <a href="PEDIATRICS/study.html#quick-recall" class="btn"><i class="fa-solid fa-book-open"></i> Άνοιγμα Θεμάτων Παιδιατρικής</a>
                 </div>
 
@@ -1520,16 +1727,16 @@
                     <div class="card-icon"><i class="fa-solid fa-shapes"></i></div>
                     <h2>Τράπεζα Ερωτήσεων Πολλαπλής Παιδιατρικής</h2>
                     <div><span class="version-tag">609+ ΕΡΩΤΗΣΕΙΣ (TRY-UNTIL-CORRECT &amp; ΑΙΤΙΟΛΟΓΗΣΗ)</span></div>
-                    <p>Ολοκληρωμένη πλατφόρμα εξάσκησης με 609 ερωτήσεις πολλαπλής επιλογής σε όλες τις βασικές παιδιατρικές ενότητες (Γενετική, Λοιμώξεις, Νεογνολογία, Καρδιολογία κ.α.) με διαδραστική επαλήθευση και επιστημονική αιτιολόγηση.</p>
+                    <p>609 ερωτήσεις πολλαπλής επιλογής σε όλες τις παιδιατρικές ενότητες με αιτιολόγηση.</p>
                     <a href="PEDIATRICS/quiz.html" class="btn"><i class="fa-solid fa-puzzle-piece"></i> Άνοιγμα Ερωτήσεων Παιδιατρικής</a>
                 </div>
 
                 <!-- 3. Τράπεζα Θεμάτων ΔΟΑΤΑΠ Παιδιατρικής -->
-                <div class="card pedia-daotap" style="--card-color: #ea580c; --card-rgb: 234, 88, 12;">
+                <div class="card pedia-daotap">
                     <div class="card-icon"><i class="fa-solid fa-graduation-cap"></i></div>
                     <h2>Τράπεζα Θεμάτων ΔΟΑΤΑΠ Παιδιατρικής</h2>
                     <div><span class="version-tag">1.199 ΕΡΩΤΗΣΕΙΣ (MCQ • ΕΙΚΟΝΕΣ • ΑΙΤΙΟΛΟΓΗΣΗ)</span></div>
-                    <p>Η επίσημη τράπεζα 1.199 ερωτήσεων πολλαπλής επιλογής ΔΟΑΤΑΠ Παιδιατρικής με διαδραστική επίλυση, πλήρη επιστημονική τεκμηρίωση, κλινικά αποσπάσματα και διαδραστικές εικόνες υψηλής ανάλυσης.</p>
+                    <p>1.199 επίσημες ερωτήσεις ΔΟΑΤΑΠ Παιδιατρικής με επεξηγήσεις και κλινικές εικόνες.</p>
                     <a href="PEDIATRICS/daotap_quiz.html" class="btn"><i class="fa-solid fa-graduation-cap"></i> Άνοιγμα Τράπεζας ΔΟΑΤΑΠ</a>
                 </div>
 
@@ -1553,30 +1760,14 @@
                 </div>
             </div>
 
-            
-            <!-- ============================================================ -->
-            <!-- ΟΡΙΖΟΝΤΙΑ FEATURED ΚΑΡΤΑ / ΜΠΑΡΑ: ΦΑΡΜΑΚΑ & ΟΥΣΙΕΣ -->
-            <!-- ============================================================ -->
-            <div class="pharma-horizontal-bar">
-                <div class="pharma-hz-top">
-                    <div class="pharma-hz-title-area">
-                        <div class="pharma-hz-icon">
-                            <i class="fa-solid fa-pills"></i>
-                        </div>
-                        <div>
-                            <div class="pharma-hz-title-row">
-                                <h2>Φάρμακα &amp; Ουσίες</h2>
-                                <span class="version-tag pharma-badge-custom">ΚΛΙΝΙΚΗ ΦΑΡΜΑΚΟΛΟΓΙΑ</span>
-                            </div>
-                            <p class="pharma-hz-desc">
-                                Πλήρεις οδηγοί κλινικής φαρμακολογίας, δραστικές ουσίες, εμπορικά σκευάσματα, φάσμα δράσης, ενδείξεις &amp; θεραπευτικά πρωτόκολλα.
-                            </p>
-                        </div>
-                    </div>
-
-                    <!-- Dropdown Form (Ντάουνμπαρ) -->
-                    <form onsubmit="startPharma(event)" class="pharma-hz-form">
-                        <select id="pharma-selector" class="fancy-select pharma-hz-select" required>
+            <div class="grid tools-grid-3">
+                <div class="card pharma">
+                    <div class="card-icon"><i class="fa-solid fa-pills"></i></div>
+                    <h2>Φάρμακα &amp; Ουσίες</h2>
+                    <div><span class="version-tag">ΚΛΙΝΙΚΗ ΦΑΡΜΑΚΟΛΟΓΙΑ</span></div>
+                    <p>Οδηγοί φαρμακολογίας, δραστικές ουσίες &amp; θεραπευτικά πρωτόκολλα.</p>
+                    <form onsubmit="startPharma(event)" style="width: 100%; margin-top: auto;">
+                        <select id="pharma-selector" class="fancy-select" style="padding: 9px 12px; font-size: 0.85rem; margin-bottom: 10px; border-color: rgba(var(--card-rgb), 0.3);" required>
                             <option value="" disabled selected>Επίλεξε Κατηγορία Φαρμάκων...</option>
                             <option value="https://kitrinikarta.gr/" style="font-weight: 800; background: #fef08a; color: #713f12;">⚠️ Κίτρινη Κάρτα (ΕΟΦ - Ανεπιθύμητες Ενέργειες)</option>
                             <option value="pharmaka/antimikrobiaka.html">🦠 Αντιμικροβιακά Φάρμακα</option>
@@ -1590,91 +1781,36 @@
                             <option value="pharmaka/ofthalmologika.html">👁️ Οφθαλμολογικά Φάρμακα</option>
                             <option value="pharmaka/orl.html">👂 Ωτορινολαρυγγολογία (ΩΡΛ)</option>
                         </select>
-                        <button type="submit" class="btn pharma-hz-btn">
-                            <i class="fa-solid fa-capsules"></i>
-                            <span>Άνοιγμα Οδηγού</span>
+                        <button type="submit" class="btn">
+                            <i class="fa-solid fa-capsules"></i> Άνοιγμα Οδηγού
                         </button>
                     </form>
                 </div>
 
-                <!-- Κουμπιά για κάθε κατηγορία (αναπτυγμένα οριζόντια σε 5x2 πλέγμα) -->
-                <div class="pharma-hz-bottom">
-                    <div class="pharma-hz-pills-label">
-                        <i class="fa-solid fa-layer-group"></i> Άμεση Επιλογή ανά Κατηγορία:
-                    </div>
-                    <div class="pharma-hz-pills-grid">
-                        <a href="https://kitrinikarta.gr/" target="_blank" rel="noopener" class="pharma-pill-link pharma-pill-yellow">
-                            <i class="fa-solid fa-triangle-exclamation"></i> Κίτρινη Κάρτα (ΕΟΦ)
-                        </a>
-                        <a href="pharmaka/antimikrobiaka.html" class="pharma-pill-link">
-                            <i class="fa-solid fa-bacterium"></i> Αντιμικροβιακά
-                        </a>
-                        <a href="pharmaka/antiypertasika.html" class="pharma-pill-link">
-                            <i class="fa-solid fa-heart-pulse"></i> Αντιυπερτασικά
-                        </a>
-                        <a href="pharmaka/antidiabetika.html" class="pharma-pill-link">
-                            <i class="fa-solid fa-droplet"></i> Αντιδιαβητικά
-                        </a>
-                        <a href="pharmaka/antipiktika.html" class="pharma-pill-link">
-                            <i class="fa-solid fa-syringe"></i> Αντιπηκτικά
-                        </a>
-                        <a href="pharmaka/osteoporosi.html" class="pharma-pill-link">
-                            <i class="fa-solid fa-bone"></i> Οστεοπόρωση
-                        </a>
-                        <a href="pharmaka/ourologia.html" class="pharma-pill-link">
-                            <i class="fa-solid fa-mars"></i> Ουρολογία
-                        </a>
-                        <a href="pharmaka/antiflegmonodi.html" class="pharma-pill-link">
-                            <i class="fa-solid fa-fire-flame-curved"></i> Αντιφλεγμονώδη
-                        </a>
-                        <a href="pharmaka/dermatologia.html" class="pharma-pill-link">
-                            <i class="fa-solid fa-hand-dots"></i> Δερματολογία
-                        </a>
-                        <a href="pharmaka/ofthalmologika.html" class="pharma-pill-link">
-                            <i class="fa-solid fa-eye"></i> Οφθαλμολογία
-                        </a>
-                        <a href="pharmaka/orl.html" class="pharma-pill-link">
-                            <i class="fa-solid fa-ear-listen"></i> ΩΡΛ
-                        </a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="grid">
-                
-                <!-- 2. Ανάλυση Πινάκων & Διαφοροδιάγνωση -->
-                <div class="card tables" style="--card-color: #10b981; --card-rgb: 16, 185, 129;">
-                    <div class="card-icon"><i class="fa-solid fa-table-cells"></i></div>
-                    <h2>Ανάλυση Πινάκων &amp; Μεθοδολογία</h2>
-                    <div><span class="version-tag">ΔΙΑΔΡΑΣΤΙΚΟΙ ΠΙΝΑΚΕΣ</span></div>
-                    <p>Διαδραστική μελέτη συγκριτικών πινάκων με επεξήγηση κάθε πεδίου (μηχανισμοί, συσχετίσεις, SOS σημεία και διαφοροδιαγνωστική ανάλυση) κατά το πέρασμα του κέρσορα.</p>
-                    <a href="PEDIATRICS/study.html#table-analysis" class="btn"><i class="fa-solid fa-table-list"></i> Άνοιγμα Πινάκων</a>
-                </div>
-
-                <!-- 3. Κλινικά Σενάρια -->
+                <!-- 2. Κλινικά Σενάρια (Καθαρό Μωβ) -->
                 <div class="card scenarios">
                     <div class="card-icon"><i class="fa-solid fa-stethoscope"></i></div>
                     <h2>Κλινικά Σενάρια</h2>
                     <div><span class="version-tag">ΔΙΑΓΝΩΣΤΙΚΗ ΣΚΕΨΗ</span></div>
-                    <p>Εκπαιδεύσου πάνω σε πραγματικά περιστατικά. Εξάσκησε την κλινική σου σκέψη και τη διαγνωστική σου ικανότητα στην πράξη.</p>
+                    <p>Εξάσκηση κλινικής σκέψης και διαγνωστικής προσέγγισης σε πραγματικά περιστατικά.</p>
                     <a href="cases.html" class="btn"><i class="fa-solid fa-microscope"></i> Προβολή Περιστατικών</a>
                 </div>
 
-                <!-- 4. Χρήσιμα Βιβλία -->
+                <!-- 3. Χρήσιμα Βιβλία (Βαθύ Βιολετί) -->
                 <div class="card books">
                     <div class="card-icon"><i class="fa-solid fa-book-bookmark"></i></div>
                     <h2>Χρήσιμα Βιβλία</h2>
                     <div><span class="version-tag">ΒΙΒΛΙΟΘΗΚΗ PDF</span></div>
-                    <p>Βιβλιοθήκη με ολόκληρα τα βιβλία, τις κατευθυντήριες οδηγίες και όλες τις παραγράφους, έτοιμα για άμεση ανάγνωση (PDF).</p>
+                    <p>Πλήρης ψηφιακή βιβλιοθήκη με συγγράμματα και κατευθυντήριες οδηγίες (PDF).</p>
                     <a href="books.html?v=20261127.v2" class="btn"><i class="fa-solid fa-folder-open"></i> Άνοιγμα Βιβλιοθήκης</a>
                 </div>
 
-                <!-- 5. Links & Υλικό -->
+                <!-- 4. Links & Υλικό (Μπλε-Μωβ / Indigo) -->
                 <div class="card links">
                     <div class="card-icon"><i class="fa-solid fa-link"></i></div>
                     <h2>Links &amp; Υλικό</h2>
                     <div><span class="version-tag">ΕΞΩΤΕΡΙΚΕΣ ΠΗΓΕΣ</span></div>
-                    <p>Πρόσβαση σε εξωτερικές πηγές, κατευθυντήριες οδηγίες διεθνών οργανισμών και επιπλέον υποστηρικτικό υλικό.</p>
+                    <p>Εξωτερικές επιστημονικές πηγές, διεθνείς οδηγίες και υποστηρικτικό υλικό.</p>
                     <a href="links.html" class="btn"><i class="fa-solid fa-globe"></i> Δείτε το Υλικό</a>
                 </div>
 
@@ -1687,36 +1823,19 @@
         <!-- ============================================================ -->
         <div id="panel-proto" class="tab-panel" role="tabpanel">
             
-            <div class="proto-hero-card" style="background: rgba(255, 255, 255, 0.94); backdrop-filter: blur(25px); border-radius: 24px; border: 2px solid rgba(236, 72, 153, 0.35); box-shadow: 0 16px 45px rgba(147, 51, 234, 0.12); padding: 36px 32px; margin-bottom: 30px; position: relative; overflow: hidden; display: flex; flex-direction: column; gap: 20px;">
-                <div style="position: absolute; top: 0; left: 0; width: 100%; height: 6px; background: linear-gradient(90deg, #ec4899, #9333ea, #2563eb);"></div>
-                <div style="display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap;">
-                    <div style="display: flex; align-items: center; gap: 20px;">
-                        <div style="width: 76px; height: 76px; border-radius: 20px; background: linear-gradient(135deg, #ec4899 0%, #9333ea 50%, #2563eb 100%); color: #fff; font-size: 2.3rem; display: flex; align-items: center; justify-content: center; box-shadow: 0 10px 25px rgba(236, 72, 153, 0.38); flex-shrink: 0;">
-                            <i class="fa-solid fa-house-chimney-medical"></i>
-                        </div>
-                        <div>
-                            <h2 style="font-size: 1.7rem; font-weight: 900; background: linear-gradient(135deg, #db2777 0%, #9333ea 50%, #2563eb 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; margin-bottom: 6px;">Πρωτοβάθμια Φροντίδα Υγείας By TseLkos</h2>
-                            <p style="font-size: 0.98rem; color: #475569; font-weight: 500;">Κλινικά Σενάρια Γενικής Οικογενειακής Ιατρικής, Παλιά Θέματα Εξεταστικών &amp; Προσυμπτωματικός Έλεγχος.</p>
-                        </div>
+            <div class="proto-hero-card" style="background: rgba(255, 255, 255, 0.94); backdrop-filter: blur(25px); border-radius: 20px; border: 2px solid rgba(236, 72, 153, 0.3); box-shadow: 0 10px 30px rgba(147, 51, 234, 0.08); padding: 18px 24px; margin-bottom: 24px; position: relative; overflow: hidden; display: flex; align-items: center; justify-content: space-between; gap: 18px; flex-wrap: wrap;">
+                <div style="position: absolute; top: 0; left: 0; width: 100%; height: 4px; background: linear-gradient(90deg, #ec4899, #9333ea, #2563eb);"></div>
+                <div style="display: flex; align-items: center; gap: 16px; flex: 1; min-width: 260px;">
+                    <div style="width: 52px; height: 52px; border-radius: 14px; background: linear-gradient(135deg, #ec4899 0%, #9333ea 50%, #2563eb 100%); color: #fff; font-size: 1.5rem; display: flex; align-items: center; justify-content: center; box-shadow: 0 6px 16px rgba(236, 72, 153, 0.3); flex-shrink: 0;">
+                        <i class="fa-solid fa-house-chimney-medical"></i>
                     </div>
-                    <div style="display: flex; gap: 10px; flex-wrap: wrap;">
-                        <span style="background: rgba(236, 72, 153, 0.1); color: #db2777; font-size: 0.82rem; font-weight: 800; padding: 6px 14px; border-radius: 20px; border: 1px solid rgba(236, 72, 153, 0.25); display: inline-flex; align-items: center; gap: 6px;"><i class="fa-solid fa-clipboard-check"></i> 325 MCQs</span>
-                        <span style="background: rgba(147, 51, 234, 0.1); color: #9333ea; font-size: 0.82rem; font-weight: 800; padding: 6px 14px; border-radius: 20px; border: 1px solid rgba(147, 51, 234, 0.25); display: inline-flex; align-items: center; gap: 6px;"><i class="fa-solid fa-pen-nib"></i> 38 Ερωτήσεις Ανάπτυξης</span>
-                        <span style="background: rgba(37, 99, 235, 0.1); color: #2563eb; font-size: 0.82rem; font-weight: 800; padding: 6px 14px; border-radius: 20px; border: 1px solid rgba(37, 99, 235, 0.25); display: inline-flex; align-items: center; gap: 6px;"><i class="fa-solid fa-book-open"></i> 56 Αρχεία Μελέτης</span>
+                    <div>
+                        <h2 style="font-size: 1.32rem; font-weight: 900; background: linear-gradient(135deg, #db2777 0%, #9333ea 50%, #2563eb 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; margin-bottom: 2px;">Πρωτοβάθμια Φροντίδα Υγείας By TseLkos</h2>
+                        <p style="font-size: 0.88rem; color: #475569; font-weight: 500; margin: 0;">Κλινικά σενάρια, παλιά θέματα εξεταστικών &amp; προσυμπτωματικός έλεγχος.</p>
                     </div>
                 </div>
-
-                <div style="display: flex; gap: 14px; flex-wrap: wrap; margin-top: 10px;">
-                    <a href="PROTOVATHMIA/index.html?bank=mcq" class="btn" style="background: linear-gradient(135deg, #ec4899 0%, #9333ea 50%, #2563eb 100%); color: #fff; font-weight: 800; padding: 14px 28px; border-radius: 14px; text-decoration: none; display: inline-flex; align-items: center; gap: 10px; box-shadow: 0 8px 25px rgba(236, 72, 153, 0.35); transition: all 0.25s;">
-                        <i class="fa-solid fa-play"></i> <span>Έναρξη Κουίζ MCQ (325 Θέματα)</span>
-                    </a>
-                    <a href="PROTOVATHMIA/index.html?bank=open" class="btn" style="background: #fff; color: #701a75; border: 2px solid #f0abfc; font-weight: 800; padding: 14px 24px; border-radius: 14px; text-decoration: none; display: inline-flex; align-items: center; gap: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); transition: all 0.25s;">
-                        <i class="fa-solid fa-pen-fancy" style="color: #ec4899;"></i> <span>Ερωτήσεις Ανάπτυξης (38 Θέματα)</span>
-                    </a>
-                    <a href="PROTOVATHMIA/books.html" class="btn" style="background: #fff; color: #1e3a8a; border: 2px solid #93c5fd; font-weight: 800; padding: 14px 24px; border-radius: 14px; text-decoration: none; display: inline-flex; align-items: center; gap: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); transition: all 0.25s;">
-                        <i class="fa-solid fa-book-open-reader" style="color: #2563eb;"></i> <span>Βιβλιοθήκη &amp; Αρχεία Μελέτης (56)</span>
-                    </a>
-                    <button type="button" onclick="openBibliographyModal()" id="openBibBtn" class="btn" style="background: #fdf4ff; color: #581c87; border: 2px solid #d8b4fe; font-weight: 800; padding: 14px 24px; border-radius: 14px; cursor: pointer; font-family: inherit; display: inline-flex; align-items: center; gap: 10px; box-shadow: 0 4px 15px rgba(147,51,234,0.08); transition: all 0.25s;">
+                <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
+                    <button type="button" onclick="openBibliographyModal()" id="openBibBtn" style="background: #fdf4ff; color: #581c87; border: 1.5px solid #d8b4fe; font-weight: 800; font-size: 0.88rem; padding: 9px 16px; border-radius: 11px; cursor: pointer; font-family: inherit; display: inline-flex; align-items: center; gap: 8px; box-shadow: 0 3px 10px rgba(147,51,234,0.08); transition: all 0.2s;">
                         <i class="fa-solid fa-book-medical" style="color: #9333ea;"></i> <span>Βιβλιογραφία</span>
                     </button>
                 </div>
@@ -1724,10 +1843,10 @@
 
             <div class="grid">
                 <!-- CARD 1: Πολλαπλής Επιλογής -->
-                <div class="card">
-                    <div class="card-icon" style="background: linear-gradient(135deg, #ec4899, #db2777);"><i class="fa-solid fa-circle-dot"></i></div>
+                <div class="card" style="--card-color: #db2777; --card-rgb: 219, 39, 119;">
+                    <div class="card-icon" style="background: linear-gradient(135deg, #ec4899, #db2777); color:#fff;"><i class="fa-solid fa-circle-dot"></i></div>
                     <h3>Ερωτήσεις Πολλαπλής Επιλογής</h3>
-                    <p class="description">325 θέματα πολλαπλής επιλογής από το βιβλίο «Κλινικά Σενάρια Γενικής Οικογενειακής Ιατρικής», ομάδα fb και παλιές εξεταστικές (06.2022, 03.2022, 12.2021, 07.2021 κ.ά.).</p>
+                    <p class="description">325 θέματα πολλαπλής επιλογής Γενικής Ιατρικής από κλινικά σενάρια και παλαιότερες εξετάσεις.</p>
                     <div class="card-badges">
                         <span class="badge" style="background: rgba(236, 72, 153, 0.12); color: #db2777;">325 Ερωτήσεις</span>
                         <span class="badge" style="background: rgba(147, 51, 234, 0.12); color: #9333ea;">Πλήρης Αιτιολόγηση</span>
@@ -1738,10 +1857,10 @@
                 </div>
 
                 <!-- CARD 2: Ερωτήσεις Ανάπτυξης -->
-                <div class="card">
-                    <div class="card-icon" style="background: linear-gradient(135deg, #9333ea, #7c3aed);"><i class="fa-solid fa-pen-nib"></i></div>
+                <div class="card" style="--card-color: #7c3aed; --card-rgb: 124, 58, 237;">
+                    <div class="card-icon" style="background: linear-gradient(135deg, #9333ea, #7c3aed); color:#fff;"><i class="fa-solid fa-pen-nib"></i></div>
                     <h3>Ερωτήσεις Ανάπτυξης</h3>
-                    <p class="description">Ερωτήσεις ανάπτυξης Πρωτοβάθμιας Φροντίδας Υγείας με την ερώτηση και την αναλυτική απάντησή της.</p>
+                    <p class="description">38 θέματα ανάπτυξης Πρωτοβάθμιας Φροντίδας Υγείας με αναλυτικές απαντήσεις.</p>
                     <div class="card-badges">
                         <span class="badge" style="background: rgba(147, 51, 234, 0.12); color: #9333ea;">38 Θέματα</span>
                         <span class="badge" style="background: rgba(37, 99, 235, 0.12); color: #2563eb;">Ερώτηση &amp; Απάντηση</span>
@@ -1752,10 +1871,10 @@
                 </div>
 
                 <!-- CARD 3: Βιβλιοθήκη & Αρχεία Μελέτης -->
-                <div class="card">
-                    <div class="card-icon" style="background: linear-gradient(135deg, #2563eb, #0284c7);"><i class="fa-solid fa-book-open-reader"></i></div>
+                <div class="card" style="--card-color: #0284c7; --card-rgb: 2, 132, 199;">
+                    <div class="card-icon" style="background: linear-gradient(135deg, #2563eb, #0284c7); color:#fff;"><i class="fa-solid fa-book-open-reader"></i></div>
                     <h3>Βιβλιοθήκη &amp; Αρχεία Μελέτης</h3>
-                    <p class="description">Ψηφιακή βιβλιοθήκη Πρωτοβάθμιας Φροντίδας Υγείας με αρχεία PDF, οδηγούς και σημειώσεις για διάβασμα.</p>
+                    <p class="description">56 αρχεία PDF, κλινικοί οδηγοί και σημειώσεις Πρωτοβάθμιας Φροντίδας.</p>
                     <div class="card-badges">
                         <span class="badge" style="background: rgba(37, 99, 235, 0.12); color: #2563eb;">56 Αρχεία</span>
                         <span class="badge" style="background: rgba(236, 72, 153, 0.12); color: #db2777;">PDF &amp; Σημειώσεις</span>
@@ -1784,17 +1903,26 @@
         }
         
         // UNIFIED SEARCH POPUP
-        function openGlobalSearch() {
+        function openGlobalSearch(e) {
+            if (e) e.preventDefault();
+            const input = document.getElementById('homeSearchInput');
+            const q = input ? input.value.trim() : '';
+            const targetUrl = q ? ('search.html?q=' + encodeURIComponent(q)) : 'search.html';
             if (window.innerWidth < 768) {
-                window.location.href = 'search.html';
+                window.location.href = targetUrl;
             } else {
-                window.open('search.html', 'PathologiaUnifiedSearch', 'width=980,height=900,left=150,top=50,resizable=yes,scrollbars=yes');
+                window.open(targetUrl, 'PathologiaUnifiedSearch', 'width=980,height=900,left=150,top=50,resizable=yes,scrollbars=yes');
             }
         }
         document.addEventListener('keydown', (e) => {
             if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
                 e.preventDefault();
-                openGlobalSearch();
+                const input = document.getElementById('homeSearchInput');
+                if (input && document.activeElement !== input) {
+                    input.focus();
+                } else {
+                    openGlobalSearch();
+                }
             }
         });
 
@@ -1818,6 +1946,44 @@
         function switchSpecialtyTab(tabKey) {
             const tabs = ['patho', 'surg', 'pedia', 'proto', 'tools'];
             if (!tabs.includes(tabKey)) tabKey = 'patho';
+
+            const tabThemes = {
+                patho: {
+                    color: '#0284c7', rgb: '2, 132, 199',
+                    grad: 'linear-gradient(90deg, #1e3a8a 0%, #2563eb 33%, #06b6d4 66%, #1e3a8a 100%)',
+                    glint: 'rgba(251, 146, 60, 0.72)'
+                },
+                surg: {
+                    color: '#059669', rgb: '5, 150, 105',
+                    grad: 'linear-gradient(90deg, #0f766e 0%, #16a34a 33%, #65a30d 66%, #0f766e 100%)',
+                    glint: 'rgba(248, 113, 113, 0.68)'
+                },
+                pedia: {
+                    color: '#ea580c', rgb: '234, 88, 12',
+                    grad: 'linear-gradient(90deg, #c2410c 0%, #f97316 33%, #f59e0b 66%, #c2410c 100%)',
+                    glint: 'rgba(56, 189, 248, 0.72)'
+                },
+                proto: {
+                    color: '#dc2626', rgb: '220, 38, 38',
+                    grad: 'linear-gradient(90deg, #991b1b 0%, #dc2626 33%, #f43f5e 66%, #991b1b 100%)',
+                    glint: 'rgba(52, 211, 153, 0.68)'
+                },
+                tools: {
+                    color: '#7c3aed', rgb: '124, 58, 237',
+                    grad: 'linear-gradient(90deg, #4338ca 0%, #6d28d9 33%, #be185d 66%, #4338ca 100%)',
+                    glint: 'rgba(250, 204, 21, 0.75)'
+                }
+            };
+            const searchForm = document.getElementById('homeSearchForm');
+            if (searchForm && tabThemes[tabKey]) {
+                searchForm.style.setProperty('--search-color', tabThemes[tabKey].color);
+                searchForm.style.setProperty('--search-rgb', tabThemes[tabKey].rgb);
+            }
+            const mainTitle = document.getElementById('mainSiteTitle');
+            if (mainTitle && tabThemes[tabKey]) {
+                mainTitle.style.setProperty('--title-grad', tabThemes[tabKey].grad);
+                mainTitle.style.setProperty('--title-glint', tabThemes[tabKey].glint);
+            }
 
             tabs.forEach(t => {
                 const btn = document.getElementById('btn-tab-' + t);
