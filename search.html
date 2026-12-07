@@ -28,7 +28,13 @@
         * { box-sizing: border-box; margin: 0; padding: 0; }
         body {
             font-family: 'Inter', sans-serif;
-            background: #f8fafc;
+            background: #f4f7fb;
+            background-image:
+                radial-gradient(at 10% 10%, rgba(2, 132, 199, 0.08) 0px, transparent 45%),
+                radial-gradient(at 90% 15%, rgba(124, 58, 237, 0.07) 0px, transparent 45%),
+                radial-gradient(at 80% 85%, rgba(5, 150, 105, 0.07) 0px, transparent 45%),
+                radial-gradient(at 15% 85%, rgba(234, 88, 12, 0.06) 0px, transparent 45%);
+            background-attachment: fixed;
             color: #1e293b;
             margin: 0;
             padding: 20px 15px 60px;
@@ -37,23 +43,25 @@
 
         /* Top Navigation Bar */
         .top-navbar {
-            max-width: 950px;
+            max-width: 980px;
             margin: 0 auto 20px auto;
             display: flex;
             align-items: center;
             justify-content: space-between;
-            padding: 10px 16px;
-            background: #ffffff;
-            border-radius: 12px;
-            border: 1px solid #e2e8f0;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+            padding: 12px 20px;
+            background: rgba(255, 255, 255, 0.88);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-radius: 18px;
+            border: 1.5px solid rgba(255, 255, 255, 0.95);
+            box-shadow: 0 10px 28px rgba(15, 23, 42, 0.06);
         }
         .top-nav-title {
             display: flex;
             align-items: center;
             gap: 10px;
-            font-weight: 700;
-            font-size: 1.1rem;
+            font-weight: 800;
+            font-size: 1.08rem;
             color: #0f172a;
         }
         .top-nav-title i {
@@ -63,31 +71,36 @@
         .nav-home-btn {
             display: inline-flex;
             align-items: center;
-            gap: 6px;
-            background: #f1f5f9;
+            gap: 7px;
+            background: #ffffff;
             color: #334155;
             text-decoration: none;
-            padding: 8px 14px;
-            border-radius: 8px;
-            font-size: 0.9rem;
-            font-weight: 600;
-            transition: all 0.2s;
-            border: 1px solid #cbd5e1;
+            padding: 8px 15px;
+            border-radius: 11px;
+            font-size: 0.88rem;
+            font-weight: 700;
+            transition: all 0.25s ease;
+            border: 1.5px solid #e2e8f0;
+            box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
         }
         .nav-home-btn:hover {
-            background: #e2e8f0;
-            color: #0f172a;
+            background: #0f172a;
+            color: #ffffff;
+            border-color: #0f172a;
+            transform: translateY(-1px);
         }
 
         /* Container */
         .search-container {
-            max-width: 950px;
+            max-width: 980px;
             margin: 0 auto;
-            background: #ffffff;
-            padding: 30px;
-            border-radius: 20px;
-            border: 1px solid #e2e8f0;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(24px);
+            -webkit-backdrop-filter: blur(24px);
+            padding: 32px;
+            border-radius: 24px;
+            border: 1.5px solid rgba(255, 255, 255, 0.95);
+            box-shadow: 0 16px 45px rgba(15, 23, 42, 0.07), inset 0 0 0 1px rgba(255, 255, 255, 0.7);
         }
 
         /* Header */
@@ -164,7 +177,7 @@
             user-select: none;
         }
         .radio-label input[type="radio"] {
-            accent-color: #ea580c;
+            accent-color: #b45309;
             width: 17px;
             height: 17px;
         }
@@ -203,9 +216,9 @@
         }
         .adv-search-input:focus {
             outline: none;
-            border-color: #f97316;
+            border-color: #b45309;
             background: #ffffff;
-            box-shadow: 0 0 0 3px rgba(249, 115, 22, 0.15);
+            box-shadow: 0 0 0 3px rgba(180, 83, 9, 0.14);
         }
         .clear-btn {
             position: absolute;
@@ -231,12 +244,12 @@
             margin-top: 10px;
         }
         .adv-search-btn {
-            background: linear-gradient(135deg, #f97316 0%, #ea580c 100%);
+            background: linear-gradient(135deg, #b45309 0%, #d97706 100%);
             color: white;
             border: none;
             padding: 14px 24px;
-            border-radius: 10px;
-            font-size: 1.05rem;
+            border-radius: 12px;
+            font-size: 1.02rem;
             cursor: pointer;
             font-weight: 700;
             flex: 2;
@@ -244,12 +257,12 @@
             align-items: center;
             justify-content: center;
             gap: 8px;
-            box-shadow: 0 4px 14px rgba(234, 88, 12, 0.3);
-            transition: all 0.2s;
+            box-shadow: 0 6px 18px rgba(180, 83, 9, 0.28);
+            transition: all 0.25s ease;
         }
         .adv-search-btn:hover {
-            transform: translateY(-1px);
-            box-shadow: 0 6px 18px rgba(234, 88, 12, 0.4);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 24px rgba(180, 83, 9, 0.36);
             filter: brightness(1.05);
         }
         .clear-all-btn {
@@ -284,30 +297,46 @@
             border-top: 1px solid #e2e8f0;
         }
         .filter-pill {
-            background: #f1f5f9;
-            border: 1px solid #cbd5e1;
-            color: #475569;
-            padding: 8px 16px;
-            border-radius: 25px;
-            font-size: 0.88rem;
-            font-weight: 600;
+            --pill-color: #0f172a;
+            --pill-rgb: 15, 23, 42;
+            background: rgba(255, 255, 255, 0.85);
+            border: 1.5px solid rgba(var(--pill-rgb), 0.22);
+            color: #334155;
+            padding: 8px 15px;
+            border-radius: 999px;
+            font-size: 0.86rem;
+            font-weight: 700;
             cursor: pointer;
-            transition: all 0.2s;
+            transition: all 0.25s ease;
             display: inline-flex;
             align-items: center;
             gap: 7px;
             user-select: none;
         }
         .filter-pill:hover {
-            background: #e2e8f0;
-            color: #0f172a;
+            background: rgba(var(--pill-rgb), 0.1);
+            border-color: var(--pill-color);
+            color: var(--pill-color);
+            transform: translateY(-1px);
         }
         .filter-pill.active {
-            background: #0ea5e9;
-            border-color: #0284c7;
+            background: var(--pill-color);
+            border-color: var(--pill-color);
             color: white;
-            box-shadow: 0 3px 8px rgba(14, 165, 233, 0.3);
+            box-shadow: 0 6px 16px rgba(var(--pill-rgb), 0.3);
         }
+        /* Category-matched Filter Pill Colors */
+        .filter-pill[data-source="ALL"]          { --pill-color: #0f172a; --pill-rgb: 15, 23, 42; }
+        .filter-pill[data-source="mcq"]          { --pill-color: #2563eb; --pill-rgb: 37, 99, 235; }
+        .filter-pill[data-source="larnaka"]      { --pill-color: #0284c7; --pill-rgb: 2, 132, 199; }
+        .filter-pill[data-source="essay"]        { --pill-color: #06b6d4; --pill-rgb: 6, 182, 212; }
+        .filter-pill[data-source="new_book"]     { --pill-color: #1e3a8a; --pill-rgb: 30, 58, 138; }
+        .filter-pill[data-source="surgery"]      { --pill-color: #16a34a; --pill-rgb: 22, 163, 74; }
+        .filter-pill[data-source="pediatrics"]   { --pill-color: #ea580c; --pill-rgb: 234, 88, 12; }
+        .filter-pill[data-source="primary_care"] { --pill-color: #dc2626; --pill-rgb: 220, 38, 38; }
+        .filter-pill[data-source="pharma"]       { --pill-color: #be185d; --pill-rgb: 190, 24, 93; }
+        .filter-pill[data-source="case"]         { --pill-color: #9333ea; --pill-rgb: 147, 51, 234; }
+        .filter-pill[data-source="book"]         { --pill-color: #6d28d9; --pill-rgb: 109, 40, 217; }
         .filter-pill .pill-count {
             background: rgba(0, 0, 0, 0.08);
             padding: 2px 8px;
@@ -510,16 +539,34 @@
             align-items: center;
             gap: 5px;
         }
-        /* Specific Badges */
-        .badge-mcq { background: #e0f2fe; color: #0369a1; border: 1px solid #bae6fd; }
-        .badge-larnaka { background: #fef9c3; color: #854d0e; border: 1px solid #fde047; }
-        .badge-surgery { background: #ccfbf1; color: #0f766e; border: 1px solid #99f6e4; }
-        .badge-pediatrics { background: #ffedd5; color: #c2410c; border: 1px solid #fdba74; }
-        .badge-newbook { background: #fef3c7; color: #b45309; border: 1px solid #fde68a; }
-        .badge-essay { background: #dcfce7; color: #15803d; border: 1px solid #bbf7d0; }
-        .badge-case { background: #ffe4e6; color: #be123c; border: 1px solid #fecdd3; }
-        .badge-book { background: #ede9fe; color: #6d28d9; border: 1px solid #ddd6fe; }
-        .badge-pharma { background: #cffafe; color: #0891b2; border: 1px solid #a5f3fc; }
+        /* Category-Matched Result Card Accent Stripes & Badges */
+        .result-card {
+            border-radius: 16px !important;
+            border-left: 5px solid #cbd5e1 !important;
+            transition: all 0.25s ease !important;
+        }
+        .result-card:has(.badge-mcq)         { border-left-color: #2563eb !important; }
+        .result-card:has(.badge-larnaka)     { border-left-color: #0284c7 !important; }
+        .result-card:has(.badge-essay)       { border-left-color: #06b6d4 !important; }
+        .result-card:has(.badge-newbook)     { border-left-color: #1e3a8a !important; }
+        .result-card:has(.badge-surgery)     { border-left-color: #16a34a !important; }
+        .result-card:has(.badge-pediatrics)  { border-left-color: #ea580c !important; }
+        .result-card:has(.badge-primarycare) { border-left-color: #dc2626 !important; }
+        .result-card:has(.badge-pharma)      { border-left-color: #be185d !important; }
+        .result-card:has(.badge-case)        { border-left-color: #9333ea !important; }
+        .result-card:has(.badge-book)        { border-left-color: #6d28d9 !important; }
+
+        /* Specific Badges (Matched to Homepage 5 Categories) */
+        .badge-mcq         { background: rgba(37, 99, 235, 0.12);  color: #1d4ed8; border: 1px solid rgba(37, 99, 235, 0.28); }
+        .badge-larnaka     { background: rgba(2, 132, 199, 0.12);  color: #0369a1; border: 1px solid rgba(2, 132, 199, 0.28); }
+        .badge-essay       { background: rgba(6, 182, 212, 0.12);  color: #0e7490; border: 1px solid rgba(6, 182, 212, 0.30); }
+        .badge-newbook     { background: rgba(30, 58, 138, 0.12);  color: #1e3a8a; border: 1px solid rgba(30, 58, 138, 0.28); }
+        .badge-surgery     { background: rgba(22, 163, 74, 0.12);  color: #15803d; border: 1px solid rgba(22, 163, 74, 0.28); }
+        .badge-pediatrics  { background: rgba(234, 88, 12, 0.12);  color: #c2410c; border: 1px solid rgba(234, 88, 12, 0.28); }
+        .badge-primarycare { background: rgba(220, 38, 38, 0.12);  color: #b91c1c; border: 1px solid rgba(220, 38, 38, 0.28); }
+        .badge-pharma      { background: rgba(190, 24, 93, 0.12);  color: #be185d; border: 1px solid rgba(190, 24, 93, 0.28); }
+        .badge-case        { background: rgba(147, 51, 234, 0.12); color: #7e22ce; border: 1px solid rgba(147, 51, 234, 0.28); }
+        .badge-book        { background: rgba(109, 40, 217, 0.12); color: #5b21b6; border: 1px solid rgba(109, 40, 217, 0.28); }
 
         /* Pharmacology Card Styling */
         .pharma-card-detail {
