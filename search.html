@@ -1341,6 +1341,7 @@
     <script src="data/pharma_database.js?v=20261208.v1"></script>
     <script src="PROTOVATHMIA/data/themata_protovathmias.js?v=20261208.v1"></script>
     <script src="PROTOVATHMIA/books_manifest.js?v=20261208.v1"></script>
+    <script src="data/pdf_search_index.js?v=20261208.v1"></script>
 
     <!-- Master Unified Search Logic -->
     <script>
@@ -2239,6 +2240,48 @@
                 });
             }
 
+            // 8c. Full-Text Primary Care PDF Pages (window.PDF_PROTO_PAGES_INDEX)
+            if (typeof window !== 'undefined' && Array.isArray(window.PDF_PROTO_PAGES_INDEX)) {
+                window.PDF_PROTO_PAGES_INDEX.forEach((p, idx) => {
+                    const fullText = [p.t || "", p.c || "", p.x || ""].join(" ");
+                    index.push({
+                        id: 'pdf-proto-page-' + (idx + 1),
+                        source: 'proto_book',
+                        sourceLabel: 'ΠΦΥ PDF (Σελ. ' + p.p + ')',
+                        badgeClass: 'badge-primarycare',
+                        badgeIcon: '📄',
+                        chapter: p.c || 'Βιβλιοθήκη ΠΦΥ',
+                        title: (p.t || 'Αρχείο PDF') + ' — Σελ. ' + p.p,
+                        cleanText: fullText,
+                        normText: removeAccents(fullText),
+                        originalItem: { file: p.u + '#page=' + p.p, textSnippet: p.x },
+                        appUrl: p.u + '#page=' + p.p,
+                        type: 'book'
+                    });
+                });
+            }
+
+            // 8d. Full Library PDF Medical Terms Index (window.PDF_LIBRARY_TERMS_INDEX - 1,085 PDFs)
+            if (typeof window !== 'undefined' && Array.isArray(window.PDF_LIBRARY_TERMS_INDEX)) {
+                window.PDF_LIBRARY_TERMS_INDEX.forEach((b, idx) => {
+                    const fullText = [b.t || "", b.c || "", b.s || "", b.k || ""].join(" ");
+                    index.push({
+                        id: 'pdf-lib-' + (idx + 1),
+                        source: 'book',
+                        sourceLabel: 'PDF Βιβλιοθήκη (' + (b.n || '?') + ' σελ.)',
+                        badgeClass: 'badge-book',
+                        badgeIcon: '📕',
+                        chapter: b.c || 'PDF Βιβλιοθήκη',
+                        title: b.t || 'Αρχείο PDF',
+                        cleanText: fullText,
+                        normText: removeAccents(fullText),
+                        originalItem: { file: b.u, textSnippet: b.s || b.k },
+                        appUrl: b.u,
+                        type: 'book'
+                    });
+                });
+            }
+
             // 8. Primary Health Care Questions (protovathmiaQuestions & protovathmiaOpenQuestions)
             const protoMcqSource = (typeof window !== 'undefined' && Array.isArray(window.protovathmiaQuestions)) ? window.protovathmiaQuestions :
                                    (typeof protovathmiaQuestions !== 'undefined' && Array.isArray(protovathmiaQuestions)) ? protovathmiaQuestions : [];
@@ -2512,11 +2555,11 @@
                 btnText = 'Άνοιγμα στην Τράπεζα ΛΑΡΝΑΚΑ';
                 actionIcon = 'fa-landmark';
                 btnClass = 'btn-larnaka-viewer';
-            } else if (item.source === 'surgery') {
+            } else if (item.source && item.source.startsWith('surg_')) {
                 btnText = 'Άνοιγμα στη Χειρουργική';
                 actionIcon = 'fa-hospital-user';
                 btnClass = 'btn-surgery-viewer';
-            } else if (item.source === 'primary_care') {
+            } else if (item.source && item.source.startsWith('proto_')) {
                 btnText = 'Άνοιγμα στην Πρωτοβάθμια Φροντίδα';
                 actionIcon = 'fa-house-chimney-medical';
                 btnClass = 'btn-primarycare-viewer';
@@ -2718,7 +2761,8 @@
                 } 
                 else if (item.type === 'book') {
                     let directPdf = (item.originalItem && item.originalItem.file) ? encodeURI(item.originalItem.file) : item.appUrl;
-                    out += `<div class="full-question-box"><strong>${item.chapter}</strong><br>${item.title}</div>`;
+                    let snippetBox = (item.originalItem && item.originalItem.textSnippet) ? `<div style="margin-top:8px; font-size:0.9rem; color:#334155; line-height:1.55;">${highlightTerms(item.originalItem.textSnippet, currentSearchTerms)}</div>` : '';
+                    out += `<div class="full-question-box"><strong>${item.chapter}</strong><br>${item.title}${snippetBox}</div>`;
                     out += `<div class="full-answer-box">
                         <p style="margin-bottom:12px; color:#475569;">Το αρχείο είναι διαθέσιμο για προβολή στη Βιβλιοθήκη με αυτόματη επιλογή κεφαλαίου στις μπάρες ή για άμεσο άνοιγμα του αρχείου PDF στον browser.</p>
                         <div style="display:flex; flex-wrap:wrap; gap:10px;">
