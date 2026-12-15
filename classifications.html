@@ -344,6 +344,81 @@
       color: var(--muted);
       font-size: 15px;
     }
+    .extra-tbl-title {
+      margin: 22px 0 10px;
+      font-size: 15.5px;
+      font-weight: 800;
+      color: var(--ink);
+    }
+    .intro-box {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 15px;
+      margin: 0 0 18px;
+      font-size: 13.5px;
+      color: #334155;
+      line-height: 1.55;
+    }
+    .intro-box p { margin: 0 0 8px; }
+    .intro-box p:last-child { margin: 0; }
+    .img-gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 14px;
+      margin-top: 12px;
+    }
+    .img-card {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px;
+      text-align: center;
+    }
+    .img-card img {
+      width: 100%;
+      max-height: 360px;
+      object-fit: contain;
+      background: #fff;
+      border-radius: 8px;
+      border: 1px solid #e2e8f0;
+      cursor: zoom-in;
+    }
+    .img-cap {
+      margin-top: 8px;
+      font-size: 12.5px;
+      color: #334155;
+      text-align: left;
+      line-height: 1.4;
+    }
+    .src-box {
+      margin-top: 16px;
+      padding: 10px 14px;
+      background: #f1f5f9;
+      border-radius: 10px;
+      font-size: 12.5px;
+      color: #475569;
+      line-height: 1.45;
+    }
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(15,23,42,0.88);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 9999;
+      padding: 20px;
+      cursor: zoom-out;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox img {
+      max-width: 96vw;
+      max-height: 92vh;
+      border-radius: 10px;
+      background: #fff;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+    }
   </style>
 </head>
 <body>
@@ -389,6 +464,10 @@
     <div id="content"></div>
   </main>
 
+  <div class="lightbox" id="lightbox" onclick="this.classList.remove('open')">
+    <img id="lightboxImg" src="" alt="Μεγέθυνση εικόνας" />
+  </div>
+
   <script src="classifications_data.js"></script>
   <script>
     const DATA = window.CLASSIFICATIONS_DATA || [];
@@ -415,7 +494,7 @@
       state.itemId = null;
       state.query = "";
       searchEl.value = "";
-      render();
+render();
     });
 
     organSelect.addEventListener("change", () => {
@@ -423,14 +502,14 @@
       state.itemId = null;
       state.query = "";
       searchEl.value = "";
-      render();
+render();
     });
 
     diseaseSelect.addEventListener("change", () => {
       state.itemId = diseaseSelect.value || null;
       state.query = "";
       searchEl.value = "";
-      render();
+render();
       if (state.itemId) window.scrollTo({ top: 0, behavior: "smooth" });
     });
 
@@ -466,7 +545,7 @@
 
     searchEl.addEventListener("input", () => {
       state.query = searchEl.value.trim().toLowerCase();
-      render();
+render();
     });
 
     function goHome() { state.spec = null; state.organ = null; state.itemId = null; state.query = ""; searchEl.value = ""; render(); }
@@ -475,7 +554,7 @@
     function goItem(id) {
       const it = DATA.find(x => x.id === id);
       if (it) { state.spec = it.specialty; state.organ = it.organ; state.itemId = id; state.query = ""; searchEl.value = ""; }
-      render();
+render();
       window.scrollTo({ top: 0, behavior: "smooth" });
     }
 
@@ -527,10 +606,31 @@
       if (state.itemId) {
         const it = DATA.find(x => x.id === state.itemId);
         const sp = SPECS[it.specialty];
-        const rowsHtml = it.rows.map(r =>
-          `<tr class="lvl-${r.level || 'info'}">` + r.cells.map(c => `<td>${escapeHtml(c)}</td>`).join("") + `</tr>`
-        ).join("");
-        const colsHtml = it.columns.map(c => `<th>${escapeHtml(c)}</th>`).join("");
+        const cellFmt = (c) => it.richHtml ? String(c).replace(/\n/g, "<br>") : escapeHtml(c);
+        const renderTable = (cols, rws) => `
+          <div class="tbl-wrap">
+            <table>
+              <thead><tr>${cols.map(c => `<th>${cellFmt(c)}</th>`).join("")}</tr></thead>
+              <tbody>${rws.map(r => `<tr class="lvl-${r.level || 'info'}">` + r.cells.map(c => `<td>${cellFmt(c)}</td>`).join("") + `</tr>`).join("")}</tbody>
+            </table>
+          </div>`;
+        const introHtml = (it.intro && it.intro.length)
+          ? `<div class="intro-box">${it.intro.map(p => `<p>${p}</p>`).join("")}</div>` : "";
+        const extraHtml = (it.extraTables && it.extraTables.length)
+          ? it.extraTables.map(tb => `<h3 class="extra-tbl-title">${escapeHtml(tb.title)}</h3>` + renderTable(tb.columns, tb.rows)).join("") : "";
+        const algHtml = (it.algorithms && it.algorithms.length)
+          ? `<div class="intro-box" style="margin-top:16px;border-left:4px solid #0284c7;"><strong>Αλγόριθμοι / Διαγράμματα:</strong><ul style="margin:6px 0 0 18px;padding:0;">${it.algorithms.map(a => `<li style="margin:4px 0;">${a}</li>`).join("")}</ul></div>` : "";
+        const imgsHtml = (it.images && it.images.length)
+          ? `<h3 class="extra-tbl-title"><i class="fa-solid fa-images"></i> Πίνακες, Διαγράμματα &amp; Αλγόριθμοι (${it.images.length})</h3>
+             <div class="img-gallery">${it.images.map(im => `
+               <div class="img-card">
+                 <img src="${escapeHtml(im.file)}" alt="${escapeHtml(im.caption)}" loading="lazy" onclick="openZoom('${escapeAttr(im.file)}')" />
+                 <div class="img-cap"><span class="pill" style="margin:0 6px 4px 0;">${escapeHtml(im.kind)}</span>${escapeHtml(im.caption)}</div>
+               </div>`).join("")}
+             </div>` : "";
+        const srcHtml = (it.sources && it.sources.length)
+          ? `<div class="src-box"><strong>Βιβλιογραφικές Πηγές:</strong> ${it.sources.map(s => escapeHtml(s)).join(" · ")}</div>` : "";
+
         contentEl.innerHTML = `
           <button class="btn-back" onclick="goOrgan('${escapeAttr(it.organ)}')"><i class="fa-solid fa-arrow-left"></i> Πίσω στο: ${escapeHtml(it.organ)}</button>
           <div class="detail-box">
@@ -540,14 +640,14 @@
               <p class="detail-sub">${escapeHtml(it.subtitle)}</p>
               <span class="pill">${escapeHtml(it.tag)}</span>
             </div>
-            <p class="detail-summary">${escapeHtml(it.summary)}</p>
-            <div class="tbl-wrap">
-              <table>
-                <thead><tr>${colsHtml}</tr></thead>
-                <tbody>${rowsHtml}</tbody>
-              </table>
-            </div>
+            <p class="detail-summary">${it.richHtml ? it.summary : escapeHtml(it.summary)}</p>
+            ${introHtml}
+            ${renderTable(it.columns, it.rows)}
+            ${extraHtml}
+            ${algHtml}
+            ${imgsHtml}
             ${it.pearl ? `<div class="pearl"><i class="fa-solid fa-lightbulb"></i> ${it.pearl}</div>` : ""}
+            ${srcHtml}
           </div>
         `;
         return;
@@ -624,8 +724,12 @@
         </button>
       `;
     }
-
-    render();
+render();
+      function openZoom(src) {
+      const lb = document.getElementById("lightbox");
+      document.getElementById("lightboxImg").src = src;
+      lb.classList.add("open");
+    }
   </script>
 </body>
 </html>
