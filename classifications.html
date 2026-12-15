@@ -122,6 +122,54 @@
     }
     .dd-group select:disabled { background: #e2e8f0; color: #64748b; cursor: not-allowed; }
 
+    /* Surgery Mode Toggle: Ταξινομήσεις & Σκορ vs Χειρουργικές Τεχνικές */
+    .kind-bar {
+      display: none;
+      gap: 10px;
+      margin-top: 12px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    .kind-bar.visible { display: flex; }
+    .kind-btn {
+      flex: 1;
+      min-width: 220px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 11px 16px;
+      border-radius: 12px;
+      border: 1.5px solid rgba(255,255,255,0.28);
+      background: rgba(255,255,255,0.12);
+      color: #f0fdfa;
+      font-size: 13.5px;
+      font-weight: 800;
+      letter-spacing: 0.03em;
+      cursor: pointer;
+      transition: background .15s, color .15s, border-color .15s, transform .12s, box-shadow .15s;
+    }
+    .kind-btn:hover { background: rgba(255,255,255,0.22); transform: translateY(-1px); }
+    .kind-btn.active {
+      background: #ffffff;
+      color: var(--teal-dark);
+      border-color: #ffffff;
+      box-shadow: 0 6px 18px -6px rgba(0,0,0,0.28);
+    }
+    .kind-btn.active.tech { color: #b91c1c; }
+    .kind-count {
+      background: rgba(15,23,42,0.12);
+      color: inherit;
+      font-size: 11.5px;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 999px;
+    }
+    .kind-btn:not(.active) .kind-count {
+      background: rgba(255,255,255,0.22);
+      color: #ffffff;
+    }
+
     main { max-width: 1060px; margin: 0 auto; padding: 20px 16px 64px; }
     .breadcrumbs { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; font-size: 13px; color: var(--muted); }
     .crumb {
@@ -483,11 +531,23 @@
           </select>
         </div>
         <div class="dd-group">
-          <label for="diseaseSelect"><i class="fa-solid fa-notes-medical"></i> 4. Ταξινόμηση (Τίτλος)</label>
+          <label for="diseaseSelect" id="diseaseSelectLabel"><i class="fa-solid fa-notes-medical"></i> 4. Ταξινόμηση (Τίτλος)</label>
           <select id="diseaseSelect" disabled>
             <option value="">— Επίλεξε πρώτα ασθένεια —</option>
           </select>
         </div>
+      </div>
+      <div class="kind-bar" id="surgKindBar" role="tablist" aria-label="Τύπος χειρουργικού περιεχομένου">
+        <button type="button" class="kind-btn active" id="btnKindCls" data-kind="classification" role="tab" aria-selected="true">
+          <i class="fa-solid fa-table-list"></i>
+          <span>ΤΑΞΙΝΟΜΗΣΕΙΣ &amp; ΣΚΟΡ</span>
+          <span class="kind-count" id="cntKindCls">0</span>
+        </button>
+        <button type="button" class="kind-btn tech" id="btnKindTech" data-kind="technique" role="tab" aria-selected="false">
+          <i class="fa-solid fa-scissors"></i>
+          <span>ΧΕΙΡΟΥΡΓΙΚΕΣ ΤΕΧΝΙΚΕΣ</span>
+          <span class="kind-count" id="cntKindTech">0</span>
+        </button>
       </div>
     </div>
   </header>
@@ -511,7 +571,8 @@
       surgery:   { key: "surgery",   label: "Χειρουργική", icon: "fa-user-doctor", desc: "Στόμαχος & Δωδεκαδάκτυλο (22 συστήματα), Ήπαρ/Χοληφόρα, Πάγκρεας, Έντερο, Αγγεία, Τραύμα, Μαστός." }
     };
 
-    const state = { spec: null, organ: null, disease: null, itemId: null, query: "" };
+    const state = { spec: null, kind: "classification", organ: null, disease: null, itemId: null, query: "" };
+    const getKind = (it) => (it && it.kind === "technique" ? "technique" : "classification");
     const contentEl = document.getElementById("content");
     const crumbsEl = document.getElementById("breadcrumbs");
     const searchEl = document.getElementById("searchInput");
@@ -520,6 +581,12 @@
     const organSelect = document.getElementById("organSelect");
     const diseaseCatSelect = document.getElementById("diseaseCatSelect");
     const diseaseSelect = document.getElementById("diseaseSelect");
+    const diseaseSelectLabel = document.getElementById("diseaseSelectLabel");
+    const surgKindBar = document.getElementById("surgKindBar");
+    const btnKindCls = document.getElementById("btnKindCls");
+    const btnKindTech = document.getElementById("btnKindTech");
+    const cntKindCls = document.getElementById("cntKindCls");
+    const cntKindTech = document.getElementById("cntKindTech");
 
     // Derive clean disease group (from tags[0] or smart fallback) WITHOUT modifying original titles!
     function getDisease(it) {
@@ -560,7 +627,9 @@
     document.getElementById("totalBadge").textContent = `${DATA.length} Συστήματα (${pathCnt} Παθ. · ${surgCnt} Χειρ.)`;
 
     specSelect.addEventListener("change", () => {
-      state.spec = specSelect.value || null; state.organ = null; state.disease = null; state.itemId = null; state.query = ""; searchEl.value = ""; render();
+      state.spec = specSelect.value || null;
+      if (state.spec !== "surgery") state.kind = "classification";
+      state.organ = null; state.disease = null; state.itemId = null; state.query = ""; searchEl.value = ""; render();
     });
     organSelect.addEventListener("change", () => {
       state.organ = organSelect.value || null; state.disease = null; state.itemId = null; state.query = ""; searchEl.value = ""; render();
@@ -575,46 +644,80 @@
     searchEl.addEventListener("input", () => {
       state.query = searchEl.value.trim().toLowerCase(); render();
     });
+    [btnKindCls, btnKindTech].forEach(btn => {
+      btn.addEventListener("click", () => {
+        const nextKind = btn.dataset.kind;
+        if (state.kind === nextKind) return;
+        state.kind = nextKind;
+        state.disease = null;
+        state.itemId = null;
+        state.query = "";
+        searchEl.value = "";
+        if (state.organ && !DATA.some(x => x.specialty === "surgery" && getKind(x) === state.kind && x.organ === state.organ)) {
+          state.organ = null;
+        }
+        render();
+      });
+    });
 
     function syncDropdowns() {
       specSelect.value = state.spec || "";
       alphaSelect.value = state.itemId || "";
+      const isSurg = state.spec === "surgery";
+      surgKindBar.classList.toggle("visible", isSurg);
+      if (isSurg) {
+        const baseScope = state.organ
+          ? DATA.filter(x => x.specialty === "surgery" && x.organ === state.organ)
+          : DATA.filter(x => x.specialty === "surgery");
+        cntKindCls.textContent = baseScope.filter(x => getKind(x) === "classification").length;
+        cntKindTech.textContent = baseScope.filter(x => getKind(x) === "technique").length;
+        btnKindCls.classList.toggle("active", state.kind === "classification");
+        btnKindCls.setAttribute("aria-selected", String(state.kind === "classification"));
+        btnKindTech.classList.toggle("active", state.kind === "technique");
+        btnKindTech.setAttribute("aria-selected", String(state.kind === "technique"));
+      }
+      diseaseSelectLabel.innerHTML = (isSurg && state.kind === "technique")
+        ? `<i class="fa-solid fa-scissors"></i> 4. Τεχνική (Τίτλος)`
+        : `<i class="fa-solid fa-notes-medical"></i> 4. Ταξινόμηση (Τίτλος)`;
+
       if (!state.spec) {
         organSelect.disabled = true; organSelect.innerHTML = `<option value="">— Επίλεξε πρώτα ειδικότητα —</option>`;
         diseaseCatSelect.disabled = true; diseaseCatSelect.innerHTML = `<option value="">— Επίλεξε πρώτα σύστημα —</option>`;
         diseaseSelect.disabled = true; diseaseSelect.innerHTML = `<option value="">— Επίλεξε πρώτα ασθένεια —</option>`;
         return;
       }
-      const organs = [...new Set(DATA.filter(x => x.specialty === state.spec).map(x => x.organ))];
-      organSelect.disabled = false;
-      organSelect.innerHTML = `<option value="">— Επίλεξε σύστημα / όργανο (${organs.length}) —</option>` +
-        organs.map(o => `<option value="${escapeHtml(o)}">${escapeHtml(o)}</option>`).join("");
+      const specPool = DATA.filter(x => x.specialty === state.spec && (!isSurg || getKind(x) === state.kind));
+      const organs = [...new Set(specPool.map(x => x.organ))];
+      organSelect.disabled = organs.length === 0;
+      organSelect.innerHTML = organs.length
+        ? `<option value="">— Επίλεξε σύστημα / όργανο (${organs.length}) —</option>` + organs.map(o => `<option value="${escapeHtml(o)}">${escapeHtml(o)}</option>`).join("")
+        : `<option value="">— Δεν υπάρχουν ακόμη καταχωρήσεις —</option>`;
       organSelect.value = state.organ || "";
       if (!state.organ) {
         diseaseCatSelect.disabled = true; diseaseCatSelect.innerHTML = `<option value="">— Επίλεξε πρώτα σύστημα —</option>`;
         diseaseSelect.disabled = true; diseaseSelect.innerHTML = `<option value="">— Επίλεξε πρώτα ασθένεια —</option>`;
         return;
       }
-      const organItems = DATA.filter(x => x.specialty === state.spec && x.organ === state.organ);
+      const organItems = specPool.filter(x => x.organ === state.organ);
       const diseases = [...new Set(organItems.map(getDisease))].sort((a, b) => a.localeCompare(b, "el"));
-      diseaseCatSelect.disabled = false;
+      diseaseCatSelect.disabled = diseases.length === 0;
       diseaseCatSelect.innerHTML = `<option value="">— Όλες οι ασθένειες (${diseases.length}) —</option>` +
         diseases.map(d => `<option value="${escapeHtml(d)}">${escapeHtml(d)}</option>`).join("");
       diseaseCatSelect.value = state.disease || "";
 
       const clsItems = state.disease ? organItems.filter(x => getDisease(x) === state.disease) : organItems;
-      diseaseSelect.disabled = false;
-      diseaseSelect.innerHTML = `<option value="">— Επίλεξε ταξινόμηση (${clsItems.length}) —</option>` +
+      diseaseSelect.disabled = clsItems.length === 0;
+      diseaseSelect.innerHTML = `<option value="">— Επίλεξε ${(isSurg && state.kind === "technique") ? 'τεχνική' : 'ταξινόμηση'} (${clsItems.length}) —</option>` +
         clsItems.map(it => `<option value="${it.id}">${escapeHtml(it.title)}</option>`).join("");
       diseaseSelect.value = state.itemId || "";
     }
 
-    function goHome() { state.spec = null; state.organ = null; state.disease = null; state.itemId = null; state.query = ""; searchEl.value = ""; render(); }
-    function goSpec(s) { state.spec = s; state.organ = null; state.disease = null; state.itemId = null; state.query = ""; searchEl.value = ""; render(); }
+    function goHome() { state.spec = null; state.kind = "classification"; state.organ = null; state.disease = null; state.itemId = null; state.query = ""; searchEl.value = ""; render(); }
+    function goSpec(s) { state.spec = s; if (s !== "surgery") state.kind = "classification"; state.organ = null; state.disease = null; state.itemId = null; state.query = ""; searchEl.value = ""; render(); }
     function goOrgan(o) { state.organ = o; state.disease = null; state.itemId = null; state.query = ""; searchEl.value = ""; render(); }
     function goItem(id) {
       const it = DATA.find(x => x.id === id);
-      if (it) { state.spec = it.specialty; state.organ = it.organ; state.disease = getDisease(it); state.itemId = id; state.query = ""; searchEl.value = ""; }
+      if (it) { state.spec = it.specialty; state.kind = getKind(it); state.organ = it.organ; state.disease = getDisease(it); state.itemId = id; state.query = ""; searchEl.value = ""; }
       render();
       window.scrollTo({ top: 0, behavior: "smooth" });
     }
@@ -766,21 +869,23 @@
         return;
       }
 
-      // Step 3: Classifications within chosen Organ (optionally filtered by Disease!)
+      // Step 3: Classifications or Surgical Techniques within chosen Organ (optionally filtered by Disease!)
       if (state.spec && state.organ) {
-        const list = DATA.filter(x => x.specialty === state.spec && x.organ === state.organ && (!state.disease || getDisease(x) === state.disease));
+        const isTech = state.spec === "surgery" && state.kind === "technique";
+        const list = DATA.filter(x => x.specialty === state.spec && (state.spec !== "surgery" || getKind(x) === state.kind) && x.organ === state.organ && (!state.disease || getDisease(x) === state.disease));
         contentEl.innerHTML = `
           <button class="btn-back" onclick="goSpec('${state.spec}')"><i class="fa-solid fa-arrow-left"></i> Πίσω στα Συστήματα (${SPECS[state.spec].label})</button>
-          <p class="step-label">Επίλεξε Ταξινόμηση${state.disease ? ' — ' + escapeHtml(state.disease) : ''} (${list.length})</p>
-          <div class="grid">${list.map(it => itemCard(it, false)).join("")}</div>
+          <p class="step-label">${isTech ? 'Επίλεξε Χειρουργική Τεχνική' : 'Επίλεξε Ταξινόμηση'}${state.disease ? ' — ' + escapeHtml(state.disease) : ''} (${list.length})</p>
+          ${list.length ? `<div class="grid">${list.map(it => itemCard(it, false)).join("")}</div>` : `<div class="empty"><i class="fa-solid fa-scissors" style="font-size:28px;color:#0d9488;display:block;margin-bottom:10px;"></i>Δεν έχουν προστεθεί ακόμη χειρουργικές τεχνικές για το όργανο αυτό.<br><span style="font-size:13px;">Είναι έτοιμο να δεχτεί Billroth I/II, Roux-en-Y, Nissen, Graham patch κ.λπ.</span></div>`}
         `;
         return;
       }
 
-      // Step 2: Organs within Specialty
+      // Step 2: Organs within Specialty (filtered by kind in Surgery)
       if (state.spec) {
         const sp = SPECS[state.spec];
-        const items = DATA.filter(x => x.specialty === state.spec);
+        const isTech = state.spec === "surgery" && state.kind === "technique";
+        const items = DATA.filter(x => x.specialty === state.spec && (state.spec !== "surgery" || getKind(x) === state.kind));
         const organMap = new Map();
         items.forEach(it => {
           if (!organMap.has(it.organ)) organMap.set(it.organ, { name: it.organ, icon: it.organIcon, count: 0, sample: [] });
@@ -790,17 +895,23 @@
         });
         contentEl.innerHTML = `
           <button class="btn-back" onclick="goHome()"><i class="fa-solid fa-arrow-left"></i> Πίσω στις Ειδικότητες</button>
-          <p class="step-label">Βήμα 2 / 3 — Επίλεξε Σύστημα / Όργανο (${sp.label})</p>
+          <p class="step-label">Βήμα 2 / 3 — Επίλεξε Σύστημα / Όργανο (${sp.label}${isTech ? ' · Χειρουργικές Τεχνικές' : ''})</p>
+          ${organMap.size ? `
           <div class="grid">
             ${Array.from(organMap.values()).map(o => `
               <button class="card" onclick="goOrgan('${escapeAttr(o.name)}')">
                 <div class="card-icon organ-icon"><i class="fa-solid ${o.icon}"></i></div>
                 <h3>${escapeHtml(o.name)}</h3>
                 <p>${escapeHtml(o.sample.join(" · "))}</p>
-                <span class="pill ${state.spec === 'pathology' ? 'path' : 'surg'}">${o.count} ${o.count === 1 ? 'ταξινόμηση' : 'ταξινομήσεις'}</span>
+                <span class="pill ${state.spec === 'pathology' ? 'path' : 'surg'}">${o.count} ${isTech ? (o.count === 1 ? 'τεχνική' : 'τεχνικές') : (o.count === 1 ? 'ταξινόμηση' : 'ταξινομήσεις')}</span>
               </button>
             `).join("")}
-          </div>
+          </div>` : `
+          <div class="empty">
+            <i class="fa-solid fa-scissors" style="font-size:32px;color:#0d9488;display:block;margin-bottom:10px;"></i>
+            <strong>Ενότητα «Χειρουργικές Τεχνικές» έτοιμη!</strong><br>
+            <span style="font-size:13.5px;color:#64748b;">Μόλις προσθέσεις τις τεχνικές (π.χ. Στόμαχος: Billroth I/II, Roux-en-Y, Nissen, Graham patch), θα εμφανίζονται αυτόματα εδώ ανά όργανο και στην αλφαβητική λίστα επωνύμων.</span>
+          </div>`}
         `;
         return;
       }
