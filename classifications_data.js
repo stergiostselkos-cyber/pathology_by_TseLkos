@@ -159,7 +159,28 @@ window.CLASSIFICATIONS_DATA = [
       "Csendes A, et al. Surgical treatment of high gastric ulcer. Am J Surg 1978.",
       "Townsend CM, et al. Sabiston Textbook of Surgery — Stomach (πηγή του NotebookLM)."
     ],
-    "richHtml": true
+    "richHtml": true,
+    "order": 1,
+    "verification": [
+      {
+        "type": "ok",
+        "text": "Τύποι I–V, εντόπιση και έκκριση οξέος: σύμφωνα με την τροποποιημένη ταξινόμηση (Johnson 1965· Csendes, Τύπος IV· Τύπος V από ΜΣΑΦ)."
+      },
+      {
+        "type": "fix",
+        "text": "Τύπος V «συνήθως προς το μείζον τόξο»: αφαιρέθηκε η διευκρίνιση — τα έλκη από ΜΣΑΦ εντοπίζονται οπουδήποτε, συχνότερα στο άντρο."
+      },
+      {
+        "type": "note",
+        "text": "Το ποσοστό κακοήθειας 6%–14% στα διατρηθέντα γαστρικά έλκη προέρχεται από τις πηγές του NotebookLM· σε άλλες σειρές αναφέρονται ποσοστά 4%–16%."
+      }
+    ],
+    "tags": [
+      "Καλοήθες γαστρικό έλκος",
+      "Επιλογή επέμβασης",
+      "Τύποι I–V"
+    ],
+    "abbreviations": []
   },
   {
     "id": "STOM_02",
@@ -319,7 +340,28 @@ window.CLASSIFICATIONS_DATA = [
       "Laine L, Peterson WL. Bleeding peptic ulcer. N Engl J Med 1994;331:717–27.",
       "de Groot NL, et al. Reassessment of the Forrest classification. Endoscopy 2014;46:46–52."
     ],
-    "richHtml": true
+    "richHtml": true,
+    "order": 2,
+    "verification": [
+      {
+        "type": "ok",
+        "text": "Κατηγορίες Ia–III και περιγραφές: σύμφωνες με τη διεθνή βιβλιογραφία."
+      },
+      {
+        "type": "add",
+        "text": "Προστέθηκαν τα ποσοστά επαναιμορραγίας χωρίς ενδοσκοπική θεραπεία κατά Laine & Peterson (55% / 43% / 22% / 10% / 5%), που είναι τα πιο διαδεδομένα."
+      },
+      {
+        "type": "fix",
+        "text": "Forrest Ib «10% (υψηλός κίνδυνος)»: το 10% είναι το κατώτερο όριο· σε άλλες σειρές φτάνει το 27% ή συνυπολογίζεται με το Ia (55%). Γράφτηκε εύρος."
+      }
+    ],
+    "tags": [
+      "Αιμορραγία πεπτικού έλκους",
+      "Ενδοσκοπική διαστρωμάτωση",
+      "Ia – III"
+    ],
+    "abbreviations": []
   },
   {
     "id": "STOM_03",
@@ -630,7 +672,32 @@ window.CLASSIFICATIONS_DATA = [
       "Blatchford O, et al. Lancet 2000;356:1318–21.",
       "Rockall TA, et al. Gut 1996;38:316–21."
     ],
-    "richHtml": true
+    "richHtml": true,
+    "order": 3,
+    "verification": [
+      {
+        "type": "add",
+        "text": "Πίνακας 1: συμπληρώθηκαν οι ακριβείς τιμές και βαθμοί του GBS (το κείμενο έδινε μόνο εύρος βαθμών)."
+      },
+      {
+        "type": "fix",
+        "text": "AIMS65: το κείμενο έγραφε «Λευκωματίνη» χωρίς όριο· προστέθηκε το όριο < 3,0 g/dL και διευκρινίστηκε η διαταραχή συνείδησης (GCS < 14). Η ηλικία στην αρχική μελέτη αναφέρεται ως «> 65» και αλλού ως «≥ 65»· γράφτηκε ≥ 65."
+      },
+      {
+        "type": "ok",
+        "text": "Rockall: κατηγορίες βαθμολόγησης και θνητότητα ~41% για ≥ 8 σύμφωνες με την αρχική δημοσίευση (Rockall 1996)."
+      },
+      {
+        "type": "add",
+        "text": "Σχήμα 1: θνητότητα ανά βαθμό AIMS65 από μελέτη επικύρωσης 251 ασθενών (3% / 7,8% / 20% / 36% / 40%)."
+      }
+    ],
+    "tags": [
+      "Αιμορραγία ανώτερου πεπτικού",
+      "Διαλογή στα ΤΕΠ",
+      "Πρόβλεψη θνητότητας"
+    ],
+    "abbreviations": []
   },
   {
     "id": "STOM_04",
@@ -753,7 +820,28 @@ window.CLASSIFICATIONS_DATA = [
       "Kurokawa Y, et al. JCOG9502, Br J Surg 2015;102:341–8.",
       "AJCC Cancer Staging Manual, 8th ed. (2017)."
     ],
-    "richHtml": true
+    "richHtml": true,
+    "order": 4,
+    "verification": [
+      {
+        "type": "ok",
+        "text": "Όρια ζωνών (1–5 cm άνωθεν, 1 cm άνωθεν–2 cm κάτωθεν, 2–5 cm κάτωθεν): σύμφωνα με την αρχική ταξινόμηση (Siewert & Stein 1998)."
+      },
+      {
+        "type": "fix",
+        "text": "Τύπος II: συμπληρώθηκε ότι κατά την 8η έκδοση AJCC οι όγκοι με επίκεντρο ≤ 2 cm εντός του στομάχου σταδιοποιούνται ως καρκίνος <b>οισοφάγου</b> (το κείμενο δεν το ανέφερε ρητά)."
+      },
+      {
+        "type": "note",
+        "text": "Η αναφερόμενη ιαπωνική μελέτη είναι η JCOG9502 (Sasako 2006, Kurokawa 2015)."
+      }
+    ],
+    "tags": [
+      "Καρκίνος ΓΟΣ",
+      "Επιλογή προσπέλασης",
+      "Τύποι I–III"
+    ],
+    "abbreviations": []
   },
   {
     "id": "STOM_05",
@@ -972,7 +1060,28 @@ window.CLASSIFICATIONS_DATA = [
       "PMC5633559 — Validation of AJCC 8th edition changes for stage III gastric cancer.",
       "PMC6002446 — 8th vs 7th edition (μετακινήσεις σταδίων)."
     ],
-    "richHtml": true
+    "richHtml": true,
+    "order": 5,
+    "verification": [
+      {
+        "type": "fix",
+        "text": "Η ομαδοποίηση σταδίων του κειμένου ακολουθούσε την <b>7η</b> έκδοση (π.χ. T4a N2 και T4b N0 στο IIIB, N3 χωρίς διάκριση). Ξαναγράφτηκε κατά την <b>8η</b> έκδοση: T4b N0 και T4a N2 → IIIA· T4a N3a και T4b N2 → IIIB· T1 N3b, T2 N3b → IIIB· T3 N3b → IIIC."
+      },
+      {
+        "type": "fix",
+        "text": "Ορολογία: «ιδίως χορίου» → <b>ιδίου χορίου</b> (lamina propria)· «ιδίως μυϊκός χιτώνας» → <b>ίδιος μυϊκός χιτώνας</b> (muscularis propria)."
+      },
+      {
+        "type": "ok",
+        "text": "Ορισμοί T, N (1–2, 3–6, 7–15, ≥ 16) και ελάχιστος αριθμός 15 λεμφαδένων: σύμφωνοι με την 8η έκδοση."
+      }
+    ],
+    "tags": [
+      "Γαστρικός καρκίνος",
+      "Σταδιοποίηση",
+      "cTNM · pTNM · ypTNM"
+    ],
+    "abbreviations": []
   },
   {
     "id": "STOM_06",
@@ -1153,7 +1262,32 @@ window.CLASSIFICATIONS_DATA = [
       "Songun I, et al. Lancet Oncol 2010;11:439–49 (Dutch D1D2, 15 έτη).",
       "Sasako M, et al. N Engl J Med 2008;359:453–62 (JCOG9501)."
     ],
-    "richHtml": true
+    "richHtml": true,
+    "order": 6,
+    "verification": [
+      {
+        "type": "fix",
+        "text": "Το κείμενο όριζε D1 = σταθμοί 1–6 και D2 = D1 + 7–12 (παλαιός ορισμός ανά εντόπιση). Από το 2010 οι ιαπωνικές οδηγίες ορίζουν τα επίπεδα <b>ανά είδος γαστρεκτομής</b>: ο σταθμός 7 ανήκει στη D1, ο σταθμός 10 δεν ανήκει πλέον στη D2 της ολικής γαστρεκτομής (2018). Ο Πίνακας 2 ακολουθεί τον σύγχρονο ορισμό."
+      },
+      {
+        "type": "fix",
+        "text": "Ιταλική μελέτη: η θνητότητα 3,0% αφορούσε την ομάδα <b>D1</b>· στη D2 ήταν <b>2,2%</b> (νοσηρότητα 12,0% vs 17,9%, χωρίς σημαντική διαφορά)."
+      },
+      {
+        "type": "ok",
+        "text": "Ολλανδική μελέτη (15ετής παρακολούθηση): θάνατοι από γαστρικό καρκίνο 48% (D1) vs 37% (D2)· συνολική επιβίωση 21% vs 29%."
+      },
+      {
+        "type": "note",
+        "text": "Η αναφορά του κειμένου για «11ετή επιβίωση 47% vs 33% (P = 0,018)» στην υποομάδα χωρίς σπληνεκτομή/παγκρεατεκτομή δεν επαληθεύτηκε σε πρωτότυπη πηγή και παραλείφθηκε."
+      }
+    ],
+    "tags": [
+      "Γαστρικός καρκίνος",
+      "Λεμφαδενικοί σταθμοί 1–16",
+      "D1 · D1+ · D2"
+    ],
+    "abbreviations": []
   },
   {
     "id": "STOM_07",
@@ -1339,7 +1473,32 @@ window.CLASSIFICATIONS_DATA = [
       "Miettinen M, Lasota J. Semin Diagn Pathol 2006;23:70–83.",
       "Joensuu H, et al. JAMA 2012;307:1265–72 (SSG XVIII)."
     ],
-    "richHtml": true
+    "richHtml": true,
+    "order": 7,
+    "verification": [
+      {
+        "type": "ok",
+        "text": "Ταξινόμηση Kim (Τύποι I–IV): Kim HH, World J Gastrointest Endosc 2015;7:192–205."
+      },
+      {
+        "type": "ok",
+        "text": "Ποσοστά Miettinen–Lasota για γαστρικά GIST (0 / 1,9 / 3,6 / 12 / 0 / 16 / 55 / 86%): επιβεβαιώθηκαν."
+      },
+      {
+        "type": "add",
+        "text": "Προστέθηκε ότι η <b>ρήξη του όγκου</b> κατατάσσει σε υψηλό κίνδυνο (τροποποιημένα κριτήρια NIH) και η αντιστοιχία 50 HPF ≈ 5 mm²."
+      },
+      {
+        "type": "ok",
+        "text": "Επικουρικό imatinib 400 mg για 3 έτη σε υψηλό κίνδυνο (μελέτη SSG XVIII)."
+      }
+    ],
+    "tags": [
+      "GIST στομάχου",
+      "Επιλογή προσπέλασης",
+      "Επικουρικό imatinib"
+    ],
+    "abbreviations": []
   },
   {
     "id": "STOM_08",
@@ -1477,7 +1636,28 @@ window.CLASSIFICATIONS_DATA = [
       "Cheng YJ, et al. Caustic stomach injury and gastric outlet obstruction (PMC4137736).",
       "Sabiston / Mastery of Surgery — Caustic injuries of the stomach (πηγές του NotebookLM)."
     ],
-    "richHtml": true
+    "richHtml": true,
+    "order": 8,
+    "verification": [
+      {
+        "type": "note",
+        "text": "Οι πηγές του NotebookLM ορίζουν τους Τύπους IV και V αλλά <b>διακόπτονται πριν από την τεχνική τους</b>· δεν προστέθηκε θεραπεία που να μη στηρίζεται σε πηγή."
+      },
+      {
+        "type": "note",
+        "text": "Η ταξινόμηση I–V δεν αποδίδεται σε συγκεκριμένο συγγραφέα στο κείμενο· χρησιμοποιείται περιγραφικά."
+      },
+      {
+        "type": "ok",
+        "text": "Χρόνος ολοκλήρωσης της ίνωσης 6–12 μήνες και υψηλή συχνότητα απόφραξης εξόδου (> 60%) μετά από σοβαρή γαστρική καυστική βλάβη: σύμφωνα με τη βιβλιογραφία."
+      }
+    ],
+    "tags": [
+      "Καυστική βλάβη",
+      "Απόφραξη γαστρικής εξόδου",
+      "Χρόνια φάση"
+    ],
+    "abbreviations": []
   },
   {
     "id": "STOM_09",
@@ -1600,7 +1780,24 @@ window.CLASSIFICATIONS_DATA = [
       "Yeo CJ, et al. Ann Surg 1993;218:229–38 (PubMed 8103982).",
       "Ohwada S, et al. Ann Surg 2001;234:668–74 (PMC1422092)."
     ],
-    "richHtml": true
+    "richHtml": true,
+    "order": 9,
+    "verification": [
+      {
+        "type": "ok",
+        "text": "Ορισμοί Grades A/B/C (NGT 4–7 / 8–14 / > 14 ημέρες, στερεά τροφή έως POD 7 / 14 / 21): σύμφωνοι με τον ορισμό ISGPS (Wente 2007)."
+      },
+      {
+        "type": "fix",
+        "text": "Το κείμενο ανέφερε μείωση της DGE «κατά 53%–75%» με προφυλακτική ερυθρομυκίνη. Η τυχαιοποιημένη μελέτη Yeo (1993) έδειξε <b>37%</b> (19% vs 30%) και η μελέτη Ohwada (2001, χαμηλή δόση) <b>75%</b>· διορθώθηκε σε 37%–75%."
+      }
+    ],
+    "tags": [
+      "Μετεγχειρητική επιπλοκή",
+      "Grade A · B · C",
+      "Γαστρεκτομή & παγκρεατοδωδεκαδακτυλεκτομή"
+    ],
+    "abbreviations": []
   },
   {
     "id": "STOM_10",
@@ -1735,7 +1932,28 @@ window.CLASSIFICATIONS_DATA = [
       "Kohn GP, et al. SAGES guidelines for the management of hiatal hernia. Surg Endosc 2013;27:4409–28.",
       "Sabiston Textbook of Surgery — Hiatal hernia (πηγή του NotebookLM)."
     ],
-    "richHtml": true
+    "richHtml": true,
+    "order": 10,
+    "verification": [
+      {
+        "type": "ok",
+        "text": "Ορισμοί Τύπων I–IV και συχνότητα Τύπου I (> 90%–95%): σύμφωνοι με τη βιβλιογραφία."
+      },
+      {
+        "type": "fix",
+        "text": "Το κείμενο έγραφε για τον Τύπο III «> 5%» ως συχνότητα — διευκρινίστηκε ότι οι παραοισοφαγικές κήλες συνολικά είναι ~5%–15% και ο Τύπος III είναι ο συχνότερος από αυτές."
+      },
+      {
+        "type": "fix",
+        "text": "Αφαιρέθηκαν οι «βλάβες Cameron» από τον Τύπο I στον πίνακα: χαρακτηρίζουν κυρίως τις μεγάλες κήλες (παγίδευση στο τρήμα)."
+      }
+    ],
+    "tags": [
+      "Διαφραγματοκήλη",
+      "ΓΟΠΝ",
+      "Παραοισοφαγική κήλη"
+    ],
+    "abbreviations": []
   },
   {
     "id": "STOM_11",
@@ -1871,7 +2089,24 @@ window.CLASSIFICATIONS_DATA = [
       "Rashid F, et al. A review article on gastric volvulus. World J Emerg Surg 2010;5:4.",
       "Sabiston Textbook of Surgery — Gastric volvulus (πηγή του NotebookLM)."
     ],
-    "richHtml": true
+    "richHtml": true,
+    "order": 11,
+    "verification": [
+      {
+        "type": "ok",
+        "text": "Κατανομή οργανοαξονικής (~2/3) / μεσεντεροαξονικής (~1/3), δευτεροπαθής ~2/3, τριάδα Borchardt ~70%: σύμφωνα με τη βιβλιογραφία."
+      },
+      {
+        "type": "fix",
+        "text": "Ορολογία: «πλανάμενος σπλήνας» → <b>πλανώμενος σπλήνας</b> (wandering spleen)."
+      }
+    ],
+    "tags": [
+      "Γαστρική συστροφή",
+      "Τριάδα Borchardt",
+      "Χειρουργικό επείγον"
+    ],
+    "abbreviations": []
   },
   {
     "id": "STOM_12",
@@ -2002,7 +2237,28 @@ window.CLASSIFICATIONS_DATA = [
       "Systematic review and meta-analysis: abnormal GEFV (Hill III/IV) and GERD (PubMed 32078088).",
       "Flexible endoscopy and hiatal hernias. Ann Laparosc Endosc Surg (doi:10.21037/ALES-20-48)."
     ],
-    "richHtml": true
+    "richHtml": true,
+    "order": 12,
+    "verification": [
+      {
+        "type": "fix",
+        "text": "Grade II: το κείμενο το περιέγραφε ως «ανοίγει με την κατάποση» και το κατέτασσε «στις διαταραγμένες βαλβίδες». Κατά τον Hill (1996) και τη μετα-ανάλυση του 2020, το Grade II <b>ανοίγει περιστασιακά με την αναπνοή και κλείνει γρήγορα</b> και θεωρείται <b>φυσιολογική</b> βαλβίδα (I–II φυσιολογικές, III–IV παθολογικές)."
+      },
+      {
+        "type": "add",
+        "text": "Προστέθηκε ότι στο Grade IV η διαφραγματοκήλη είναι πάντα παρούσα και ότι η πτυχή του Grade I εκτείνεται 3–4 cm κατά μήκος του ελάσσονος τόξου."
+      },
+      {
+        "type": "note",
+        "text": "Το 2022 ομάδα εργασίας (Foregut) πρότεινε νέα ταξινόμηση της ακεραιότητας της ΓΟΣ πέρα από την κλίμακα Hill."
+      }
+    ],
+    "tags": [
+      "ΓΟΠΝ",
+      "Ενδοσκόπηση σε αναστροφή",
+      "Grades I–IV"
+    ],
+    "abbreviations": []
   },
   {
     "id": "STOM_13",
@@ -2143,7 +2399,28 @@ window.CLASSIFICATIONS_DATA = [
       "Management of patients with gastric varices. Gastroenterol Hepatol 2022 (Οκτ.).",
       "AASLD Liver Fellow Network — Why is BRTO used to treat gastrofundal variceal bleeding?"
     ],
-    "richHtml": true
+    "richHtml": true,
+    "order": 13,
+    "verification": [
+      {
+        "type": "fix",
+        "text": "Κίνδυνος αιμορραγίας: το κείμενο έδινε 25% / 60% / 90% / 15%. Στη μακροχρόνια σειρά του Sarin (1992) η επίπτωση ήταν <b>28% (GOV1), 55% (GOV2), 78% (IGV1), 9% (IGV2)</b>· διορθώθηκε."
+      },
+      {
+        "type": "fix",
+        "text": "Συχνότητα: το κείμενο έγραφε IGV1 2%–7% και IGV2 1%–2%. Κατά την AASLD: GOV1 ~75%, GOV2 ~21%, IGV1 ~1,6%, IGV2 ~4% των γαστρικών κιρσών."
+      },
+      {
+        "type": "fix",
+        "text": "Ορολογία: «μη εκλεκτικοί β-αποκλειστές» → <b>μη εκλεκτικοί β-αναστολείς</b>· «μπαλονιο-αποφρακτική ανάστροφη διαφλέβια σύγκλειση» → <b>ανάστροφη διαφλέβια σύγκλειση με αποφρακτικό μπαλόνι (BRTO)</b>."
+      }
+    ],
+    "tags": [
+      "Πυλαία υπέρταση",
+      "Κιρσοί στομάχου",
+      "Κυανοακρυλική κόλλα · TIPS · BRTO"
+    ],
+    "abbreviations": []
   },
   {
     "id": "STOM_14",
@@ -2283,7 +2560,24 @@ window.CLASSIFICATIONS_DATA = [
       "Visick AH. A study of the failures after gastrectomy. Ann R Coll Surg Engl 1948;3:266–84.",
       "Sabiston Textbook of Surgery — Postgastrectomy syndromes (πηγή του NotebookLM)."
     ],
-    "richHtml": true
+    "richHtml": true,
+    "order": 14,
+    "verification": [
+      {
+        "type": "ok",
+        "text": "Ορισμοί Visick 1–5 (Visick 1948) και ομαδοποίηση 1–2 έναντι 3–5: σύμφωνοι με τη βιβλιογραφία."
+      },
+      {
+        "type": "note",
+        "text": "Τα συγκριτικά ποσοστά προέρχονται από τις πηγές του NotebookLM (τυχαιοποιημένες μελέτες για HSV)· δεν ελέγχθηκαν μεμονωμένα στις πρωτότυπες δημοσιεύσεις."
+      }
+    ],
+    "tags": [
+      "Μεταγαστρεκτομικά σύνδρομα",
+      "Ποιότητα ζωής",
+      "Σύγκριση επεμβάσεων"
+    ],
+    "abbreviations": []
   },
   {
     "id": "STOM_15",
@@ -2406,7 +2700,28 @@ window.CLASSIFICATIONS_DATA = [
       "WSES position paper 2013 — Boey score and outcomes (World J Emerg Surg 2014;9:45).",
       "Søreide K, et al. Perforated peptic ulcer. Lancet 2015;386:1288–98."
     ],
-    "richHtml": true
+    "richHtml": true,
+    "order": 15,
+    "verification": [
+      {
+        "type": "fix",
+        "text": "Το κείμενο έδινε για 0 παράγοντες «συνολική θνητότητα μελετών ~10%· 3%–6,2% σε επιλεγμένες σειρές» και για 1–2 παράγοντες μόνο «προοδευτικά αυξανόμενη». Στην αρχική σειρά του Boey η θνητότητα ήταν <b>0% / 10% / 45,5% / 100%</b> για 0 / 1 / 2 / 3 παράγοντες· διορθώθηκε."
+      },
+      {
+        "type": "add",
+        "text": "Προστέθηκε ότι νεότερες σειρές δείχνουν χαμηλότερη θνητότητα (π.χ. 1,9% / 7,1% / 31,7% / 40%), με την ίδια κλιμάκωση."
+      },
+      {
+        "type": "fix",
+        "text": "Ορολογία: «ανανήψη» → <b>ανάνηψη</b>· «υποογκαιμία» → <b>υπογκαιμία</b>."
+      }
+    ],
+    "tags": [
+      "Διάτρηση πεπτικού έλκους",
+      "Προεγχειρητική διαστρωμάτωση",
+      "0–3 βαθμοί"
+    ],
+    "abbreviations": []
   },
   {
     "id": "STOM_16",
@@ -2561,7 +2876,28 @@ window.CLASSIFICATIONS_DATA = [
       "Cheng HT, et al. Caustic ingestion in adults. BMC Gastroenterol 2008;8:31.",
       "Meena BL, et al. Corrosive injuries of the upper GI tract. J Dig Endosc 2017."
     ],
-    "richHtml": true
+    "richHtml": true,
+    "order": 16,
+    "verification": [
+      {
+        "type": "fix",
+        "text": "Grade 3b: το κείμενο έγραφε «έως 80% στένωση». Στην αρχική σειρά του Zargar <b>όλοι οι επιζώντες με Grade 3</b> ανέπτυξαν ουλώδη στένωση, ενώ στο <b>2b</b> το ποσοστό ήταν <b>71,4%</b>· διορθώθηκε."
+      },
+      {
+        "type": "add",
+        "text": "Προστέθηκε ότι η πρώιμη θνητότητα στα Grades 3b και 4 φτάνει έως 65%."
+      },
+      {
+        "type": "ok",
+        "text": "Ορισμοί βαθμών 0–4 και χρόνος ενδοσκόπησης (12–24 h, ασφαλής έως 96 h): σύμφωνοι με τη βιβλιογραφία."
+      }
+    ],
+    "tags": [
+      "Κατάποση καυστικών",
+      "Πρώιμη ενδοσκόπηση",
+      "Πρόβλεψη στένωσης"
+    ],
+    "abbreviations": []
   },
   {
     "id": "STOM_17",
@@ -2712,7 +3048,32 @@ window.CLASSIFICATIONS_DATA = [
       "Pimentel-Nunes P, et al. MAPS II. Endoscopy 2019;51:365–88.",
       "Lee YC, et al. Gastroenterology 2016;150:1113–24."
     ],
-    "richHtml": true
+    "richHtml": true,
+    "order": 17,
+    "verification": [
+      {
+        "type": "fix",
+        "text": "Πρωτόκολλο βιοψιών: το κείμενο ανέφερε «5–6 βιοψίες, 1–2 από τη γωνιαία εντομή». Το Ενημερωμένο Σύστημα Sydney προβλέπει <b>5 βιοψίες</b> (2 άντρο, 2 σώμα, 1 γωνιαία εντομή)· διορθώθηκε."
+      },
+      {
+        "type": "add",
+        "text": "Προστέθηκε ο πίνακας σταδιοποίησης OLGA/OLGIM (βαθμός άντρου × βαθμός σώματος), που δεν υπήρχε στο κείμενο."
+      },
+      {
+        "type": "ok",
+        "text": "Μείωση του κινδύνου καρκίνου μετά την εκρίζωση (~46%): σύμφωνη με μετα-ανάλυση (Lee 2016)."
+      },
+      {
+        "type": "note",
+        "text": "Το διάστημα επιτήρησης (π.χ. ανά 3 έτη για OLGA/OLGIM III–IV) ακολουθεί τις κατευθυντήριες οδηγίες MAPS II· δεν αναφερόταν στο κείμενο."
+      }
+    ],
+    "tags": [
+      "Γαστρίτιδα",
+      "Χαρτογράφηση βιοψιών",
+      "Κίνδυνος γαστρικού καρκίνου"
+    ],
+    "abbreviations": []
   },
   {
     "id": "STOM_18",
@@ -2897,7 +3258,28 @@ window.CLASSIFICATIONS_DATA = [
       "Sabiston Textbook of Surgery — Postgastrectomy syndromes (πηγή του NotebookLM).",
       "Scarpellini E, et al. International consensus on the diagnosis and management of dumping syndrome. Nat Rev Endocrinol 2020;16:448–66."
     ],
-    "richHtml": true
+    "richHtml": true,
+    "order": 18,
+    "verification": [
+      {
+        "type": "fix",
+        "text": "Αφαιρέθηκαν από το κείμενο αριθμοί-παραπομπές κολλημένοι σε λέξεις (π.χ. «914», «6more_horiz») και σήμανση LaTeX ($\\text{B}_{12}$ → B₁₂)."
+      },
+      {
+        "type": "fix",
+        "text": "Ορολογία: «κολικοειδές άλγος» → <b>κωλικοειδές</b> (colicky)· «ρουκετοειδή έμετο» → <b>εκτοξευόμενο</b> έμετο· «στον γαστρικό κολόβωμα» → <b>στο γαστρικό κολόβωμα</b>· «οστεομαλακία» → <b>οστεομαλάκυνση</b>."
+      },
+      {
+        "type": "ok",
+        "text": "Χρόνοι εμφάνισης (πρώιμο dumping 10–60 λεπτά, όψιμο 1–3 ώρες), μήκος έλικας Roux 50–60 cm, οκτρεοτίδη 50 μg SC: σύμφωνα με τη βιβλιογραφία."
+      }
+    ],
+    "tags": [
+      "Μεταγαστρεκτομικά σύνδρομα",
+      "Διαφορική διάγνωση",
+      "Επανεπέμβαση"
+    ],
+    "abbreviations": []
   },
   {
     "id": "STOM_19",
@@ -3029,7 +3411,28 @@ window.CLASSIFICATIONS_DATA = [
       "The Paris endoscopic classification of superficial neoplastic lesions. Gastrointest Endosc 2003;58(6 Suppl):S3–43.",
       "Japanese Gastric Cancer Association. Treatment guidelines 2018 (5th ed.). Gastric Cancer 2021;24:1–21."
     ],
-    "richHtml": true
+    "richHtml": true,
+    "order": 19,
+    "verification": [
+      {
+        "type": "ok",
+        "text": "Κατηγορίες 0-Ip, 0-Is, 0-IIa, 0-IIb, 0-IIc, 0-III: σύμφωνα με τη συναίνεση του Παρισιού (2003)."
+      },
+      {
+        "type": "note",
+        "text": "Στις νεότερες ιαπωνικές οδηγίες (2018 και μετά) τα πρώην «διευρυμένα» κριτήρια για τα διαφοροποιημένα καρκινώματα έχουν ενταχθεί στις απόλυτες ενδείξεις της ESD· διευρυμένη ένδειξη θεωρείται πλέον ο αδιαφοροποίητος τύπος ≤ 20 mm χωρίς εξέλκωση."
+      },
+      {
+        "type": "fix",
+        "text": "Ορολογία: «Ενδοσκοπική Υποβλεννογόνιος Διατομή» → <b>ενδοσκοπική υποβλεννογόνια διατομή</b> (ESD)."
+      }
+    ],
+    "tags": [
+      "Πρώιμος γαστρικός καρκίνος",
+      "EMR / ESD",
+      "0-I · 0-II · 0-III"
+    ],
+    "abbreviations": []
   },
   {
     "id": "STOM_20",
@@ -3214,7 +3617,28 @@ window.CLASSIFICATIONS_DATA = [
       "de Franchis R. Baveno consensus — portal hypertensive gastropathy.",
       "Ripoll C, Garcia-Tsao G. Management of gastropathy and gastric vascular ectasia in portal hypertension. Clin Liver Dis 2010;14:281–95."
     ],
-    "richHtml": true
+    "richHtml": true,
+    "order": 20,
+    "verification": [
+      {
+        "type": "ok",
+        "text": "Διάκριση PHG/GAVE, εντόπιση, ανταπόκριση σε TIPS/NSBB, ~4% των μη κιρσοειδών αιμορραγιών: σύμφωνα με τη βιβλιογραφία."
+      },
+      {
+        "type": "fix",
+        "text": "Ορθογραφία: «Κρόνια σιδηροπενική αναιμία» → <b>Χρόνια</b>· «β-αποκλειστές» → <b>β-αναστολείς</b>."
+      },
+      {
+        "type": "note",
+        "text": "Η διαβάθμιση PHG σε ήπια/σοβαρή ακολουθεί το σύστημα του Baveno· υπάρχουν και τριβάθμια συστήματα (π.χ. NIEC)."
+      }
+    ],
+    "tags": [
+      "Κίρρωση",
+      "Μη κιρσοειδής αιμορραγία",
+      "Διαφορική διάγνωση"
+    ],
+    "abbreviations": []
   },
   {
     "id": "borrmann",
