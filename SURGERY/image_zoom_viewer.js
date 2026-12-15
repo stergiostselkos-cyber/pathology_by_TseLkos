@@ -16,6 +16,7 @@
   let tx = 0, ty = 0;
   let isDragging = false;
   let dragMoved = false;
+  let pointerDownOnBg = false;
   let downX = 0, downY = 0;
   let lastDragEnd = 0;
   let startX = 0, startY = 0;
@@ -144,15 +145,17 @@
       });
     });
 
-    // Close on true background click only (never after dragging/panning!)
+    // Close on true background click only (never after dragging/panning or clicking content!)
     modal.addEventListener('click', (e) => {
       if (dragMoved || (Date.now() - lastDragEnd < 250)) {
         dragMoved = false;
+        pointerDownOnBg = false;
         return;
       }
-      if (e.target === stage || e.target === modal) {
+      if (pointerDownOnBg && (e.target === stage || e.target === modal)) {
         closeZoom();
       }
+      pointerDownOnBg = false;
     });
 
     // Right-click on stage/image = instant negative zoom (zoom out) on desktop
@@ -189,6 +192,7 @@
     // Pointer Drag & Pan
     stage.addEventListener('pointerdown', (e) => {
       if (e.button !== 0) return;
+      pointerDownOnBg = (e.target === stage || e.target === modal);
       isDragging = true;
       dragMoved = false;
       downX = e.clientX;
