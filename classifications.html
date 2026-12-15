@@ -81,6 +81,45 @@
       position: relative;
       max-width: 560px;
     }
+    .dd-bar {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 14px;
+    }
+    @media (max-width: 720px) {
+      .dd-bar { grid-template-columns: 1fr; }
+    }
+    .dd-group {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+    .dd-group label {
+      font-size: 11.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #cbd5e1;
+    }
+    .dd-group select {
+      width: 100%;
+      padding: 11px 14px;
+      border-radius: 12px;
+      border: 1px solid rgba(255,255,255,0.22);
+      background: #fff;
+      color: var(--ink);
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      outline: none;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.14);
+    }
+    .dd-group select:disabled {
+      background: #e2e8f0;
+      color: #64748b;
+      cursor: not-allowed;
+    }
     .search-wrap i {
       position: absolute;
       left: 14px;
@@ -320,6 +359,28 @@
         <i class="fa-solid fa-magnifying-glass"></i>
         <input id="searchInput" type="search" placeholder="Γρήγορη αναζήτηση (π.χ. Forrest, Johnson, Child, Strasberg, Hinchey, NYHA)..." autocomplete="off" />
       </div>
+      <div class="dd-bar" aria-label="Επιλογή συστήματος ταξινόμησης">
+        <div class="dd-group">
+          <label for="specSelect"><i class="fa-solid fa-stethoscope"></i> 1. Ειδικότητα</label>
+          <select id="specSelect">
+            <option value="">— Όλες οι Ειδικότητες —</option>
+            <option value="pathology">🩺 Παθολογία</option>
+            <option value="surgery">🔪 Χειρουργική</option>
+          </select>
+        </div>
+        <div class="dd-group">
+          <label for="organSelect"><i class="fa-solid fa-layer-group"></i> 2. Σύστημα / Όργανο</label>
+          <select id="organSelect" disabled>
+            <option value="">— Επίλεξε πρώτα ειδικότητα —</option>
+          </select>
+        </div>
+        <div class="dd-group">
+          <label for="diseaseSelect"><i class="fa-solid fa-notes-medical"></i> 3. Ασθένεια / Ταξινόμηση</label>
+          <select id="diseaseSelect" disabled>
+            <option value="">— Επίλεξε πρώτα σύστημα —</option>
+          </select>
+        </div>
+      </div>
     </div>
   </header>
 
@@ -340,10 +401,68 @@
     const contentEl = document.getElementById("content");
     const crumbsEl = document.getElementById("breadcrumbs");
     const searchEl = document.getElementById("searchInput");
+    const specSelect = document.getElementById("specSelect");
+    const organSelect = document.getElementById("organSelect");
+    const diseaseSelect = document.getElementById("diseaseSelect");
 
     const pathCnt = DATA.filter(x => x.specialty === "pathology").length;
     const surgCnt = DATA.filter(x => x.specialty === "surgery").length;
     document.getElementById("totalBadge").textContent = `${DATA.length} Συστήματα (${pathCnt} Παθ. · ${surgCnt} Χειρ.)`;
+
+    specSelect.addEventListener("change", () => {
+      state.spec = specSelect.value || null;
+      state.organ = null;
+      state.itemId = null;
+      state.query = "";
+      searchEl.value = "";
+      render();
+    });
+
+    organSelect.addEventListener("change", () => {
+      state.organ = organSelect.value || null;
+      state.itemId = null;
+      state.query = "";
+      searchEl.value = "";
+      render();
+    });
+
+    diseaseSelect.addEventListener("change", () => {
+      state.itemId = diseaseSelect.value || null;
+      state.query = "";
+      searchEl.value = "";
+      render();
+      if (state.itemId) window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    function syncDropdowns() {
+      specSelect.value = state.spec || "";
+
+      // Populate Organ dropdown
+      if (!state.spec) {
+        organSelect.disabled = true;
+        organSelect.innerHTML = `<option value="">— Επίλεξε πρώτα ειδικότητα —</option>`;
+        diseaseSelect.disabled = true;
+        diseaseSelect.innerHTML = `<option value="">— Επίλεξε πρώτα σύστημα —</option>`;
+        return;
+      }
+      const organs = [...new Set(DATA.filter(x => x.specialty === state.spec).map(x => x.organ))];
+      organSelect.disabled = false;
+      organSelect.innerHTML = `<option value="">— Επίλεξε σύστημα / όργανο (${organs.length}) —</option>` +
+        organs.map(o => `<option value="${escapeHtml(o)}">${escapeHtml(o)}</option>`).join("");
+      organSelect.value = state.organ || "";
+
+      // Populate Disease / Classification dropdown
+      if (!state.organ) {
+        diseaseSelect.disabled = true;
+        diseaseSelect.innerHTML = `<option value="">— Επίλεξε πρώτα σύστημα —</option>`;
+        return;
+      }
+      const items = DATA.filter(x => x.specialty === state.spec && x.organ === state.organ);
+      diseaseSelect.disabled = false;
+      diseaseSelect.innerHTML = `<option value="">— Επίλεξε ασθένεια / ταξινόμηση (${items.length}) —</option>` +
+        items.map(it => `<option value="${it.id}">${escapeHtml(it.title)} — ${escapeHtml(it.subtitle)}</option>`).join("");
+      diseaseSelect.value = state.itemId || "";
+    }
 
     searchEl.addEventListener("input", () => {
       state.query = searchEl.value.trim().toLowerCase();
@@ -386,6 +505,7 @@
     function escapeAttr(s) { return String(s).replace(/'/g, "\\'"); }
 
     function render() {
+      syncDropdowns();
       renderCrumbs();
 
       // Instant Search Mode
