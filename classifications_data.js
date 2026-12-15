@@ -5,11 +5,17 @@
 window.CLASSIFICATIONS_DATA = [
   {
     "id": "STOM_01",
+    "order": 1,
     "specialty": "surgery",
     "organ": "Στόμαχος & Δωδεκαδάκτυλο",
     "organIcon": "fa-utensils",
     "title": "Τροποποιημένη ταξινόμηση Johnson",
     "subtitle": "Modified Johnson classification — καλοήθες γαστρικό έλκος",
+    "tags": [
+      "Καλοήθες γαστρικό έλκος",
+      "Επιλογή επέμβασης",
+      "Τύποι I–V"
+    ],
     "tag": "Καλοήθες γαστρικό έλκος · Επιλογή επέμβασης",
     "summary": "Η εντόπιση του έλκους και η έκκριση οξέος καθορίζουν <b>αν χρειάζεται βαγοτομή</b>: στους Τύπους <b>II και III</b> (υπερέκκριση) η βαγοτομή προστίθεται στην εκτομή· στους Τύπους <b>I, IV και V</b> δεν προσφέρει όφελος. Κάθε έλκος που δεν εξαιρείται <b>βιοψιάζεται υποχρεωτικά</b> (6%–14% των διατρηθέντων γαστρικών ελκών κρύβουν καρκίνο).",
     "intro": {
@@ -28,9 +34,9 @@ window.CLASSIFICATIONS_DATA = [
       {
         "cells": [
           "Τύπος I",
-          "Έλασσον τόξο, στη γωνιαία εντομή (incisura angularis)",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Έλασσον τόξο</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>στη γωνιαία εντομή (incisura angularis)</span></div>",
           "Φυσιολογική ή χαμηλή",
-          "Ο συχνότερος τύπος· στο όριο της ζώνης τοιχωματικών κυττάρων με το άντρο"
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Ο συχνότερος τύπος</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>στο όριο της ζώνης τοιχωματικών κυττάρων με το άντρο</span></div>"
         ],
         "level": "info"
       },
@@ -48,14 +54,14 @@ window.CLASSIFICATIONS_DATA = [
           "Τύπος III",
           "Προπυλωρική περιοχή",
           "Αυξημένη (υπερέκκριση)",
-          "Όμοια με το δωδεκαδακτυλικό έλκος· υψηλός κίνδυνος GOO μετά από απλή συρραφή διάτρησης"
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Όμοια με το δωδεκαδακτυλικό έλκος</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>υψηλός κίνδυνος GOO μετά από απλή συρραφή διάτρησης</span></div>"
         ],
         "level": "info"
       },
       {
         "cells": [
           "Τύπος IV",
-          "Υψηλά στο έλασσον τόξο, κοντά στη ΓΟΣ",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Υψηλά στο έλασσον τόξο</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>κοντά στη ΓΟΣ</span></div>",
           "Φυσιολογική ή χαμηλή",
           "Τεχνικά απαιτητική εκτομή λόγω εγγύτητας στην καρδία και τον οισοφάγο"
         ],
@@ -84,9 +90,9 @@ window.CLASSIFICATIONS_DATA = [
           {
             "cells": [
               "Τύπος I",
-              "Άπω γαστρεκτομή χωρίς βαγοτομή, με αναστόμωση Billroth I ή II",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Άπω γαστρεκτομή χωρίς βαγοτομή</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>με αναστόμωση Billroth I ή II</span></div>",
               "Βαγοτομή και παροχέτευση (± σφηνοειδής εκτομή)",
-              "Σταθερός: άπω γαστρεκτομή\nΑσταθής: επιπλοϊκό εμβάλωμα + βιοψία"
+              "Σταθερός: άπω γαστρεκτομή<br>Ασταθής: επιπλοϊκό εμβάλωμα + βιοψία"
             ],
             "level": "info"
           },
@@ -122,7 +128,7 @@ window.CLASSIFICATIONS_DATA = [
               "Τύπος V",
               "Σφηνοειδής εκτομή (wedge resection)",
               "Συρραφή / επιπλοϊκό εμβάλωμα + βιοψία",
-              "Εμβάλωμα + βιοψία ή σφηνοειδής εκτομή· διακοπή ΜΣΑΦ"
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Εμβάλωμα + βιοψία ή σφηνοειδής εκτομή</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>διακοπή ΜΣΑΦ</span></div>"
             ],
             "level": "info"
           }
@@ -154,13 +160,7 @@ window.CLASSIFICATIONS_DATA = [
         "caption": "Πίνακας 2. Χειρισμός ανά τύπο"
       }
     ],
-    "pearl": "<strong>Παγίδες Εξετάσεων &amp; Σημεία-Κλειδιά:</strong><ul style='margin:6px 0 0 18px;padding:0;'><li style='margin:4px 0;'>Η διάκριση είναι <b>λειτουργική</b>: χωρίς υπερέκκριση οξέος (Τύποι I, IV, V) η βαγοτομή δεν ωφελεί· στους Τύπους II–III προλαμβάνει την υποτροπή.</li><li style='margin:4px 0;'><b>Βιοψίες από τα χείλη</b> κάθε έλκους που δεν εξαιρείται (εμβάλωμα σε ασταθή ασθενή, επέμβαση Kelling-Madlener).</li><li style='margin:4px 0;'>Η πρωτογενής συρραφή γαστρικής διάτρησης <b>χωρίς εμβάλωμα</b> αντενδείκνυται (υψηλή διαφυγή).</li><li style='margin:4px 0;'>Με αρνητικές βιοψίες και χαμηλή ενδοσκοπική υποψία: δοκιμή PPI για 4–8 εβδομάδες πριν αποφασιστεί γαστρεκτομή.</li></ul>",
-    "sources": [
-      "Csendes A, et al. Surgical treatment of high gastric ulcer. Am J Surg 1978.",
-      "Townsend CM, et al. Sabiston Textbook of Surgery — Stomach (πηγή του NotebookLM)."
-    ],
-    "richHtml": true,
-    "order": 1,
+    "pearl": "<ul style='margin:6px 0 0 18px;padding:0;'><li style='margin:4px 0;'>Η διάκριση είναι <b>λειτουργική</b>: χωρίς υπερέκκριση οξέος (Τύποι I, IV, V) η βαγοτομή δεν ωφελεί· στους Τύπους II–III προλαμβάνει την υποτροπή.</li><li style='margin:4px 0;'><b>Βιοψίες από τα χείλη</b> κάθε έλκους που δεν εξαιρείται (εμβάλωμα σε ασταθή ασθενή, επέμβαση Kelling-Madlener).</li><li style='margin:4px 0;'>Η πρωτογενής συρραφή γαστρικής διάτρησης <b>χωρίς εμβάλωμα</b> αντενδείκνυται (υψηλή διαφυγή).</li><li style='margin:4px 0;'>Με αρνητικές βιοψίες και χαμηλή ενδοσκοπική υποψία: δοκιμή PPI για 4–8 εβδομάδες πριν αποφασιστεί γαστρεκτομή.</li></ul>",
     "verification": [
       {
         "type": "ok",
@@ -175,20 +175,25 @@ window.CLASSIFICATIONS_DATA = [
         "text": "Το ποσοστό κακοήθειας 6%–14% στα διατρηθέντα γαστρικά έλκη προέρχεται από τις πηγές του NotebookLM· σε άλλες σειρές αναφέρονται ποσοστά 4%–16%."
       }
     ],
-    "tags": [
-      "Καλοήθες γαστρικό έλκος",
-      "Επιλογή επέμβασης",
-      "Τύποι I–V"
+    "sources": [
+      "Csendes A, et al. Surgical treatment of high gastric ulcer. Am J Surg 1978.",
+      "Townsend CM, et al. Sabiston Textbook of Surgery — Stomach (πηγή του NotebookLM)."
     ],
-    "abbreviations": []
+    "richHtml": true
   },
   {
     "id": "STOM_02",
+    "order": 2,
     "specialty": "surgery",
     "organ": "Στόμαχος & Δωδεκαδάκτυλο",
     "organIcon": "fa-utensils",
     "title": "Ταξινόμηση Forrest",
     "subtitle": "Forrest classification — αιμορραγούντα πεπτικά έλκη",
+    "tags": [
+      "Αιμορραγία πεπτικού έλκους",
+      "Ενδοσκοπική διαστρωμάτωση",
+      "Ia – III"
+    ],
     "tag": "Αιμορραγία πεπτικού έλκους · Ενδοσκοπική διαστρωμάτωση",
     "summary": "Τα στίγματα <b>Ia, Ib, IIa</b> (και ο θρόμβος <b>IIb</b> μετά από έκπλυση) δικαιολογούν <b>ενδοσκοπική αιμόσταση</b>· τα <b>IIc και III</b> αντιμετωπίζονται με PPI από το στόμα και πρώιμο εξιτήριο. Μετά την αιμόσταση: <b>IV PPI για 72 ώρες</b>.",
     "intro": {
@@ -259,7 +264,7 @@ window.CLASSIFICATIONS_DATA = [
         "cells": [
           "III",
           "Καθαρή βάση έλκους",
-          "3% (<5%)",
+          "3% (&lt;5%)",
           "5%",
           "Χαμηλός"
         ],
@@ -277,9 +282,9 @@ window.CLASSIFICATIONS_DATA = [
         "rows": [
           {
             "cells": [
-              "Ia & IIa (και ενεργό Ib)",
+              "Ia &amp; IIa (και ενεργό Ib)",
               "Υποχρεωτική συνδυαστική ενδοσκοπική θεραπεία (ένεση αδρεναλίνης 1:10.000 + θερμοπηξία ή μηχανικά clips) + συνεχής IV έγχυση PPI για 72 ώρες",
-              "2η ενδοσκόπηση (OTSC)· νέα αποτυχία: αγγειογραφικός εμβολισμός (προτιμάται) ή χειρουργείο"
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>2η ενδοσκόπηση (OTSC)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>νέα αποτυχία: αγγειογραφικός εμβολισμός (προτιμάται) ή χειρουργείο</span></div>"
             ],
             "level": "info"
           },
@@ -287,21 +292,21 @@ window.CLASSIFICATIONS_DATA = [
             "cells": [
               "Ib (μεμονωμένο oozing)",
               "Ενδοσκοπική θεραπεία αν η αιμορραγία κριθεί ενεργός + IV PPI (το όφελος σε μεμονωμένο oozing αμφισβητείται)",
-              "Παρακολούθηση· ενδοσκοπική ή αγγειογραφική παρέμβαση επί υποτροπής"
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Παρακολούθηση</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ενδοσκοπική ή αγγειογραφική παρέμβαση επί υποτροπής</span></div>"
             ],
             "level": "info"
           },
           {
             "cells": [
               "IIb",
-              "Έκπλυση/αφαίρεση θρόμβου και θεραπεία υποκείμενου αγγείου, ή υψηλή δόση PPI",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Έκπλυση/αφαίρεση θρόμβου και θεραπεία υποκείμενου αγγείου</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ή υψηλή δόση PPI</span></div>",
               "Στενή νοσοκομειακή παρακολούθηση"
             ],
             "level": "info"
           },
           {
             "cells": [
-              "IIc & III",
+              "IIc &amp; III",
               "Χωρίς ενδοσκοπική αιμόσταση· PPI από το στόμα, εκρίζωση H. pylori, διακοπή ΜΣΑΦ",
               "Πρώιμο εξιτήριο αν είναι αιμοδυναμικά σταθερός"
             ],
@@ -335,13 +340,7 @@ window.CLASSIFICATIONS_DATA = [
         "caption": "Πίνακας 2. Χειρισμός ανά κατηγορία"
       }
     ],
-    "pearl": "<strong>Παγίδες Εξετάσεων &amp; Σημεία-Κλειδιά:</strong><ul style='margin:6px 0 0 18px;padding:0;'><li style='margin:4px 0;'>Η <b>συνδυαστική</b> ενδοσκοπική θεραπεία υπερέχει της μονοθεραπείας με αδρεναλίνη (λιγότερη επαναιμορραγία, χειρουργείο, θνητότητα).</li><li style='margin:4px 0;'>Κίνδυνος αποτυχίας: έλκη > 2 cm, εν τω βάθει έλκη στο άνω έλασσον τόξο (αριστερή γαστρική) ή στον οπίσθιο βολβό (γαστροδωδεκαδακτυλική) με ορατό αγγείο > 2–3 mm.</li><li style='margin:4px 0;'>Υποτροπή 20%–30%: η 2η ενδοσκόπηση πετυχαίνει > 70%· αν αποτύχει, προτιμάται εμβολισμός έναντι χειρουργείου.</li></ul>",
-    "sources": [
-      "Laine L, Peterson WL. Bleeding peptic ulcer. N Engl J Med 1994;331:717–27.",
-      "de Groot NL, et al. Reassessment of the Forrest classification. Endoscopy 2014;46:46–52."
-    ],
-    "richHtml": true,
-    "order": 2,
+    "pearl": "<ul style='margin:6px 0 0 18px;padding:0;'><li style='margin:4px 0;'>Η <b>συνδυαστική</b> ενδοσκοπική θεραπεία υπερέχει της μονοθεραπείας με αδρεναλίνη (λιγότερη επαναιμορραγία, χειρουργείο, θνητότητα).</li><li style='margin:4px 0;'>Κίνδυνος αποτυχίας: έλκη > 2 cm, εν τω βάθει έλκη στο άνω έλασσον τόξο (αριστερή γαστρική) ή στον οπίσθιο βολβό (γαστροδωδεκαδακτυλική) με ορατό αγγείο > 2–3 mm.</li><li style='margin:4px 0;'>Υποτροπή 20%–30%: η 2η ενδοσκόπηση πετυχαίνει > 70%· αν αποτύχει, προτιμάται εμβολισμός έναντι χειρουργείου.</li></ul>",
     "verification": [
       {
         "type": "ok",
@@ -356,20 +355,25 @@ window.CLASSIFICATIONS_DATA = [
         "text": "Forrest Ib «10% (υψηλός κίνδυνος)»: το 10% είναι το κατώτερο όριο· σε άλλες σειρές φτάνει το 27% ή συνυπολογίζεται με το Ia (55%). Γράφτηκε εύρος."
       }
     ],
-    "tags": [
-      "Αιμορραγία πεπτικού έλκους",
-      "Ενδοσκοπική διαστρωμάτωση",
-      "Ia – III"
+    "sources": [
+      "Laine L, Peterson WL. Bleeding peptic ulcer. N Engl J Med 1994;331:717–27.",
+      "de Groot NL, et al. Reassessment of the Forrest classification. Endoscopy 2014;46:46–52."
     ],
-    "abbreviations": []
+    "richHtml": true
   },
   {
     "id": "STOM_03",
+    "order": 3,
     "specialty": "surgery",
     "organ": "Στόμαχος & Δωδεκαδάκτυλο",
     "organIcon": "fa-utensils",
     "title": "Δείκτες κινδύνου Rockall, Glasgow-Blatchford και AIMS65",
     "subtitle": "Rockall · Glasgow-Blatchford score (GBS) · AIMS65 — αιμορραγία ανώτερου πεπτικού",
+    "tags": [
+      "Αιμορραγία ανώτερου πεπτικού",
+      "Διαλογή στα ΤΕΠ",
+      "Πρόβλεψη θνητότητας"
+    ],
     "tag": "Αιμορραγία ανώτερου πεπτικού · Διαλογή στα ΤΕΠ",
     "summary": "<b>Πριν από την ενδοσκόπηση:</b> GBS (ανάγκη παρέμβασης — GBS = 0 → ασφαλές εξιτήριο) και AIMS65 (θνητότητα — ≥ 2 υψηλός κίνδυνος). <b>Μετά την ενδοσκόπηση:</b> πλήρες Rockall (επαναιμορραγία και θνητότητα — ≥ 8 → ΜΕΘ).",
     "intro": {
@@ -387,40 +391,40 @@ window.CLASSIFICATIONS_DATA = [
       {
         "cells": [
           "Ουρία αίματος",
-          "6,5–7,9 mmol/L · 8,0–9,9 · 10,0–24,9 · ≥ 25",
-          "2 · 3 · 4 · 6"
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>6,5–7,9 mmol/L</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>8,0–9,9</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>10,0–24,9</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>≥ 25</span></div>",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>2</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>3</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>4</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>6</span></div>"
         ],
         "level": "info"
       },
       {
         "cells": [
           "Hb — άνδρες",
-          "12,0–12,9 g/dL · 10,0–11,9 · < 10,0",
-          "1 · 3 · 6"
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>12,0–12,9 g/dL</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>10,0–11,9</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>&lt; 10,0</span></div>",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>1</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>3</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>6</span></div>"
         ],
         "level": "info"
       },
       {
         "cells": [
           "Hb — γυναίκες",
-          "10,0–11,9 g/dL · < 10,0",
-          "1 · 6"
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>10,0–11,9 g/dL</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>&lt; 10,0</span></div>",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>1</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>6</span></div>"
         ],
         "level": "info"
       },
       {
         "cells": [
           "Συστολική πίεση",
-          "100–109 mmHg · 90–99 · < 90",
-          "1 · 2 · 3"
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>100–109 mmHg</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>90–99</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>&lt; 90</span></div>",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>1</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>2</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>3</span></div>"
         ],
         "level": "info"
       },
       {
         "cells": [
           "Άλλα",
-          "Σφύξεις ≥ 100/λεπτό · μέλαινα · συγκοπή · ηπατική νόσος · καρδιακή ανεπάρκεια",
-          "1 · 1 · 2 · 2 · 2"
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Σφύξεις ≥ 100/λεπτό</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>μέλαινα</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>συγκοπή</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ηπατική νόσος</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>καρδιακή ανεπάρκεια</span></div>",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>1</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>1</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>2</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>2</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>2</span></div>"
         ],
         "level": "info"
       }
@@ -439,7 +443,7 @@ window.CLASSIFICATIONS_DATA = [
           {
             "cells": [
               "Ηλικία",
-              "< 60 ετών",
+              "&lt; 60 ετών",
               "60–79 ετών",
               "≥ 80 ετών",
               "—"
@@ -449,9 +453,9 @@ window.CLASSIFICATIONS_DATA = [
           {
             "cells": [
               "Καταπληξία",
-              "SBP ≥ 100, σφύξεις < 100",
-              "SBP ≥ 100, σφύξεις ≥ 100",
-              "SBP < 100",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>SBP ≥ 100</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>σφύξεις &lt; 100</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>SBP ≥ 100</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>σφύξεις ≥ 100</span></div>",
+              "SBP &lt; 100",
               "—"
             ],
             "level": "info"
@@ -461,8 +465,8 @@ window.CLASSIFICATIONS_DATA = [
               "Συννοσηρότητες",
               "Καμία μείζων",
               "—",
-              "Καρδιακή ανεπάρκεια, ΙΣΝ, άλλη μείζων",
-              "Νεφρική ή ηπατική ανεπάρκεια, διάσπαρτη κακοήθεια"
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Καρδιακή ανεπάρκεια</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ΙΣΝ</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>άλλη μείζων</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Νεφρική ή ηπατική ανεπάρκεια</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>διάσπαρτη κακοήθεια</span></div>"
             ],
             "level": "info"
           },
@@ -481,7 +485,7 @@ window.CLASSIFICATIONS_DATA = [
               "Μείζονα στίγματα",
               "Κανένα ή μελαγχρωματική κηλίδα",
               "—",
-              "Αίμα στον αυλό, προσκολλημένος θρόμβος, ορατό ή σφύζον αγγείο",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Αίμα στον αυλό</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>προσκολλημένος θρόμβος</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ορατό ή σφύζον αγγείο</span></div>",
               "—"
             ],
             "level": "info"
@@ -498,21 +502,21 @@ window.CLASSIFICATIONS_DATA = [
           {
             "cells": [
               "A",
-              "Λευκωματίνη (Albumin) < 3,0 g/dL"
+              "Λευκωματίνη (Albumin) &lt; 3,0 g/dL"
             ],
             "level": "info"
           },
           {
             "cells": [
               "I",
-              "INR > 1,5"
+              "INR &gt; 1,5"
             ],
             "level": "info"
           },
           {
             "cells": [
               "M",
-              "Διαταραχή συνείδησης (Mental status: GCS < 14, αποπροσανατολισμός, λήθαργος)"
+              "<div class=\"cl\"><b>Διαταραχή συνείδησης (Mental status:</b></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>GCS &lt; 14</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>αποπροσανατολισμός</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>λήθαργος)</span></div>"
             ],
             "level": "info"
           },
@@ -555,10 +559,10 @@ window.CLASSIFICATIONS_DATA = [
           {
             "cells": [
               "GBS",
-              "> 0",
+              "&gt; 0",
               "Ευαισθησία 99%–100% για σοβαρή αιμορραγία",
               "—",
-              "Εισαγωγή, διερεύνηση, παρακολούθηση"
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Εισαγωγή</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>διερεύνηση</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>παρακολούθηση</span></div>"
             ],
             "level": "info"
           },
@@ -575,7 +579,7 @@ window.CLASSIFICATIONS_DATA = [
           {
             "cells": [
               "AIMS65",
-              "< 2",
+              "&lt; 2",
               "Χαμηλός κίνδυνος",
               "Χαμηλή",
               "Τυπική νοσοκομειακή φροντίδα"
@@ -588,7 +592,7 @@ window.CLASSIFICATIONS_DATA = [
               "≥ 2",
               "Υψηλός κίνδυνος",
               "Αυξημένη",
-              "Εντατική παρακολούθηση, προτεραιότητα"
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Εντατική παρακολούθηση</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>προτεραιότητα</span></div>"
             ],
             "level": "info"
           },
@@ -608,7 +612,7 @@ window.CLASSIFICATIONS_DATA = [
               "4–7",
               "14,1%–43,8%",
               "5,3%–27,0%",
-              "Νοσηλεία, ενδοσκοπικός έλεγχος, PPI"
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Νοσηλεία</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ενδοσκοπικός έλεγχος</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>PPI</span></div>"
             ],
             "level": "info"
           },
@@ -618,7 +622,7 @@ window.CLASSIFICATIONS_DATA = [
               "≥ 8",
               "41,8%",
               "40%–41,1%",
-              "Ενδοσκόπος + χειρουργός, αρχικά ΜΕΘ"
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Ενδοσκόπος + χειρουργός</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>αρχικά ΜΕΘ</span></div>"
             ],
             "level": "info"
           }
@@ -665,15 +669,7 @@ window.CLASSIFICATIONS_DATA = [
         "caption": "Πίνακας 4. Αποτελέσματα και κύριος χειρισμός"
       }
     ],
-    "pearl": "<strong>Παγίδες Εξετάσεων &amp; Σημεία-Κλειδιά:</strong><ul style='margin:6px 0 0 18px;padding:0;'><li style='margin:4px 0;'>Το GBS «δεν χάνει» σοβαρή αιμορραγία (ευαισθησία 99%–100%), με χαμηλή ειδικότητα (4%–44%).</li><li style='margin:4px 0;'>Επιμένουσα αιμορραγία με αστάθεια ή ανάγκη > 6 μονάδων αίματος: αγγειογραφικός εμβολισμός ή επείγον χειρουργείο — με συνεκτίμηση του υψηλού χειρουργικού κινδύνου σε ηλικιωμένους με υψηλό Rockall.</li><li style='margin:4px 0;'>Οι δείκτες βοηθούν, αλλά δεν υποκαθιστούν την κλινική κρίση.</li></ul>",
-    "sources": [
-      "Saltzman JR, et al. AIMS65. Gastrointest Endosc 2011;74:1215–24.",
-      "Clin Endosc 2015;48(5): επικύρωση AIMS65 σε 251 ασθενείς.",
-      "Blatchford O, et al. Lancet 2000;356:1318–21.",
-      "Rockall TA, et al. Gut 1996;38:316–21."
-    ],
-    "richHtml": true,
-    "order": 3,
+    "pearl": "<ul style='margin:6px 0 0 18px;padding:0;'><li style='margin:4px 0;'>Το GBS «δεν χάνει» σοβαρή αιμορραγία (ευαισθησία 99%–100%), με χαμηλή ειδικότητα (4%–44%).</li><li style='margin:4px 0;'>Επιμένουσα αιμορραγία με αστάθεια ή ανάγκη > 6 μονάδων αίματος: αγγειογραφικός εμβολισμός ή επείγον χειρουργείο — με συνεκτίμηση του υψηλού χειρουργικού κινδύνου σε ηλικιωμένους με υψηλό Rockall.</li><li style='margin:4px 0;'>Οι δείκτες βοηθούν, αλλά δεν υποκαθιστούν την κλινική κρίση.</li></ul>",
     "verification": [
       {
         "type": "add",
@@ -692,20 +688,27 @@ window.CLASSIFICATIONS_DATA = [
         "text": "Σχήμα 1: θνητότητα ανά βαθμό AIMS65 από μελέτη επικύρωσης 251 ασθενών (3% / 7,8% / 20% / 36% / 40%)."
       }
     ],
-    "tags": [
-      "Αιμορραγία ανώτερου πεπτικού",
-      "Διαλογή στα ΤΕΠ",
-      "Πρόβλεψη θνητότητας"
+    "sources": [
+      "Saltzman JR, et al. AIMS65. Gastrointest Endosc 2011;74:1215–24.",
+      "Clin Endosc 2015;48(5): επικύρωση AIMS65 σε 251 ασθενείς.",
+      "Blatchford O, et al. Lancet 2000;356:1318–21.",
+      "Rockall TA, et al. Gut 1996;38:316–21."
     ],
-    "abbreviations": []
+    "richHtml": true
   },
   {
     "id": "STOM_04",
+    "order": 4,
     "specialty": "surgery",
     "organ": "Στόμαχος & Δωδεκαδάκτυλο",
     "organIcon": "fa-utensils",
     "title": "Ταξινόμηση Siewert-Stein",
     "subtitle": "Siewert-Stein classification — αδενοκαρκίνωμα γαστροοισοφαγικής συμβολής",
+    "tags": [
+      "Καρκίνος ΓΟΣ",
+      "Επιλογή προσπέλασης",
+      "Τύποι I–III"
+    ],
     "tag": "Καρκίνος ΓΟΣ · Επιλογή προσπέλασης",
     "summary": "Κριτήριο είναι <b>μόνο το επίκεντρο του όγκου</b> σε σχέση με την ανατομική ΓΟΣ: Τύπος I = οισοφάγος (οισοφαγεκτομή), Τύπος III = στόμαχος (ολική γαστρεκτομή), Τύπος II = ενδιάμεση ζώνη (οισοφαγογαστρεκτομή ή εκτεταμένη ολική γαστρεκτομή).",
     "intro": {
@@ -725,7 +728,7 @@ window.CLASSIFICATIONS_DATA = [
         "cells": [
           "Τύπος I",
           "1–5 cm <b>άνωθεν</b> της ανατομικής ΓΟΣ (άπω οισοφάγος)",
-          "Αδενοκαρκίνωμα άπω οισοφάγου, συχνά επί εδάφους Barrett",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Αδενοκαρκίνωμα άπω οισοφάγου</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>συχνά επί εδάφους Barrett</span></div>",
           "Σταδιοποιείται και αντιμετωπίζεται ως καρκίνος οισοφάγου"
         ],
         "level": "info"
@@ -744,7 +747,7 @@ window.CLASSIFICATIONS_DATA = [
           "Τύπος III",
           "2–5 cm <b>κάτωθεν</b> της ΓΟΣ",
           "Υποκαρδιακό γαστρικό καρκίνωμα που διηθεί τη ΓΟΣ εκ των κάτω",
-          "Σταδιοποιείται και αντιμετωπίζεται ως <b>γαστρικός</b> καρκίνος (επίκεντρο > 2 cm εντός του στομάχου)"
+          "Σταδιοποιείται και αντιμετωπίζεται ως <b>γαστρικός</b> καρκίνος (επίκεντρο &gt; 2 cm εντός του στομάχου)"
         ],
         "level": "info"
       }
@@ -762,7 +765,7 @@ window.CLASSIFICATIONS_DATA = [
           {
             "cells": [
               "Τύπος I",
-              "Οισοφαγεκτομή Ivor Lewis (κοιλιακή + δεξιά θωρακική) ή διαδιαφραγματική (THE) σε πρώιμα στάδια· McKeown αν χρειάζεται υψηλό όριο",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Οισοφαγεκτομή Ivor Lewis (κοιλιακή + δεξιά θωρακική) ή διαδιαφραγματική (THE) σε πρώιμα στάδια</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>McKeown αν χρειάζεται υψηλό όριο</span></div>",
               "Κοιλιακοί (κοιλιακός άξονας) + κατώτερο/μέσο μεσοθωράκιο (2 πεδίων)",
               "Γαστρικός σωλήνας (conduit) από το μείζον τόξο με διατήρηση της δεξιάς γαστροεπιπλοϊκής αρτηρίας"
             ],
@@ -772,7 +775,7 @@ window.CLASSIFICATIONS_DATA = [
             "cells": [
               "Τύπος II",
               "Οισοφαγογαστρεκτομή (Ivor Lewis ή αριστερή θωρακοκοιλιακή) ή διακοιλιακή εκτεταμένη ολική γαστρεκτομή (διάνοιξη σκελών διαφράγματος)",
-              "Παρακαρδιακοί, αριστερή γαστρική, κοιλιακός άξονας + κατώτερο μεσοθωράκιο",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Παρακαρδιακοί</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>αριστερή γαστρική</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>κοιλιακός άξονας + κατώτερο μεσοθωράκιο</span></div>",
               "Υποχρεωτική ταχεία βιοψία (frozen section) του εγγύς ορίου στη διακοιλιακή προσπέλαση"
             ],
             "level": "info"
@@ -814,14 +817,7 @@ window.CLASSIFICATIONS_DATA = [
         "caption": "Πίνακας 2. Επέμβαση, λεμφαδενεκτομή και τεχνικές απαιτήσεις"
       }
     ],
-    "pearl": "<strong>Παγίδες Εξετάσεων &amp; Σημεία-Κλειδιά:</strong><ul style='margin:6px 0 0 18px;padding:0;'><li style='margin:4px 0;'>Η πρόγνωση εξαρτάται από την εκτομή <b>R0</b>.</li><li style='margin:4px 0;'>Ιαπωνική τυχαιοποιημένη μελέτη (JCOG9502): για διήθηση οισοφάγου ≤ 3 cm, η διακοιλιακή εκτεταμένη ολική γαστρεκτομή είχε ισοδύναμη επιβίωση με την αριστερή θωρακοκοιλιακή προσπέλαση, χωρίς θωρακοτομή (με ταχεία βιοψία ορίου).</li><li style='margin:4px 0;'>Τοπικά προχωρημένη νόσος (≥ T2/T3 ή N+): προεγχειρητική ΧΑΚΘ (χειρουργείο σε 7–8 εβδομάδες) ή περιεγχειρητική ΧΘ.</li></ul>",
-    "sources": [
-      "Siewert JR, Stein HJ. Classification of adenocarcinoma of the oesophagogastric junction. Br J Surg 1998;85:1457–9.",
-      "Kurokawa Y, et al. JCOG9502, Br J Surg 2015;102:341–8.",
-      "AJCC Cancer Staging Manual, 8th ed. (2017)."
-    ],
-    "richHtml": true,
-    "order": 4,
+    "pearl": "<ul style='margin:6px 0 0 18px;padding:0;'><li style='margin:4px 0;'>Η πρόγνωση εξαρτάται από την εκτομή <b>R0</b>.</li><li style='margin:4px 0;'>Ιαπωνική τυχαιοποιημένη μελέτη (JCOG9502): για διήθηση οισοφάγου ≤ 3 cm, η διακοιλιακή εκτεταμένη ολική γαστρεκτομή είχε ισοδύναμη επιβίωση με την αριστερή θωρακοκοιλιακή προσπέλαση, χωρίς θωρακοτομή (με ταχεία βιοψία ορίου).</li><li style='margin:4px 0;'>Τοπικά προχωρημένη νόσος (≥ T2/T3 ή N+): προεγχειρητική ΧΑΚΘ (χειρουργείο σε 7–8 εβδομάδες) ή περιεγχειρητική ΧΘ.</li></ul>",
     "verification": [
       {
         "type": "ok",
@@ -836,20 +832,26 @@ window.CLASSIFICATIONS_DATA = [
         "text": "Η αναφερόμενη ιαπωνική μελέτη είναι η JCOG9502 (Sasako 2006, Kurokawa 2015)."
       }
     ],
-    "tags": [
-      "Καρκίνος ΓΟΣ",
-      "Επιλογή προσπέλασης",
-      "Τύποι I–III"
+    "sources": [
+      "Siewert JR, Stein HJ. Classification of adenocarcinoma of the oesophagogastric junction. Br J Surg 1998;85:1457–9.",
+      "Kurokawa Y, et al. JCOG9502, Br J Surg 2015;102:341–8.",
+      "AJCC Cancer Staging Manual, 8th ed. (2017)."
     ],
-    "abbreviations": []
+    "richHtml": true
   },
   {
     "id": "STOM_05",
+    "order": 5,
     "specialty": "surgery",
     "organ": "Στόμαχος & Δωδεκαδάκτυλο",
     "organIcon": "fa-utensils",
     "title": "Σύστημα σταδιοποίησης TNM (AJCC/UICC 8η έκδοση) για τον γαστρικό καρκίνο",
     "subtitle": "TNM staging, AJCC/UICC 8th edition — gastric cancer",
+    "tags": [
+      "Γαστρικός καρκίνος",
+      "Σταδιοποίηση",
+      "cTNM · pTNM · ypTNM"
+    ],
     "tag": "Γαστρικός καρκίνος · Σταδιοποίηση",
     "summary": "Τρεις άξονες: <b>T</b> (βάθος διήθησης), <b>N</b> (αριθμός διηθημένων λεμφαδένων — απαιτούνται ≥ 15 για σωστή σταδιοποίηση), <b>M</b> (απομακρυσμένες μεταστάσεις). Η 8η έκδοση διαχωρίζει <b>N3a/N3b</b> στην ομαδοποίηση των σταδίων και έχει χωριστούς πίνακες για cTNM, pTNM και ypTNM.",
     "intro": {
@@ -868,7 +870,7 @@ window.CLASSIFICATIONS_DATA = [
         "cells": [
           "Πρωτοπαθής όγκος (T)",
           "TX / T0",
-          "TX: δεν εκτιμάται · T0: καμία ένδειξη πρωτοπαθούς όγκου"
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>TX: δεν εκτιμάται</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>T0: καμία ένδειξη πρωτοπαθούς όγκου</span></div>"
         ],
         "level": "info"
       },
@@ -876,7 +878,7 @@ window.CLASSIFICATIONS_DATA = [
         "cells": [
           "",
           "Tis",
-          "Καρκίνωμα in situ: ενδοεπιθηλιακός όγκος χωρίς διήθηση του ιδίου χορίου (lamina propria), δυσπλασία υψηλού βαθμού"
+          "<div class=\"cl\"><b>Καρκίνωμα in situ:</b></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ενδοεπιθηλιακός όγκος χωρίς διήθηση του ιδίου χορίου (lamina propria)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>δυσπλασία υψηλού βαθμού</span></div>"
         ],
         "level": "info"
       },
@@ -884,7 +886,7 @@ window.CLASSIFICATIONS_DATA = [
         "cells": [
           "",
           "T1a / T1b",
-          "T1a: διήθηση ιδίου χορίου ή βλεννογόνιας μυϊκής στιβάδας · T1b: διήθηση υποβλεννογόνιου"
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>T1a: διήθηση ιδίου χορίου ή βλεννογόνιας μυϊκής στιβάδας</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>T1b: διήθηση υποβλεννογόνιου</span></div>"
         ],
         "level": "info"
       },
@@ -908,7 +910,7 @@ window.CLASSIFICATIONS_DATA = [
         "cells": [
           "",
           "T4a / T4b",
-          "T4a: διάτρηση του ορογόνου (σπλαγχνικό περιτόναιο) · T4b: διήθηση γειτονικών δομών (σπλήνας, εγκάρσιο κόλον, ήπαρ, διάφραγμα, πάγκρεας, κοιλιακό τοίχωμα, επινεφρίδιο, νεφρός, λεπτό έντερο, οπισθοπεριτόναιο)"
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>T4a: διάτρηση του ορογόνου (σπλαγχνικό περιτόναιο)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>T4b: διήθηση γειτονικών δομών (σπλήνας, εγκάρσιο κόλον, ήπαρ, διάφραγμα, πάγκρεας, κοιλιακό τοίχωμα, επινεφρίδιο, νεφρός, λεπτό έντερο, οπισθοπεριτόναιο)</span></div>"
         ],
         "level": "info"
       },
@@ -916,23 +918,23 @@ window.CLASSIFICATIONS_DATA = [
         "cells": [
           "Λεμφαδένες (N)",
           "NX / N0",
-          "NX: δεν εκτιμάται · N0: χωρίς μεταστάσεις σε περιοχικούς λεμφαδένες"
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>NX: δεν εκτιμάται</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>N0: χωρίς μεταστάσεις σε περιοχικούς λεμφαδένες</span></div>"
         ],
         "level": "info"
       },
       {
         "cells": [
           "",
-          "N1 · N2",
-          "N1: 1–2 λεμφαδένες · N2: 3–6 λεμφαδένες"
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>N1</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>N2</span></div>",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>N1: 1–2 λεμφαδένες</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>N2: 3–6 λεμφαδένες</span></div>"
         ],
         "level": "info"
       },
       {
         "cells": [
           "",
-          "N3a · N3b",
-          "N3a: 7–15 λεμφαδένες · N3b: ≥ 16 λεμφαδένες"
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>N3a</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>N3b</span></div>",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>N3a: 7–15 λεμφαδένες</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>N3b: ≥ 16 λεμφαδένες</span></div>"
         ],
         "level": "info"
       },
@@ -940,7 +942,7 @@ window.CLASSIFICATIONS_DATA = [
         "cells": [
           "Μεταστάσεις (M)",
           "M0 / M1",
-          "M0: χωρίς απομακρυσμένες μεταστάσεις · M1: απομακρυσμένες μεταστάσεις (και θετική περιτοναϊκή κυτταρολογία)"
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>M0: χωρίς απομακρυσμένες μεταστάσεις</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>M1: απομακρυσμένες μεταστάσεις (και θετική περιτοναϊκή κυτταρολογία)</span></div>"
         ],
         "level": "info"
       }
@@ -958,7 +960,7 @@ window.CLASSIFICATIONS_DATA = [
             "cells": [
               "0",
               "Tis N0",
-              "Ενδοεπιθηλιακή νόσος · EMR ή ESD σε έμπειρα κέντρα"
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Ενδοεπιθηλιακή νόσος</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>EMR ή ESD σε έμπειρα κέντρα</span></div>"
             ],
             "level": "info"
           },
@@ -966,22 +968,22 @@ window.CLASSIFICATIONS_DATA = [
             "cells": [
               "IA",
               "T1 N0",
-              "Πρώιμος καρκίνος (επιβίωση > 90%) · EMR/ESD σε επιλεγμένα T1a, γαστρεκτομή για T1b"
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Πρώιμος καρκίνος (επιβίωση &gt; 90%)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>EMR/ESD σε επιλεγμένα T1a, γαστρεκτομή για T1b</span></div>"
             ],
             "level": "info"
           },
           {
             "cells": [
               "IB",
-              "T1 N1 · T2 N0",
-              "Ριζική γαστρεκτομή (υφολική αν εξασφαλίζεται όριο 5–6 cm, αλλιώς ολική) + λεμφαδενεκτομή· πολυπαραγοντική θεραπεία για ≥ T2"
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>T1 N1</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>T2 N0</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Ριζική γαστρεκτομή (υφολική αν εξασφαλίζεται όριο 5–6 cm, αλλιώς ολική) + λεμφαδενεκτομή</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>πολυπαραγοντική θεραπεία για ≥ T2</span></div>"
             ],
             "level": "info"
           },
           {
             "cells": [
               "IIA",
-              "T1 N2 · T2 N1 · T3 N0",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>T1 N2</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>T2 N1</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>T3 N0</span></div>",
               "Περιεγχειρητική ΧΘ ή επικουρική ΧΘ/ΧΑΚΘ + γαστρεκτομή R0"
             ],
             "level": "info"
@@ -989,7 +991,7 @@ window.CLASSIFICATIONS_DATA = [
           {
             "cells": [
               "IIB",
-              "T1 N3a · T2 N2 · T3 N1 · T4a N0",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>T1 N3a</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>T2 N2</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>T3 N1</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>T4a N0</span></div>",
               "Διαγνωστική λαπαροσκόπηση + πολυπαραγοντική αγωγή + ριζική γαστρεκτομή"
             ],
             "level": "info"
@@ -997,7 +999,7 @@ window.CLASSIFICATIONS_DATA = [
           {
             "cells": [
               "IIIA",
-              "T2 N3a · T3 N2 · T4a N1 · T4a N2 · T4b N0",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>T2 N3a</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>T3 N2</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>T4a N1</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>T4a N2</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>T4b N0</span></div>",
               "Προεγχειρητική αγωγή + εκτομή R0 + μετεγχειρητική θεραπεία"
             ],
             "level": "info"
@@ -1005,15 +1007,15 @@ window.CLASSIFICATIONS_DATA = [
           {
             "cells": [
               "IIIB",
-              "T1 N3b · T2 N3b · T3 N3a · T4a N3a · T4b N1 · T4b N2",
-              "Υψηλός κίνδυνος· επί ανεγχείρητης νόσου downstaging και επανασταδιοποίηση"
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>T1 N3b</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>T2 N3b</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>T3 N3a</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>T4a N3a</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>T4b N1</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>T4b N2</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Υψηλός κίνδυνος</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>επί ανεγχείρητης νόσου downstaging και επανασταδιοποίηση</span></div>"
             ],
             "level": "info"
           },
           {
             "cells": [
               "IIIC",
-              "T3 N3b · T4a N3b · T4b N3a · T4b N3b",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>T3 N3b</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>T4a N3b</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>T4b N3a</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>T4b N3b</span></div>",
               "Νεοεπικουρική αγωγή και εκτομή R0 μόνο εφόσον είναι εφικτή"
             ],
             "level": "info"
@@ -1054,14 +1056,7 @@ window.CLASSIFICATIONS_DATA = [
         "caption": "Πίνακας 2. Στάδια pTNM (8η έκδοση) και χειρισμός"
       }
     ],
-    "pearl": "<strong>Παγίδες Εξετάσεων &amp; Σημεία-Κλειδιά:</strong><ul style='margin:6px 0 0 18px;padding:0;'><li style='margin:4px 0;'>Ο <b>EUS</b> είναι η πιο ευαίσθητη μέθοδος για το T και επιτρέπει βιοψία ύποπτων λεμφαδένων.</li><li style='margin:4px 0;'>Στόχος η εκτομή <b>R0</b> — οι R1 εκτομές έχουν πολύ κακή επιβίωση· υφολική γαστρεκτομή όταν εξασφαλίζεται όριο 5–6 cm.</li><li style='margin:4px 0;'>Για <b>≥ T2</b>: πολυπαραγοντική θεραπεία (περιεγχειρητική ΧΘ, επικουρική ΧΘ ή ΧΑΚΘ) αντί για μόνη χειρουργική.</li></ul>",
-    "sources": [
-      "AJCC Cancer Staging Manual, 8th ed. (2017), κεφ. 17: Stomach.",
-      "PMC5633559 — Validation of AJCC 8th edition changes for stage III gastric cancer.",
-      "PMC6002446 — 8th vs 7th edition (μετακινήσεις σταδίων)."
-    ],
-    "richHtml": true,
-    "order": 5,
+    "pearl": "<ul style='margin:6px 0 0 18px;padding:0;'><li style='margin:4px 0;'>Ο <b>EUS</b> είναι η πιο ευαίσθητη μέθοδος για το T και επιτρέπει βιοψία ύποπτων λεμφαδένων.</li><li style='margin:4px 0;'>Στόχος η εκτομή <b>R0</b> — οι R1 εκτομές έχουν πολύ κακή επιβίωση· υφολική γαστρεκτομή όταν εξασφαλίζεται όριο 5–6 cm.</li><li style='margin:4px 0;'>Για <b>≥ T2</b>: πολυπαραγοντική θεραπεία (περιεγχειρητική ΧΘ, επικουρική ΧΘ ή ΧΑΚΘ) αντί για μόνη χειρουργική.</li></ul>",
     "verification": [
       {
         "type": "fix",
@@ -1076,20 +1071,26 @@ window.CLASSIFICATIONS_DATA = [
         "text": "Ορισμοί T, N (1–2, 3–6, 7–15, ≥ 16) και ελάχιστος αριθμός 15 λεμφαδένων: σύμφωνοι με την 8η έκδοση."
       }
     ],
-    "tags": [
-      "Γαστρικός καρκίνος",
-      "Σταδιοποίηση",
-      "cTNM · pTNM · ypTNM"
+    "sources": [
+      "AJCC Cancer Staging Manual, 8th ed. (2017), κεφ. 17: Stomach.",
+      "PMC5633559 — Validation of AJCC 8th edition changes for stage III gastric cancer.",
+      "PMC6002446 — 8th vs 7th edition (μετακινήσεις σταδίων)."
     ],
-    "abbreviations": []
+    "richHtml": true
   },
   {
     "id": "STOM_06",
+    "order": 6,
     "specialty": "surgery",
     "organ": "Στόμαχος & Δωδεκαδάκτυλο",
     "organIcon": "fa-utensils",
     "title": "Ιαπωνική ταξινόμηση (JGCA) και έκταση λεμφαδενεκτομής D1, D2, D3",
     "subtitle": "Japanese Classification of Gastric Carcinoma — lymphadenectomy levels",
+    "tags": [
+      "Γαστρικός καρκίνος",
+      "Λεμφαδενικοί σταθμοί 1–16",
+      "D1 · D1+ · D2"
+    ],
     "tag": "Γαστρικός καρκίνος · Λεμφαδενικοί σταθμοί 1–16",
     "summary": "Σήμερα (JGCA 2010 και μετά) οι επίπεδα D ορίζονται <b>ανά είδος γαστρεκτομής</b> και όχι ανά εντόπιση όγκου. Πρότυπο για προχωρημένο καρκίνο: <b>D2 με διατήρηση παγκρέατος και σπληνός</b>· η υψηλή θνητότητα των παλαιών δυτικών μελετών οφειλόταν στη ρουτίνα σπληνεκτομή/παγκρεατεκτομή.",
     "intro": {
@@ -1108,7 +1109,7 @@ window.CLASSIFICATIONS_DATA = [
         "cells": [
           "Περιγαστρικοί",
           "1, 2, 3, 4sa, 4sb, 4d, 5, 6",
-          "Δεξιοί/αριστεροί παρακαρδιακοί, έλασσον τόξο, μείζον τόξο (βραχέα γαστρικά, αριστερά και δεξιά γαστροεπιπλοϊκά), υπερπυλωρικοί, υποπυλωρικοί"
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Δεξιοί/αριστεροί παρακαρδιακοί</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>έλασσον τόξο</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>μείζον τόξο (βραχέα γαστρικά, αριστερά και δεξιά γαστροεπιπλοϊκά)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>υπερπυλωρικοί</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>υποπυλωρικοί</span></div>"
         ],
         "level": "info"
       },
@@ -1116,7 +1117,7 @@ window.CLASSIFICATIONS_DATA = [
         "cells": [
           "Αγγειακοί",
           "7, 8a, 9, 10, 11p, 11d, 12a",
-          "Αριστερή γαστρική, κοινή ηπατική (πρόσθιοι), κοιλιακός άξονας, πύλη σπληνός, εγγύς/άπω σπληνική αρτηρία, ηπατοδωδεκαδακτυλικός σύνδεσμος (κατά μήκος της ηπατικής αρτηρίας)"
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Αριστερή γαστρική</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>κοινή ηπατική (πρόσθιοι)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>κοιλιακός άξονας</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>πύλη σπληνός</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>εγγύς/άπω σπληνική αρτηρία</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ηπατοδωδεκαδακτυλικός σύνδεσμος (κατά μήκος της ηπατικής αρτηρίας)</span></div>"
         ],
         "level": "info"
       },
@@ -1124,7 +1125,7 @@ window.CLASSIFICATIONS_DATA = [
         "cells": [
           "Απομακρυσμένοι",
           "13, 14v, 15, 16",
-          "Οπισθοπαγκρεατικοί, άνω μεσεντέρια φλέβα, μέσα κολικά αγγεία, παρααορτικοί"
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Οπισθοπαγκρεατικοί</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>άνω μεσεντέρια φλέβα</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>μέσα κολικά αγγεία</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>παρααορτικοί</span></div>"
         ],
         "level": "info"
       }
@@ -1190,7 +1191,7 @@ window.CLASSIFICATIONS_DATA = [
             "cells": [
               "D1",
               "Ολλανδική: 25% / 4%",
-              "15ετία: θάνατοι από γαστρικό καρκίνο 48% (έναντι 37% με D2), περισσότερες τοπικοπεριοχικές υποτροπές",
+              "<div class=\"cl\"><b>15ετία:</b></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>θάνατοι από γαστρικό καρκίνο 48% (έναντι 37% με D2)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>περισσότερες τοπικοπεριοχικές υποτροπές</span></div>",
               "Μόνο σε επιλεγμένους πρώιμους όγκους ή ασθενείς που δεν ανέχονται εκτεταμένη επέμβαση"
             ],
             "level": "info"
@@ -1199,7 +1200,7 @@ window.CLASSIFICATIONS_DATA = [
             "cells": [
               "D2 με ρουτίνα σπληνεκτομή/παγκρεατεκτομή",
               "Ολλανδική: 43% / 10%",
-              "Λιγότεροι θάνατοι από καρκίνο (37% vs 48%)· συνολική 15ετής επιβίωση 29% vs 21% (μη σημαντική διαφορά)",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Λιγότεροι θάνατοι από καρκίνο (37% vs 48%)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>συνολική 15ετής επιβίωση 29% vs 21% (μη σημαντική διαφορά)</span></div>",
               "Η ρουτίνα σπληνεκτομή/περιφερική παγκρεατεκτομή αποφεύγεται"
             ],
             "level": "info"
@@ -1209,7 +1210,7 @@ window.CLASSIFICATIONS_DATA = [
               "D2 με διατήρηση παγκρέατος/σπληνός",
               "Ιταλική (IGCSG): 17,9% / 2,2%",
               "Όφελος ειδικής επιβίωσης σε προχωρημένους όγκους (pT2–T4, N+)",
-              "Τεχνική εκλογής· εκτομή οργάνου μόνο επί άμεσης διήθησης"
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Τεχνική εκλογής</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>εκτομή οργάνου μόνο επί άμεσης διήθησης</span></div>"
             ],
             "level": "info"
           },
@@ -1255,15 +1256,7 @@ window.CLASSIFICATIONS_DATA = [
         "caption": "Πίνακας 3. Αποτελέσματα και σύγχρονος χειρισμός"
       }
     ],
-    "pearl": "<strong>Παγίδες Εξετάσεων &amp; Σημεία-Κλειδιά:</strong><ul style='margin:6px 0 0 18px;padding:0;'><li style='margin:4px 0;'>Η υψηλή νοσηρότητα (43%) και θνητότητα (10%) της D2 στις μελέτες Dutch και MRC οφειλόταν στις <b>συνοδές σπληνεκτομές/παγκρεατεκτομές</b>, όχι στη λεμφαδενεκτομή.</li><li style='margin:4px 0;'>Με διατήρηση παγκρέατος και σπληνός η D2 είναι ασφαλής και βελτιώνει τον τοπικοπεριοχικό έλεγχο.</li><li style='margin:4px 0;'>Η παρααορτική επέκταση δεν προσφέρει όφελος (JCOG9501).</li></ul>",
-    "sources": [
-      "Japanese Gastric Cancer Association. Japanese gastric cancer treatment guidelines 2018 (5th ed.). Gastric Cancer 2021;24:1–21 (PMC7790804).",
-      "Degiuli M, et al. Br J Surg 2010;97:643–9 και Br J Surg 2014;101:23–31 (IGCSG).",
-      "Songun I, et al. Lancet Oncol 2010;11:439–49 (Dutch D1D2, 15 έτη).",
-      "Sasako M, et al. N Engl J Med 2008;359:453–62 (JCOG9501)."
-    ],
-    "richHtml": true,
-    "order": 6,
+    "pearl": "<ul style='margin:6px 0 0 18px;padding:0;'><li style='margin:4px 0;'>Η υψηλή νοσηρότητα (43%) και θνητότητα (10%) της D2 στις μελέτες Dutch και MRC οφειλόταν στις <b>συνοδές σπληνεκτομές/παγκρεατεκτομές</b>, όχι στη λεμφαδενεκτομή.</li><li style='margin:4px 0;'>Με διατήρηση παγκρέατος και σπληνός η D2 είναι ασφαλής και βελτιώνει τον τοπικοπεριοχικό έλεγχο.</li><li style='margin:4px 0;'>Η παρααορτική επέκταση δεν προσφέρει όφελος (JCOG9501).</li></ul>",
     "verification": [
       {
         "type": "fix",
@@ -1282,20 +1275,27 @@ window.CLASSIFICATIONS_DATA = [
         "text": "Η αναφορά του κειμένου για «11ετή επιβίωση 47% vs 33% (P = 0,018)» στην υποομάδα χωρίς σπληνεκτομή/παγκρεατεκτομή δεν επαληθεύτηκε σε πρωτότυπη πηγή και παραλείφθηκε."
       }
     ],
-    "tags": [
-      "Γαστρικός καρκίνος",
-      "Λεμφαδενικοί σταθμοί 1–16",
-      "D1 · D1+ · D2"
+    "sources": [
+      "Japanese Gastric Cancer Association. Japanese gastric cancer treatment guidelines 2018 (5th ed.). Gastric Cancer 2021;24:1–21 (PMC7790804).",
+      "Degiuli M, et al. Br J Surg 2010;97:643–9 και Br J Surg 2014;101:23–31 (IGCSG).",
+      "Songun I, et al. Lancet Oncol 2010;11:439–49 (Dutch D1D2, 15 έτη).",
+      "Sasako M, et al. N Engl J Med 2008;359:453–62 (JCOG9501)."
     ],
-    "abbreviations": []
+    "richHtml": true
   },
   {
     "id": "STOM_07",
+    "order": 7,
     "specialty": "surgery",
     "organ": "Στόμαχος & Δωδεκαδάκτυλο",
     "organIcon": "fa-utensils",
     "title": "Γαστρικά GIST: ταξινόμηση Kim και διαστρωμάτωση κινδύνου Miettinen & Lasota",
     "subtitle": "Gastric GIST — Kim location classification & Miettinen–Lasota risk stratification",
+    "tags": [
+      "GIST στομάχου",
+      "Επιλογή προσπέλασης",
+      "Επικουρικό imatinib"
+    ],
     "tag": "GIST στομάχου · Επιλογή προσπέλασης",
     "summary": "Η <b>ταξινόμηση Kim</b> (σχέση με τον ίδιο μυϊκό χιτώνα) επιλέγει την προσπέλαση (ενδοσκοπική ή λαπαροσκοπική)· η <b>διαστρωμάτωση Miettinen–Lasota</b> (μέγεθος × μιτώσεις × θέση) καθορίζει το επικουρικό imatinib. Στόχος: R0 με ~1 cm όριο, <b>χωρίς λεμφαδενεκτομή, χωρίς ρήξη</b>.",
     "intro": {
@@ -1324,7 +1324,7 @@ window.CLASSIFICATIONS_DATA = [
         "cells": [
           "Τύπος II",
           "Ευρύτερη σύνδεση",
-          "Ενδοαυλικά, σχηματίζοντας αμβλεία γωνία με το τοίχωμα",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Ενδοαυλικά</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>σχηματίζοντας αμβλεία γωνία με το τοίχωμα</span></div>",
           "Ενδοσκοπική σε επιλεγμένους ή λαπαροσκοπική/υβριδική"
         ],
         "level": "info"
@@ -1372,7 +1372,7 @@ window.CLASSIFICATIONS_DATA = [
           {
             "cells": [
               "2",
-              "> 2 – ≤ 5 cm",
+              "&gt; 2 – ≤ 5 cm",
               "≤ 5",
               "1,9% (πολύ χαμηλός)",
               "Παρακολούθηση"
@@ -1382,7 +1382,7 @@ window.CLASSIFICATIONS_DATA = [
           {
             "cells": [
               "3a",
-              "> 5 – ≤ 10 cm",
+              "&gt; 5 – ≤ 10 cm",
               "≤ 5",
               "3,6% (χαμηλός)",
               "Απεικονιστική παρακολούθηση"
@@ -1392,10 +1392,10 @@ window.CLASSIFICATIONS_DATA = [
           {
             "cells": [
               "3b",
-              "> 10 cm",
+              "&gt; 10 cm",
               "≤ 5",
               "12% (μέτριος)",
-              "Επικουρικό imatinib (μέγεθος > 10 cm = υψηλός κίνδυνος κατά τα τροποποιημένα κριτήρια NIH)"
+              "Επικουρικό imatinib (μέγεθος &gt; 10 cm = υψηλός κίνδυνος κατά τα τροποποιημένα κριτήρια NIH)"
             ],
             "level": "info"
           },
@@ -1403,7 +1403,7 @@ window.CLASSIFICATIONS_DATA = [
             "cells": [
               "4",
               "≤ 2 cm",
-              "> 5",
+              "&gt; 5",
               "0%* (μικρό δείγμα)",
               "Εξατομικευμένη παρακολούθηση"
             ],
@@ -1412,8 +1412,8 @@ window.CLASSIFICATIONS_DATA = [
           {
             "cells": [
               "5",
-              "> 2 – ≤ 5 cm",
-              "> 5",
+              "&gt; 2 – ≤ 5 cm",
+              "&gt; 5",
               "16% (μέτριος)",
               "Στενή παρακολούθηση / συζήτηση επικουρικής αγωγής"
             ],
@@ -1422,8 +1422,8 @@ window.CLASSIFICATIONS_DATA = [
           {
             "cells": [
               "6a",
-              "> 5 – ≤ 10 cm",
-              "> 5",
+              "&gt; 5 – ≤ 10 cm",
+              "&gt; 5",
               "55% (υψηλός)",
               "Επικουρικό imatinib 400 mg/ημέρα για 36 μήνες"
             ],
@@ -1432,8 +1432,8 @@ window.CLASSIFICATIONS_DATA = [
           {
             "cells": [
               "6b",
-              "> 10 cm",
-              "> 5",
+              "&gt; 10 cm",
+              "&gt; 5",
               "86% (υψηλός)",
               "Επικουρικό imatinib 400 mg/ημέρα για 36 μήνες"
             ],
@@ -1467,14 +1467,7 @@ window.CLASSIFICATIONS_DATA = [
         "caption": "Πίνακας 2. Ομάδες κινδύνου και μετεγχειρητικός χειρισμός"
       }
     ],
-    "pearl": "<strong>Παγίδες Εξετάσεων &amp; Σημεία-Κλειδιά:</strong><ul style='margin:6px 0 0 18px;padding:0;'><li style='margin:4px 0;'>R0 εκτομή με ~1 cm όριο· <b>λεμφαδενεκτομή δεν χρειάζεται</b> (λεμφαδενικές μεταστάσεις < 5%).</li><li style='margin:4px 0;'>Χειρισμός χωρίς επαφή (no-touch) και αφαίρεση σε σάκο: η ρήξη σημαίνει περιτοναϊκή διασπορά.</li><li style='margin:4px 0;'>Οπίσθιο τοίχωμα: διαγαστρική προσπέλαση μέσω πρόσθιας γαστροτομής. Έλασσον τόξο: διαφύλαξη πνευμονογαστρικών (αλλιώς πυλωροπλαστική). ΓΟΣ: κηρίο 50 Fr κατά τη συρραφή.</li><li style='margin:4px 0;'>Επικουρικό imatinib (≥ 36 μήνες): > 10 cm, > 10 μιτώσεις, ή > 5 cm με > 5 μιτώσεις, ή ρήξη.</li></ul>",
-    "sources": [
-      "Kim HH. Endoscopic treatment for gastrointestinal stromal tumor. World J Gastrointest Endosc 2015;7:192–205 (PMC4360437).",
-      "Miettinen M, Lasota J. Semin Diagn Pathol 2006;23:70–83.",
-      "Joensuu H, et al. JAMA 2012;307:1265–72 (SSG XVIII)."
-    ],
-    "richHtml": true,
-    "order": 7,
+    "pearl": "<ul style='margin:6px 0 0 18px;padding:0;'><li style='margin:4px 0;'>R0 εκτομή με ~1 cm όριο· <b>λεμφαδενεκτομή δεν χρειάζεται</b> (λεμφαδενικές μεταστάσεις < 5%).</li><li style='margin:4px 0;'>Χειρισμός χωρίς επαφή (no-touch) και αφαίρεση σε σάκο: η ρήξη σημαίνει περιτοναϊκή διασπορά.</li><li style='margin:4px 0;'>Οπίσθιο τοίχωμα: διαγαστρική προσπέλαση μέσω πρόσθιας γαστροτομής. Έλασσον τόξο: διαφύλαξη πνευμονογαστρικών (αλλιώς πυλωροπλαστική). ΓΟΣ: κηρίο 50 Fr κατά τη συρραφή.</li><li style='margin:4px 0;'>Επικουρικό imatinib (≥ 36 μήνες): > 10 cm, > 10 μιτώσεις, ή > 5 cm με > 5 μιτώσεις, ή ρήξη.</li></ul>",
     "verification": [
       {
         "type": "ok",
@@ -1493,20 +1486,26 @@ window.CLASSIFICATIONS_DATA = [
         "text": "Επικουρικό imatinib 400 mg για 3 έτη σε υψηλό κίνδυνο (μελέτη SSG XVIII)."
       }
     ],
-    "tags": [
-      "GIST στομάχου",
-      "Επιλογή προσπέλασης",
-      "Επικουρικό imatinib"
+    "sources": [
+      "Kim HH. Endoscopic treatment for gastrointestinal stromal tumor. World J Gastrointest Endosc 2015;7:192–205 (PMC4360437).",
+      "Miettinen M, Lasota J. Semin Diagn Pathol 2006;23:70–83.",
+      "Joensuu H, et al. JAMA 2012;307:1265–72 (SSG XVIII)."
     ],
-    "abbreviations": []
+    "richHtml": true
   },
   {
     "id": "STOM_08",
+    "order": 8,
     "specialty": "surgery",
     "organ": "Στόμαχος & Δωδεκαδάκτυλο",
     "organIcon": "fa-utensils",
     "title": "Ταξινόμηση καυστικών (διαβρωτικών) γαστρικών στενώσεων",
     "subtitle": "Caustic gastric strictures — Τύποι I–V",
+    "tags": [
+      "Καυστική βλάβη",
+      "Απόφραξη γαστρικής εξόδου",
+      "Χρόνια φάση"
+    ],
     "tag": "Καυστική βλάβη · Απόφραξη γαστρικής εξόδου",
     "summary": "Πριν από κάθε επέμβαση στον στόμαχο <b>ελέγχεται ο οισοφάγος</b>: μια άστοχη γαστρονηστιδοστομία μπορεί να «χαλάσει» τον στόμαχο ως μελλοντικό οισοφαγικό μόσχευμα ή, αν γίνει οπισθοκολικά, την αψίδα της μέσης κολικής αρτηρίας. Επέμβαση <b>μετά την ολοκλήρωση της ίνωσης</b> (6–12 μήνες).",
     "intro": {
@@ -1541,7 +1540,7 @@ window.CLASSIFICATIONS_DATA = [
         "cells": [
           "Τύπος III",
           "Στένωση του μέσου στομάχου (σώμα)",
-          "Προσβάλλεται το σώμα, ενώ το εγγύς και το άπω τμήμα διαφυλάσσονται"
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Προσβάλλεται το σώμα</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ενώ το εγγύς και το άπω τμήμα διαφυλάσσονται</span></div>"
         ],
         "level": "info"
       },
@@ -1583,7 +1582,7 @@ window.CLASSIFICATIONS_DATA = [
             "cells": [
               "Τύπος II",
               "Άπω γαστρεκτομή με αποκατάσταση Polya",
-              "Σε πτωχή γενική κατάσταση: loop γαστρονηστιδοστομία, όχι οπισθοκολική (εμποδίζει μελλοντική κολική παράκαμψη λόγω της αψίδας της μέσης κολικής αρτηρίας)"
+              "<div class=\"cl\"><b>Σε πτωχή γενική κατάσταση:</b></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>loop γαστρονηστιδοστομία</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>όχι οπισθοκολική (εμποδίζει μελλοντική κολική παράκαμψη λόγω της αψίδας της μέσης κολικής αρτηρίας)</span></div>"
             ],
             "level": "info"
           },
@@ -1597,9 +1596,9 @@ window.CLASSIFICATIONS_DATA = [
           },
           {
             "cells": [
-              "Τύποι IV & V",
+              "Τύποι IV &amp; V",
               "Δεν περιγράφεται τεχνική στις πηγές",
-              "Εξατομικευμένη αποκατάσταση από έμπειρο κέντρο· η επιλογή εξαρτάται κυρίως από την κατάσταση του οισοφάγου"
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Εξατομικευμένη αποκατάσταση από έμπειρο κέντρο</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>η επιλογή εξαρτάται κυρίως από την κατάσταση του οισοφάγου</span></div>"
             ],
             "level": "info"
           }
@@ -1631,13 +1630,7 @@ window.CLASSIFICATIONS_DATA = [
         "caption": "Πίνακας 2. Θεραπεία εκλογής και αντενδείξεις"
       }
     ],
-    "pearl": "<strong>Παγίδες Εξετάσεων &amp; Σημεία-Κλειδιά:</strong><ul style='margin:6px 0 0 18px;padding:0;'><li style='margin:4px 0;'>Πλήρης αξιολόγηση του οισοφάγου πριν από κάθε επέμβαση στον στόμαχο.</li><li style='margin:4px 0;'>Η «προφυλακτική» γαστρεκτομή για πρόληψη κακοήθειας στον ουλωμένο στόμαχο θεωρείται υπερβολική· η επέμβαση κατευθύνεται από την αποκατάσταση της βατότητας και της κένωσης.</li><li style='margin:4px 0;'>Οπισθοκολική αναστόμωση = κίνδυνος για την αιμάτωση του εγκάρσιου κόλου (μέση κολική αρτηρία).</li></ul>",
-    "sources": [
-      "Cheng YJ, et al. Caustic stomach injury and gastric outlet obstruction (PMC4137736).",
-      "Sabiston / Mastery of Surgery — Caustic injuries of the stomach (πηγές του NotebookLM)."
-    ],
-    "richHtml": true,
-    "order": 8,
+    "pearl": "<ul style='margin:6px 0 0 18px;padding:0;'><li style='margin:4px 0;'>Πλήρης αξιολόγηση του οισοφάγου πριν από κάθε επέμβαση στον στόμαχο.</li><li style='margin:4px 0;'>Η «προφυλακτική» γαστρεκτομή για πρόληψη κακοήθειας στον ουλωμένο στόμαχο θεωρείται υπερβολική· η επέμβαση κατευθύνεται από την αποκατάσταση της βατότητας και της κένωσης.</li><li style='margin:4px 0;'>Οπισθοκολική αναστόμωση = κίνδυνος για την αιμάτωση του εγκάρσιου κόλου (μέση κολική αρτηρία).</li></ul>",
     "verification": [
       {
         "type": "note",
@@ -1652,20 +1645,25 @@ window.CLASSIFICATIONS_DATA = [
         "text": "Χρόνος ολοκλήρωσης της ίνωσης 6–12 μήνες και υψηλή συχνότητα απόφραξης εξόδου (> 60%) μετά από σοβαρή γαστρική καυστική βλάβη: σύμφωνα με τη βιβλιογραφία."
       }
     ],
-    "tags": [
-      "Καυστική βλάβη",
-      "Απόφραξη γαστρικής εξόδου",
-      "Χρόνια φάση"
+    "sources": [
+      "Cheng YJ, et al. Caustic stomach injury and gastric outlet obstruction (PMC4137736).",
+      "Sabiston / Mastery of Surgery — Caustic injuries of the stomach (πηγές του NotebookLM)."
     ],
-    "abbreviations": []
+    "richHtml": true
   },
   {
     "id": "STOM_09",
+    "order": 9,
     "specialty": "surgery",
     "organ": "Στόμαχος & Δωδεκαδάκτυλο",
     "organIcon": "fa-utensils",
     "title": "Διεθνής διαβάθμιση καθυστερημένης γαστρικής κένωσης (ISGPS DGE)",
     "subtitle": "ISGPS definition and grading of delayed gastric emptying (2007)",
+    "tags": [
+      "Μετεγχειρητική επιπλοκή",
+      "Grade A · B · C",
+      "Γαστρεκτομή & παγκρεατοδωδεκαδακτυλεκτομή"
+    ],
     "tag": "Μετεγχειρητική επιπλοκή · Grade A · B · C",
     "summary": "<b>Ορισμός:</b> NGT > 3 ημέρες (ή επανατοποθέτηση μετά την POD 3) <b>ή</b> αδυναμία ανοχής στερεάς τροφής έως την POD 7, <b>αφού αποκλειστεί μηχανική απόφραξη</b>. Grade B ή C = συναγερμός για <b>δευτεροπαθή αιτία</b> (παγκρεατικό συρίγγιο, απόστημα).",
     "intro": {
@@ -1705,7 +1703,7 @@ window.CLASSIFICATIONS_DATA = [
       {
         "cells": [
           "Grade C",
-          "> 14 ημέρες ή επανατοποθέτηση μετά την POD 14",
+          "&gt; 14 ημέρες ή επανατοποθέτηση μετά την POD 14",
           "POD 21",
           "+",
           "+"
@@ -1725,8 +1723,8 @@ window.CLASSIFICATIONS_DATA = [
           {
             "cells": [
               "Grade A",
-              "Ήπια, παροδική",
-              "Συντηρητικά· NGT 4–7 ημέρες, έλεγχος για υποκείμενη συλλογή, σταδιακή σίτιση, προκινητικά κατά περίπτωση"
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Ήπια</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>παροδική</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Συντηρητικά</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>NGT 4–7 ημέρες, έλεγχος για υποκείμενη συλλογή, σταδιακή σίτιση, προκινητικά κατά περίπτωση</span></div>"
             ],
             "level": "info"
           },
@@ -1734,15 +1732,15 @@ window.CLASSIFICATIONS_DATA = [
             "cells": [
               "Grade B",
               "Μέτρια (8–14 ημέρες)",
-              "NGT, υποχρεωτικός έλεγχος με CT/ενδοσκόπηση για δευτεροπαθή αίτια (POPF, απόστημα), εντερική μεταπυλωρική θρέψη (ή TPN), προκινητικά και ερυθρομυκίνη"
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>NGT</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>υποχρεωτικός έλεγχος με CT/ενδοσκόπηση για δευτεροπαθή αίτια (POPF, απόστημα)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>εντερική μεταπυλωρική θρέψη (ή TPN)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>προκινητικά και ερυθρομυκίνη</span></div>"
             ],
             "level": "info"
           },
           {
             "cells": [
               "Grade C",
-              "Σοβαρή, παρατεταμένη (> 14 ημέρες)",
-              "Εντατική θρεπτική υποστήριξη, επιθετικός έλεγχος και παροχέτευση συλλογών, παρατεταμένη αγωγή· επανεπέμβαση μόνο επί μηχανικού αιτίου"
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Σοβαρή</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>παρατεταμένη (&gt; 14 ημέρες)</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Εντατική θρεπτική υποστήριξη, επιθετικός έλεγχος και παροχέτευση συλλογών, παρατεταμένη αγωγή</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>επανεπέμβαση μόνο επί μηχανικού αιτίου</span></div>"
             ],
             "level": "info"
           }
@@ -1774,14 +1772,7 @@ window.CLASSIFICATIONS_DATA = [
         "caption": "Πίνακας 2. Χειρισμός ανά βαθμό"
       }
     ],
-    "pearl": "<strong>Παγίδες Εξετάσεων &amp; Σημεία-Κλειδιά:</strong><ul style='margin:6px 0 0 18px;padding:0;'><li style='margin:4px 0;'>Η DGE βαθμού B ή C συνδέεται συχνά με <b>κλινικά σημαντικό παγκρεατικό συρίγγιο (CR-POPF)</b> ή απόστημα — αναζήτηση και παροχέτευση.</li><li style='margin:4px 0;'>Θρέψη κατά προτίμηση εντερικά, πέρα από τον σύνδεσμο του Treitz.</li><li style='margin:4px 0;'>Η ερυθρομυκίνη διεγείρει τη φάση III του μεταναστευτικού κινητικού συμπλέγματος· η προφυλακτική χορήγηση μείωσε τη DGE κατά <b>37%</b> (Yeo 1993, υψηλή δόση) έως <b>75%</b> (Ohwada 2001, χαμηλή δόση).</li></ul>",
-    "sources": [
-      "Wente MN, et al. Delayed gastric emptying after pancreatic surgery: ISGPS definition. Surgery 2007;142:761–8.",
-      "Yeo CJ, et al. Ann Surg 1993;218:229–38 (PubMed 8103982).",
-      "Ohwada S, et al. Ann Surg 2001;234:668–74 (PMC1422092)."
-    ],
-    "richHtml": true,
-    "order": 9,
+    "pearl": "<ul style='margin:6px 0 0 18px;padding:0;'><li style='margin:4px 0;'>Η DGE βαθμού B ή C συνδέεται συχνά με <b>κλινικά σημαντικό παγκρεατικό συρίγγιο (CR-POPF)</b> ή απόστημα — αναζήτηση και παροχέτευση.</li><li style='margin:4px 0;'>Θρέψη κατά προτίμηση εντερικά, πέρα από τον σύνδεσμο του Treitz.</li><li style='margin:4px 0;'>Η ερυθρομυκίνη διεγείρει τη φάση III του μεταναστευτικού κινητικού συμπλέγματος· η προφυλακτική χορήγηση μείωσε τη DGE κατά <b>37%</b> (Yeo 1993, υψηλή δόση) έως <b>75%</b> (Ohwada 2001, χαμηλή δόση).</li></ul>",
     "verification": [
       {
         "type": "ok",
@@ -1792,20 +1783,26 @@ window.CLASSIFICATIONS_DATA = [
         "text": "Το κείμενο ανέφερε μείωση της DGE «κατά 53%–75%» με προφυλακτική ερυθρομυκίνη. Η τυχαιοποιημένη μελέτη Yeo (1993) έδειξε <b>37%</b> (19% vs 30%) και η μελέτη Ohwada (2001, χαμηλή δόση) <b>75%</b>· διορθώθηκε σε 37%–75%."
       }
     ],
-    "tags": [
-      "Μετεγχειρητική επιπλοκή",
-      "Grade A · B · C",
-      "Γαστρεκτομή & παγκρεατοδωδεκαδακτυλεκτομή"
+    "sources": [
+      "Wente MN, et al. Delayed gastric emptying after pancreatic surgery: ISGPS definition. Surgery 2007;142:761–8.",
+      "Yeo CJ, et al. Ann Surg 1993;218:229–38 (PubMed 8103982).",
+      "Ohwada S, et al. Ann Surg 2001;234:668–74 (PMC1422092)."
     ],
-    "abbreviations": []
+    "richHtml": true
   },
   {
     "id": "STOM_10",
+    "order": 10,
     "specialty": "surgery",
     "organ": "Στόμαχος & Δωδεκαδάκτυλο",
     "organIcon": "fa-utensils",
     "title": "Ταξινόμηση διαφραγματοκήλης (Τύποι I–IV)",
     "subtitle": "Hiatal hernia classification — sliding & paraesophageal hernias",
+    "tags": [
+      "Διαφραγματοκήλη",
+      "ΓΟΠΝ",
+      "Παραοισοφαγική κήλη"
+    ],
     "tag": "Διαφραγματοκήλη · ΓΟΠΝ",
     "summary": "Δύο ερωτήσεις: <b>πού βρίσκεται η ΓΟΣ</b> (στη θέση της ή πάνω από το διάφραγμα) και <b>τι έχει προβάλει</b> στο μεσοθωράκιο (καρδία, θόλος, άλλο όργανο). Τύπος I = πρόβλημα <b>παλινδρόμησης</b>· Τύποι II–IV = πρόβλημα <b>μηχανικής επιπλοκής</b> (απόφραξη, έλκη Cameron, συστροφή, στραγγαλισμός).",
     "intro": {
@@ -1825,10 +1822,10 @@ window.CLASSIFICATIONS_DATA = [
       {
         "cells": [
           "Τύπος I",
-          "Ολισθαίνουσα (sliding) — > 90%–95%",
+          "Ολισθαίνουσα (sliding) — &gt; 90%–95%",
           "Πάνω από το διάφραγμα",
           "ΓΟΣ και τμήμα της καρδίας",
-          "ΓΟΠΝ (καύσος, παλινδρόμηση), οισοφαγίτιδα, δακτύλιοι Schatzki"
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>ΓΟΠΝ (καύσος, παλινδρόμηση)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>οισοφαγίτιδα</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>δακτύλιοι Schatzki</span></div>"
         ],
         "level": "info"
       },
@@ -1836,9 +1833,9 @@ window.CLASSIFICATIONS_DATA = [
         "cells": [
           "Τύπος II",
           "Αληθής παραοισοφαγική — σπάνια",
-          "Φυσιολογική, ενδοκοιλιακή",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Φυσιολογική</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ενδοκοιλιακή</span></div>",
           "Ο θόλος (και το μείζον τόξο) δίπλα στον οισοφάγο",
-          "Πρώιμος κορεσμός, άλγος, δυσφαγία, αναιμία, κίνδυνος συστροφής"
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Πρώιμος κορεσμός</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>άλγος</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>δυσφαγία</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>αναιμία</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>κίνδυνος συστροφής</span></div>"
         ],
         "level": "info"
       },
@@ -1848,7 +1845,7 @@ window.CLASSIFICATIONS_DATA = [
           "Μεικτή (ολισθαίνουσα + παραοισοφαγική) — ο συχνότερος παραοισοφαγικός τύπος",
           "Πάνω από το τρήμα",
           "ΓΟΣ και θόλος/στόμαχος δίπλα στον οισοφάγο",
-          "ΓΟΠΝ + αποφρακτικά συμπτώματα, αναιμία, «ανεστραμμένος» ενδοθωρακικός στόμαχος"
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>ΓΟΠΝ + αποφρακτικά συμπτώματα</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>αναιμία</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>«ανεστραμμένος» ενδοθωρακικός στόμαχος</span></div>"
         ],
         "level": "info"
       },
@@ -1858,7 +1855,7 @@ window.CLASSIFICATIONS_DATA = [
           "Σύνθετη παραοισοφαγική",
           "Συνήθως πάνω από το τρήμα",
           "Και άλλο όργανο (εγκάρσιο κόλον, επίπλουν, λεπτό έντερο, πάγκρεας, σπλήνας)",
-          "Πίεση μεσοθωρακίου, απόφραξη εντέρου/στομάχου, στραγγαλισμός"
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Πίεση μεσοθωρακίου</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>απόφραξη εντέρου/στομάχου</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>στραγγαλισμός</span></div>"
         ],
         "level": "info"
       }
@@ -1875,7 +1872,7 @@ window.CLASSIFICATIONS_DATA = [
           {
             "cells": [
               "Τύπος I, ασυμπτωματική / ήπια ΓΟΠΝ",
-              "Συντηρητικά: απώλεια βάρους, ανύψωση κεφαλής κλίνης, αποφυγή ερεθιστικών, PPI",
+              "<div class=\"cl\"><b>Συντηρητικά:</b></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>απώλεια βάρους</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ανύψωση κεφαλής κλίνης</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>αποφυγή ερεθιστικών</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>PPI</span></div>",
               "Χωρίς ένδειξη χειρουργείου ελλείψει συμπτωμάτων"
             ],
             "level": "info"
@@ -1884,7 +1881,7 @@ window.CLASSIFICATIONS_DATA = [
             "cells": [
               "Τύπος I, ανθεκτική ΓΟΠΝ / επιπλοκές",
               "Λαπαροσκοπική αντιπαλινδρομική επέμβαση",
-              "Ανάταξη ΓΟΣ, συρραφή σκελών, Nissen 360° (ή Toupet 270° / Dor 180° επί διαταραχής κινητικότητας) ή Hill"
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Ανάταξη ΓΟΣ</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>συρραφή σκελών</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>Nissen 360° (ή Toupet 270° / Dor 180° επί διαταραχής κινητικότητας) ή Hill</span></div>"
             ],
             "level": "info"
           },
@@ -1900,7 +1897,7 @@ window.CLASSIFICATIONS_DATA = [
             "cells": [
               "Τύποι II–IV, συμπτωματικοί / επιπλεγμένοι",
               "Εκλεκτική ή επείγουσα αποκατάσταση (Τύπος II σχεδόν πάντα λαπαροσκοπικά)",
-              "Πλήρης εκτομή σάκου, κινητοποίηση άπω οισοφάγου (Collis σε < 2% αληθούς βραχέος οισοφάγου), οπίσθια συρραφή σκελών (πλέγμα αμφιλεγόμενο), μερική Toupet σε μεγάλους III–IV, ± γαστροπηξία"
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Πλήρης εκτομή σάκου</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>κινητοποίηση άπω οισοφάγου (Collis σε &lt; 2% αληθούς βραχέος οισοφάγου)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>οπίσθια συρραφή σκελών (πλέγμα αμφιλεγόμενο)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>μερική Toupet σε μεγάλους III–IV</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>± γαστροπηξία</span></div>"
             ],
             "level": "info"
           }
@@ -1927,13 +1924,7 @@ window.CLASSIFICATIONS_DATA = [
         "caption": "Πίνακας 2. Χειρισμός ανά κατηγορία"
       }
     ],
-    "pearl": "<strong>Παγίδες Εξετάσεων &amp; Σημεία-Κλειδιά:</strong><ul style='margin:6px 0 0 18px;padding:0;'><li style='margin:4px 0;'>Η CT αποκαλύπτει αν πρόκειται για Τύπο IV (π.χ. πρόπτωση κόλου).</li><li style='margin:4px 0;'>Σε μεγάλες κήλες III–IV ο καθετήρας μανομετρίας συχνά διπλώνει στον θόλο → προτιμάται μερική θολοπλαστική (Toupet).</li><li style='margin:4px 0;'>Η πλήρης αφαίρεση του κηλικού σάκου από το μεσοθωράκιο είναι το κλειδί για κάθοδο της ΓΟΣ <b>χωρίς τάση</b> και λιγότερες υποτροπές.</li></ul>",
-    "sources": [
-      "Kohn GP, et al. SAGES guidelines for the management of hiatal hernia. Surg Endosc 2013;27:4409–28.",
-      "Sabiston Textbook of Surgery — Hiatal hernia (πηγή του NotebookLM)."
-    ],
-    "richHtml": true,
-    "order": 10,
+    "pearl": "<ul style='margin:6px 0 0 18px;padding:0;'><li style='margin:4px 0;'>Η CT αποκαλύπτει αν πρόκειται για Τύπο IV (π.χ. πρόπτωση κόλου).</li><li style='margin:4px 0;'>Σε μεγάλες κήλες III–IV ο καθετήρας μανομετρίας συχνά διπλώνει στον θόλο → προτιμάται μερική θολοπλαστική (Toupet).</li><li style='margin:4px 0;'>Η πλήρης αφαίρεση του κηλικού σάκου από το μεσοθωράκιο είναι το κλειδί για κάθοδο της ΓΟΣ <b>χωρίς τάση</b> και λιγότερες υποτροπές.</li></ul>",
     "verification": [
       {
         "type": "ok",
@@ -1948,20 +1939,25 @@ window.CLASSIFICATIONS_DATA = [
         "text": "Αφαιρέθηκαν οι «βλάβες Cameron» από τον Τύπο I στον πίνακα: χαρακτηρίζουν κυρίως τις μεγάλες κήλες (παγίδευση στο τρήμα)."
       }
     ],
-    "tags": [
-      "Διαφραγματοκήλη",
-      "ΓΟΠΝ",
-      "Παραοισοφαγική κήλη"
+    "sources": [
+      "Kohn GP, et al. SAGES guidelines for the management of hiatal hernia. Surg Endosc 2013;27:4409–28.",
+      "Sabiston Textbook of Surgery — Hiatal hernia (πηγή του NotebookLM)."
     ],
-    "abbreviations": []
+    "richHtml": true
   },
   {
     "id": "STOM_11",
+    "order": 11,
     "specialty": "surgery",
     "organ": "Στόμαχος & Δωδεκαδάκτυλο",
     "organIcon": "fa-utensils",
     "title": "Ταξινόμηση γαστρικής συστροφής",
     "subtitle": "Gastric volvulus — ανατομική, αιτιολογική και κλινική ταξινόμηση",
+    "tags": [
+      "Γαστρική συστροφή",
+      "Τριάδα Borchardt",
+      "Χειρουργικό επείγον"
+    ],
     "tag": "Γαστρική συστροφή · Τριάδα Borchardt",
     "summary": "<b>Οξεία οργανοαξονική συστροφή</b> (συνήθως επί παραοισοφαγικής κήλης, Τύπος 2) = χειρουργικό επείγον με κίνδυνο νέκρωσης 5%–28%. Η <b>χρόνια μεσεντεροαξονική</b> (συνήθως Τύπος 1) αντιμετωπίζεται εκλεκτικά με ανάταξη και γαστροπηξία.",
     "intro": {
@@ -1981,8 +1977,8 @@ window.CLASSIFICATIONS_DATA = [
         "cells": [
           "Άξονας",
           "Οργανοαξονική",
-          "~2/3· περιστροφή γύρω από τον επιμήκη άξονα (καρδία–πυλωρός)· το μείζον τόξο έρχεται πάνω από το έλασσον («ανεστραμμένος στόμαχος»)",
-          "Συχνά με παραοισοφαγική κήλη· οξεία (> 180°) με υψηλό κίνδυνο στραγγαλισμού και νέκρωσης (5%–28%)"
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>~2/3</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>περιστροφή γύρω από τον επιμήκη άξονα (καρδία–πυλωρός)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>το μείζον τόξο έρχεται πάνω από το έλασσον («ανεστραμμένος στόμαχος»)</span></div>",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Συχνά με παραοισοφαγική κήλη</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>οξεία (&gt; 180°) με υψηλό κίνδυνο στραγγαλισμού και νέκρωσης (5%–28%)</span></div>"
         ],
         "level": "info"
       },
@@ -1990,8 +1986,8 @@ window.CLASSIFICATIONS_DATA = [
         "cells": [
           "",
           "Μεσεντεροαξονική",
-          "~1/3· περιστροφή γύρω από τον εγκάρσιο άξονα (μέσο ελάσσονος – μέσο μείζονος τόξου)· άντρο/πυλωρός πρόσθια και προς τα πάνω",
-          "Συνήθως ατελής (< 180°), διαλείπουσα ή χρόνια· σπάνια αγγειακή συμμετοχή"
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>~1/3</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>περιστροφή γύρω από τον εγκάρσιο άξονα (μέσο ελάσσονος – μέσο μείζονος τόξου)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>άντρο/πυλωρός πρόσθια και προς τα πάνω</span></div>",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Συνήθως ατελής (&lt; 180°), διαλείπουσα ή χρόνια</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>σπάνια αγγειακή συμμετοχή</span></div>"
         ],
         "level": "info"
       },
@@ -2008,8 +2004,8 @@ window.CLASSIFICATIONS_DATA = [
         "cells": [
           "Αιτιολογία",
           "Τύπος 1 (πρωτοπαθής)",
-          "~1/3· χαλαρότητα συνδέσμων (ασπληνία, πλανώμενος σπλήνας)",
-          "Συνήθως μεσεντεροαξονική, ατελής, χρόνια"
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>~1/3</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>χαλαρότητα συνδέσμων (ασπληνία, πλανώμενος σπλήνας)</span></div>",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Συνήθως μεσεντεροαξονική</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ατελής</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>χρόνια</span></div>"
         ],
         "level": "info"
       },
@@ -2017,8 +2013,8 @@ window.CLASSIFICATIONS_DATA = [
         "cells": [
           "",
           "Τύπος 2 (δευτεροπαθής)",
-          "~2/3· συγγενές ή επίκτητο διαφραγματικό έλλειμμα (παραοισοφαγική κήλη)",
-          "Συνήθως οργανοαξονική, ενδοθωρακικός στόμαχος, υψηλός κίνδυνος στραγγαλισμού"
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>~2/3</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>συγγενές ή επίκτητο διαφραγματικό έλλειμμα (παραοισοφαγική κήλη)</span></div>",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Συνήθως οργανοαξονική</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ενδοθωρακικός στόμαχος</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>υψηλός κίνδυνος στραγγαλισμού</span></div>"
         ],
         "level": "info"
       }
@@ -2035,23 +2031,23 @@ window.CLASSIFICATIONS_DATA = [
           {
             "cells": [
               "Οξεία οργανοαξονική (συνήθως Τύπος 2)",
-              "Τριάδα Borchardt (~70%), θωρακικό άλγος (μιμείται έμφραγμα) ή οξύ επιγαστρικό άλγος· νέκρωση 5%–28%",
-              "Επείγουσα επέμβαση: ανάταξη, έλεγχος βιωσιμότητας (εκτομή επί νέκρωσης), γαστροπηξία (± γαστροστομία), αποκατάσταση της κήλης"
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Τριάδα Borchardt (~70%), θωρακικό άλγος (μιμείται έμφραγμα) ή οξύ επιγαστρικό άλγος</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>νέκρωση 5%–28%</span></div>",
+              "<div class=\"cl\"><b>Επείγουσα επέμβαση:</b></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ανάταξη</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>έλεγχος βιωσιμότητας (εκτομή επί νέκρωσης)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>γαστροπηξία (± γαστροστομία)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>αποκατάσταση της κήλης</span></div>"
             ],
             "level": "info"
           },
           {
             "cells": [
               "Οξεία με ισχαιμία / διάτρηση",
-              "Αιμορραγία πεπτικού, σήψη, πλευριτική συλλογή, πνευμοθώρακας ή πνευμοπεριτόναιο",
-              "Άμεση ερευνητική λαπαροτομία, εκτομή νεκρωμένου στομάχου, παροχέτευση, ΜΕΘ"
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Αιμορραγία πεπτικού</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>σήψη</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>πλευριτική συλλογή</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>πνευμοθώρακας ή πνευμοπεριτόναιο</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Άμεση ερευνητική λαπαροτομία</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>εκτομή νεκρωμένου στομάχου</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>παροχέτευση</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ΜΕΘ</span></div>"
             ],
             "level": "info"
           },
           {
             "cells": [
               "Χρόνια μεσεντεροαξονική (συνήθως Τύπος 1)",
-              "Διαλείπων μεταγευματικός πόνος, πρώιμος κορεσμός, έμετοι· σπάνια ισχαιμία",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Διαλείπων μεταγευματικός πόνος, πρώιμος κορεσμός, έμετοι</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>σπάνια ισχαιμία</span></div>",
               "Εκλεκτική λαπαροσκοπική ανάταξη και γαστροπηξία ± διόρθωση διαφραγματικού ελλείμματος"
             ],
             "level": "info"
@@ -2084,13 +2080,7 @@ window.CLASSIFICATIONS_DATA = [
         "caption": "Πίνακας 2. Χειρισμός"
       }
     ],
-    "pearl": "<strong>Παγίδες Εξετάσεων &amp; Σημεία-Κλειδιά:</strong><ul style='margin:6px 0 0 18px;padding:0;'><li style='margin:4px 0;'><b>Τριάδα Borchardt:</b> ισχυρό επιγαστρικό άλγος, άγονοι έμετοι, αδυναμία διέλευσης ρινογαστρικού σωλήνα.</li><li style='margin:4px 0;'>Ενδοθωρακικός στραγγαλισμένος στόμαχος: ελάχιστα κοιλιακά ευρήματα, ο πόνος μπορεί να αποδοθεί σε καρδιακό επεισόδιο.</li><li style='margin:4px 0;'>Βιώσιμος στόμαχος μετά την ανάταξη → γαστροπηξία (και αποκατάσταση κήλης, ιδανικά λαπαροσκοπικά) για πρόληψη υποτροπής.</li></ul>",
-    "sources": [
-      "Rashid F, et al. A review article on gastric volvulus. World J Emerg Surg 2010;5:4.",
-      "Sabiston Textbook of Surgery — Gastric volvulus (πηγή του NotebookLM)."
-    ],
-    "richHtml": true,
-    "order": 11,
+    "pearl": "<ul style='margin:6px 0 0 18px;padding:0;'><li style='margin:4px 0;'><b>Τριάδα Borchardt:</b> ισχυρό επιγαστρικό άλγος, άγονοι έμετοι, αδυναμία διέλευσης ρινογαστρικού σωλήνα.</li><li style='margin:4px 0;'>Ενδοθωρακικός στραγγαλισμένος στόμαχος: ελάχιστα κοιλιακά ευρήματα, ο πόνος μπορεί να αποδοθεί σε καρδιακό επεισόδιο.</li><li style='margin:4px 0;'>Βιώσιμος στόμαχος μετά την ανάταξη → γαστροπηξία (και αποκατάσταση κήλης, ιδανικά λαπαροσκοπικά) για πρόληψη υποτροπής.</li></ul>",
     "verification": [
       {
         "type": "ok",
@@ -2101,20 +2091,25 @@ window.CLASSIFICATIONS_DATA = [
         "text": "Ορολογία: «πλανάμενος σπλήνας» → <b>πλανώμενος σπλήνας</b> (wandering spleen)."
       }
     ],
-    "tags": [
-      "Γαστρική συστροφή",
-      "Τριάδα Borchardt",
-      "Χειρουργικό επείγον"
+    "sources": [
+      "Rashid F, et al. A review article on gastric volvulus. World J Emerg Surg 2010;5:4.",
+      "Sabiston Textbook of Surgery — Gastric volvulus (πηγή του NotebookLM)."
     ],
-    "abbreviations": []
+    "richHtml": true
   },
   {
     "id": "STOM_12",
+    "order": 12,
     "specialty": "surgery",
     "organ": "Στόμαχος & Δωδεκαδάκτυλο",
     "organIcon": "fa-utensils",
     "title": "Βαθμολόγηση της γαστροοισοφαγικής πτυχοβαλβίδας κατά Hill",
     "subtitle": "Hill grading of the gastroesophageal flap valve (Grades I–IV)",
+    "tags": [
+      "ΓΟΠΝ",
+      "Ενδοσκόπηση σε αναστροφή",
+      "Grades I–IV"
+    ],
     "tag": "ΓΟΠΝ · Ενδοσκόπηση σε αναστροφή",
     "summary": "Η κλίμακα Hill εκτιμά <b>ενδοσκοπικά, σε αναστροφή</b>, τον ανατομικό αντιπαλινδρομικό μηχανισμό. <b>Grades I–II = φυσιολογική</b> βαλβίδα· <b>Grades III–IV = παθολογική</b>, με ισχυρή συσχέτιση με ΓΟΠΝ, διαβρωτική οισοφαγίτιδα και διαφραγματοκήλη (στο IV η κήλη είναι πάντα παρούσα).",
     "intro": {
@@ -2132,8 +2127,8 @@ window.CLASSIFICATIONS_DATA = [
       {
         "cells": [
           "Grade I",
-          "Ευδιάκριτη μυοβλεννογόνια πτυχή, στενά προσκολλημένη γύρω από το ενδοσκόπιο σε όλες τις φάσεις της αναπνοής· εκτείνεται 3–4 cm κατά μήκος του ελάσσονος τόξου",
-          "Ακέραιη βαλβίδα· ανοίγει μόνο στην κατάποση και την ερυγή"
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Ευδιάκριτη μυοβλεννογόνια πτυχή, στενά προσκολλημένη γύρω από το ενδοσκόπιο σε όλες τις φάσεις της αναπνοής</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>εκτείνεται 3–4 cm κατά μήκος του ελάσσονος τόξου</span></div>",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Ακέραιη βαλβίδα</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ανοίγει μόνο στην κατάποση και την ερυγή</span></div>"
         ],
         "level": "info"
       },
@@ -2149,14 +2144,14 @@ window.CLASSIFICATIONS_DATA = [
         "cells": [
           "Grade III",
           "Η πτυχή μόλις διακρίνεται και δεν «αγκαλιάζει» σφικτά το ενδοσκόπιο",
-          "Παθολογική βαλβίδα· συχνά ανοίγει, επιτρέπει παλινδρόμηση, συχνά συνυπάρχει κήλη"
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Παθολογική βαλβίδα</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>συχνά ανοίγει, επιτρέπει παλινδρόμηση, συχνά συνυπάρχει κήλη</span></div>"
         ],
         "level": "info"
       },
       {
         "cells": [
           "Grade IV",
-          "Καμία μυοβλεννογόνια πτυχή· η ΓΟΣ είναι διαρκώς ανοικτή και ο οισοφαγικός βλεννογόνος φαίνεται εύκολα",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Καμία μυοβλεννογόνια πτυχή</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>η ΓΟΣ είναι διαρκώς ανοικτή και ο οισοφαγικός βλεννογόνος φαίνεται εύκολα</span></div>",
           "Ελεύθερη παλινδρόμηση· <b>διαφραγματοκήλη πάντα παρούσα</b>"
         ],
         "level": "info"
@@ -2174,32 +2169,32 @@ window.CLASSIFICATIONS_DATA = [
           {
             "cells": [
               "Grade I",
-              "Ακέραιη βαλβίδα, φυσιολογική γωνία His",
-              "Χωρίς ανατομική αποκατάσταση· συντηρητικά αν υπάρχουν ήπια λειτουργικά συμπτώματα"
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Ακέραιη βαλβίδα</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>φυσιολογική γωνία His</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Χωρίς ανατομική αποκατάσταση</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>συντηρητικά αν υπάρχουν ήπια λειτουργικά συμπτώματα</span></div>"
             ],
             "level": "info"
           },
           {
             "cells": [
               "Grade II",
-              "Φυσιολογική, με ελαφρώς λιγότερο εμφανή πτυχή",
-              "Φαρμακευτική αγωγή (PPI)· χειρουργική εκτίμηση μόνο σε τεκμηριωμένη ανθεκτική παλινδρόμηση"
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Φυσιολογική</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>με ελαφρώς λιγότερο εμφανή πτυχή</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Φαρμακευτική αγωγή (PPI)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>χειρουργική εκτίμηση μόνο σε τεκμηριωμένη ανθεκτική παλινδρόμηση</span></div>"
             ],
             "level": "info"
           },
           {
             "cells": [
               "Grade III",
-              "Ανεπαρκής βαλβίδα, παλινδρόμηση, συχνά κήλη",
-              "Καταστολή οξέος· σε ανθεκτική ΓΟΠΝ ή κήλη: Nissen, Toupet ή Hill"
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Ανεπαρκής βαλβίδα</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>παλινδρόμηση</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>συχνά κήλη</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Καταστολή οξέος</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>σε ανθεκτική ΓΟΠΝ ή κήλη:</span></div><div class=\"cb l1\"><span class=\"mk\">○</span><span>Nissen</span></div><div class=\"cb l1\"><span class=\"mk\">○</span><span>Toupet ή Hill</span></div>"
             ],
             "level": "info"
           },
           {
             "cells": [
               "Grade IV",
-              "Πλήρης απώλεια βαλβίδας, ανοικτή ΓΟΣ, κήλη",
-              "Σε συμπτωματική/επιπλεγμένη νόσο: χειρουργική αποκατάσταση· στην επέμβαση Hill κινητοποίηση οισοφάγου 10–12 cm, συρραφή σκελών, καθήλωση στον προαορτικό ιστό, διεγχειρητική επιβεβαίωση (μανομετρία 20–45 mmHg λαπαροσκοπικά, 25–55 mmHg ανοικτά)"
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Πλήρης απώλεια βαλβίδας</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ανοικτή ΓΟΣ</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>κήλη</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Σε συμπτωματική/επιπλεγμένη νόσο: χειρουργική αποκατάσταση</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>στην επέμβαση Hill κινητοποίηση οισοφάγου 10–12 cm, συρραφή σκελών, καθήλωση στον προαορτικό ιστό, διεγχειρητική επιβεβαίωση (μανομετρία 20–45 mmHg λαπαροσκοπικά, 25–55 mmHg ανοικτά)</span></div>"
             ],
             "level": "info"
           }
@@ -2231,14 +2226,7 @@ window.CLASSIFICATIONS_DATA = [
         "caption": "Πίνακας 2. Χειρισμός ανά βαθμό"
       }
     ],
-    "pearl": "<strong>Παγίδες Εξετάσεων &amp; Σημεία-Κλειδιά:</strong><ul style='margin:6px 0 0 18px;padding:0;'><li style='margin:4px 0;'>Η κλίμακα αξιολογεί τον <b>μηχανικό</b> παράγοντα της παλινδρόμησης· προτείνεται να καταγράφεται σε κάθε ενδοσκόπηση για ΓΟΠΝ.</li><li style='margin:4px 0;'>Αποκατάσταση της οξείας γωνίας του His (Nissen/Toupet ή επέμβαση Hill, που διατηρεί τα βραχέα γαστρικά αγγεία) → μακροχρόνιος έλεγχος παλινδρόμησης (15–20 έτη).</li></ul>",
-    "sources": [
-      "Hill LD, et al. The gastroesophageal flap valve: in vitro and in vivo observations. Gastrointest Endosc 1996;44:541–7.",
-      "Systematic review and meta-analysis: abnormal GEFV (Hill III/IV) and GERD (PubMed 32078088).",
-      "Flexible endoscopy and hiatal hernias. Ann Laparosc Endosc Surg (doi:10.21037/ALES-20-48)."
-    ],
-    "richHtml": true,
-    "order": 12,
+    "pearl": "<ul style='margin:6px 0 0 18px;padding:0;'><li style='margin:4px 0;'>Η κλίμακα αξιολογεί τον <b>μηχανικό</b> παράγοντα της παλινδρόμησης· προτείνεται να καταγράφεται σε κάθε ενδοσκόπηση για ΓΟΠΝ.</li><li style='margin:4px 0;'>Αποκατάσταση της οξείας γωνίας του His (Nissen/Toupet ή επέμβαση Hill, που διατηρεί τα βραχέα γαστρικά αγγεία) → μακροχρόνιος έλεγχος παλινδρόμησης (15–20 έτη).</li></ul>",
     "verification": [
       {
         "type": "fix",
@@ -2253,20 +2241,26 @@ window.CLASSIFICATIONS_DATA = [
         "text": "Το 2022 ομάδα εργασίας (Foregut) πρότεινε νέα ταξινόμηση της ακεραιότητας της ΓΟΣ πέρα από την κλίμακα Hill."
       }
     ],
-    "tags": [
-      "ΓΟΠΝ",
-      "Ενδοσκόπηση σε αναστροφή",
-      "Grades I–IV"
+    "sources": [
+      "Hill LD, et al. The gastroesophageal flap valve: in vitro and in vivo observations. Gastrointest Endosc 1996;44:541–7.",
+      "Systematic review and meta-analysis: abnormal GEFV (Hill III/IV) and GERD (PubMed 32078088).",
+      "Flexible endoscopy and hiatal hernias. Ann Laparosc Endosc Surg (doi:10.21037/ALES-20-48)."
     ],
-    "abbreviations": []
+    "richHtml": true
   },
   {
     "id": "STOM_13",
+    "order": 13,
     "specialty": "surgery",
     "organ": "Στόμαχος & Δωδεκαδάκτυλο",
     "organIcon": "fa-utensils",
     "title": "Ταξινόμηση γαστρικών κιρσών κατά Sarin",
     "subtitle": "Sarin classification of gastric varices — GOV1, GOV2, IGV1, IGV2",
+    "tags": [
+      "Πυλαία υπέρταση",
+      "Κιρσοί στομάχου",
+      "Κυανοακρυλική κόλλα · TIPS · BRTO"
+    ],
     "tag": "Πυλαία υπέρταση · Κιρσοί στομάχου",
     "summary": "Οι <b>GOV1</b> συμπεριφέρονται σαν οισοφαγικοί κιρσοί (EVL). Οι <b>θολικοί κιρσοί (GOV2, IGV1)</b> αιμορραγούν πιο συχνά και πιο βαριά και αντιμετωπίζονται με <b>κυανοακρυλική κόλλα</b>, TIPS ή BRTO — όχι με EVL ή σκληροθεραπεία. <b>IGV1 χωρίς οισοφαγικούς κιρσούς</b> → έλεγχος για θρόμβωση σπληνικής φλέβας.",
     "intro": {
@@ -2312,7 +2306,7 @@ window.CLASSIFICATIONS_DATA = [
       {
         "cells": [
           "IGV2",
-          "Έκτοποι μεμονωμένοι κιρσοί στο σώμα, άντρο, πυλωρό ή δωδεκαδάκτυλο",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Έκτοποι μεμονωμένοι κιρσοί στο σώμα</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>άντρο</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>πυλωρό ή δωδεκαδάκτυλο</span></div>",
           "~4%",
           "9%"
         ],
@@ -2332,9 +2326,9 @@ window.CLASSIFICATIONS_DATA = [
           {
             "cells": [
               "GOV1",
-              "NSBB (ή καρβεδιλόλη) ή EVL, όπως στους οισοφαγικούς κιρσούς",
-              "EVL ή ιστική κόλλα· σκληροθεραπεία μόνο αν δεν υπάρχει άλλη επιλογή",
-              "NSBB, εξάλειψη σε 1–3 συνεδρίες· αποτυχία: TIPS"
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>NSBB (ή καρβεδιλόλη) ή EVL</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>όπως στους οισοφαγικούς κιρσούς</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>EVL ή ιστική κόλλα</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>σκληροθεραπεία μόνο αν δεν υπάρχει άλλη επιλογή</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>NSBB, εξάλειψη σε 1–3 συνεδρίες</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>αποτυχία: TIPS</span></div>"
             ],
             "level": "info"
           },
@@ -2342,17 +2336,17 @@ window.CLASSIFICATIONS_DATA = [
             "cells": [
               "GOV2",
               "Κόλλα (αιμορραγία 10% έναντι 38% με NSBB) ή NSBB",
-              "GVO με N-βουτυλ-2-κυανοακρυλική (αρχική αιμόσταση ~90%)· όχι EVL/σκληροθεραπεία",
-              "TIPS, BRTO (± TIPS) ή επανάληψη GVO· πρώιμο TIPS (εντός 72 ωρών) σε Child C < 14 ή Child B με ενεργό αιμορραγία"
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>GVO με N-βουτυλ-2-κυανοακρυλική (αρχική αιμόσταση ~90%)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>όχι EVL/σκληροθεραπεία</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>TIPS, BRTO (± TIPS) ή επανάληψη GVO</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>πρώιμο TIPS (εντός 72 ωρών) σε Child C &lt; 14 ή Child B με ενεργό αιμορραγία</span></div>"
             ],
             "level": "info"
           },
           {
             "cells": [
               "IGV1",
-              "Κόλλα ή NSBB· έλεγχος για θρόμβωση σπληνικής φλέβας",
-              "GVO + αντιβιοτική κάλυψη· όχι EVL/σκληροθεραπεία",
-              "BRTO ή TIPS· σε μεμονωμένη θρόμβωση σπληνικής φλέβας (χωρίς κίρρωση): σπληνεκτομή"
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Κόλλα ή NSBB</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>έλεγχος για θρόμβωση σπληνικής φλέβας</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>GVO + αντιβιοτική κάλυψη</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>όχι EVL/σκληροθεραπεία</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>BRTO ή TIPS</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>σε μεμονωμένη θρόμβωση σπληνικής φλέβας (χωρίς κίρρωση): σπληνεκτομή</span></div>"
             ],
             "level": "info"
           },
@@ -2360,8 +2354,8 @@ window.CLASSIFICATIONS_DATA = [
             "cells": [
               "IGV2",
               "Διερεύνηση πυλαίας ανατομίας (λίγα δεδομένα)",
-              "Κόλλα, EVL ή σκληροθεραπεία ανάλογα με μέγεθος/θέση",
-              "TIPS ± εμβολισμός, BRTO, GVO ή χειρουργική επέμβαση"
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Κόλλα</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>EVL ή σκληροθεραπεία ανάλογα με μέγεθος/θέση</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>TIPS ± εμβολισμός</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>BRTO</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>GVO ή χειρουργική επέμβαση</span></div>"
             ],
             "level": "info"
           }
@@ -2393,14 +2387,7 @@ window.CLASSIFICATIONS_DATA = [
         "caption": "Πίνακας 2. Πρόληψη και θεραπεία ανά κατηγορία"
       }
     ],
-    "pearl": "<strong>Παγίδες Εξετάσεων &amp; Σημεία-Κλειδιά:</strong><ul style='margin:6px 0 0 18px;padding:0;'><li style='margin:4px 0;'>Στους θολικούς κιρσούς η EVL δεν αποφράσσει το βαθύ τροφοφόρο αγγείο και η σκληροθεραπεία απαιτεί μεγάλους όγκους → έλκη, διατρήσεις, επαναιμορραγία.</li><li style='margin:4px 0;'>Η κόλλα χορηγείται σε μικρά κλάσματα (1–1,5 mL) με αντιβιοτική κάλυψη.</li><li style='margin:4px 0;'>TIPS: αιμόσταση 90%–100%, κίνδυνος ηπατικής εγκεφαλοπάθειας 10%–20%.</li></ul>",
-    "sources": [
-      "Sarin SK, et al. Prevalence, classification and natural history of gastric varices. Hepatology 1992;16:1343–9.",
-      "Management of patients with gastric varices. Gastroenterol Hepatol 2022 (Οκτ.).",
-      "AASLD Liver Fellow Network — Why is BRTO used to treat gastrofundal variceal bleeding?"
-    ],
-    "richHtml": true,
-    "order": 13,
+    "pearl": "<ul style='margin:6px 0 0 18px;padding:0;'><li style='margin:4px 0;'>Στους θολικούς κιρσούς η EVL δεν αποφράσσει το βαθύ τροφοφόρο αγγείο και η σκληροθεραπεία απαιτεί μεγάλους όγκους → έλκη, διατρήσεις, επαναιμορραγία.</li><li style='margin:4px 0;'>Η κόλλα χορηγείται σε μικρά κλάσματα (1–1,5 mL) με αντιβιοτική κάλυψη.</li><li style='margin:4px 0;'>TIPS: αιμόσταση 90%–100%, κίνδυνος ηπατικής εγκεφαλοπάθειας 10%–20%.</li></ul>",
     "verification": [
       {
         "type": "fix",
@@ -2415,20 +2402,26 @@ window.CLASSIFICATIONS_DATA = [
         "text": "Ορολογία: «μη εκλεκτικοί β-αποκλειστές» → <b>μη εκλεκτικοί β-αναστολείς</b>· «μπαλονιο-αποφρακτική ανάστροφη διαφλέβια σύγκλειση» → <b>ανάστροφη διαφλέβια σύγκλειση με αποφρακτικό μπαλόνι (BRTO)</b>."
       }
     ],
-    "tags": [
-      "Πυλαία υπέρταση",
-      "Κιρσοί στομάχου",
-      "Κυανοακρυλική κόλλα · TIPS · BRTO"
+    "sources": [
+      "Sarin SK, et al. Prevalence, classification and natural history of gastric varices. Hepatology 1992;16:1343–9.",
+      "Management of patients with gastric varices. Gastroenterol Hepatol 2022 (Οκτ.).",
+      "AASLD Liver Fellow Network — Why is BRTO used to treat gastrofundal variceal bleeding?"
     ],
-    "abbreviations": []
+    "richHtml": true
   },
   {
     "id": "STOM_14",
+    "order": 14,
     "specialty": "surgery",
     "organ": "Στόμαχος & Δωδεκαδάκτυλο",
     "organIcon": "fa-utensils",
     "title": "Βαθμολόγηση λειτουργικού αποτελέσματος κατά Visick",
     "subtitle": "Visick grading (Grades 1–5) — μετά από επεμβάσεις πεπτικού έλκους",
+    "tags": [
+      "Μεταγαστρεκτομικά σύνδρομα",
+      "Ποιότητα ζωής",
+      "Σύγκριση επεμβάσεων"
+    ],
     "tag": "Μεταγαστρεκτομικά σύνδρομα · Ποιότητα ζωής",
     "summary": "<b>Visick 1–2 = καλό αποτέλεσμα</b>, <b>3–5 = συμπτωματικό/αποτυχία</b>. Η πλήρης καταστολή του οξέος (στελεχιαία βαγοτομή + αντρεκτομή) δίνει την ελάχιστη υποτροπή (~1%) αλλά <b>χειρότερο λειτουργικό αποτέλεσμα</b> από την υπερεκλεκτική βαγοτομή.",
     "intro": {
@@ -2503,8 +2496,8 @@ window.CLASSIFICATIONS_DATA = [
           {
             "cells": [
               "HSV vs TV+A",
-              "4,3% vs 1% (1 έτος, NS) · 9,9% vs 1,4% (7 έτη, p < 0,05)",
-              "Visick I–II: 82% vs 56% (1 έτος) · Visick I: 33% vs 17% (7 έτη)",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>4,3% vs 1% (1 έτος, NS)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>9,9% vs 1,4% (7 έτη, p &lt; 0,05)</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Visick I–II: 82% vs 56% (1 έτος)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>Visick I: 33% vs 17% (7 έτη)</span></div>",
               "Η HSV έχει περισσότερες υποτροπές αλλά σαφώς καλύτερη λειτουργία"
             ],
             "level": "info"
@@ -2512,17 +2505,17 @@ window.CLASSIFICATIONS_DATA = [
           {
             "cells": [
               "HSV vs επέμβαση Taylor",
-              "9,3% vs 8,7% (2 έτη) · 14% vs 12% (3–8 έτη), NS",
-              "Visick I–II: 84% vs 89% · 76% vs 76%, NS",
-              "Ισοδύναμες· η Taylor είναι εναλλακτική όταν λείπει εμπειρία στην HSV"
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>9,3% vs 8,7% (2 έτη)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>14% vs 12% (3–8 έτη), NS</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Visick I–II: 84% vs 89%</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>76% vs 76%, NS</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Ισοδύναμες</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>η Taylor είναι εναλλακτική όταν λείπει εμπειρία στην HSV</span></div>"
             ],
             "level": "info"
           },
           {
             "cells": [
               "HSV vs Billroth I",
-              "23,1% vs 16,7% (8 έτη) · 18,8% vs 14,3% (10 έτη), NS",
-              "Visick ≥ III: 0% vs 26,7% (8 έτη, p < 0,05) · 25% vs 28,6% (10 έτη, NS)",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>23,1% vs 16,7% (8 έτη)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>18,8% vs 14,3% (10 έτη), NS</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Visick ≥ III: 0% vs 26,7% (8 έτη, p &lt; 0,05)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>25% vs 28,6% (10 έτη, NS)</span></div>",
               "Καλύτερο συμπτωματικό προφίλ με HSV μεσοπρόθεσμα"
             ],
             "level": "info"
@@ -2555,13 +2548,7 @@ window.CLASSIFICATIONS_DATA = [
         "caption": "Πίνακας 2. Συγκρίσεις επεμβάσεων"
       }
     ],
-    "pearl": "<strong>Παγίδες Εξετάσεων &amp; Σημεία-Κλειδιά:</strong><ul style='margin:6px 0 0 18px;padding:0;'><li style='margin:4px 0;'>Για ανθεκτικό δωδεκαδακτυλικό έλκος η στελεχιαία βαγοτομή με παροχέτευση δεν προτιμάται πλέον· προτιμάται η HSV (διατηρεί τη νεύρωση άντρου–πυλωρού) ή η επέμβαση Taylor.</li><li style='margin:4px 0;'>Σοβαρά, ανθεκτικά σύνδρομα (Visick 4–5), π.χ. αλκαλική παλινδρόμηση μετά από Billroth II: μετατροπή σε Roux-en-Y (μετά από 6 μήνες) ή σχεδόν ολική γαστρεκτομή με Roux-en-Y (προσοχή στο σύνδρομο στάσης Roux).</li></ul>",
-    "sources": [
-      "Visick AH. A study of the failures after gastrectomy. Ann R Coll Surg Engl 1948;3:266–84.",
-      "Sabiston Textbook of Surgery — Postgastrectomy syndromes (πηγή του NotebookLM)."
-    ],
-    "richHtml": true,
-    "order": 14,
+    "pearl": "<ul style='margin:6px 0 0 18px;padding:0;'><li style='margin:4px 0;'>Για ανθεκτικό δωδεκαδακτυλικό έλκος η στελεχιαία βαγοτομή με παροχέτευση δεν προτιμάται πλέον· προτιμάται η HSV (διατηρεί τη νεύρωση άντρου–πυλωρού) ή η επέμβαση Taylor.</li><li style='margin:4px 0;'>Σοβαρά, ανθεκτικά σύνδρομα (Visick 4–5), π.χ. αλκαλική παλινδρόμηση μετά από Billroth II: μετατροπή σε Roux-en-Y (μετά από 6 μήνες) ή σχεδόν ολική γαστρεκτομή με Roux-en-Y (προσοχή στο σύνδρομο στάσης Roux).</li></ul>",
     "verification": [
       {
         "type": "ok",
@@ -2572,20 +2559,25 @@ window.CLASSIFICATIONS_DATA = [
         "text": "Τα συγκριτικά ποσοστά προέρχονται από τις πηγές του NotebookLM (τυχαιοποιημένες μελέτες για HSV)· δεν ελέγχθηκαν μεμονωμένα στις πρωτότυπες δημοσιεύσεις."
       }
     ],
-    "tags": [
-      "Μεταγαστρεκτομικά σύνδρομα",
-      "Ποιότητα ζωής",
-      "Σύγκριση επεμβάσεων"
+    "sources": [
+      "Visick AH. A study of the failures after gastrectomy. Ann R Coll Surg Engl 1948;3:266–84.",
+      "Sabiston Textbook of Surgery — Postgastrectomy syndromes (πηγή του NotebookLM)."
     ],
-    "abbreviations": []
+    "richHtml": true
   },
   {
     "id": "STOM_15",
+    "order": 15,
     "specialty": "surgery",
     "organ": "Στόμαχος & Δωδεκαδάκτυλο",
     "organIcon": "fa-utensils",
     "title": "Δείκτης κινδύνου Boey για τη διάτρηση πεπτικού έλκους",
     "subtitle": "Boey risk score — perforated peptic ulcer",
+    "tags": [
+      "Διάτρηση πεπτικού έλκους",
+      "Προεγχειρητική διαστρωμάτωση",
+      "0–3 βαθμοί"
+    ],
     "tag": "Διάτρηση πεπτικού έλκους · Προεγχειρητική διαστρωμάτωση",
     "summary": "Τρία απλά κριτήρια (1 βαθμός το καθένα): <b>καθυστέρηση > 24 ώρες</b>, <b>προεγχειρητική καταπληξία (SBP < 100 mmHg)</b>, <b>σοβαρή συνυπάρχουσα νόσος</b>. Η θνητότητα ανεβαίνει από <b>0%</b> (0 παράγοντες) σε <b>100%</b> (3 παράγοντες) στην αρχική σειρά. Σε υψηλό κίνδυνο: <b>μόνο εμβάλωμα</b>, όχι οριστική επέμβαση.",
     "intro": {
@@ -2603,7 +2595,7 @@ window.CLASSIFICATIONS_DATA = [
       {
         "cells": [
           "1. Καθυστέρηση θεραπείας",
-          "> 24 ώρες από την έναρξη της διάτρησης",
+          "&gt; 24 ώρες από την έναρξη της διάτρησης",
           "Μετάβαση από χημική σε εγκατεστημένη εξιδρωματική/σηπτική περιτονίτιδα"
         ],
         "level": "info"
@@ -2611,8 +2603,8 @@ window.CLASSIFICATIONS_DATA = [
       {
         "cells": [
           "2. Προεγχειρητική καταπληξία",
-          "Συστολική πίεση < 100 mmHg κατά την προσέλευση",
-          "Βαριά υπογκαιμία ή σηπτική καταπληξία, ανεπαρκής ιστική αιμάτωση"
+          "Συστολική πίεση &lt; 100 mmHg κατά την προσέλευση",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Βαριά υπογκαιμία ή σηπτική καταπληξία</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ανεπαρκής ιστική αιμάτωση</span></div>"
         ],
         "level": "info"
       },
@@ -2638,7 +2630,7 @@ window.CLASSIFICATIONS_DATA = [
             "cells": [
               "0",
               "0%",
-              "Απλό επιπλοϊκό εμβάλωμα (κατά προτίμηση λαπαροσκοπικά) + εκρίζωση H. pylori και PPI. Σε σταθερό ασθενή (ASA 1–2) χωρίς βαριά περιτονίτιδα με χρόνιο ιστορικό, διάτρηση > 2 cm ή αρνητικό H. pylori: εξετάζεται οριστική επέμβαση. Σφραγισμένη διάτρηση σε πολύ σταθερό ασθενή: συντηρητική αγωγή."
+              "Απλό επιπλοϊκό εμβάλωμα (κατά προτίμηση λαπαροσκοπικά) + εκρίζωση H. pylori και PPI. Σε σταθερό ασθενή (ASA 1–2) χωρίς βαριά περιτονίτιδα με χρόνιο ιστορικό, διάτρηση &gt; 2 cm ή αρνητικό H. pylori: εξετάζεται οριστική επέμβαση. Σφραγισμένη διάτρηση σε πολύ σταθερό ασθενή: συντηρητική αγωγή."
             ],
             "level": "info"
           },
@@ -2654,7 +2646,7 @@ window.CLASSIFICATIONS_DATA = [
             "cells": [
               "2",
               "45,5%",
-              "Όπως παραπάνω, με επιθετική ανάνηψη και μετεγχειρητική υποστήριξη."
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Όπως παραπάνω</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>με επιθετική ανάνηψη και μετεγχειρητική υποστήριξη</span></div>"
             ],
             "level": "info"
           },
@@ -2662,7 +2654,7 @@ window.CLASSIFICATIONS_DATA = [
             "cells": [
               "3",
               "100%",
-              "Επιθετική ανάνηψη, ταχύτατη επέμβαση ελέγχου εστίας (εμβάλωμα + παροχέτευση, triple-tube σε επισφαλές δωδεκαδάκτυλο), ΜΕΘ."
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Επιθετική ανάνηψη</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ταχύτατη επέμβαση ελέγχου εστίας (εμβάλωμα + παροχέτευση, triple-tube σε επισφαλές δωδεκαδάκτυλο)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ΜΕΘ</span></div>"
             ],
             "level": "info"
           }
@@ -2694,14 +2686,7 @@ window.CLASSIFICATIONS_DATA = [
         "caption": "Πίνακας 2. Χειρισμός ανά αριθμό παραγόντων"
       }
     ],
-    "pearl": "<strong>Παγίδες Εξετάσεων &amp; Σημεία-Κλειδιά:</strong><ul style='margin:6px 0 0 18px;padding:0;'><li style='margin:4px 0;'>Η έκβαση καθορίζεται από την <b>προεγχειρητική κατάσταση</b>, όχι από το αν έγινε εκτεταμένη οριστική αντιελκωτική επέμβαση.</li><li style='margin:4px 0;'>Στην πλειονότητα των ασθενών: εμβάλωμα Graham (ανοικτά ή λαπαροσκοπικά) + PPI + εκρίζωση H. pylori.</li><li style='margin:4px 0;'>Η αποφυγή καθυστερήσεων είναι ζωτικής σημασίας.</li></ul>",
-    "sources": [
-      "Boey J, et al. Risk stratification in perforated duodenal ulcers. Ann Surg 1987;205:22–6.",
-      "WSES position paper 2013 — Boey score and outcomes (World J Emerg Surg 2014;9:45).",
-      "Søreide K, et al. Perforated peptic ulcer. Lancet 2015;386:1288–98."
-    ],
-    "richHtml": true,
-    "order": 15,
+    "pearl": "<ul style='margin:6px 0 0 18px;padding:0;'><li style='margin:4px 0;'>Η έκβαση καθορίζεται από την <b>προεγχειρητική κατάσταση</b>, όχι από το αν έγινε εκτεταμένη οριστική αντιελκωτική επέμβαση.</li><li style='margin:4px 0;'>Στην πλειονότητα των ασθενών: εμβάλωμα Graham (ανοικτά ή λαπαροσκοπικά) + PPI + εκρίζωση H. pylori.</li><li style='margin:4px 0;'>Η αποφυγή καθυστερήσεων είναι ζωτικής σημασίας.</li></ul>",
     "verification": [
       {
         "type": "fix",
@@ -2716,20 +2701,26 @@ window.CLASSIFICATIONS_DATA = [
         "text": "Ορολογία: «ανανήψη» → <b>ανάνηψη</b>· «υποογκαιμία» → <b>υπογκαιμία</b>."
       }
     ],
-    "tags": [
-      "Διάτρηση πεπτικού έλκους",
-      "Προεγχειρητική διαστρωμάτωση",
-      "0–3 βαθμοί"
+    "sources": [
+      "Boey J, et al. Risk stratification in perforated duodenal ulcers. Ann Surg 1987;205:22–6.",
+      "WSES position paper 2013 — Boey score and outcomes (World J Emerg Surg 2014;9:45).",
+      "Søreide K, et al. Perforated peptic ulcer. Lancet 2015;386:1288–98."
     ],
-    "abbreviations": []
+    "richHtml": true
   },
   {
     "id": "STOM_16",
+    "order": 16,
     "specialty": "surgery",
     "organ": "Στόμαχος & Δωδεκαδάκτυλο",
     "organIcon": "fa-utensils",
     "title": "Ενδοσκοπική ταξινόμηση καυστικών βλαβών κατά Zargar",
     "subtitle": "Zargar classification of corrosive injury (Grades 0, 1, 2a, 2b, 3a, 3b, 4)",
+    "tags": [
+      "Κατάποση καυστικών",
+      "Πρώιμη ενδοσκόπηση",
+      "Πρόβλεψη στένωσης"
+    ],
     "tag": "Κατάποση καυστικών · Πρώιμη ενδοσκόπηση",
     "summary": "Ενδοσκόπηση <b>εντός 24 ωρών</b> (όχι μεταξύ 3ης–15ης ημέρας). <b>0–2a:</b> ίαση χωρίς κατάλοιπα, πρώιμο εξιτήριο. <b>2b:</b> στένωση στο ~71%. <b>3a–3b:</b> σχεδόν όλοι οι επιζώντες αναπτύσσουν στένωση· 3b και 4 με υψηλή πρώιμη θνητότητα. <b>Grade 4 (διάτρηση) ή γαστρική νέκρωση</b> → επείγουσα επέμβαση.",
     "intro": {
@@ -2763,7 +2754,7 @@ window.CLASSIFICATIONS_DATA = [
       {
         "cells": [
           "2a",
-          "Ευθρυπτότητα, αιμορραγίες, διαβρώσεις, φυσαλίδες, εξίδρωμα, επιφανειακά έλκη",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Ευθρυπτότητα</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>αιμορραγίες</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>διαβρώσεις</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>φυσαλίδες</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>εξίδρωμα</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>επιφανειακά έλκη</span></div>",
           "Ίαση χωρίς κατάλοιπα"
         ],
         "level": "info"
@@ -2779,7 +2770,7 @@ window.CLASSIFICATIONS_DATA = [
       {
         "cells": [
           "3a",
-          "Πολλαπλά έλκη με μικρές, διάσπαρτες εστίες νέκρωσης (καστανός, μέλας ή φαιός αποχρωματισμός)",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Πολλαπλά έλκη με μικρές</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>διάσπαρτες εστίες νέκρωσης (καστανός, μέλας ή φαιός αποχρωματισμός)</span></div>",
           "Στένωση σχεδόν σε όλους τους επιζώντες"
         ],
         "level": "info"
@@ -2788,7 +2779,7 @@ window.CLASSIFICATIONS_DATA = [
         "cells": [
           "3b",
           "Εκτεταμένη νέκρωση",
-          "Στένωση σχεδόν σε όλους· συρίγγια, διάτρηση, πρώιμη θνητότητα έως 65% (μαζί με το 4)"
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Στένωση σχεδόν σε όλους</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>συρίγγια, διάτρηση, πρώιμη θνητότητα έως 65% (μαζί με το 4)</span></div>"
         ],
         "level": "info"
       },
@@ -2796,7 +2787,7 @@ window.CLASSIFICATIONS_DATA = [
         "cells": [
           "4",
           "Διάτρηση (οισοφάγου ή στομάχου)",
-          "Βαρύτατη πρόγνωση· θνητότητα ~50% χωρίς άμεση επέμβαση"
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Βαρύτατη πρόγνωση</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>θνητότητα ~50% χωρίς άμεση επέμβαση</span></div>"
         ],
         "level": "info"
       }
@@ -2814,7 +2805,7 @@ window.CLASSIFICATIONS_DATA = [
             "cells": [
               "0 – 2a",
               "Ελάχιστες",
-              "Συντηρητική αγωγή, πρώιμο εξιτήριο αν ανέχεται τη σίτιση"
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Συντηρητική αγωγή</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>πρώιμο εξιτήριο αν ανέχεται τη σίτιση</span></div>"
             ],
             "level": "info"
           },
@@ -2822,15 +2813,15 @@ window.CLASSIFICATIONS_DATA = [
             "cells": [
               "2b – 3a",
               "Υψηλή συχνότητα στένωσης",
-              "Νοσηλεία, θρεπτική υποστήριξη· όχι IV κορτικοστεροειδή ρουτίνας· όχι βίαιη προώθηση του ενδοσκοπίου πέρα από κυκλοτερή εγκαύματα"
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Νοσηλεία, θρεπτική υποστήριξη</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>όχι IV κορτικοστεροειδή ρουτίνας</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>όχι βίαιη προώθηση του ενδοσκοπίου πέρα από κυκλοτερή εγκαύματα</span></div>"
             ],
             "level": "info"
           },
           {
             "cells": [
               "3b",
-              "Στένωση, συρίγγια (τραχειοβρογχικά, αορτοεντερικά), νέκρωση",
-              "Στενή παρακολούθηση σε ΜΕΘ· επί γαστρικής νέκρωσης επείγουσα γαστρεκτομή και νηστιδοστομία"
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Στένωση</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>συρίγγια (τραχειοβρογχικά, αορτοεντερικά)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>νέκρωση</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Στενή παρακολούθηση σε ΜΕΘ</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>επί γαστρικής νέκρωσης επείγουσα γαστρεκτομή και νηστιδοστομία</span></div>"
             ],
             "level": "info"
           },
@@ -2870,14 +2861,7 @@ window.CLASSIFICATIONS_DATA = [
         "caption": "Πίνακας 2. Χειρισμός ανά βαθμό"
       }
     ],
-    "pearl": "<strong>Παγίδες Εξετάσεων &amp; Σημεία-Κλειδιά:</strong><ul style='margin:6px 0 0 18px;padding:0;'><li style='margin:4px 0;'>Ενδοσκόπηση αντενδείκνυται επί υποψίας πλήρους πάχους βλάβης, καταπληξίας ή οξέωσης.</li><li style='margin:4px 0;'>Στις χρόνιες στενώσεις οι διαστολές και τα stents σπάνια επαρκούν· η αποκατάσταση σχεδιάζεται μετά από 6–12 μήνες, με βάση την ταξινόμηση των γαστρικών στενώσεων (Τύποι I–V).</li><li style='margin:4px 0;'>Η κατάποση οξέος έχει υψηλότερη συστηματική βαρύτητα (νεφρική/ηπατική ανεπάρκεια, αιμόλυση, ΔΕΠ).</li></ul>",
-    "sources": [
-      "Zargar SA, et al. The role of fiberoptic endoscopy in the management of corrosive ingestion and modified endoscopic classification of burns. Gastrointest Endosc 1991;37:165–9.",
-      "Cheng HT, et al. Caustic ingestion in adults. BMC Gastroenterol 2008;8:31.",
-      "Meena BL, et al. Corrosive injuries of the upper GI tract. J Dig Endosc 2017."
-    ],
-    "richHtml": true,
-    "order": 16,
+    "pearl": "<ul style='margin:6px 0 0 18px;padding:0;'><li style='margin:4px 0;'>Ενδοσκόπηση αντενδείκνυται επί υποψίας πλήρους πάχους βλάβης, καταπληξίας ή οξέωσης.</li><li style='margin:4px 0;'>Στις χρόνιες στενώσεις οι διαστολές και τα stents σπάνια επαρκούν· η αποκατάσταση σχεδιάζεται μετά από 6–12 μήνες, με βάση την ταξινόμηση των γαστρικών στενώσεων (Τύποι I–V).</li><li style='margin:4px 0;'>Η κατάποση οξέος έχει υψηλότερη συστηματική βαρύτητα (νεφρική/ηπατική ανεπάρκεια, αιμόλυση, ΔΕΠ).</li></ul>",
     "verification": [
       {
         "type": "fix",
@@ -2892,20 +2876,26 @@ window.CLASSIFICATIONS_DATA = [
         "text": "Ορισμοί βαθμών 0–4 και χρόνος ενδοσκόπησης (12–24 h, ασφαλής έως 96 h): σύμφωνοι με τη βιβλιογραφία."
       }
     ],
-    "tags": [
-      "Κατάποση καυστικών",
-      "Πρώιμη ενδοσκόπηση",
-      "Πρόβλεψη στένωσης"
+    "sources": [
+      "Zargar SA, et al. The role of fiberoptic endoscopy in the management of corrosive ingestion and modified endoscopic classification of burns. Gastrointest Endosc 1991;37:165–9.",
+      "Cheng HT, et al. Caustic ingestion in adults. BMC Gastroenterol 2008;8:31.",
+      "Meena BL, et al. Corrosive injuries of the upper GI tract. J Dig Endosc 2017."
     ],
-    "abbreviations": []
+    "richHtml": true
   },
   {
     "id": "STOM_17",
+    "order": 17,
     "specialty": "surgery",
     "organ": "Στόμαχος & Δωδεκαδάκτυλο",
     "organIcon": "fa-utensils",
     "title": "Ενημερωμένο σύστημα Sydney και σταδιοποίηση OLGA / OLGIM",
     "subtitle": "Updated Sydney System (Houston 1994) · OLGA · OLGIM — χρόνια γαστρίτιδα και κίνδυνος καρκίνου",
+    "tags": [
+      "Γαστρίτιδα",
+      "Χαρτογράφηση βιοψιών",
+      "Κίνδυνος γαστρικού καρκίνου"
+    ],
     "tag": "Γαστρίτιδα · Χαρτογράφηση βιοψιών",
     "summary": "<b>Sydney</b> = τι γαστρίτιδα έχει ο ασθενής (τοπογραφία, αιτιολογία)· <b>OLGA/OLGIM</b> = πόσο κινδυνεύει για καρκίνο. Χρειάζονται <b>5 βιοψίες</b> (όχι μόνο άντρο). Στάδια <b>III–IV</b> → εκρίζωση H. pylori <b>και</b> ενδοσκοπική επιτήρηση.",
     "intro": {
@@ -2924,7 +2914,7 @@ window.CLASSIFICATIONS_DATA = [
         "cells": [
           "Μη ατροφική",
           "H. pylori",
-          "Επιπολής, διάχυτη/χρόνια αντρική, διάμεση θυλακιώδης, τύπου B"
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Επιπολής</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>διάχυτη/χρόνια αντρική</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>διάμεση θυλακιώδης</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>τύπου B</span></div>"
         ],
         "level": "info"
       },
@@ -2932,7 +2922,7 @@ window.CLASSIFICATIONS_DATA = [
         "cells": [
           "Ατροφική — αυτοάνοση",
           "Αυτοανοσία έναντι τοιχωματικών κυττάρων",
-          "Τύπου A, διάχυτη σωματική (σώμα/θόλος, φείδεται του άντρου), κακοήθης αναιμία"
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Τύπου A</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>διάχυτη σωματική (σώμα/θόλος, φείδεται του άντρου)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>κακοήθης αναιμία</span></div>"
         ],
         "level": "info"
       },
@@ -2940,15 +2930,15 @@ window.CLASSIFICATIONS_DATA = [
         "cells": [
           "Ατροφική — πολυεστιακή",
           "H. pylori, περιβαλλοντικοί παράγοντες",
-          "Τύπου B, περιβαλλοντική, μεταπλαστική, ατροφική πανγαστρίτιδα"
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Τύπου B</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>περιβαλλοντική</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>μεταπλαστική</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ατροφική πανγαστρίτιδα</span></div>"
         ],
         "level": "info"
       },
       {
         "cells": [
           "Χημική / ακτινική",
-          "Χολή, ΜΣΑΦ, αλκοόλ, ακτινοβολία",
-          "Αντιδραστική, παλινδρομική, ακτινική"
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Χολή</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ΜΣΑΦ</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>αλκοόλ</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ακτινοβολία</span></div>",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Αντιδραστική</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>παλινδρομική</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ακτινική</span></div>"
         ],
         "level": "info"
       },
@@ -2956,14 +2946,14 @@ window.CLASSIFICATIONS_DATA = [
         "cells": [
           "Λεμφοκυτταρική",
           "Ιδιοπαθής, αυτοάνοση, γλουτένη, H. pylori",
-          "Ευλογιοειδής (varioliform)· σε κοιλιοκάκη (βιοψία και δωδεκαδακτύλου)"
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Ευλογιοειδής (varioliform)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>σε κοιλιοκάκη (βιοψία και δωδεκαδακτύλου)</span></div>"
         ],
         "level": "info"
       },
       {
         "cells": [
           "Κοκκιωματώδης",
-          "Νόσος Crohn, σαρκοείδωση, κοκκιωμάτωση με πολυαγγειίτιδα, λοιμώδης",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Νόσος Crohn</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>σαρκοείδωση</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>κοκκιωμάτωση με πολυαγγειίτιδα</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>λοιμώδης</span></div>",
           "Μεμονωμένη κοκκιωματώδης"
         ],
         "level": "info"
@@ -2971,7 +2961,7 @@ window.CLASSIFICATIONS_DATA = [
       {
         "cells": [
           "Ηωσινοφιλική",
-          "Τροφικές ευαισθησίες, αλλεργίες, ιδιοπαθής",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Τροφικές ευαισθησίες</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>αλλεργίες</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ιδιοπαθής</span></div>",
           "Αλλεργική (ηωσινοφιλική γαστρεντερίτιδα)"
         ],
         "level": "info"
@@ -2979,8 +2969,8 @@ window.CLASSIFICATIONS_DATA = [
       {
         "cells": [
           "Λοιμώδης",
-          "Βακτήρια, ιοί (CMV), μύκητες, παράσιτα (Anisakis)",
-          "Φλεγμονώδης (phlegmonous), CMV, ανισακίαση"
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Βακτήρια</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ιοί (CMV)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>μύκητες</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>παράσιτα (Anisakis)</span></div>",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Φλεγμονώδης (phlegmonous)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>CMV</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ανισακίαση</span></div>"
         ],
         "level": "info"
       }
@@ -3041,15 +3031,7 @@ window.CLASSIFICATIONS_DATA = [
         "caption": "Πίνακας 2. Στάδια OLGA / OLGIM και χειρισμός"
       }
     ],
-    "pearl": "<strong>Παγίδες Εξετάσεων &amp; Σημεία-Κλειδιά:</strong><ul style='margin:6px 0 0 18px;padding:0;'><li style='margin:4px 0;'>Βιοψίες μόνο από το άντρο υποδιαγιγνώσκουν την αυτοάνοση γαστρίτιδα (σώμα) και την πολυεστιακή ατροφία.</li><li style='margin:4px 0;'>Η εκρίζωση του H. pylori μειώνει τον κίνδυνο γαστρικού καρκίνου κατά ~46% (και ~51% μετά από ενδοσκοπική εκτομή νεοπλασίας).</li><li style='margin:4px 0;'>Η υποστροφή της εντερικής μεταπλασίας γίνεται πιο δύσκολη όσο ανεβαίνει το στάδιο OLGIM — γι' αυτό χρειάζεται επιτήρηση.</li></ul>",
-    "sources": [
-      "Dixon MF, et al. Classification and grading of gastritis: the updated Sydney System. Am J Surg Pathol 1996;20:1161–81.",
-      "Rugge M, et al. OLGA staging for gastritis. Gut 2007;56:631–6.",
-      "Pimentel-Nunes P, et al. MAPS II. Endoscopy 2019;51:365–88.",
-      "Lee YC, et al. Gastroenterology 2016;150:1113–24."
-    ],
-    "richHtml": true,
-    "order": 17,
+    "pearl": "<ul style='margin:6px 0 0 18px;padding:0;'><li style='margin:4px 0;'>Βιοψίες μόνο από το άντρο υποδιαγιγνώσκουν την αυτοάνοση γαστρίτιδα (σώμα) και την πολυεστιακή ατροφία.</li><li style='margin:4px 0;'>Η εκρίζωση του H. pylori μειώνει τον κίνδυνο γαστρικού καρκίνου κατά ~46% (και ~51% μετά από ενδοσκοπική εκτομή νεοπλασίας).</li><li style='margin:4px 0;'>Η υποστροφή της εντερικής μεταπλασίας γίνεται πιο δύσκολη όσο ανεβαίνει το στάδιο OLGIM — γι' αυτό χρειάζεται επιτήρηση.</li></ul>",
     "verification": [
       {
         "type": "fix",
@@ -3068,20 +3050,27 @@ window.CLASSIFICATIONS_DATA = [
         "text": "Το διάστημα επιτήρησης (π.χ. ανά 3 έτη για OLGA/OLGIM III–IV) ακολουθεί τις κατευθυντήριες οδηγίες MAPS II· δεν αναφερόταν στο κείμενο."
       }
     ],
-    "tags": [
-      "Γαστρίτιδα",
-      "Χαρτογράφηση βιοψιών",
-      "Κίνδυνος γαστρικού καρκίνου"
+    "sources": [
+      "Dixon MF, et al. Classification and grading of gastritis: the updated Sydney System. Am J Surg Pathol 1996;20:1161–81.",
+      "Rugge M, et al. OLGA staging for gastritis. Gut 2007;56:631–6.",
+      "Pimentel-Nunes P, et al. MAPS II. Endoscopy 2019;51:365–88.",
+      "Lee YC, et al. Gastroenterology 2016;150:1113–24."
     ],
-    "abbreviations": []
+    "richHtml": true
   },
   {
     "id": "STOM_18",
+    "order": 18,
     "specialty": "surgery",
     "organ": "Στόμαχος & Δωδεκαδάκτυλο",
     "organIcon": "fa-utensils",
     "title": "Κλινική κατάταξη των μεταγαστρεκτομικών συνδρόμων",
     "subtitle": "Postgastrectomy syndromes — ταχεία κένωση, στάση, μηχανικά/παλινδρομικά, μεταβολικά",
+    "tags": [
+      "Μεταγαστρεκτομικά σύνδρομα",
+      "Διαφορική διάγνωση",
+      "Επανεπέμβαση"
+    ],
     "tag": "Μεταγαστρεκτομικά σύνδρομα · Διαφορική διάγνωση",
     "summary": "Τέσσερις ομάδες: <b>ταχεία κένωση</b> (dumping, μεταβαγοτομική διάρροια), <b>στάση</b> (ατονία, σύνδρομο στάσης Roux), <b>μηχανικά/παλινδρομικά</b> (αλκαλική γαστρίτιδα, σύνδρομο προσαγωγού έλικας, candy cane), <b>απώλεια ταμιευτήρα/μεταβολικά</b> (μικρός στόμαχος, αναιμία, οστική νόσος). <b>Πρώτα αποκλείεται το μηχανικό αίτιο</b>, μετά αποδίδεται σε λειτουργική διαταραχή.",
     "intro": {
@@ -3100,7 +3089,7 @@ window.CLASSIFICATIONS_DATA = [
         "cells": [
           "Πρώιμο dumping",
           "Ταχεία κένωση υπερωσμωτικού χυμού → μετακίνηση υγρών στον αυλό + έκλυση ορμονών (VIP, PYY, νευροτενσίνη)",
-          "10–60 λεπτά: κωλικοειδές άλγος, διάταση, διάρροια + ταχυκαρδία, εφίδρωση, έξαψη, ζάλη, υπόταση"
+          "<div class=\"cl\"><b>10–60 λεπτά:</b></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>κωλικοειδές άλγος</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>διάταση</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>διάρροια + ταχυκαρδία</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>εφίδρωση</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>έξαψη</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ζάλη</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>υπόταση</span></div>"
         ],
         "level": "info"
       },
@@ -3108,14 +3097,14 @@ window.CLASSIFICATIONS_DATA = [
         "cells": [
           "Όψιμο dumping",
           "Ταχεία απορρόφηση υδατανθράκων → υπεργλυκαιμία → υπερινσουλιναιμία (GLP-1) → αντιδραστική υπογλυκαιμία",
-          "1–3 ώρες: ζάλη, εφίδρωση, σύγχυση, αίσθημα παλμών, έως απώλεια συνείδησης"
+          "<div class=\"cl\"><b>1–3 ώρες:</b></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ζάλη</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>εφίδρωση</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>σύγχυση</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>αίσθημα παλμών</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>έως απώλεια συνείδησης</span></div>"
         ],
         "level": "info"
       },
       {
         "cells": [
           "Αλκαλική γαστρίτιδα / οισοφαγίτιδα",
-          "Παλινδρόμηση χολής και παγκρεατικών εκκρίσεων (απώλεια πυλωρού ή κλάδος Roux < 50–60 cm)",
+          "Παλινδρόμηση χολής και παγκρεατικών εκκρίσεων (απώλεια πυλωρού ή κλάδος Roux &lt; 50–60 cm)",
           "Συνεχές επιγαστρικό άλγος που δεν υποχωρεί με αντιόξινα + χολώδεις έμετοι (και εκτός γευμάτων)"
         ],
         "level": "info"
@@ -3124,15 +3113,15 @@ window.CLASSIFICATIONS_DATA = [
         "cells": [
           "Σύνδρομο προσαγωγού έλικας",
           "Απόφραξη της χολοπαγκρεατικής έλικας (συμφύσεις, στένωση, εσωτερική κήλη) μετά από Billroth II ή Roux-en-Y (0,3%–1%)",
-          "Οξύ: άλγος, ίκτερος, παγκρεατίτιδα, κίνδυνος διάτρησης. Χρόνιο: μεταγευματικό άλγος που ανακουφίζεται με εκτοξευόμενο χολώδη έμετο"
+          "<div class=\"cl\"><b>Οξύ:</b></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>άλγος</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ίκτερος</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>παγκρεατίτιδα</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>κίνδυνος διάτρησης</span></div><div class=\"cl\"><b>Χρόνιο:</b> μεταγευματικό άλγος που ανακουφίζεται με εκτοξευόμενο χολώδη έμετο</div>"
         ],
         "level": "info"
       },
       {
         "cells": [
           "Σύνδρομο στάσης Roux",
-          "Απομόνωση της έλικας Roux από τον δωδεκαδακτυλικό βηματοδότη → ανάδρομες συσπάσεις (έλικα > 40 cm, 5%–30%)",
-          "Πληρότητα, ναυτία, έμετοι άπεπτων τροφών, άλγος (αφού αποκλειστεί μηχανική απόφραξη)"
+          "Απομόνωση της έλικας Roux από τον δωδεκαδακτυλικό βηματοδότη → ανάδρομες συσπάσεις (έλικα &gt; 40 cm, 5%–30%)",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Πληρότητα</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ναυτία</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>έμετοι άπεπτων τροφών</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>άλγος (αφού αποκλειστεί μηχανική απόφραξη)</span></div>"
         ],
         "level": "info"
       },
@@ -3140,7 +3129,7 @@ window.CLASSIFICATIONS_DATA = [
         "cells": [
           "Σύνδρομο μικρού στομάχου",
           "Απώλεια ταμιευτήρα (εκτομή ≥ 80%) με φυσιολογική κένωση",
-          "Πρώιμος κορεσμός, άλγος, έμετος, απώλεια βάρους, υποθρεψία"
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Πρώιμος κορεσμός</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>άλγος</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>έμετος</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>απώλεια βάρους</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>υποθρεψία</span></div>"
         ],
         "level": "info"
       },
@@ -3155,8 +3144,8 @@ window.CLASSIFICATIONS_DATA = [
       {
         "cells": [
           "Μεταβολικές / θρεπτικές",
-          "Αχλωρυδρία, απώλεια ενδογενούς παράγοντα (IF), παράκαμψη δωδεκαδακτύλου, ταχεία διάβαση",
-          "Σιδηροπενική και μεγαλοβλαστική αναιμία (B₁₂ — 100% σε ολική γαστρεκτομή χωρίς υποκατάσταση), απώλεια βάρους, στεατόρροια, οστεομαλάκυνση"
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Αχλωρυδρία</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>απώλεια ενδογενούς παράγοντα (IF)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>παράκαμψη δωδεκαδακτύλου</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ταχεία διάβαση</span></div>",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Σιδηροπενική και μεγαλοβλαστική αναιμία (B₁₂ — 100% σε ολική γαστρεκτομή χωρίς υποκατάσταση)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>απώλεια βάρους</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>στεατόρροια</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>οστεομαλάκυνση</span></div>"
         ],
         "level": "info"
       }
@@ -3174,17 +3163,17 @@ window.CLASSIFICATIONS_DATA = [
           {
             "cells": [
               "Dumping",
-              "Κλινική εικόνα (± σπινθηρογράφημα κένωσης· όχι OGTT ρουτίνας)",
-              "Μικρά, συχνά, ξηρά γεύματα· ακαρβόζη· οκτρεοτίδη 50 μg SC 30 λεπτά προ γεύματος",
-              "Σπάνια: μετατροπή σε Billroth I ή Roux-en-Y, παρεμβολή αντιπερισταλτικής έλικας"
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Κλινική εικόνα (± σπινθηρογράφημα κένωσης</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>όχι OGTT ρουτίνας)</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Μικρά, συχνά, ξηρά γεύματα</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ακαρβόζη</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>οκτρεοτίδη 50 μg SC 30 λεπτά προ γεύματος</span></div>",
+              "<div class=\"cl\"><b>Σπάνια:</b></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>μετατροπή σε Billroth I ή Roux-en-Y</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>παρεμβολή αντιπερισταλτικής έλικας</span></div>"
             ],
             "level": "info"
           },
           {
             "cells": [
               "Αλκαλική γαστρίτιδα",
-              "Ενδοσκόπηση, σπινθηρογράφημα HIDA",
-              "Αποφυγή ΜΣΑΦ/αλκοόλ, χολεστυραμίνη, σουκραλφάτη, προκινητικά",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Ενδοσκόπηση</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>σπινθηρογράφημα HIDA</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Αποφυγή ΜΣΑΦ/αλκοόλ</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>χολεστυραμίνη</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>σουκραλφάτη</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>προκινητικά</span></div>",
               "Roux-en-Y με έλικα 50–60 cm (με 40 cm παλινδρόμηση ως 60%)"
             ],
             "level": "info"
@@ -3193,8 +3182,8 @@ window.CLASSIFICATIONS_DATA = [
             "cells": [
               "Προσαγωγός έλικα",
               "CT (διατεταμένη έλικα σε σχήμα C)",
-              "Αποσυμπίεση· αντιβιοτικά για υπερανάπτυξη· παρεντερική B₁₂",
-              "Οξύ: επείγουσα επέμβαση. Χρόνιο: Roux-en-Y ή Billroth I, εντεροεντεροστομία Braun, ενδοσκοπικό stent"
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Αποσυμπίεση</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>αντιβιοτικά για υπερανάπτυξη</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>παρεντερική B₁₂</span></div>",
+              "<div class=\"cl\"><b>Οξύ:</b> επείγουσα επέμβαση.</div><div class=\"cl\"><b>Χρόνιο:</b></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>Roux-en-Y ή Billroth I</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>εντεροεντεροστομία Braun</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ενδοσκοπικό stent</span></div>"
             ],
             "level": "info"
           },
@@ -3202,8 +3191,8 @@ window.CLASSIFICATIONS_DATA = [
             "cells": [
               "Στάση Roux",
               "Αποκλεισμός στένωσης και γαστροπάρεσης (EGD, διάβαση, σπινθηρογράφημα)",
-              "Υδαρής δίαιτα, νηστιδοστομία ή TPN, ερυθρομυκίνη (περιορισμένη επιτυχία)",
-              "Σχεδόν ολική γαστρεκτομή + Roux-en-Y· ή uncut Roux / loop (κολόβωμα > 30% χωρίς ΓΟΠΝ)"
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Υδαρής δίαιτα</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>νηστιδοστομία ή TPN</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ερυθρομυκίνη (περιορισμένη επιτυχία)</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Σχεδόν ολική γαστρεκτομή + Roux-en-Y</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ή uncut Roux / loop (κολόβωμα &gt; 30% χωρίς ΓΟΠΝ)</span></div>"
             ],
             "level": "info"
           },
@@ -3211,7 +3200,7 @@ window.CLASSIFICATIONS_DATA = [
             "cells": [
               "Μικρός στόμαχος",
               "Κλινική εικόνα με φυσιολογική κένωση",
-              "Μικρά γεύματα, βιταμίνες, σίδηρος, παγκρεατικά ένζυμα",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Μικρά γεύματα</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>βιταμίνες</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>σίδηρος</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>παγκρεατικά ένζυμα</span></div>",
               "Ανακατασκευή ταμιευτήρα (Hunt-Lawrence, Tanner Roux-19)"
             ],
             "level": "info"
@@ -3220,7 +3209,7 @@ window.CLASSIFICATIONS_DATA = [
             "cells": [
               "Μεταβαγοτομική διάρροια",
               "Κλινική εικόνα μετά από στελεχιαία βαγοτομή",
-              "Δίαιτα, λοπεραμίδη / διφαινοξυλάτη, χολεστυραμίνη",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Δίαιτα</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>λοπεραμίδη / διφαινοξυλάτη</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>χολεστυραμίνη</span></div>",
               "Αναστροφή τμήματος νήστιδας 10 cm σε βαριά ανθεκτικές περιπτώσεις"
             ],
             "level": "info"
@@ -3253,13 +3242,7 @@ window.CLASSIFICATIONS_DATA = [
         "caption": "Πίνακας 2. Διάγνωση και θεραπεία"
       }
     ],
-    "pearl": "<strong>Παγίδες Εξετάσεων &amp; Σημεία-Κλειδιά:</strong><ul style='margin:6px 0 0 18px;padding:0;'><li style='margin:4px 0;'>Οι επαναληπτικές επεμβάσεις σε συμφυτικό πεδίο έχουν υψηλή νοσηρότητα: πρώτα ακριβής διάγνωση.</li><li style='margin:4px 0;'>Πριν από τη διάγνωση λειτουργικής διαταραχής αποκλείονται στένωση, εσωτερική κήλη, σύνδρομο προσαγωγού έλικας και candy cane (EGD + CT).</li><li style='margin:4px 0;'>Ισόβια υποκατάσταση μετά από ολική γαστρεκτομή: B₁₂ παρεντερικά, σίδηρος, ασβέστιο, βιταμίνη D· <b>φυλλικό οξύ όχι πριν διορθωθεί η έλλειψη B₁₂</b>.</li></ul>",
-    "sources": [
-      "Sabiston Textbook of Surgery — Postgastrectomy syndromes (πηγή του NotebookLM).",
-      "Scarpellini E, et al. International consensus on the diagnosis and management of dumping syndrome. Nat Rev Endocrinol 2020;16:448–66."
-    ],
-    "richHtml": true,
-    "order": 18,
+    "pearl": "<ul style='margin:6px 0 0 18px;padding:0;'><li style='margin:4px 0;'>Οι επαναληπτικές επεμβάσεις σε συμφυτικό πεδίο έχουν υψηλή νοσηρότητα: πρώτα ακριβής διάγνωση.</li><li style='margin:4px 0;'>Πριν από τη διάγνωση λειτουργικής διαταραχής αποκλείονται στένωση, εσωτερική κήλη, σύνδρομο προσαγωγού έλικας και candy cane (EGD + CT).</li><li style='margin:4px 0;'>Ισόβια υποκατάσταση μετά από ολική γαστρεκτομή: B₁₂ παρεντερικά, σίδηρος, ασβέστιο, βιταμίνη D· <b>φυλλικό οξύ όχι πριν διορθωθεί η έλλειψη B₁₂</b>.</li></ul>",
     "verification": [
       {
         "type": "fix",
@@ -3274,20 +3257,25 @@ window.CLASSIFICATIONS_DATA = [
         "text": "Χρόνοι εμφάνισης (πρώιμο dumping 10–60 λεπτά, όψιμο 1–3 ώρες), μήκος έλικας Roux 50–60 cm, οκτρεοτίδη 50 μg SC: σύμφωνα με τη βιβλιογραφία."
       }
     ],
-    "tags": [
-      "Μεταγαστρεκτομικά σύνδρομα",
-      "Διαφορική διάγνωση",
-      "Επανεπέμβαση"
+    "sources": [
+      "Sabiston Textbook of Surgery — Postgastrectomy syndromes (πηγή του NotebookLM).",
+      "Scarpellini E, et al. International consensus on the diagnosis and management of dumping syndrome. Nat Rev Endocrinol 2020;16:448–66."
     ],
-    "abbreviations": []
+    "richHtml": true
   },
   {
     "id": "STOM_19",
+    "order": 19,
     "specialty": "surgery",
     "organ": "Στόμαχος & Δωδεκαδάκτυλο",
     "organIcon": "fa-utensils",
     "title": "Ενδοσκοπική ταξινόμηση Παρισιού (Τύπος 0) για τον πρώιμο γαστρικό καρκίνο",
     "subtitle": "Paris endoscopic classification of superficial neoplastic lesions — Type 0",
+    "tags": [
+      "Πρώιμος γαστρικός καρκίνος",
+      "EMR / ESD",
+      "0-I · 0-II · 0-III"
+    ],
     "tag": "Πρώιμος γαστρικός καρκίνος · EMR / ESD",
     "summary": "Η μορφολογία προβλέπει το βάθος: <b>0-IIc (εμβυθισμένη)</b> και κυρίως <b>0-III (εξελκωμένη)</b> υποδηλώνουν υποβλεννογόνια διήθηση και λεμφαδενικό κίνδυνο. Διαφοροποιημένος ενδοβλεννογόνιος καρκίνος εντός κριτηρίων → <b>ESD</b> (μονοκόμματη εκτομή)· T1b, LVI ή αδιαφοροποίητος → <b>γαστρεκτομή</b>.",
     "intro": {
@@ -3306,18 +3294,18 @@ window.CLASSIFICATIONS_DATA = [
       {
         "cells": [
           "0-I (πολυποειδείς)",
-          "0-Ip\n0-Is",
-          "• Έμμισχη (pedunculated)\n• Άμισχη (sessile)",
-          "Σχετικά χαμηλός· αυξάνεται με το μέγεθος"
+          "0-Ip<br>0-Is",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Έμμισχη (pedunculated)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>Άμισχη (sessile)</span></div>",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Σχετικά χαμηλός</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>αυξάνεται με το μέγεθος</span></div>"
         ],
         "level": "info"
       },
       {
         "cells": [
           "0-II (μη πολυποειδείς)",
-          "0-IIa\n0-IIb\n0-IIc",
-          "• Ελαφρώς επηρμένη\n• Επίπεδη\n• Ελαφρώς εμβυθισμένη",
-          "• 0-IIa / 0-IIb: χαμηλός έως μέτριος\n• 0-IIc: αυξημένος"
+          "0-IIa<br>0-IIb<br>0-IIc",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Ελαφρώς επηρμένη</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>Επίπεδη</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>Ελαφρώς εμβυθισμένη</span></div>",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>0-IIa / 0-IIb: χαμηλός έως μέτριος</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>0-IIc: αυξημένος</span></div>"
         ],
         "level": "info"
       },
@@ -3353,7 +3341,7 @@ window.CLASSIFICATIONS_DATA = [
             "cells": [
               "Απόλυτα κριτήρια: διαφοροποιημένο, ενδοβλεννογόνιο (T1a), ≤ 20 mm, χωρίς εξέλκωση",
               "Αμελητέος",
-              "EMR ή ESD· η ESD υπερέχει στην en bloc εκτομή (87% vs 45% για < 20 mm)"
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>EMR ή ESD</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>η ESD υπερέχει στην en bloc εκτομή (87% vs 45% για &lt; 20 mm)</span></div>"
             ],
             "level": "info"
           },
@@ -3361,7 +3349,7 @@ window.CLASSIFICATIONS_DATA = [
             "cells": [
               "Διευρυμένα κριτήρια: διαφοροποιημένο, T1a, οποιοδήποτε μέγεθος χωρίς εξέλκωση ή ≤ 30 mm με εξέλκωση",
               "Αμελητέος (κατά τις σειρές)",
-              "ESD (η EMR αφαιρεί en bloc μόλις 24% στα 20–30 mm και 0% > 30 mm)"
+              "ESD (η EMR αφαιρεί en bloc μόλις 24% στα 20–30 mm και 0% &gt; 30 mm)"
             ],
             "level": "info"
           },
@@ -3406,13 +3394,7 @@ window.CLASSIFICATIONS_DATA = [
         "caption": "Πίνακας 2. Κριτήρια και χειρισμός"
       }
     ],
-    "pearl": "<strong>Παγίδες Εξετάσεων &amp; Σημεία-Κλειδιά:</strong><ul style='margin:6px 0 0 18px;padding:0;'><li style='margin:4px 0;'>Οι μορφολογίες υψηλού κινδύνου είναι <b>0-IIc και 0-III</b>.</li><li style='margin:4px 0;'>Η ESD είναι μέθοδος εκλογής, ιδίως για βλάβες ≥ 20 mm ή με ουλή εξέλκωσης.</li><li style='margin:4px 0;'>Κρίσιμος είναι ο ιστολογικός έλεγχος: T1b, πτωχή διαφοροποίηση ή LVI → ριζική γαστρεκτομή.</li></ul>",
-    "sources": [
-      "The Paris endoscopic classification of superficial neoplastic lesions. Gastrointest Endosc 2003;58(6 Suppl):S3–43.",
-      "Japanese Gastric Cancer Association. Treatment guidelines 2018 (5th ed.). Gastric Cancer 2021;24:1–21."
-    ],
-    "richHtml": true,
-    "order": 19,
+    "pearl": "<ul style='margin:6px 0 0 18px;padding:0;'><li style='margin:4px 0;'>Οι μορφολογίες υψηλού κινδύνου είναι <b>0-IIc και 0-III</b>.</li><li style='margin:4px 0;'>Η ESD είναι μέθοδος εκλογής, ιδίως για βλάβες ≥ 20 mm ή με ουλή εξέλκωσης.</li><li style='margin:4px 0;'>Κρίσιμος είναι ο ιστολογικός έλεγχος: T1b, πτωχή διαφοροποίηση ή LVI → ριζική γαστρεκτομή.</li></ul>",
     "verification": [
       {
         "type": "ok",
@@ -3427,20 +3409,25 @@ window.CLASSIFICATIONS_DATA = [
         "text": "Ορολογία: «Ενδοσκοπική Υποβλεννογόνιος Διατομή» → <b>ενδοσκοπική υποβλεννογόνια διατομή</b> (ESD)."
       }
     ],
-    "tags": [
-      "Πρώιμος γαστρικός καρκίνος",
-      "EMR / ESD",
-      "0-I · 0-II · 0-III"
+    "sources": [
+      "The Paris endoscopic classification of superficial neoplastic lesions. Gastrointest Endosc 2003;58(6 Suppl):S3–43.",
+      "Japanese Gastric Cancer Association. Treatment guidelines 2018 (5th ed.). Gastric Cancer 2021;24:1–21."
     ],
-    "abbreviations": []
+    "richHtml": true
   },
   {
     "id": "STOM_20",
+    "order": 20,
     "specialty": "surgery",
     "organ": "Στόμαχος & Δωδεκαδάκτυλο",
     "organIcon": "fa-utensils",
     "title": "Πυλαία υπερτασική γαστροπάθεια (PHG) και γαστρική αγγειακή εκτασία του άντρου (GAVE)",
     "subtitle": "Portal hypertensive gastropathy grading · Gastric antral vascular ectasia classification",
+    "tags": [
+      "Κίρρωση",
+      "Μη κιρσοειδής αιμορραγία",
+      "Διαφορική διάγνωση"
+    ],
     "tag": "Κίρρωση · Μη κιρσοειδής αιμορραγία",
     "summary": "<b>PHG:</b> θόλος και σώμα, μωσαϊκοειδές υπόστρωμα → ανταποκρίνεται στη <b>μείωση της πυλαίας πίεσης</b> (β-αναστολείς, TIPS). <b>GAVE:</b> άντρο, ακτινωτές ερυθρές ταινίες ή στικτές αγγειεκτασίες, χωρίς μωσαϊκό → <b>δεν</b> ανταποκρίνεται σε TIPS/β-αναστολείς· θέλει <b>τοπική ενδοσκοπική θεραπεία</b>.",
     "intro": {
@@ -3460,7 +3447,7 @@ window.CLASSIFICATIONS_DATA = [
         "cells": [
           "PHG",
           "Ήπια",
-          "Μωσαϊκοειδές πρότυπο («δέρμα φιδιού»), χωρίς ερυθρές κηλίδες",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Μωσαϊκοειδές πρότυπο («δέρμα φιδιού»)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>χωρίς ερυθρές κηλίδες</span></div>",
           "Εγγύς στόμαχος (σώμα, θόλος)"
         ],
         "level": "info"
@@ -3469,7 +3456,7 @@ window.CLASSIFICATIONS_DATA = [
         "cells": [
           "PHG",
           "Σοβαρή",
-          "Μωσαϊκοειδές πρότυπο + διάχυτα ερυθρά στίγματα, κερασόχροες ή μελανόφαιες κηλίδες",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Μωσαϊκοειδές πρότυπο + διάχυτα ερυθρά στίγματα</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>κερασόχροες ή μελανόφαιες κηλίδες</span></div>",
           "Εγγύς στόμαχος"
         ],
         "level": "info"
@@ -3487,7 +3474,7 @@ window.CLASSIFICATIONS_DATA = [
         "cells": [
           "GAVE",
           "Στικτή / διάχυτη",
-          "Διάχυτες ερυθρές κηλίδες, στικτές τηλεαγγειεκτασίες",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Διάχυτες ερυθρές κηλίδες</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>στικτές τηλεαγγειεκτασίες</span></div>",
           "Άντρο (σπάνια και θόλος)"
         ],
         "level": "info"
@@ -3556,7 +3543,7 @@ window.CLASSIFICATIONS_DATA = [
             "cells": [
               "Ήπια PHG",
               "Συνήθως ασυμπτωματική ή ήπια χρόνια απώλεια",
-              "Παρακολούθηση, θεραπεία ηπατικής νόσου, σίδηρος επί αναιμίας"
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Παρακολούθηση</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>θεραπεία ηπατικής νόσου</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>σίδηρος επί αναιμίας</span></div>"
             ],
             "level": "info"
           },
@@ -3564,7 +3551,7 @@ window.CLASSIFICATIONS_DATA = [
             "cells": [
               "Σοβαρή PHG",
               "Οξεία ή χρόνια αιμορραγία (σπάνια μαζική)",
-              "Μη εκλεκτικοί β-αναστολείς (NSBB)· TIPS σε ανθεκτικές περιπτώσεις"
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Μη εκλεκτικοί β-αναστολείς (NSBB)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>TIPS σε ανθεκτικές περιπτώσεις</span></div>"
             ],
             "level": "info"
           },
@@ -3572,14 +3559,14 @@ window.CLASSIFICATIONS_DATA = [
             "cells": [
               "GAVE χωρίς πυλαία υπέρταση",
               "Χρόνια σιδηροπενική αναιμία ή οξεία αιμορραγία",
-              "Σίδηρος / μεταγγίσεις + APC, laser ή heater probe· αντρεκτομή σπάνια"
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Σίδηρος / μεταγγίσεις + APC, laser ή heater probe</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>αντρεκτομή σπάνια</span></div>"
             ],
             "level": "info"
           },
           {
             "cells": [
               "GAVE με πυλαία υπέρταση (~30%)",
-              "Δυσκολότερη, εξάρτηση από μεταγγίσεις",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Δυσκολότερη</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>εξάρτηση από μεταγγίσεις</span></div>",
               "Όχι TIPS. Η APC είναι λιγότερο αποτελεσματική· ενδοσκοπική απολίνωση βλεννογόνου του άντρου (έως 12 δακτύλιοι/συνεδρία, ~3 συνεδρίες). Η αντρεκτομή έχει απαγορευτικό κίνδυνο."
             ],
             "level": "info"
@@ -3612,13 +3599,7 @@ window.CLASSIFICATIONS_DATA = [
         "caption": "Πίνακας 3. Θεραπεία εκλογής"
       }
     ],
-    "pearl": "<strong>Παγίδες Εξετάσεων &amp; Σημεία-Κλειδιά:</strong><ul style='margin:6px 0 0 18px;padding:0;'><li style='margin:4px 0;'>Κλασική ενδοσκοπική παγίδα σε κιρρωτικούς: θόλος/σώμα με μωσαϊκό = PHG· άντρο χωρίς μωσαϊκό = GAVE.</li><li style='margin:4px 0;'>Η ενδοσκοπική απολίνωση (banding) είναι εναλλακτική της APC στη GAVE, ιδίως με πυλαία υπέρταση.</li></ul>",
-    "sources": [
-      "de Franchis R. Baveno consensus — portal hypertensive gastropathy.",
-      "Ripoll C, Garcia-Tsao G. Management of gastropathy and gastric vascular ectasia in portal hypertension. Clin Liver Dis 2010;14:281–95."
-    ],
-    "richHtml": true,
-    "order": 20,
+    "pearl": "<ul style='margin:6px 0 0 18px;padding:0;'><li style='margin:4px 0;'>Κλασική ενδοσκοπική παγίδα σε κιρρωτικούς: θόλος/σώμα με μωσαϊκό = PHG· άντρο χωρίς μωσαϊκό = GAVE.</li><li style='margin:4px 0;'>Η ενδοσκοπική απολίνωση (banding) είναι εναλλακτική της APC στη GAVE, ιδίως με πυλαία υπέρταση.</li></ul>",
     "verification": [
       {
         "type": "ok",
@@ -3633,12 +3614,11 @@ window.CLASSIFICATIONS_DATA = [
         "text": "Η διαβάθμιση PHG σε ήπια/σοβαρή ακολουθεί το σύστημα του Baveno· υπάρχουν και τριβάθμια συστήματα (π.χ. NIEC)."
       }
     ],
-    "tags": [
-      "Κίρρωση",
-      "Μη κιρσοειδής αιμορραγία",
-      "Διαφορική διάγνωση"
+    "sources": [
+      "de Franchis R. Baveno consensus — portal hypertensive gastropathy.",
+      "Ripoll C, Garcia-Tsao G. Management of gastropathy and gastric vascular ectasia in portal hypertension. Clin Liver Dis 2010;14:281–95."
     ],
-    "abbreviations": []
+    "richHtml": true
   },
   {
     "id": "borrmann",

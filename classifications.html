@@ -226,9 +226,9 @@
       font-size: 19px;
       font-weight: 800;
       color: var(--ink);
-      margin: 26px 0 12px;
-      padding-bottom: 6px;
-      border-bottom: 1.5px solid #e2e8f0;
+      margin: 28px 0 13px;
+      padding-bottom: 7px;
+      border-bottom: 2.5px solid #7cd4c8;
       letter-spacing: -0.01em;
     }
     .tbl-caption {
@@ -268,7 +268,30 @@
       border-radius: 8px;
       border: 1px solid #cfdce0;
       margin-bottom: 16px;
+      position: relative;
+      cursor: zoom-in;
+      transition: box-shadow .15s, border-color .15s;
     }
+    .tbl-wrap:hover {
+      border-color: #0d9488;
+      box-shadow: 0 6px 18px -6px rgba(13,148,136,0.22);
+    }
+    .zoom-hint {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 11px;
+      font-weight: 700;
+      color: #0f766e;
+      background: #e6f7f5;
+      border: 1px solid #99e2d8;
+      border-radius: 999px;
+      padding: 2px 9px;
+      margin-left: 8px;
+      cursor: zoom-in;
+      vertical-align: middle;
+    }
+    .zoom-hint:hover { background: #ccfbf1; }
     table {
       width: 100%;
       border-collapse: collapse;
@@ -276,7 +299,7 @@
       font-size: 13.5px;
     }
     thead th {
-      background: var(--teal-dark);
+      background: #0d6e66;
       color: #fff;
       text-align: left;
       padding: 10px 13px;
@@ -386,7 +409,26 @@
       z-index: 9999; padding: 20px; cursor: zoom-out;
     }
     .lightbox.open { display: flex; }
-    .lightbox img { max-width: 96vw; max-height: 92vh; border-radius: 10px; background: #fff; box-shadow: 0 20px 50px rgba(0,0,0,0.5); }
+    .lightbox-inner {
+      max-width: 96vw;
+      max-height: 92vh;
+      overflow: auto;
+      background: #fff;
+      border-radius: 12px;
+      padding: 14px;
+      box-shadow: 0 24px 60px rgba(0,0,0,0.5);
+      cursor: default;
+    }
+    .lightbox-inner img { max-width: 92vw; max-height: 86vh; display: block; border-radius: 6px; }
+    .lightbox-inner table { font-size: 16px; min-width: 680px; }
+    .lightbox-inner thead th { font-size: 15.5px; padding: 13px 16px; }
+    .lightbox-inner tbody td { padding: 13px 16px; line-height: 1.55; }
+    .lb-close {
+      position: fixed; top: 16px; right: 20px;
+      background: #fff; color: #0f172a; border: none; border-radius: 999px;
+      width: 38px; height: 38px; font-size: 18px; font-weight: 800; cursor: pointer;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.3); z-index: 10000;
+    }
   </style>
 </head>
 <body>
@@ -432,8 +474,9 @@
     <div id="content"></div>
   </main>
 
-  <div class="lightbox" id="lightbox" onclick="this.classList.remove('open')">
-    <img id="lightboxImg" src="" alt="Μεγέθυνση εικόνας" />
+  <div class="lightbox" id="lightbox" onclick="if(event.target===this)closeZoom()">
+    <button class="lb-close" onclick="closeZoom()" aria-label="Κλείσιμο">×</button>
+    <div class="lightbox-inner" id="lightboxInner"></div>
   </div>
 
   <script src="classifications_data.js"></script>
@@ -523,9 +566,19 @@
 
     function openZoom(src) {
       const lb = document.getElementById("lightbox");
-      document.getElementById("lightboxImg").src = src;
+      document.getElementById("lightboxInner").innerHTML = `<img src="${escapeHtml(src)}" alt="Μεγέθυνση εικόνας" />`;
       lb.classList.add("open");
     }
+    function openTableZoom(el) {
+      const tbl = el.querySelector("table") || el;
+      const lb = document.getElementById("lightbox");
+      document.getElementById("lightboxInner").innerHTML = tbl.outerHTML;
+      lb.classList.add("open");
+    }
+    function closeZoom() {
+      document.getElementById("lightbox").classList.remove("open");
+    }
+    document.addEventListener("keydown", e => { if (e.key === "Escape") closeZoom(); });
 
     function render() {
       syncDropdowns();
@@ -546,7 +599,7 @@
         const sp = SPECS[it.specialty];
         const cellFmt = (c) => it.richHtml ? String(c).replace(/\n/g, "<br>") : escapeHtml(c);
         const renderTable = (cols, rws) => `
-          <div class="tbl-wrap">
+          <div class="tbl-wrap" title="Κλικ για μεγέθυνση πίνακα" onclick="openTableZoom(this)">
             <table>
               <thead><tr>${cols.map(c => `<th>${cellFmt(c)}</th>`).join("")}</tr></thead>
               <tbody>${rws.map(r => `<tr class="lvl-${r.level || 'info'}">` + r.cells.map(c => `<td>${cellFmt(c)}</td>`).join("") + `</tr>`).join("")}</tbody>
@@ -575,7 +628,7 @@
         const figHtml = (list) => list.map(im => `
           <div class="pdf-figure">
             <img src="${escapeHtml(im.file)}" alt="${escapeHtml(im.caption)}" loading="lazy" onclick="openZoom('${escapeAttr(im.file)}')" />
-            <div class="pdf-fig-cap">${escapeHtml(im.caption)}</div>
+            <div class="pdf-fig-cap">${escapeHtml(im.caption)} <span class="zoom-hint" onclick="openZoom('${escapeAttr(im.file)}')"><i class="fa-solid fa-magnifying-glass-plus"></i> Ζουμ</span></div>
           </div>`).join("");
 
         // Section 3: Algorithm diagram(s)
@@ -588,7 +641,7 @@
         // Section 4: Extra tables (Treatment / Scores / Outcomes)
         const extraSection = (it.extraTables && it.extraTables.length)
           ? `<h3 class="sec-title">4. Αποτελέσματα και χειρισμός</h3>` +
-            it.extraTables.map(tb => `<div class="tbl-caption">${escapeHtml(tb.title)}</div>` + renderTable(tb.columns, tb.rows)).join("")
+            it.extraTables.map(tb => `<div class="tbl-caption">${escapeHtml(tb.title)} <span class="zoom-hint" onclick="openTableZoom(this.parentElement.nextElementSibling)"><i class="fa-solid fa-magnifying-glass-plus"></i> Ζουμ πίνακα</span></div>` + renderTable(tb.columns, tb.rows)).join("")
           : "";
 
         // Key Clinical Points (Pearl)
@@ -626,7 +679,7 @@
             </div>
             ${introSection}
             <h3 class="sec-title">2. Ταξινόμηση</h3>
-            <div class="tbl-caption">Πίνακας 1. ${escapeHtml(it.title)}</div>
+            <div class="tbl-caption">Πίνακας 1. ${escapeHtml(it.title)} <span class="zoom-hint" onclick="openTableZoom(this.parentElement.nextElementSibling)"><i class="fa-solid fa-magnifying-glass-plus"></i> Ζουμ πίνακα</span></div>
             ${renderTable(it.columns, it.rows)}
             ${figHtml(chartImgs)}
             ${algSection}
