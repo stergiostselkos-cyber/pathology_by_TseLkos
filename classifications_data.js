@@ -136,7 +136,19 @@ window.CLASSIFICATIONS_DATA = [
       }
     ],
     "algorithms": [
-      "<b>Αλγόριθμος 1.</b> Επιλογή επέμβασης βάσει αιμοδυναμικής κατάστασης και τύπου Johnson."
+      {
+        "caption": "<b>Αλγόριθμος 1.</b> Επιλογή επέμβασης βάσει αιμοδυναμικής κατάστασης και τύπου Johnson.",
+        "abbreviations": [
+          {
+            "abbr": "ΓΟΣ",
+            "full": "γαστροοισοφαγική συμβολή"
+          },
+          {
+            "abbr": "ΜΣΑΦ",
+            "full": "μη στεροειδή αντιφλεγμονώδη φάρμακα"
+          }
+        ]
+      }
     ],
     "images": [
       {
@@ -316,7 +328,31 @@ window.CLASSIFICATIONS_DATA = [
       }
     ],
     "algorithms": [
-      "<b>Αλγόριθμος 1.</b> Από την ανάνηψη στην ενδοσκοπική, αγγειογραφική και χειρουργική αιμόσταση."
+      {
+        "caption": "<b>Αλγόριθμος 1.</b> Από την ανάνηψη στην ενδοσκοπική, αγγειογραφική και χειρουργική αιμόσταση.",
+        "abbreviations": [
+          {
+            "abbr": "H. pylori",
+            "full": "ελικοβακτηρίδιο του πυλωρού (Helicobacter pylori)"
+          },
+          {
+            "abbr": "Hb",
+            "full": "αιμοσφαιρίνη"
+          },
+          {
+            "abbr": "IV",
+            "full": "ενδοφλέβια (intravenous)"
+          },
+          {
+            "abbr": "OTSC",
+            "full": "αγκτήρας πάνω από το ενδοσκόπιο (over-the-scope clip)"
+          },
+          {
+            "abbr": "PPI",
+            "full": "αναστολείς της αντλίας πρωτονίων (proton pump inhibitors)"
+          }
+        ]
+      }
     ],
     "images": [
       {
@@ -630,7 +666,51 @@ window.CLASSIFICATIONS_DATA = [
       }
     ],
     "algorithms": [
-      "<b>Αλγόριθμος 1.</b> Συνδυασμένη χρήση των δεικτών πριν και μετά την ενδοσκόπηση."
+      {
+        "caption": "<b>Αλγόριθμος 1.</b> Συνδυασμένη χρήση των δεικτών πριν και μετά την ενδοσκόπηση.",
+        "abbreviations": [
+          {
+            "abbr": "AIMS65",
+            "full": "Albumin (λευκωματίνη), INR, Mental status (επίπεδο συνείδησης), Systolic BP (συστολική πίεση), ηλικία ≥65"
+          },
+          {
+            "abbr": "BUN",
+            "full": "άζωτο ουρίας αίματος (blood urea nitrogen)"
+          },
+          {
+            "abbr": "GBS",
+            "full": "δείκτης Glasgow-Blatchford (Glasgow-Blatchford score)"
+          },
+          {
+            "abbr": "Hb",
+            "full": "αιμοσφαιρίνη"
+          },
+          {
+            "abbr": "HR",
+            "full": "καρδιακή συχνότητα (heart rate)"
+          },
+          {
+            "abbr": "IV",
+            "full": "ενδοφλέβια (intravenous)"
+          },
+          {
+            "abbr": "PPI",
+            "full": "αναστολείς της αντλίας πρωτονίων (proton pump inhibitors)"
+          },
+          {
+            "abbr": "SBP",
+            "full": "συστολική αρτηριακή πίεση (systolic blood pressure)"
+          },
+          {
+            "abbr": "ΜΕΘ",
+            "full": "Μονάδα Εντατικής Θεραπείας"
+          },
+          {
+            "abbr": "ΤΕΠ",
+            "full": "Τμήμα Επειγόντων Περιστατικών"
+          }
+        ]
+      }
     ],
     "images": [
       {
@@ -793,7 +873,51 @@ window.CLASSIFICATIONS_DATA = [
       }
     ],
     "algorithms": [
-      "<b>Αλγόριθμος 1.</b> Από τη σταδιοποίηση στην επιλογή επέμβασης ανά τύπο."
+      {
+        "caption": "<b>Αλγόριθμος 1.</b> Από τη σταδιοποίηση στην επιλογή επέμβασης ανά τύπο.",
+        "abbreviations": [
+          {
+            "abbr": "CT",
+            "full": "αξονική τομογραφία (computed tomography)"
+          },
+          {
+            "abbr": "EMR",
+            "full": "ενδοσκοπική βλεννογονεκτομή (endoscopic mucosal resection)"
+          },
+          {
+            "abbr": "ESD",
+            "full": "ενδοσκοπική υποβλεννογόνια διατομή (endoscopic submucosal dissection)"
+          },
+          {
+            "abbr": "EUS",
+            "full": "ενδοσκοπικός υπέρηχος (endoscopic ultrasound)"
+          },
+          {
+            "abbr": "FNA",
+            "full": "παρακέντηση με λεπτή βελόνα (fine-needle aspiration)"
+          },
+          {
+            "abbr": "LVI",
+            "full": "λεμφαγγειακή διήθηση (lymphovascular invasion)"
+          },
+          {
+            "abbr": "nCRT",
+            "full": "νεοεπικουρική χημειοακτινοθεραπεία (neoadjuvant chemoradiotherapy)"
+          },
+          {
+            "abbr": "THE",
+            "full": "διαδιαφραγματική οισοφαγεκτομή (transhiatal esophagectomy)"
+          },
+          {
+            "abbr": "ΓΟΣ",
+            "full": "γαστροοισοφαγική συμβολή"
+          },
+          {
+            "abbr": "ΧΘ",
+            "full": "χημειοθεραπεία"
+          }
+        ]
+      }
     ],
     "images": [
       {
@@ -1032,7 +1156,47 @@ window.CLASSIFICATIONS_DATA = [
       }
     ],
     "algorithms": [
-      "<b>Αλγόριθμος 1.</b> Από τη σταδιοποίηση στη θεραπευτική επιλογή."
+      {
+        "caption": "<b>Αλγόριθμος 1.</b> Από τη σταδιοποίηση στη θεραπευτική επιλογή.",
+        "abbreviations": [
+          {
+            "abbr": "CT",
+            "full": "αξονική τομογραφία (computed tomography)"
+          },
+          {
+            "abbr": "EMR",
+            "full": "ενδοσκοπική βλεννογονεκτομή (endoscopic mucosal resection)"
+          },
+          {
+            "abbr": "ESD",
+            "full": "ενδοσκοπική υποβλεννογόνια διατομή (endoscopic submucosal dissection)"
+          },
+          {
+            "abbr": "EUS",
+            "full": "ενδοσκοπικός υπέρηχος (endoscopic ultrasound)"
+          },
+          {
+            "abbr": "PET",
+            "full": "τομογραφία εκπομπής ποζιτρονίων"
+          },
+          {
+            "abbr": "PET-CT",
+            "full": "τομογραφία εκπομπής ποζιτρονίων με αξονική τομογραφία"
+          },
+          {
+            "abbr": "R0",
+            "full": "εκτομή με ιστολογικά ελεύθερα όρια"
+          },
+          {
+            "abbr": "ΧΑΚΘ",
+            "full": "χημειοακτινοθεραπεία"
+          },
+          {
+            "abbr": "ΧΘ",
+            "full": "χημειοθεραπεία"
+          }
+        ]
+      }
     ],
     "images": [
       {
@@ -1227,7 +1391,23 @@ window.CLASSIFICATIONS_DATA = [
       }
     ],
     "algorithms": [
-      "<b>Αλγόριθμος 1.</b> Επιλογή έκτασης λεμφαδενεκτομής βάσει σταδίου και διήθησης γειτονικών οργάνων."
+      {
+        "caption": "<b>Αλγόριθμος 1.</b> Επιλογή έκτασης λεμφαδενεκτομής βάσει σταδίου και διήθησης γειτονικών οργάνων.",
+        "abbreviations": [
+          {
+            "abbr": "EMR",
+            "full": "ενδοσκοπική βλεννογονεκτομή (endoscopic mucosal resection)"
+          },
+          {
+            "abbr": "ESD",
+            "full": "ενδοσκοπική υποβλεννογόνια διατομή (endoscopic submucosal dissection)"
+          },
+          {
+            "abbr": "R0",
+            "full": "εκτομή με ιστολογικά ελεύθερα όρια"
+          }
+        ]
+      }
     ],
     "images": [
       {
@@ -1443,7 +1623,39 @@ window.CLASSIFICATIONS_DATA = [
       }
     ],
     "algorithms": [
-      "<b>Αλγόριθμος 1.</b> Από την απεικόνιση στην εκτομή και την επικουρική αγωγή."
+      {
+        "caption": "<b>Αλγόριθμος 1.</b> Από την απεικόνιση στην εκτομή και την επικουρική αγωγή.",
+        "abbreviations": [
+          {
+            "abbr": "CD117",
+            "full": "αντιγόνο CD117 (υποδοχέας KIT)"
+          },
+          {
+            "abbr": "CT",
+            "full": "αξονική τομογραφία (computed tomography)"
+          },
+          {
+            "abbr": "EUS",
+            "full": "ενδοσκοπικός υπέρηχος (endoscopic ultrasound)"
+          },
+          {
+            "abbr": "FNA",
+            "full": "παρακέντηση με λεπτή βελόνα (fine-needle aspiration)"
+          },
+          {
+            "abbr": "HPF",
+            "full": "οπτικό πεδίο μεγάλης μεγέθυνσης (high-power field)"
+          },
+          {
+            "abbr": "KIT",
+            "full": "πρωτο-ογκογονίδιο KIT (υποδοχέας τυροσινικής κινάσης, CD117)"
+          },
+          {
+            "abbr": "ΓΟΣ",
+            "full": "γαστροοισοφαγική συμβολή"
+          }
+        ]
+      }
     ],
     "images": [
       {
@@ -1606,7 +1818,15 @@ window.CLASSIFICATIONS_DATA = [
       }
     ],
     "algorithms": [
-      "<b>Αλγόριθμος 1.</b> Χειρουργική επιλογή για τις μεμονωμένες στενώσεις Τύπων I–III."
+      {
+        "caption": "<b>Αλγόριθμος 1.</b> Χειρουργική επιλογή για τις μεμονωμένες στενώσεις Τύπων I–III.",
+        "abbreviations": [
+          {
+            "abbr": "CT",
+            "full": "αξονική τομογραφία (computed tomography)"
+          }
+        ]
+      }
     ],
     "images": [
       {
@@ -1748,7 +1968,27 @@ window.CLASSIFICATIONS_DATA = [
       }
     ],
     "algorithms": [
-      "<b>Αλγόριθμος 1.</b> Πρώτα αποκλεισμός μηχανικού και δευτεροπαθούς αιτίου, μετά υποστηρικτική και φαρμακευτική αγωγή ανά βαθμό."
+      {
+        "caption": "<b>Αλγόριθμος 1.</b> Πρώτα αποκλεισμός μηχανικού και δευτεροπαθούς αιτίου, μετά υποστηρικτική και φαρμακευτική αγωγή ανά βαθμό.",
+        "abbreviations": [
+          {
+            "abbr": "CT",
+            "full": "αξονική τομογραφία (computed tomography)"
+          },
+          {
+            "abbr": "DGE",
+            "full": "καθυστερημένη γαστρική κένωση (delayed gastric emptying)"
+          },
+          {
+            "abbr": "NGT",
+            "full": "ρινογαστρικός σωλήνας (nasogastric tube)"
+          },
+          {
+            "abbr": "TPN",
+            "full": "ολική παρεντερική διατροφή (total parenteral nutrition)"
+          }
+        ]
+      }
     ],
     "images": [
       {
@@ -1905,7 +2145,27 @@ window.CLASSIFICATIONS_DATA = [
       }
     ],
     "algorithms": [
-      "<b>Αλγόριθμος 1.</b> Τύπος I: έλεγχος της παλινδρόμησης· Τύποι II–IV: πρόληψη ή αντιμετώπιση της μηχανικής επιπλοκής."
+      {
+        "caption": "<b>Αλγόριθμος 1.</b> Τύπος I: έλεγχος της παλινδρόμησης· Τύποι II–IV: πρόληψη ή αντιμετώπιση της μηχανικής επιπλοκής.",
+        "abbreviations": [
+          {
+            "abbr": "CT",
+            "full": "αξονική τομογραφία (computed tomography)"
+          },
+          {
+            "abbr": "OGD",
+            "full": "οισοφαγογαστροδωδεκαδακτυλοσκόπηση"
+          },
+          {
+            "abbr": "PPI",
+            "full": "αναστολείς της αντλίας πρωτονίων (proton pump inhibitors)"
+          },
+          {
+            "abbr": "ΓΟΠΝ",
+            "full": "γαστροοισοφαγική παλινδρομική νόσος"
+          }
+        ]
+      }
     ],
     "images": [
       {
@@ -2056,7 +2316,19 @@ window.CLASSIFICATIONS_DATA = [
       }
     ],
     "algorithms": [
-      "<b>Αλγόριθμος 1.</b> Οξεία συστροφή: ανάνηψη, επείγουσα επέμβαση και απόφαση βάσει βιωσιμότητας."
+      {
+        "caption": "<b>Αλγόριθμος 1.</b> Οξεία συστροφή: ανάνηψη, επείγουσα επέμβαση και απόφαση βάσει βιωσιμότητας.",
+        "abbreviations": [
+          {
+            "abbr": "CT",
+            "full": "αξονική τομογραφία (computed tomography)"
+          },
+          {
+            "abbr": "NGT",
+            "full": "ρινογαστρικός σωλήνας (nasogastric tube)"
+          }
+        ]
+      }
     ],
     "images": [
       {
@@ -2202,7 +2474,27 @@ window.CLASSIFICATIONS_DATA = [
       }
     ],
     "algorithms": [
-      "<b>Αλγόριθμος 1.</b> Η κλίμακα Hill συμπληρώνει τη μανομετρία, την pH-μετρία και την ταξινόμηση LA."
+      {
+        "caption": "<b>Αλγόριθμος 1.</b> Η κλίμακα Hill συμπληρώνει τη μανομετρία, την pH-μετρία και την ταξινόμηση LA.",
+        "abbreviations": [
+          {
+            "abbr": "LA",
+            "full": "ταξινόμηση οισοφαγίτιδας του Λος Άντζελες (Los Angeles)"
+          },
+          {
+            "abbr": "LES",
+            "full": "κατώτερος οισοφαγικός σφιγκτήρας (lower esophageal sphincter)"
+          },
+          {
+            "abbr": "PPI",
+            "full": "αναστολείς της αντλίας πρωτονίων (proton pump inhibitors)"
+          },
+          {
+            "abbr": "ΓΟΠΝ",
+            "full": "γαστροοισοφαγική παλινδρομική νόσος"
+          }
+        ]
+      }
     ],
     "images": [
       {
@@ -2363,7 +2655,47 @@ window.CLASSIFICATIONS_DATA = [
       }
     ],
     "algorithms": [
-      "<b>Αλγόριθμος 1.</b> Διαχείριση της οξείας αιμορραγίας γαστρικών κιρσών ανά κατηγορία Sarin."
+      {
+        "caption": "<b>Αλγόριθμος 1.</b> Διαχείριση της οξείας αιμορραγίας γαστρικών κιρσών ανά κατηγορία Sarin.",
+        "abbreviations": [
+          {
+            "abbr": "BRTO",
+            "full": "ανάστροφη διαφλέβια σύγκλειση με αποφρακτικό μπαλόνι (balloon-occluded retrograde transvenous obliteration)"
+          },
+          {
+            "abbr": "EVL",
+            "full": "ενδοσκοπική απολίνωση κιρσών με ελαστικούς δακτυλίους (endoscopic variceal ligation)"
+          },
+          {
+            "abbr": "GOV1",
+            "full": "γαστροοισοφαγικοί κιρσοί τύπου 1 (gastroesophageal varices type 1)"
+          },
+          {
+            "abbr": "GOV2",
+            "full": "γαστροοισοφαγικοί κιρσοί τύπου 2"
+          },
+          {
+            "abbr": "GVO",
+            "full": "απόφραξη γαστρικών κιρσών με κυανοακρυλική κόλλα (gastric variceal obturation)"
+          },
+          {
+            "abbr": "IGV1",
+            "full": "μεμονωμένοι γαστρικοί κιρσοί τύπου 1 (isolated gastric varices type 1)"
+          },
+          {
+            "abbr": "IGV2",
+            "full": "μεμονωμένοι γαστρικοί κιρσοί τύπου 2"
+          },
+          {
+            "abbr": "NSBB",
+            "full": "μη εκλεκτικοί β-αναστολείς (non-selective beta-blockers)"
+          },
+          {
+            "abbr": "TIPS",
+            "full": "διασφαγιτιδική ενδοηπατική πυλαιοσυστηματική αναστόμωση (transjugular intrahepatic portosystemic shunt)"
+          }
+        ]
+      }
     ],
     "images": [
       {
@@ -2524,7 +2856,27 @@ window.CLASSIFICATIONS_DATA = [
       }
     ],
     "algorithms": [
-      "<b>Αλγόριθμος 1.</b> Διερεύνηση και αντιμετώπιση του συμπτωματικού αποτελέσματος (Visick 3–5)."
+      {
+        "caption": "<b>Αλγόριθμος 1.</b> Διερεύνηση και αντιμετώπιση του συμπτωματικού αποτελέσματος (Visick 3–5).",
+        "abbreviations": [
+          {
+            "abbr": "B-II",
+            "full": "γαστρεκτομή με αναστόμωση Billroth II"
+          },
+          {
+            "abbr": "H. pylori",
+            "full": "ελικοβακτηρίδιο του πυλωρού (Helicobacter pylori)"
+          },
+          {
+            "abbr": "PPI",
+            "full": "αναστολείς της αντλίας πρωτονίων (proton pump inhibitors)"
+          },
+          {
+            "abbr": "ΜΣΑΦ",
+            "full": "μη στεροειδή αντιφλεγμονώδη φάρμακα"
+          }
+        ]
+      }
     ],
     "images": [
       {
@@ -2662,7 +3014,31 @@ window.CLASSIFICATIONS_DATA = [
       }
     ],
     "algorithms": [
-      "<b>Αλγόριθμος 1.</b> Ανάνηψη, επιλογή συντηρητικής ή χειρουργικής αντιμετώπισης και έκταση επέμβασης βάσει κινδύνου."
+      {
+        "caption": "<b>Αλγόριθμος 1.</b> Ανάνηψη, επιλογή συντηρητικής ή χειρουργικής αντιμετώπισης και έκταση επέμβασης βάσει κινδύνου.",
+        "abbreviations": [
+          {
+            "abbr": "ASA",
+            "full": "ταξινόμηση φυσικής κατάστασης της Αμερικανικής Εταιρείας Αναισθησιολόγων"
+          },
+          {
+            "abbr": "H. pylori",
+            "full": "ελικοβακτηρίδιο του πυλωρού (Helicobacter pylori)"
+          },
+          {
+            "abbr": "IV",
+            "full": "ενδοφλέβια (intravenous)"
+          },
+          {
+            "abbr": "PPI",
+            "full": "αναστολείς της αντλίας πρωτονίων (proton pump inhibitors)"
+          },
+          {
+            "abbr": "SBP",
+            "full": "συστολική αρτηριακή πίεση (systolic blood pressure)"
+          }
+        ]
+      }
     ],
     "images": [
       {
@@ -2837,7 +3213,10 @@ window.CLASSIFICATIONS_DATA = [
       }
     ],
     "algorithms": [
-      "<b>Αλγόριθμος 1.</b> Διαλογή με πρώιμη ενδοσκόπηση και ενδείξεις επείγουσας επέμβασης."
+      {
+        "caption": "<b>Αλγόριθμος 1.</b> Διαλογή με πρώιμη ενδοσκόπηση και ενδείξεις επείγουσας επέμβασης.",
+        "abbreviations": []
+      }
     ],
     "images": [
       {
@@ -3007,7 +3386,27 @@ window.CLASSIFICATIONS_DATA = [
       }
     ],
     "algorithms": [
-      "<b>Αλγόριθμος 1.</b> Από τη χαρτογράφηση βιοψιών στη διαστρωμάτωση κινδύνου και την επιτήρηση."
+      {
+        "caption": "<b>Αλγόριθμος 1.</b> Από τη χαρτογράφηση βιοψιών στη διαστρωμάτωση κινδύνου και την επιτήρηση.",
+        "abbreviations": [
+          {
+            "abbr": "H. pylori",
+            "full": "ελικοβακτηρίδιο του πυλωρού (Helicobacter pylori)"
+          },
+          {
+            "abbr": "OLGA",
+            "full": "Operative Link for Gastritis Assessment (σταδιοποίηση ατροφίας)"
+          },
+          {
+            "abbr": "OLGIM",
+            "full": "Operative Link on Gastric Intestinal Metaplasia Assessment (σταδιοποίηση εντερικής μεταπλασίας)"
+          },
+          {
+            "abbr": "ΜΣΑΦ",
+            "full": "μη στεροειδή αντιφλεγμονώδη φάρμακα"
+          }
+        ]
+      }
     ],
     "images": [
       {
@@ -3218,7 +3617,39 @@ window.CLASSIFICATIONS_DATA = [
       }
     ],
     "algorithms": [
-      "<b>Αλγόριθμος 1.</b> Κατεύθυνση από το κυρίαρχο σύμπτωμα στη διάγνωση και τη θεραπεία."
+      {
+        "caption": "<b>Αλγόριθμος 1.</b> Κατεύθυνση από το κυρίαρχο σύμπτωμα στη διάγνωση και τη θεραπεία.",
+        "abbreviations": [
+          {
+            "abbr": "CT",
+            "full": "αξονική τομογραφία (computed tomography)"
+          },
+          {
+            "abbr": "EGD",
+            "full": "οισοφαγογαστροδωδεκαδακτυλοσκόπηση (esophagogastroduodenoscopy)"
+          },
+          {
+            "abbr": "HIDA",
+            "full": "σπινθηρογράφημα χοληφόρων με ιμινοδιοξικό οξύ (hepatobiliary iminodiacetic acid)"
+          },
+          {
+            "abbr": "IM",
+            "full": "ενδομυϊκά (intramuscular)"
+          },
+          {
+            "abbr": "RYGB",
+            "full": "γαστρική παράκαμψη κατά Roux-en-Y (Roux-en-Y gastric bypass)"
+          },
+          {
+            "abbr": "SC",
+            "full": "υποδόρια (subcutaneous)"
+          },
+          {
+            "abbr": "TPN",
+            "full": "ολική παρεντερική διατροφή (total parenteral nutrition)"
+          }
+        ]
+      }
     ],
     "images": [
       {
@@ -3365,7 +3796,39 @@ window.CLASSIFICATIONS_DATA = [
       }
     ],
     "algorithms": [
-      "<b>Αλγόριθμος 1.</b> Από την ενδοσκοπική μορφολογία στα κριτήρια ενδοσκοπικής εκτομής και στην τελική ιστολογική απόφαση."
+      {
+        "caption": "<b>Αλγόριθμος 1.</b> Από την ενδοσκοπική μορφολογία στα κριτήρια ενδοσκοπικής εκτομής και στην τελική ιστολογική απόφαση.",
+        "abbreviations": [
+          {
+            "abbr": "EMR",
+            "full": "ενδοσκοπική βλεννογονεκτομή (endoscopic mucosal resection)"
+          },
+          {
+            "abbr": "ESD",
+            "full": "ενδοσκοπική υποβλεννογόνια διατομή (endoscopic submucosal dissection)"
+          },
+          {
+            "abbr": "EUS",
+            "full": "ενδοσκοπικός υπέρηχος (endoscopic ultrasound)"
+          },
+          {
+            "abbr": "JGCA",
+            "full": "Ιαπωνική Εταιρεία Γαστρικού Καρκίνου (Japanese Gastric Cancer Association)"
+          },
+          {
+            "abbr": "LVI",
+            "full": "λεμφαγγειακή διήθηση (lymphovascular invasion)"
+          },
+          {
+            "abbr": "NBI",
+            "full": "απεικόνιση στενής φασματικής ζώνης (narrow-band imaging)"
+          },
+          {
+            "abbr": "R0",
+            "full": "εκτομή με ιστολογικά ελεύθερα όρια"
+          }
+        ]
+      }
     ],
     "images": [
       {
@@ -3575,7 +4038,31 @@ window.CLASSIFICATIONS_DATA = [
       }
     ],
     "algorithms": [
-      "<b>Αλγόριθμος 1.</b> Η ενδοσκοπική εικόνα οδηγεί σε εκ διαμέτρου αντίθετες θεραπείες."
+      {
+        "caption": "<b>Αλγόριθμος 1.</b> Η ενδοσκοπική εικόνα οδηγεί σε εκ διαμέτρου αντίθετες θεραπείες.",
+        "abbreviations": [
+          {
+            "abbr": "APC",
+            "full": "πήξη με πλάσμα αργού (argon plasma coagulation)"
+          },
+          {
+            "abbr": "GAVE",
+            "full": "γαστρική αγγειακή εκτασία του άντρου (gastric antral vascular ectasia)"
+          },
+          {
+            "abbr": "NSBB",
+            "full": "μη εκλεκτικοί β-αναστολείς (non-selective beta-blockers)"
+          },
+          {
+            "abbr": "PHG",
+            "full": "πυλαία υπερτασική γαστροπάθεια (portal hypertensive gastropathy)"
+          },
+          {
+            "abbr": "TIPS",
+            "full": "διασφαγιτιδική ενδοηπατική πυλαιοσυστηματική αναστόμωση (transjugular intrahepatic portosystemic shunt)"
+          }
+        ]
+      }
     ],
     "images": [
       {
