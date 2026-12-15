@@ -70,7 +70,14 @@
     }
     h1 { margin: 0 0 4px; font-size: clamp(22px, 4vw, 28px); letter-spacing: -0.02em; }
     .subtitle { margin: 0 0 14px; font-size: 13.5px; color: #ccfbf1; }
-    .search-wrap { position: relative; max-width: 560px; }
+    .search-row {
+      display: grid;
+      grid-template-columns: minmax(0, 1.45fr) minmax(240px, 1fr);
+      gap: 12px;
+      align-items: end;
+    }
+    @media (max-width: 720px) { .search-row { grid-template-columns: 1fr; } }
+    .search-wrap { position: relative; }
     .search-wrap i { position: absolute; left: 14px; top: 50%; transform: translateY(-50%); color: #64748b; }
     #searchInput {
       width: 100%;
@@ -85,11 +92,12 @@
     }
     .dd-bar {
       display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 12px;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 11px;
       margin-top: 12px;
     }
-    @media (max-width: 720px) { .dd-bar { grid-template-columns: 1fr; } }
+    @media (max-width: 900px) { .dd-bar { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 560px) { .dd-bar { grid-template-columns: 1fr; } }
     .dd-group { display: flex; flex-direction: column; gap: 4px; }
     .dd-group label {
       font-size: 11px;
@@ -440,9 +448,17 @@
       </div>
       <h1><i class="fa-solid fa-sitemap"></i> Συστήματα Ταξινόμησης</h1>
       <p class="subtitle">Παθολογία &amp; Χειρουργική — Επίλεξε ειδικότητα, σύστημα / όργανο και ταξινόμηση σε πλήρη μορφή ιατρικού εγχειριδίου.</p>
-      <div class="search-wrap">
-        <i class="fa-solid fa-magnifying-glass"></i>
-        <input id="searchInput" type="search" placeholder="Γρήγορη αναζήτηση (π.χ. Johnson, Forrest, Siewert, Child, Strasberg, Hinchey, NYHA)..." autocomplete="off" />
+      <div class="search-row">
+        <div class="search-wrap">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input id="searchInput" type="search" placeholder="Γρήγορη αναζήτηση (π.χ. Johnson, Forrest, Siewert, Child, Strasberg, Hinchey, NYHA)..." autocomplete="off" />
+        </div>
+        <div class="dd-group">
+          <label for="alphaSelect"><i class="fa-solid fa-arrow-down-a-z"></i> Αλφαβητικά (Ιατροί / Επώνυμα / Όλα)</label>
+          <select id="alphaSelect">
+            <option value="">— Επιλογή ονόματος (A–Ω) —</option>
+          </select>
+        </div>
       </div>
       <div class="dd-bar" aria-label="Επιλογή συστήματος ταξινόμησης">
         <div class="dd-group">
@@ -460,9 +476,15 @@
           </select>
         </div>
         <div class="dd-group">
-          <label for="diseaseSelect"><i class="fa-solid fa-notes-medical"></i> 3. Ασθένεια / Ταξινόμηση</label>
-          <select id="diseaseSelect" disabled>
+          <label for="diseaseCatSelect"><i class="fa-solid fa-disease"></i> 3. Ασθένεια</label>
+          <select id="diseaseCatSelect" disabled>
             <option value="">— Επίλεξε πρώτα σύστημα —</option>
+          </select>
+        </div>
+        <div class="dd-group">
+          <label for="diseaseSelect"><i class="fa-solid fa-notes-medical"></i> 4. Ταξινόμηση (Τίτλος)</label>
+          <select id="diseaseSelect" disabled>
+            <option value="">— Επίλεξε πρώτα ασθένεια —</option>
           </select>
         </div>
       </div>
@@ -487,23 +509,62 @@
       surgery:   { key: "surgery",   label: "Χειρουργική", icon: "fa-user-doctor", desc: "Στόμαχος & Δωδεκαδάκτυλο (22 συστήματα), Ήπαρ/Χοληφόρα, Πάγκρεας, Έντερο, Αγγεία, Τραύμα, Μαστός." }
     };
 
-    const state = { spec: null, organ: null, itemId: null, query: "" };
+    const state = { spec: null, organ: null, disease: null, itemId: null, query: "" };
     const contentEl = document.getElementById("content");
     const crumbsEl = document.getElementById("breadcrumbs");
     const searchEl = document.getElementById("searchInput");
+    const alphaSelect = document.getElementById("alphaSelect");
     const specSelect = document.getElementById("specSelect");
     const organSelect = document.getElementById("organSelect");
+    const diseaseCatSelect = document.getElementById("diseaseCatSelect");
     const diseaseSelect = document.getElementById("diseaseSelect");
+
+    // Derive clean disease group (from tags[0] or smart fallback) WITHOUT modifying original titles!
+    function getDisease(it) {
+      if (it.disease) return it.disease;
+      if (it.tags && it.tags.length && it.tags[0]) return it.tags[0];
+      if (it.tag) return it.tag.split("·")[0].trim();
+      return it.organ;
+    }
+
+    // Build alphabetical eponym / distinctive name dropdown (independent of specialty!)
+    function getEponymLabel(it) {
+      const t = it.title || "";
+      // Prefer exact Latin eponym/acronym tokens when present (e.g. Johnson, Forrest, Strasberg, Child–Pugh, NYHA, KDIGO)
+      const m = t.match(/\b(AIMS65|Alvarado|Ann Arbor|ASA|Atlanta|BI-RADS|Bismuth[–-]Corlette|Boey|Borrmann|CEAP|CHA₂DS₂-VASc|Child[–-]Pugh|Clavien[–-]Dindo|Couinaud|CURB-65|Duke|Fontaine|Forrest|GAVE|GCS|Glasgow-Blatchford|GOLD|Goligher|Hill|Hinchey|ISGPS|JGCA|Johnson|KDIGO|Killip|Kim|Lauren|Light|Los Angeles|NYHA|OLGA|Parks|PHG|qSOFA|Ranson|Rockall|Sarin|Siewert-Stein|Siewert|Stanford|Strasberg|Sydney|TNM|Todani|Tokyo|Visick|Wells|West Haven|Zargar)\b/i);
+      if (m) return m[1];
+      if (/Παρισιού/i.test(t)) return "Παρισιού (Paris)";
+      if (/Εγκαυμάτων/i.test(t)) return "Κανόνας των 9 / Wallace (Εγκαύματα)";
+      if (/μεταγαστρεκτομικών/i.test(t)) return "Μεταγαστρεκτομικά σύνδρομα";
+      if (/καυστικών.*στενώσεων/i.test(t)) return "Καυστικές στενώσεις στομάχου";
+      if (/διαφραγματοκήλης/i.test(t)) return "Διαφραγματοκήλη (Τύποι I–IV)";
+      if (/γαστρικής συστροφής/i.test(t)) return "Γαστρική συστροφή (Volvulus)";
+      return t.slice(0, 36);
+    }
+
+    const alphaItems = DATA
+      .map(it => ({ id: it.id, label: getEponymLabel(it), spec: SPECS[it.specialty].label }))
+      .sort((a, b) => a.label.localeCompare(b.label, "el", { sensitivity: "base" }));
+    alphaSelect.innerHTML = `<option value="">— Επιλογή ονόματος (${alphaItems.length}) —</option>` +
+      alphaItems.map(a => `<option value="${a.id}">${escapeHtml(a.label)} (${a.spec === 'Παθολογία' ? 'Παθ.' : 'Χειρ.'})</option>`).join("");
+
+    alphaSelect.addEventListener("change", () => {
+      if (!alphaSelect.value) return;
+      goItem(alphaSelect.value);
+    });
 
     const pathCnt = DATA.filter(x => x.specialty === "pathology").length;
     const surgCnt = DATA.filter(x => x.specialty === "surgery").length;
     document.getElementById("totalBadge").textContent = `${DATA.length} Συστήματα (${pathCnt} Παθ. · ${surgCnt} Χειρ.)`;
 
     specSelect.addEventListener("change", () => {
-      state.spec = specSelect.value || null; state.organ = null; state.itemId = null; state.query = ""; searchEl.value = ""; render();
+      state.spec = specSelect.value || null; state.organ = null; state.disease = null; state.itemId = null; state.query = ""; searchEl.value = ""; render();
     });
     organSelect.addEventListener("change", () => {
-      state.organ = organSelect.value || null; state.itemId = null; state.query = ""; searchEl.value = ""; render();
+      state.organ = organSelect.value || null; state.disease = null; state.itemId = null; state.query = ""; searchEl.value = ""; render();
+    });
+    diseaseCatSelect.addEventListener("change", () => {
+      state.disease = diseaseCatSelect.value || null; state.itemId = null; state.query = ""; searchEl.value = ""; render();
     });
     diseaseSelect.addEventListener("change", () => {
       state.itemId = diseaseSelect.value || null; state.query = ""; searchEl.value = ""; render();
@@ -515,9 +576,11 @@
 
     function syncDropdowns() {
       specSelect.value = state.spec || "";
+      alphaSelect.value = state.itemId || "";
       if (!state.spec) {
         organSelect.disabled = true; organSelect.innerHTML = `<option value="">— Επίλεξε πρώτα ειδικότητα —</option>`;
-        diseaseSelect.disabled = true; diseaseSelect.innerHTML = `<option value="">— Επίλεξε πρώτα σύστημα —</option>`;
+        diseaseCatSelect.disabled = true; diseaseCatSelect.innerHTML = `<option value="">— Επίλεξε πρώτα σύστημα —</option>`;
+        diseaseSelect.disabled = true; diseaseSelect.innerHTML = `<option value="">— Επίλεξε πρώτα ασθένεια —</option>`;
         return;
       }
       const organs = [...new Set(DATA.filter(x => x.specialty === state.spec).map(x => x.organ))];
@@ -526,22 +589,30 @@
         organs.map(o => `<option value="${escapeHtml(o)}">${escapeHtml(o)}</option>`).join("");
       organSelect.value = state.organ || "";
       if (!state.organ) {
-        diseaseSelect.disabled = true; diseaseSelect.innerHTML = `<option value="">— Επίλεξε πρώτα σύστημα —</option>`;
+        diseaseCatSelect.disabled = true; diseaseCatSelect.innerHTML = `<option value="">— Επίλεξε πρώτα σύστημα —</option>`;
+        diseaseSelect.disabled = true; diseaseSelect.innerHTML = `<option value="">— Επίλεξε πρώτα ασθένεια —</option>`;
         return;
       }
-      const items = DATA.filter(x => x.specialty === state.spec && x.organ === state.organ);
+      const organItems = DATA.filter(x => x.specialty === state.spec && x.organ === state.organ);
+      const diseases = [...new Set(organItems.map(getDisease))].sort((a, b) => a.localeCompare(b, "el"));
+      diseaseCatSelect.disabled = false;
+      diseaseCatSelect.innerHTML = `<option value="">— Όλες οι ασθένειες (${diseases.length}) —</option>` +
+        diseases.map(d => `<option value="${escapeHtml(d)}">${escapeHtml(d)}</option>`).join("");
+      diseaseCatSelect.value = state.disease || "";
+
+      const clsItems = state.disease ? organItems.filter(x => getDisease(x) === state.disease) : organItems;
       diseaseSelect.disabled = false;
-      diseaseSelect.innerHTML = `<option value="">— Επίλεξε ασθένεια / ταξινόμηση (${items.length}) —</option>` +
-        items.map(it => `<option value="${it.id}">${escapeHtml(it.title)}</option>`).join("");
+      diseaseSelect.innerHTML = `<option value="">— Επίλεξε ταξινόμηση (${clsItems.length}) —</option>` +
+        clsItems.map(it => `<option value="${it.id}">${escapeHtml(it.title)}</option>`).join("");
       diseaseSelect.value = state.itemId || "";
     }
 
-    function goHome() { state.spec = null; state.organ = null; state.itemId = null; state.query = ""; searchEl.value = ""; render(); }
-    function goSpec(s) { state.spec = s; state.organ = null; state.itemId = null; state.query = ""; searchEl.value = ""; render(); }
-    function goOrgan(o) { state.organ = o; state.itemId = null; state.query = ""; searchEl.value = ""; render(); }
+    function goHome() { state.spec = null; state.organ = null; state.disease = null; state.itemId = null; state.query = ""; searchEl.value = ""; render(); }
+    function goSpec(s) { state.spec = s; state.organ = null; state.disease = null; state.itemId = null; state.query = ""; searchEl.value = ""; render(); }
+    function goOrgan(o) { state.organ = o; state.disease = null; state.itemId = null; state.query = ""; searchEl.value = ""; render(); }
     function goItem(id) {
       const it = DATA.find(x => x.id === id);
-      if (it) { state.spec = it.specialty; state.organ = it.organ; state.itemId = id; state.query = ""; searchEl.value = ""; }
+      if (it) { state.spec = it.specialty; state.organ = it.organ; state.disease = getDisease(it); state.itemId = id; state.query = ""; searchEl.value = ""; }
       render();
       window.scrollTo({ top: 0, behavior: "smooth" });
     }
@@ -692,12 +763,12 @@
         return;
       }
 
-      // Step 3: Classifications within chosen Organ
+      // Step 3: Classifications within chosen Organ (optionally filtered by Disease!)
       if (state.spec && state.organ) {
-        const list = DATA.filter(x => x.specialty === state.spec && x.organ === state.organ);
+        const list = DATA.filter(x => x.specialty === state.spec && x.organ === state.organ && (!state.disease || getDisease(x) === state.disease));
         contentEl.innerHTML = `
           <button class="btn-back" onclick="goSpec('${state.spec}')"><i class="fa-solid fa-arrow-left"></i> Πίσω στα Συστήματα (${SPECS[state.spec].label})</button>
-          <p class="step-label">Βήμα 3 / 3 — Επίλεξε Σύστημα Ταξινόμησης (${list.length})</p>
+          <p class="step-label">Επίλεξε Ταξινόμηση${state.disease ? ' — ' + escapeHtml(state.disease) : ''} (${list.length})</p>
           <div class="grid">${list.map(it => itemCard(it, false)).join("")}</div>
         `;
         return;
