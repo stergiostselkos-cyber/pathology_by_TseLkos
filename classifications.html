@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Συστήματα Ταξινόμησης — Παθολογία &amp; Χειρουργική</title>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="image_zoom_viewer.css" />
   <style>
     :root {
       --bg: #f1f5f9;
@@ -501,6 +502,7 @@
     <div class="lightbox-inner" id="lightboxInner"></div>
   </div>
 
+  <script src="image_zoom_viewer.js"></script>
   <script src="classifications_data.js"></script>
   <script>
     const DATA = window.CLASSIFICATIONS_DATA || [];
@@ -636,20 +638,21 @@
     }
 
     function openZoom(src) {
-      const lb = document.getElementById("lightbox");
-      document.getElementById("lightboxInner").innerHTML = `<img src="${escapeHtml(src)}" alt="Μεγέθυνση εικόνας" />`;
-      lb.classList.add("open");
+      if (window.openMedZoom) {
+        const tmp = document.querySelector(`img[src="${src.replace(/"/g, '\\"')}"]`) || src;
+        window.openMedZoom(tmp);
+      }
     }
     function openTableZoom(el) {
       const tbl = el.querySelector("table") || el;
-      const lb = document.getElementById("lightbox");
-      document.getElementById("lightboxInner").innerHTML = tbl.outerHTML;
-      lb.classList.add("open");
+      if (window.openMedZoom) {
+        window.openMedZoom(tbl, tbl.getAttribute("data-title") || tbl.querySelector("th")?.textContent?.trim() || "Πίνακας Ταξινόμησης", "ΙΑΤΡΙΚΟΣ ΠΙΝΑΚΑΣ");
+      }
     }
     function closeZoom() {
-      document.getElementById("lightbox").classList.remove("open");
+      const m = document.getElementById("med-zoom-modal");
+      if (m) m.classList.remove("open", "active");
     }
-    document.addEventListener("keydown", e => { if (e.key === "Escape") closeZoom(); });
 
     function render() {
       syncDropdowns();
@@ -669,9 +672,9 @@
         const it = DATA.find(x => x.id === state.itemId);
         const sp = SPECS[it.specialty];
         const cellFmt = (c) => it.richHtml ? String(c).replace(/\n/g, "<br>") : escapeHtml(c);
-        const renderTable = (cols, rws) => `
-          <div class="tbl-wrap" title="Κλικ για μεγέθυνση πίνακα" onclick="openTableZoom(this)">
-            <table>
+        const renderTable = (cols, rws, tblTitle) => `
+          <div class="tbl-wrap" title="Κλικ για HD ζουμ πίνακα">
+            <table class="med-zoomable" data-title="${escapeHtml(tblTitle || it.title)}">
               <thead><tr>${cols.map(c => `<th>${cellFmt(c)}</th>`).join("")}</tr></thead>
               <tbody>${rws.map(r => `<tr class="lvl-${r.level || 'info'}">` + r.cells.map(c => `<td>${cellFmt(c)}</td>`).join("") + `</tr>`).join("")}</tbody>
             </table>
@@ -698,7 +701,7 @@
         const diagImgs  = allImgs.filter(im => !/TAB_\d+\.png$/i.test(im.file) && (/DIAG/i.test(im.file) || /αλγόριθμος|διάγραμμα/i.test(im.kind || "")));
         const figHtml = (list) => list.map(im => `
           <div class="pdf-figure">
-            <img src="${escapeHtml(im.file)}" alt="${escapeHtml(im.caption)}" loading="lazy" onclick="openZoom('${escapeAttr(im.file)}')" />
+            <img src="${escapeHtml(im.file)}" alt="${escapeHtml(im.caption)}" loading="lazy" />
             <div class="pdf-fig-cap">${escapeHtml(im.caption)} <span class="zoom-hint" onclick="openZoom('${escapeAttr(im.file)}')"><i class="fa-solid fa-magnifying-glass-plus"></i> Ζουμ</span></div>
           </div>`).join("");
 
@@ -712,7 +715,7 @@
         // Section 4: Extra tables (Treatment / Scores / Outcomes)
         const extraSection = (it.extraTables && it.extraTables.length)
           ? `<h3 class="sec-title">4. Αποτελέσματα και χειρισμός</h3>` +
-            it.extraTables.map(tb => `<div class="tbl-caption">${escapeHtml(tb.title)} <span class="zoom-hint" onclick="openTableZoom(this.parentElement.nextElementSibling)"><i class="fa-solid fa-magnifying-glass-plus"></i> Ζουμ πίνακα</span></div>` + renderTable(tb.columns, tb.rows)).join("")
+            it.extraTables.map(tb => `<div class="tbl-caption">${escapeHtml(tb.title)} <span class="zoom-hint" onclick="openTableZoom(this.parentElement.nextElementSibling)"><i class="fa-solid fa-magnifying-glass-plus"></i> Ζουμ πίνακα</span></div>` + renderTable(tb.columns, tb.rows, tb.title)).join("")
           : "";
 
         // Key Clinical Points (Pearl)
@@ -751,7 +754,7 @@
             ${introSection}
             <h3 class="sec-title">2. Ταξινόμηση</h3>
             <div class="tbl-caption">Πίνακας 1. ${escapeHtml(it.title)} <span class="zoom-hint" onclick="openTableZoom(this.parentElement.nextElementSibling)"><i class="fa-solid fa-magnifying-glass-plus"></i> Ζουμ πίνακα</span></div>
-            ${renderTable(it.columns, it.rows)}
+            ${renderTable(it.columns, it.rows, "Πίνακας 1. " + it.title)}
             ${figHtml(chartImgs)}
             ${algSection}
             ${extraSection}
