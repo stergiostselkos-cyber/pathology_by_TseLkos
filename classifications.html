@@ -400,6 +400,116 @@
       line-height: 1.45;
     }
 
+    /* .cb bullet items inside rich HTML tables (TECH_* & future rich items) */
+    .cb { display: flex; align-items: flex-start; gap: 6px; margin: 2px 0; line-height: 1.45; }
+    .cb.l1 { padding-left: 16px; font-size: 0.96em; }
+    .cb .mk { color: var(--teal); font-weight: 800; flex-shrink: 0; }
+    .med-zoom-custom-wrap .cb { display: flex !important; align-items: flex-start !important; gap: 6px !important; margin: 2px 0 !important; }
+    .med-zoom-custom-wrap .cb .mk { color: #0f766e !important; font-weight: 800 !important; }
+
+    /* Rich Surgical Technique Photo Cards (with analysis, multi-panel & PMC source) */
+    .tech-photos-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+      gap: 16px;
+      margin: 14px 0 20px;
+    }
+    @media (max-width: 680px) { .tech-photos-grid { grid-template-columns: 1fr; } }
+    .tech-photo-card {
+      background: #fff;
+      border: 1px solid #d5e2e6;
+      border-radius: 12px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 4px 14px -8px rgba(15,23,42,0.14);
+    }
+    .tech-photo-imgwrap {
+      background: #f8fafc;
+      padding: 10px;
+      text-align: center;
+      border-bottom: 1px solid #e2e8f0;
+    }
+    .tech-photo-imgwrap img {
+      max-width: 100%;
+      max-height: 360px;
+      object-fit: contain;
+      cursor: zoom-in;
+      border-radius: 6px;
+    }
+    .tech-photo-body {
+      padding: 13px 15px 14px;
+      font-size: 13.2px;
+      line-height: 1.5;
+      color: #1e293b;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      flex: 1;
+    }
+    .tech-photo-cap {
+      font-weight: 700;
+      color: var(--teal-dark);
+      font-size: 13.5px;
+    }
+    .tech-photo-analysis {
+      background: #f0fdfa;
+      border-left: 3.5px solid #0d9488;
+      padding: 8px 11px;
+      border-radius: 6px;
+      color: #134e4a;
+      font-size: 12.8px;
+    }
+    .tech-panels {
+      list-style: none;
+      margin: 2px 0 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+    .tech-panels li {
+      display: flex;
+      gap: 7px;
+      align-items: flex-start;
+      font-size: 12.6px;
+      color: #334155;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 6px;
+      padding: 5px 8px;
+    }
+    .tech-panel-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 22px;
+      height: 20px;
+      padding: 0 5px;
+      border-radius: 5px;
+      background: #0d6e66;
+      color: #fff;
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+    .tech-photo-src {
+      margin-top: auto;
+      padding-top: 7px;
+      border-top: 1px dashed #cbd5e1;
+      font-size: 11.6px;
+      color: #475569;
+      line-height: 1.4;
+    }
+    .tech-photo-src a {
+      color: #0f766e;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .tech-photo-src a:hover { text-decoration: underline; }
+
     /* Key Clinical Points (Warm Amber) */
     .pearl {
       margin: 20px 0 10px;
@@ -679,8 +789,11 @@
     });
 
     const pathCnt = DATA.filter(x => x.specialty === "pathology").length;
-    const surgCnt = DATA.filter(x => x.specialty === "surgery").length;
-    document.getElementById("totalBadge").textContent = `${DATA.length} Συστήματα (${pathCnt} Παθ. · ${surgCnt} Χειρ.)`;
+    const surgClsCnt = DATA.filter(x => x.specialty === "surgery" && getKind(x) === "classification").length;
+    const surgTechCnt = DATA.filter(x => x.specialty === "surgery" && getKind(x) === "technique").length;
+    document.getElementById("totalBadge").textContent = surgTechCnt
+      ? `${DATA.length} (${pathCnt} Παθ. · ${surgClsCnt} Ταξ. Χειρ. · ${surgTechCnt} Τεχν.)`
+      : `${DATA.length} Συστήματα (${pathCnt} Παθ. · ${surgClsCnt} Χειρ.)`;
 
     specSelect.addEventListener("change", () => {
       state.spec = specSelect.value || null;
@@ -840,8 +953,10 @@
           </div>`;
 
         // Eyebrow & Hero tags
-        const numStr = it.order ? ` · ${String(it.order).padStart(2, "0")}/20` : "";
-        const eyebrow = `${sp.label.toUpperCase()} · ${it.organ.toUpperCase()}${numStr}`;
+        const isTechItem = getKind(it) === "technique";
+        const denom = isTechItem ? String(it.id || "").startsWith("TECH_") ? "/14" : "" : (String(it.id || "").startsWith("STOM_") ? "/20" : "");
+        const numStr = it.order ? ` · ${String(it.order).padStart(2, "0")}${denom}` : "";
+        const eyebrow = `${sp.label.toUpperCase()} · ${it.organ.toUpperCase()}${isTechItem ? " · ΤΕΧΝΙΚΗ" : ""}${numStr}`;
         const heroTags = (it.tags && it.tags.length ? it.tags : [it.tag]).map(t => `<span class="hero-tag">${escapeHtml(t)}</span>`).join("");
 
         // Section 1: Intro 2x2 grid (dict) or box (list)
@@ -854,15 +969,46 @@
           introSection = `<h3 class="sec-title">1. Εισαγωγή</h3><div class="intro-card">${it.intro.map(p => `<p style="margin:0 0 8px;">${p}</p>`).join("")}</div>`;
         }
 
-        // Separate CHART vs DIAG figures (SKIP redundant TAB_*.png table screenshots!)
+        // Separate CHART / DIAG / PHOTO figures (SKIP redundant TAB_*.png table screenshots!)
         const allImgs = it.images || [];
         const chartImgs = allImgs.filter(im => !/TAB_\d+\.png$/i.test(im.file) && (/CHART/i.test(im.file) || /γράφημα|σχήμα/i.test(im.kind || "")));
         const diagImgs  = allImgs.filter(im => !/TAB_\d+\.png$/i.test(im.file) && (/DIAG/i.test(im.file) || /αλγόριθμος|διάγραμμα/i.test(im.kind || "")));
+        const photoImgs = allImgs.filter(im => !/TAB_\d+\.png$/i.test(im.file) && (/PHOTO/i.test(im.file) || im.kind === "εικόνα"));
         const figHtml = (list) => list.map(im => `
           <div class="pdf-figure">
             <img src="${escapeHtml(im.file)}" alt="${escapeHtml(im.caption)}" loading="lazy" />
             <div class="pdf-fig-cap">${escapeHtml(im.caption)} <span class="zoom-hint" onclick="openZoom('${escapeAttr(im.file)}')"><i class="fa-solid fa-magnifying-glass-plus"></i> Ζουμ</span></div>
           </div>`).join("");
+
+        const photoSection = photoImgs.length ? `
+          <h3 class="sec-title">Χειρουργικές &amp; Κλινικές Εικόνες (${photoImgs.length})</h3>
+          <div class="tech-photos-grid">
+            ${photoImgs.map(im => {
+              const srcObj = im.source || null;
+              let srcHtml = "";
+              if (srcObj && typeof srcObj === "object") {
+                const meta = [srcObj.authors, srcObj.journal, srcObj.year, srcObj.original].filter(Boolean).join(" · ");
+                const link = srcObj.link ? `<a href="${escapeHtml(srcObj.link)}" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square"></i> Πηγή${srcObj.original ? " (" + escapeHtml(srcObj.original) + ")" : ""}</a>` : "";
+                srcHtml = `<div class="tech-photo-src">${escapeHtml(meta)}${srcObj.license ? " · " + escapeHtml(srcObj.license) : ""}${link ? " — " + link : ""}</div>`;
+              }
+              const panelsHtml = (im.panels && im.panels.length)
+                ? `<ul class="tech-panels">${im.panels.map(p => `<li><span class="tech-panel-badge">${escapeHtml(p.label)}</span><span>${escapeHtml(p.text)}</span></li>`).join("")}</ul>`
+                : "";
+              const analysisHtml = im.analysis ? `<div class="tech-photo-analysis">${escapeHtml(im.analysis)}</div>` : "";
+              return `
+                <div class="tech-photo-card">
+                  <div class="tech-photo-imgwrap">
+                    <img src="${escapeHtml(im.file)}" alt="${escapeHtml(im.caption)}" loading="lazy" />
+                  </div>
+                  <div class="tech-photo-body">
+                    <div class="tech-photo-cap">${escapeHtml(im.caption)} <span class="zoom-hint" onclick="openZoom('${escapeAttr(im.file)}')"><i class="fa-solid fa-magnifying-glass-plus"></i> Ζουμ</span></div>
+                    ${analysisHtml}
+                    ${panelsHtml}
+                    ${srcHtml}
+                  </div>
+                </div>`;
+            }).join("")}
+          </div>` : "";
 
         // Section 3: Algorithm diagram(s)
         const algSection = (diagImgs.length || (it.algorithms && it.algorithms.length))
@@ -911,11 +1057,12 @@
               ${it.richHtml ? it.summary : escapeHtml(it.summary)}
             </div>
             ${introSection}
-            <h3 class="sec-title">2. Ταξινόμηση</h3>
-            <div class="tbl-caption">Πίνακας 1. ${escapeHtml(it.title)} <span class="zoom-hint" onclick="openTableZoom(this.parentElement.nextElementSibling)"><i class="fa-solid fa-magnifying-glass-plus"></i> Ζουμ πίνακα</span></div>
-            ${renderTable(it.columns, it.rows, "Πίνακας 1. " + it.title)}
+            <h3 class="sec-title">${isTechItem ? "2. Χειρουργικές παραλλαγές &amp; τεχνική" : "2. Ταξινόμηση"}</h3>
+            <div class="tbl-caption">${escapeHtml(it.tableTitle || ("Πίνακας 1. " + it.title))} <span class="zoom-hint" onclick="openTableZoom(this.parentElement.nextElementSibling)"><i class="fa-solid fa-magnifying-glass-plus"></i> Ζουμ πίνακα</span></div>
+            ${renderTable(it.columns, it.rows, it.tableTitle || ("Πίνακας 1. " + it.title))}
             ${figHtml(chartImgs)}
             ${algSection}
+            ${photoSection}
             ${extraSection}
             ${pearlHtml}
             ${verSection}
