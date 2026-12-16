@@ -324,11 +324,44 @@
       overflow-x: auto;
       border-radius: 10px;
       border: 1px solid #cbd5e1;
-      margin-bottom: 34px;
+      margin-bottom: 14px;
       position: relative;
       cursor: zoom-in;
       transition: box-shadow .15s, border-color .15s;
     }
+    .tbl-block {
+      margin-bottom: 36px;
+    }
+    .tbl-abbr {
+      margin: 8px 2px 0;
+      font-size: 12.2px;
+      line-height: 1.5;
+      color: #475569;
+    }
+    .tbl-abbr strong { color: #1e293b; }
+    .abbr-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px 28px;
+      margin: 8px 0 18px;
+      font-size: 13px;
+      line-height: 1.48;
+      color: #334155;
+    }
+    @media (max-width: 680px) { .abbr-grid { grid-template-columns: 1fr; } }
+    .abbr-row {
+      display: flex;
+      gap: 12px;
+      padding: 4px 0;
+      border-bottom: 1px dashed #e2e8f0;
+    }
+    .abbr-key {
+      min-width: 78px;
+      font-weight: 800;
+      color: #0f172a;
+      flex-shrink: 0;
+    }
+    .cl { margin: 2px 0; line-height: 1.45; }
     .tbl-wrap:hover {
       border-color: #2563eb;
       box-shadow: 0 8px 22px -6px rgba(37,99,235,0.22);
@@ -375,12 +408,12 @@
     }
     tbody td:last-child { border-right: none; }
     tbody tr { background: #ffffff; }
-    tbody tr:nth-child(even) { background: #f8fafc; }
-    tbody tr.lvl-danger { background: #fdf0f0; }
-    tbody tr.lvl-warn { background: #fef6e6; }
-    tbody tr.lvl-ok { background: #eefaf3; }
+    tbody tr:nth-child(even) { background: #f1f5f9; }
+    tbody tr.lvl-danger { background: #fee2e2; }
+    tbody tr.lvl-warn { background: #fef3c7; }
+    tbody tr.lvl-ok { background: #dcfce7; }
     tbody td:first-child {
-      background: #eaf2fb;
+      background: #dceaf9;
       font-weight: 800;
       color: #1e3a8a;
       text-align: center;
@@ -526,24 +559,24 @@
     }
     .tech-photo-src a:hover { text-decoration: underline; }
 
-    /* Key Clinical Points (Warm Amber) */
+    /* Key Clinical Points (Exact PDF Mint-Teal Style) */
     .pearl {
-      margin: 20px 0 10px;
-      background: #fefce8;
-      border: 1px solid #fde68a;
-      border-left: 5px solid #ca8a04;
+      margin: 24px 0 18px;
+      background: #eef7f5;
+      border: 1px solid #cce7e1;
+      border-left: 5px solid #0d9488;
       border-radius: 10px;
       padding: 15px 18px;
       font-size: 13.8px;
-      color: #422006;
+      color: #134e4a;
       line-height: 1.55;
     }
     .pearl-title {
-      font-size: 11.5px;
+      font-size: 12px;
       font-weight: 800;
       letter-spacing: 0.06em;
       text-transform: uppercase;
-      color: #a16207;
+      color: #0f766e;
       margin-bottom: 6px;
     }
 
@@ -664,7 +697,7 @@
     }
     .med-zoom-custom-wrap tbody td:last-child { border-right: none !important; }
     .med-zoom-custom-wrap tbody td:first-child {
-      background-color: #eaf2fb !important;
+      background-color: #dceaf9 !important;
       font-weight: 800 !important;
       color: #1e3a8a !important;
       text-align: center !important;
@@ -672,14 +705,14 @@
       white-space: normal !important;
     }
     .med-zoom-custom-wrap tbody tr { background-color: #ffffff !important; }
-    .med-zoom-custom-wrap tbody tr:nth-child(even) { background-color: #f8fafc !important; }
+    .med-zoom-custom-wrap tbody tr:nth-child(even) { background-color: #f1f5f9 !important; }
     .med-zoom-custom-wrap tbody tr:nth-child(even) td:not(:first-child) { background-color: transparent !important; }
     .med-zoom-custom-wrap tbody tr.lvl-danger,
-    .med-zoom-custom-wrap tbody tr.lvl-danger td:not(:first-child) { background-color: #fdf0f0 !important; }
+    .med-zoom-custom-wrap tbody tr.lvl-danger td:not(:first-child) { background-color: #fee2e2 !important; }
     .med-zoom-custom-wrap tbody tr.lvl-warn,
-    .med-zoom-custom-wrap tbody tr.lvl-warn td:not(:first-child) { background-color: #fef6e6 !important; }
+    .med-zoom-custom-wrap tbody tr.lvl-warn td:not(:first-child) { background-color: #fef3c7 !important; }
     .med-zoom-custom-wrap tbody tr.lvl-ok,
-    .med-zoom-custom-wrap tbody tr.lvl-ok td:not(:first-child) { background-color: #eefaf3 !important; }
+    .med-zoom-custom-wrap tbody tr.lvl-ok td:not(:first-child) { background-color: #dcfce7 !important; }
     .med-zoom-custom-wrap tbody tr:hover td:not(:first-child) { background-color: transparent !important; }
   </style>
 </head>
@@ -758,7 +791,7 @@
   </div>
 
   <script src="SURGERY/image_zoom_viewer.js?v=2"></script>
-  <script src="classifications_data.js?v=259"></script>
+  <script src="classifications_data.js?v=260"></script>
   <script>
     const DATA = window.CLASSIFICATIONS_DATA || [];
     const SPECS = {
@@ -973,12 +1006,22 @@
         const it = DATA.find(x => x.id === state.itemId);
         const sp = SPECS[it.specialty];
         const cellFmt = (c) => it.richHtml ? String(c).replace(/\n/g, "<br>") : escapeHtml(c);
-        const renderTable = (cols, rws, tblTitle) => `
-          <div class="tbl-wrap" title="Κλικ για HD ζουμ πίνακα">
-            <table class="med-zoomable" data-title="${escapeHtml(tblTitle || it.title)}">
-              <thead><tr>${cols.map(c => `<th>${cellFmt(c)}</th>`).join("")}</tr></thead>
-              <tbody>${rws.map(r => `<tr class="lvl-${r.level || 'info'}">` + r.cells.map(c => `<td>${cellFmt(c)}</td>`).join("") + `</tr>`).join("")}</tbody>
-            </table>
+        const fmtAbbrFooter = (abbrs) => {
+          if (!abbrs || !abbrs.length) return "";
+          return `<div class="tbl-abbr"><strong>Συντομογραφίες:</strong> ` +
+            abbrs.map(a => `<strong>${escapeHtml(a.abbr)}:</strong> ${escapeHtml(a.full)}`).join(" · ") +
+            `</div>`;
+        };
+        const renderTableBlock = (cols, rws, tblTitle, abbrs) => `
+          <div class="tbl-block">
+            <div class="tbl-caption">${escapeHtml(tblTitle || it.title)} <span class="zoom-hint" onclick="openTableZoom(this.parentElement.nextElementSibling)"><i class="fa-solid fa-magnifying-glass-plus"></i> Ζουμ πίνακα</span></div>
+            <div class="tbl-wrap" title="Κλικ για HD ζουμ πίνακα">
+              <table class="med-zoomable" data-title="${escapeHtml(tblTitle || it.title)}">
+                <thead><tr>${cols.map(c => `<th>${cellFmt(c)}</th>`).join("")}</tr></thead>
+                <tbody>${rws.map(r => `<tr class="lvl-${r.level || 'info'}">` + r.cells.map(c => `<td>${cellFmt(c)}</td>`).join("") + `</tr>`).join("")}</tbody>
+              </table>
+            </div>
+            ${fmtAbbrFooter(abbrs)}
           </div>`;
 
         // Eyebrow & Hero tags
@@ -1011,8 +1054,28 @@
             <div class="pdf-fig-cap">${escapeHtml(im.caption)} <span class="zoom-hint" onclick="openZoom('${escapeAttr(im.file)}')"><i class="fa-solid fa-magnifying-glass-plus"></i> Ζουμ</span></div>
           </div>`).join("");
 
+        // Split extraTables: analytical tables go in Section 2 right after Table 1; outcomes/management go in Section 5!
+        const allExtra = it.extraTables || [];
+        const isOutcomeTable = (tb) => /αποτελέσματα|χειρισμ|επιπλοκ|outcomes|management/i.test(tb.title || "");
+        const sec2ExtraTables = [];
+        const sec5OutcomeTables = [];
+        allExtra.forEach((tb, idx) => {
+          if (isOutcomeTable(tb) || (idx === allExtra.length - 1 && allExtra.length >= 1 && !sec5OutcomeTables.length && /πίνακας\s*[2-9]/i.test(tb.title || ""))) {
+            sec5OutcomeTables.push(tb);
+          } else {
+            sec2ExtraTables.push(tb);
+          }
+        });
+
+        const sec2Title = isTechItem ? "2. Παραλλαγές και τεχνικά χαρακτηριστικά" : (sec2ExtraTables.length ? "2. Αναλυτικοί πίνακες ταξινόμησης" : "2. Ταξινόμηση");
+        const sec2Html = `<h3 class="sec-title">${sec2Title}</h3>` +
+          renderTableBlock(it.columns, it.rows, it.tableTitle || ("Πίνακας 1. " + it.title), it.tableAbbr) +
+          sec2ExtraTables.map(tb => renderTableBlock(tb.columns, tb.rows, tb.title, tb.abbreviations)).join("") +
+          figHtml(chartImgs);
+
+        // Section 3: Clinical / Surgical Photos (just like PDF Section 3!)
         const photoSection = photoImgs.length ? `
-          <h3 class="sec-title">${isTechItem ? "Χειρουργικές &amp; Κλινικές Εικόνες" : "Κλινικές &amp; Απεικονιστικές Εικόνες"} (${photoImgs.length})</h3>
+          <h3 class="sec-title">${isTechItem ? "3. Χειρουργικές &amp; Κλινικές Εικόνες" : "3. Κλινικές &amp; Απεικονιστικές Εικόνες"} (${photoImgs.length})</h3>
           <div class="tech-photos-grid">
             ${photoImgs.map((im, idx) => {
               const srcObj = im.source || null;
@@ -1043,17 +1106,26 @@
             }).join("")}
           </div>` : "";
 
-        // Section 3: Algorithm diagram(s)
+        // Section 4: Algorithm diagram(s) + algorithm abbreviations
+        const algAbbrAll = [];
+        (it.algorithms || []).forEach(a => {
+          if (a && typeof a === "object" && Array.isArray(a.abbreviations)) {
+            a.abbreviations.forEach(ab => algAbbrAll.push(ab));
+          }
+        });
+        const algCap = (it.algorithms && it.algorithms.length && typeof it.algorithms[0] === "object") ? (it.algorithms[0].caption || "") : "";
         const algSection = (diagImgs.length || (it.algorithms && it.algorithms.length))
-          ? `<h3 class="sec-title">3. Αλγόριθμος χειρουργικής διαχείρισης</h3>` +
+          ? `<h3 class="sec-title">${photoImgs.length ? "4" : "3"}. Αλγόριθμος διαχείρισης</h3>` +
             figHtml(diagImgs) +
-            (!diagImgs.length && it.algorithms ? `<div class="intro-card"><ul style="margin:0;padding-left:18px;">${it.algorithms.map(a => `<li>${a}</li>`).join("")}</ul></div>` : "")
+            (!diagImgs.length && it.algorithms ? `<div class="intro-card"><ul style="margin:0;padding-left:18px;">${it.algorithms.map(a => `<li>${typeof a === "object" ? (a.caption || "") : a}</li>`).join("")}</ul></div>` : "") +
+            (algCap && !diagImgs.length ? "" : fmtAbbrFooter(algAbbrAll))
           : "";
 
-        // Section 4: Extra tables (Treatment / Scores / Outcomes)
-        const extraSection = (it.extraTables && it.extraTables.length)
-          ? `<h3 class="sec-title">4. Αποτελέσματα και χειρισμός</h3>` +
-            it.extraTables.map(tb => `<div class="tbl-caption">${escapeHtml(tb.title)} <span class="zoom-hint" onclick="openTableZoom(this.parentElement.nextElementSibling)"><i class="fa-solid fa-magnifying-glass-plus"></i> Ζουμ πίνακα</span></div>` + renderTable(tb.columns, tb.rows, tb.title)).join("")
+        // Section 5: Outcomes & management table(s) + Key Clinical Points
+        let secNum = 3 + (photoImgs.length ? 1 : 0) + (algSection ? 1 : 0);
+        const extraSection = (sec5OutcomeTables.length)
+          ? `<h3 class="sec-title">${secNum++}. Αποτελέσματα και κλινικός χειρισμός</h3>` +
+            sec5OutcomeTables.map(tb => renderTableBlock(tb.columns, tb.rows, tb.title, tb.abbreviations)).join("")
           : "";
 
         // Key Clinical Points (Pearl)
@@ -1061,19 +1133,32 @@
           ? `<div class="pearl"><div class="pearl-title"><i class="fa-solid fa-lightbulb"></i> Κλινικά Σημεία-Κλειδιά</div>${it.pearl.replace(/^<strong>Παγίδες Εξετάσεων[^<]*<\/strong>/, "")}</div>`
           : "";
 
-        // Section 5: Verification table
-        const VER_LABELS = { ok: ["Επιβεβαιώθηκε", "ver-ok"], fix: ["Διορθώθηκε", "ver-fix"], note: ["Επισήμανση", "ver-note"], add: ["Προστέθηκε", "ver-add"] };
+        // Section 6: Verification table
+        const VER_LABELS = { ok: ["Επιβεβαιώθηκε", "ver-ok"], fix: ["Διορθώθηκε", "ver-fix"], note: ["Επισήμανση", "ver-note"], add: ["Συμπληρώθηκε", "ver-add"] };
         const verSection = (it.verification && it.verification.length)
-          ? `<h3 class="sec-title">5. Έλεγχος της πληροφορίας</h3><table class="ver-table"><tbody>` +
+          ? `<h3 class="sec-title">${secNum++}. Έλεγχος της πληροφορίας</h3><table class="ver-table"><tbody>` +
             it.verification.map(v => {
               const [lbl, cls] = VER_LABELS[v.type] || ["Σημείωση", "ver-note"];
-              return `<tr><td style="width:130px;"><span class="ver-badge ${cls}">${lbl}</span></td><td>${v.text}</td></tr>`;
+              return `<tr><td style="width:140px;"><span class="ver-badge ${cls}">${lbl}</span></td><td>${v.text}</td></tr>`;
             }).join("") + `</tbody></table>`
           : "";
 
-        // Section 6: Sources
+        // Section 7: Full 2-column Abbreviations Glossary
+        const abbrMap = new Map();
+        const addAbbr = (a) => { if (a && a.abbr && !abbrMap.has(a.abbr)) abbrMap.set(a.abbr, a.full || ""); };
+        (it.tableAbbr || []).forEach(addAbbr);
+        allExtra.forEach(tb => (tb.abbreviations || []).forEach(addAbbr));
+        algAbbrAll.forEach(addAbbr);
+        const abbrList = Array.from(abbrMap.entries()).sort((a, b) => a[0].localeCompare(b[0], "el"));
+        const abbrSection = abbrList.length
+          ? `<h3 class="sec-title">${secNum++}. Συντομογραφίες</h3><div class="abbr-grid">` +
+            abbrList.map(([k, v]) => `<div class="abbr-row"><span class="abbr-key">${escapeHtml(k)}</span><span>${escapeHtml(v)}</span></div>`).join("") +
+            `</div>`
+          : "";
+
+        // Section 8: Sources
         const srcSection = (it.sources && it.sources.length)
-          ? `<h3 class="sec-title">6. Πηγές ελέγχου</h3><ol class="src-list">${it.sources.map(s => `<li>${escapeHtml(s)}</li>`).join("")}</ol>`
+          ? `<h3 class="sec-title">${secNum++}. Πηγές ελέγχου</h3><ol class="src-list">${it.sources.map(s => `<li>${escapeHtml(s)}</li>`).join("")}</ol>`
           : "";
 
         contentEl.innerHTML = `
@@ -1090,15 +1175,13 @@
               ${it.richHtml ? it.summary : escapeHtml(it.summary)}
             </div>
             ${introSection}
-            <h3 class="sec-title">${isTechItem ? "2. Χειρουργικές παραλλαγές &amp; τεχνική" : "2. Ταξινόμηση"}</h3>
-            <div class="tbl-caption">${escapeHtml(it.tableTitle || ("Πίνακας 1. " + it.title))} <span class="zoom-hint" onclick="openTableZoom(this.parentElement.nextElementSibling)"><i class="fa-solid fa-magnifying-glass-plus"></i> Ζουμ πίνακα</span></div>
-            ${renderTable(it.columns, it.rows, it.tableTitle || ("Πίνακας 1. " + it.title))}
-            ${figHtml(chartImgs)}
-            ${algSection}
+            ${sec2Html}
             ${photoSection}
+            ${algSection}
             ${extraSection}
             ${pearlHtml}
             ${verSection}
+            ${abbrSection}
             ${srcSection}
           </article>
         `;
