@@ -4674,7 +4674,7 @@ window.CLASSIFICATIONS_DATA = [
   {
     "id": "hinchey",
     "specialty": "surgery",
-    "organ": "Έντερο & Πρωκτός",
+    "organ": "Παχύ έντερο & Πρωκτός",
     "organIcon": "fa-bacteria",
     "title": "Ταξινόμηση Hinchey (Τροποποιημένη)",
     "subtitle": "Επιπλεγμένη Οξεία Εκκολπωματίτιδα Κόλου",
@@ -4732,7 +4732,7 @@ window.CLASSIFICATIONS_DATA = [
   {
     "id": "parks",
     "specialty": "surgery",
-    "organ": "Έντερο & Πρωκτός",
+    "organ": "Παχύ έντερο & Πρωκτός",
     "organIcon": "fa-bacteria",
     "title": "Ταξινόμηση Parks",
     "subtitle": "Περιεδρικά Συρίγγια (Σχέση με τον Σφιγκτήρα)",
@@ -4790,7 +4790,7 @@ window.CLASSIFICATIONS_DATA = [
   {
     "id": "goligher",
     "specialty": "surgery",
-    "organ": "Έντερο & Πρωκτός",
+    "organ": "Παχύ έντερο & Πρωκτός",
     "organIcon": "fa-bacteria",
     "title": "Ταξινόμηση Goligher",
     "subtitle": "Βαρύτητα Εσωτερικών Αιμορροΐδων (Βαθμοί I–IV)",
@@ -4840,7 +4840,7 @@ window.CLASSIFICATIONS_DATA = [
   {
     "id": "alvarado",
     "specialty": "surgery",
-    "organ": "Έντερο & Πρωκτός",
+    "organ": "Παχύ έντερο & Πρωκτός",
     "organIcon": "fa-bacteria",
     "title": "Βαθμολογία Alvarado (MANTRELS)",
     "subtitle": "Κλινική Πιθανότητα Οξείας Σκωληκοειδίτιδας",
