@@ -1,6 +1,6 @@
 // =========================================================================
 // ΣΥΣΤΗΜΑΤΑ ΤΑΞΙΝΟΜΗΣΗΣ & ΧΕΙΡΟΥΡΓΙΚΕΣ ΤΕΧΝΙΚΕΣ — ΠΑΘΟΛΟΓΙΑ & ΧΕΙΡΟΥΡΓΙΚΗ
-// Σύνολο: 72 (15 Παθολογία · 43 Ταξινομήσεις Χειρ. · 14 Χειρουργικές Τεχνικές)
+// Σύνολο: 92 (15 Παθολογία · 63 Ταξινομήσεις Χειρ. · 14 Χειρουργικές Τεχνικές)
 // =========================================================================
 window.CLASSIFICATIONS_DATA = [
   {
@@ -6340,6 +6340,5844 @@ window.CLASSIFICATIONS_DATA = [
       }
     ],
     "pearl": "<strong>Μνημονικό:</strong> <strong>Janeway</strong> = ανώδυνες κηλίδες (παλάμες/πέλματα, αγγειακό). <strong>Osler</strong> = επώδυνα οζίδια (δάχτυλα, ανοσολογικό)!"
+  },
+  {
+    "id": "LE01",
+    "order": 1,
+    "specialty": "surgery",
+    "organ": "Λεπτό έντερο",
+    "organIcon": "fa-kit-medical",
+    "disease": "Νόσος Crohn",
+    "title": "Ταξινόμηση Montreal",
+    "subtitle": "Φαινοτυπική ταξινόμηση της νόσου Crohn (A, L, B, p) και της ελκώδους κολίτιδας (E, S) — Montreal 2005",
+    "tags": [
+      "ΙΦΝΕ",
+      "Νόσος Crohn",
+      "Ελκώδης κολίτιδα",
+      "Φαινότυπος"
+    ],
+    "tag": "ΙΦΝΕ · Νόσος Crohn",
+    "summary": "Η <b>Montreal</b> περιγράφει <b>ποιος</b> ασθενής (ηλικία A), <b>πού</b> (εντόπιση L) και <b>πώς</b> (συμπεριφορά B) εκφράζεται η νόσος Crohn, και στην ελκώδη κολίτιδα την <b>έκταση</b> (E) και τη <b>βαρύτητα</b> (S). Η εντόπιση μένει σχετικά σταθερή, ενώ η συμπεριφορά <b>εξελίσσεται</b> με τον χρόνο από B1 σε B2 ή B3. Ο συνδυασμός <b>A1 + B3</b> ή <b>+p</b> σηματοδοτεί επιθετική νόσο που χρειάζεται πρώιμη εντατική αγωγή.",
+    "intro": {
+      "Ανάγκη που εξυπηρετεί": "Η νόσος Crohn μπορεί να προσβάλει οποιοδήποτε τμήμα του γαστρεντερικού σωλήνα, από το στόμα ως τον πρωκτό, με πολύ διαφορετική εντόπιση και κλινική πορεία. Η Montreal (2005) τροποποίησε την παλαιότερη ταξινόμηση της Βιέννης (1998) ώστε όλοι να περιγράφουν τον φαινότυπο με την ίδια γλώσσα: για θεραπεία, πρόγνωση, μελέτες και επιτήρηση για καρκίνο.",
+      "Πότε εφαρμόζεται": "Τη στιγμή της <b>τεκμηριωμένης διάγνωσης</b> (ιστολογικής, ενδοσκοπικής, ακτινολογικής ή χειρουργικής) — όχι αναδρομικά από την έναρξη των συμπτωμάτων — και <b>επικαιροποιείται</b> με τον χρόνο: η εντόπιση καταγράφεται ως η μέγιστη έκταση πριν από οποιαδήποτε εκτομή, ενώ η συμπεριφορά αλλάζει όταν εμφανιστούν στενώσεις ή συρίγγια.",
+      "Πώς λειτουργεί": "<b>Νόσος Crohn:</b> τρεις ανεξάρτητοι άξονες — ηλικία διάγνωσης (A1–A3), εντόπιση (L1–L3, με τον τροποποιητή <b>L4</b> για προσβολή του ανώτερου πεπτικού) και συμπεριφορά (B1–B3, με τον τροποποιητή <b>p</b> για περιεδρική νόσο).\n<b>Ελκώδης κολίτιδα:</b> έκταση της φλεγμονής (E1–E3) και βαρύτητα της έξαρσης (S0–S3).",
+      "Παθοφυσιολογία": "<b>Διατοιχωματική φλεγμονή → ίνωση ή διείσδυση:</b> στη νόσο Crohn η φλεγμονή προσβάλλει όλο το πάχος του τοιχώματος, τμηματικά («άλματα»). Οι επαναλαμβανόμενοι κύκλοι φλεγμονής και επούλωσης ενεργοποιούν τους ινοβλάστες → εναπόθεση κολλαγόνου → στένωση (<b>B2</b>). Όταν τα σχισμοειδή έλκη διαπερνούν τον ορογόνο → συρίγγια, φλεγμονώδεις μάζες, αποστήματα (<b>B3</b>).\n<b>Ελκώδης κολίτιδα:</b> η φλεγμονή είναι βλεννογονική και <b>συνεχής</b>, ξεκινά από το ορθό και επεκτείνεται κεντρικά· όσο μεγαλύτερη η έκταση (E3), τόσο μεγαλύτερη η απώλεια απορροφητικής επιφάνειας και ο κίνδυνος δυσπλασίας."
+    },
+    "tableTitle": "Πίνακας 1. Ταξινόμηση Montreal για τη νόσο Crohn",
+    "columns": [
+      "Άξονας",
+      "Κατηγορία",
+      "Ορισμός",
+      "Κανόνες και σχόλια"
+    ],
+    "rows": [
+      {
+        "cells": [
+          "Ηλικία διάγνωσης (A)",
+          "A1",
+          "≤ 16 ετών",
+          "Παιδιατρική έναρξη· νέα κατηγορία σε σχέση με τη Βιέννη (εκεί A1 &lt; 40, A2 ≥ 40). Μετρά η ημερομηνία της διάγνωσης, όχι των πρώτων συμπτωμάτων."
+        ],
+        "level": "info"
+      },
+      {
+        "cells": [
+          "",
+          "A2",
+          "17–40 ετών",
+          "Η συχνότερη ηλικία διάγνωσης."
+        ],
+        "level": "info"
+      },
+      {
+        "cells": [
+          "",
+          "A3",
+          "&gt; 40 ετών",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Όψιμη διάγνωση</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>συνήθως πιο ήπια, φλεγμονώδης, κολική νόσος.</span></div>"
+        ],
+        "level": "info"
+      },
+      {
+        "cells": [
+          "Εντόπιση (L)",
+          "L1",
+          "Ειλεϊκή (τελικός ειλεός ± τυφλό)",
+          "Μέγιστη έκταση πριν από εκτομή. Απαιτούνται άφθες ή έλκη· το απλό ερύθημα δεν αρκεί."
+        ],
+        "level": "info"
+      },
+      {
+        "cells": [
+          "",
+          "L2",
+          "Κολική",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Μόνο παχύ έντερο</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>το ορθό συχνά διαφυλάσσεται (σε αντίθεση με την ελκώδη κολίτιδα).</span></div>"
+        ],
+        "level": "info"
+      },
+      {
+        "cells": [
+          "",
+          "L3",
+          "Ειλεοκολική",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Ταυτόχρονη προσβολή ειλεού και κόλου</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>η συχνότερη μορφή.</span></div>"
+        ],
+        "level": "info"
+      },
+      {
+        "cells": [
+          "",
+          "L4 (τροποποιητής)",
+          "Ανώτερο πεπτικό",
+          "Προστίθεται στα L1–L3 (π.χ. L3+L4) όταν υπάρχει νόσος κεντρικά του τελικού ειλεού (οισοφάγος, στόμαχος, δωδεκαδάκτυλο, νήστιδα, κεντρικός ειλεός)."
+        ],
+        "level": "info"
+      },
+      {
+        "cells": [
+          "Συμπεριφορά (B)",
+          "B1",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Μη στενωτική</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>μη διατιτραίνουσα (φλεγμονώδης)</span></div>",
+          "Χωρίς στενώσεις ή διατιτραίνουσες επιπλοκές. Συχνά εξελίσσεται σε B2 ή B3 με τα χρόνια."
+        ],
+        "level": "ok"
+      },
+      {
+        "cells": [
+          "",
+          "B2",
+          "Στενωτική",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Σταθερή στένωση με προστενωτική διάταση ή αποφρακτικά συμπτώματα</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>τεκμηριωμένη ακτινολογικά</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ενδοσκοπικά ή χειρουργικά</span></div>"
+        ],
+        "level": "warn"
+      },
+      {
+        "cells": [
+          "",
+          "B3",
+          "Διατιτραίνουσα",
+          "Ενδοκοιλιακά συρίγγια, φλεγμονώδεις μάζες ή αποστήματα. <b>Δεν</b> μετρούν οι μετεγχειρητικές επιπλοκές (π.χ. διαφυγή αναστόμωσης)."
+        ],
+        "level": "danger"
+      },
+      {
+        "cells": [
+          "",
+          "p (τροποποιητής)",
+          "Περιεδρική νόσος",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Προστίθεται σε B1–B3 (B1p, B2p, B3p) όταν υπάρχουν περιεδρικά συρίγγια</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>αποστήματα ή έλκη</span></div>"
+        ],
+        "level": "danger"
+      }
+    ],
+    "extraTables": [
+      {
+        "title": "Πίνακας 2. Ταξινόμηση Montreal για την ελκώδη κολίτιδα",
+        "columns": [
+          "Κατηγορία",
+          "Ορισμός",
+          "Όριο φλεγμονής",
+          "Σημασία"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "E1",
+              "Ορθίτιδα",
+              "Μόνο το ορθό (κεντρικό όριο κάτω από την ορθοσιγμοειδική συμβολή)",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Τοπική θεραπεία</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>δεν αυξάνει τον κίνδυνο καρκίνου.</span></div>"
+            ],
+            "level": "ok"
+          },
+          {
+            "cells": [
+              "E2",
+              "Αριστερή (άπω) κολίτιδα",
+              "Ως τη σπληνική καμπή",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Τοπική + από του στόματος 5-ASA</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>επιτήρηση για καρκίνο.</span></div>"
+            ],
+            "level": "warn"
+          },
+          {
+            "cells": [
+              "E3",
+              "Εκτεταμένη κολίτιδα (πανκολίτιδα)",
+              "Πέρα από τη σπληνική καμπή",
+              "Μεγαλύτερος κίνδυνος κολεκτομής και καρκίνου."
+            ],
+            "level": "danger"
+          },
+          {
+            "cells": [
+              "S0",
+              "Κλινική ύφεση",
+              "Χωρίς συμπτώματα",
+              "Βαρύτητα έξαρσης"
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "S1",
+              "Ήπια",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>≤ 4 κενώσεις/ημέρα (± αίμα)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>χωρίς συστηματική νόσο</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>φυσιολογικοί δείκτες φλεγμονής</span></div>",
+              ""
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "S2",
+              "Μέτρια",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>&gt; 4 κενώσεις/ημέρα</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ελάχιστα συστηματικά σημεία</span></div>",
+              ""
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "S3",
+              "Βαριά",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>≥ 6 αιματηρές κενώσεις/ημέρα + σφύξεις ≥ 90/min</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>θερμοκρασία ≥ 37,5 °C</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>αιμοσφαιρίνη &lt; 10,5 g/dL</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ΤΚΕ ≥ 30 mm/h</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Νοσηλεία</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ενδοφλέβια στεροειδή (κριτήρια Truelove–Witts)</span></div>"
+            ],
+            "level": "danger"
+          }
+        ]
+      },
+      {
+        "title": "Πίνακας 3. Αποτελέσματα και κλινικός χειρισμός ανά φαινότυπο",
+        "columns": [
+          "Φαινότυπος",
+          "Δεδομένα",
+          "Κλινικός / χειρουργικός χειρισμός"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "L1 / L3",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>30%–40% μόνο λεπτό έντερο, 40%–55% ειλεοκολική, 15%–25% μόνο κόλον</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>όταν προσβάλλεται το λεπτό έντερο, ο τελικός ειλεός συμμετέχει στο 90%</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>χειρουργείο σε όλη τη ζωή: ~80% (έναντι ~50% στην αμιγή κολίτιδα)</span></div>",
+              "Τα 5-ASA δεν έχουν ρόλο. Ήπια–μέτρια: βουδεσονίδη 9 mg/ημέρα· μέτρια–βαριά: πρεδνιζολόνη ή anti-TNF ± αζαθειοπρίνη. Έλεγχος B12, φυλλικού, σιδήρου."
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "B2",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>η απόφραξη είναι η συχνότερη ένδειξη χειρουργείου</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>καμία φαρμακευτική αγωγή δεν αναστρέφει την ινώδη στένωση</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ενδοσκοπική διαστολή στενώσεων ≤ 4 cm, κίνδυνος διάτρησης έως ~10%</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Επανεκτίμηση με MRE/CTE μετά από σύντομη αντιφλεγμονώδη αγωγή</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>επί ινώδους στένωσης εκτομή ή πλαστική στένωσης για διατήρηση μήκους.</span></div>"
+            ],
+            "level": "warn"
+          },
+          {
+            "cells": [
+              "B3",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>εντεροεντερικά, εντεροκυστικά, εντεροκολπικά, εντεροδερματικά συρίγγια</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>B3 και A1 = ισχυροί παράγοντες πρώιμης μετεγχειρητικής υποτροπής</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Παροχέτευση αποστήματος πριν από στεροειδή/ανοσοκαταστολή</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>περιορισμένη εκτομή</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>μετεγχειρητική προφύλαξη (θειοπουρίνη ή anti-TNF).</span></div>"
+            ],
+            "level": "danger"
+          },
+          {
+            "cells": [
+              "+p",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>περιεδρικά συρίγγια σε 15%–30% (συχνότερα στην κολική νόσο: ~47% έναντι ~25% στο λεπτό έντερο)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>σε ~1/3 προηγούνται της εντερικής νόσου</span></div>",
+              "EUA, παροχέτευση, χαλαρό seton πριν από το βιολογικό· infliximab + ανοσοκαταστολή: πλήρης επούλωση ~2/3. Αποφυγή σφιγκτηροτομής."
+            ],
+            "level": "danger"
+          },
+          {
+            "cells": [
+              "Ελκώδης κολίτιδα E1–E3",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>E3: κολεκτομή σε ~1/3 της πανκολίτιδας μέσα σε 5 έτη (10ετής κίνδυνος 10%–15%)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>τοπικό 5-ASA αποτελεσματικό στο ~80% της E2</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Επιτήρηση με κολονοσκόπηση από τα 8 έτη μετά την έναρξη σε E2/E3</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>σε πρωτοπαθή σκληρυντική χολαγγειίτιδα (PSC) ετήσια από τη διάγνωση.</span></div>"
+            ],
+            "level": "info"
+          }
+        ]
+      }
+    ],
+    "algorithms": [
+      {
+        "caption": "<b>Αλγόριθμος 1.</b> Η συμπεριφορά (B) καθορίζει τη σειρά των κινήσεων· στη διατιτραίνουσα νόσο η παροχέτευση του αποστήματος προηγείται κάθε ανοσοκατασταλτικής αγωγής.",
+        "abbreviations": [
+          {
+            "abbr": "5-ASA",
+            "full": "5-αμινοσαλικυλικό οξύ (μεσαλαζίνη και συγγενή)"
+          },
+          {
+            "abbr": "B1",
+            "full": "βιταμίνη B1 (θειαμίνη)"
+          },
+          {
+            "abbr": "B12",
+            "full": "βιταμίνη B12 (κοβαλαμίνη)"
+          },
+          {
+            "abbr": "CRC",
+            "full": "καρκίνος παχέος εντέρου (colorectal cancer)"
+          },
+          {
+            "abbr": "CTE",
+            "full": "εντερογραφία με αξονική τομογραφία (CT enterography)"
+          },
+          {
+            "abbr": "EUA",
+            "full": "εξέταση υπό αναισθησία (examination under anesthesia)"
+          },
+          {
+            "abbr": "MRE",
+            "full": "εντερογραφία με μαγνητική τομογραφία (MR enterography)"
+          },
+          {
+            "abbr": "TNF",
+            "full": "παράγοντας νέκρωσης όγκων (tumor necrosis factor)"
+          },
+          {
+            "abbr": "ΙΦΝΕ",
+            "full": "ιδιοπαθής φλεγμονώδης νόσος του εντέρου"
+          }
+        ]
+      }
+    ],
+    "images": [
+      {
+        "file": "images/LE01_CHART_01.png",
+        "kind": "γράφημα",
+        "caption": "Γράφημα 1. Κατανομή της εντόπισης στη νόσο Crohn (μέσες τιμές των εύρων 30%–40%, 40%–55% και 15%–25% που αναφέρουν οι πηγές)."
+      },
+      {
+        "file": "images/LE01_DIAG_01.png",
+        "kind": "αλγόριθμος",
+        "caption": "Αλγόριθμος 1. Η συμπεριφορά (B) καθορίζει τη σειρά των κινήσεων· στη διατιτραίνουσα νόσο η παροχέτευση του αποστήματος προηγείται κάθε ανοσοκατασταλτικής αγωγής."
+      },
+      {
+        "file": "images/LE01_PHOTO_01.jpg",
+        "kind": "εικόνα",
+        "caption": "Διατιτραίνουσα και στενωτική νόσος Crohn (B2 + B3) στην απεικόνιση.",
+        "analysis": "Ο ίδιος ασθενής με MR (μαγνητική τομογραφία, magnetic resonance) εντερογραφία (MRE [εντερογραφία με μαγνητική τομογραφία, MR enterography]), αξονική τομογραφία (CT) και υπερηχογράφημα: φαίνεται γιατί ένας ασθενής μπορεί να έχει ταυτόχρονα στενωτική και διατιτραίνουσα συμπεριφορά. Στη Montreal καταγράφεται η πιο προχωρημένη (B3).",
+        "panels": [
+          {
+            "label": "a–b",
+            "text": "MRE (T2 [ακολουθία T2 της μαγνητικής τομογραφίας, T2-weighted] και T2 με καταστολή λίπους): πολλαπλές έλικες τελικού και άπω ειλεού και το σιγμοειδές ενώνονται με συρίγγια σε σχήμα «αστερία» (B3)· έντονο οίδημα του τοιχώματος."
+          },
+          {
+            "label": "c",
+            "text": "CT με ενδοφλέβιο σκιαγραφικό την προηγούμενη ημέρα: η ίδια εικόνα συριγγίων."
+          },
+          {
+            "label": "d",
+            "text": "MRE μετά από γαδολίνιο: διαστρωματωμένη διατοιχωματική ενίσχυση = ενεργός φλεγμονή."
+          },
+          {
+            "label": "e",
+            "text": "CT: επίμονη στένωση του άπω ειλεού με προστενωτική διάταση (B2) και «περιτύλιξη» από μεσεντέριο λίπος (σημείο χρονιότητας)."
+          },
+          {
+            "label": "f–g",
+            "text": "Υπερηχογράφημα με Doppler: ενεργή «άλματος» βλάβη σε έλικα μέσου ειλεού, με πάχυνση, απώλεια διαστρωμάτωσης και αυξημένη αιμάτωση."
+          }
+        ],
+        "source": {
+          "authors": "Hameed M, De Kock I, Stoker J et al.",
+          "title": "ESR Essentials: diagnosis and assessment of treatment response in patients with luminal Crohn’s disease—practice recommendations by the European Society of Gastrointestinal and Abdominal Radiology",
+          "journal": "European Radiology",
+          "year": "2025",
+          "doi": "10.1007/s00330-025-11620-2",
+          "license": "CC BY 4.0",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12634764/",
+          "original": "Fig. 4"
+        }
+      },
+      {
+        "file": "images/LE01_PHOTO_02.jpg",
+        "kind": "εικόνα",
+        "caption": "Μακροσκοπική εικόνα ειλεϊκής νόσου Crohn (L1) μετά από εκτομή.",
+        "analysis": "Το έντερο έχει ανοιχτεί κατά μήκος. Φαίνονται οι επιμήκεις, βαθιές εξελκώσεις που χωρίζουν νησίδες οιδηματώδους βλεννογόνου («πλακόστρωτο», cobblestone) και η πάχυνση του τοιχώματος — η διατοιχωματική φλεγμονή που, με την ίνωση, οδηγεί στη στενωτική συμπεριφορά (B2).",
+        "source": {
+          "authors": "Townsend CM Jr, Beauchamp RD, Evers BM, Mattox KL (eds)",
+          "title": "Sabiston Textbook of Surgery: The Biological Basis of Modern Surgical Practice",
+          "journal": "21η έκδ. Philadelphia: Elsevier",
+          "year": "2022",
+          "doi": null,
+          "license": "© του εκδότη — αναπαραγωγή μόνο για προσωπική μελέτη, όχι για αναδιανομή",
+          "link": "",
+          "original": "FIG. 50.17A"
+        }
+      },
+      {
+        "file": "images/LE01_PHOTO_03.jpg",
+        "kind": "εικόνα",
+        "caption": "Τροποποιητής p: συριγγοποιός περιεδρική νόσος Crohn.",
+        "analysis": "Πολλαπλά εξωτερικά στόμια συριγγίων γύρω από τον πρωκτό, με οίδημα και σκληρία του δέρματος. Η παρουσία τους προσθέτει το «p» σε οποιαδήποτε συμπεριφορά (π.χ. B3p) και αλλάζει τη θεραπεία: πρώτα εξέταση υπό αναισθησία και seton, μετά βιολογικός παράγοντας.",
+        "source": {
+          "authors": "Townsend CM Jr, Beauchamp RD, Evers BM, Mattox KL (eds)",
+          "title": "Sabiston Textbook of Surgery: The Biological Basis of Modern Surgical Practice",
+          "journal": "21η έκδ. Philadelphia: Elsevier",
+          "year": "2022",
+          "doi": null,
+          "license": "© του εκδότη — αναπαραγωγή μόνο για προσωπική μελέτη, όχι για αναδιανομή",
+          "link": "",
+          "original": "FIG. 52.31"
+        }
+      },
+      {
+        "file": "images/LE01_PHOTO_04.jpg",
+        "kind": "εικόνα",
+        "caption": "Τροποποιητής L4: αφθώδεις εξελκώσεις στον άπω οισοφάγο.",
+        "analysis": "Μικρά, αβαθή έλκη με ερυθρή άλω σε φυσιολογικό κατά τα άλλα βλεννογόνο. Επειδή υπάρχουν άφθες (όχι μόνο ερύθημα), ο ασθενής καταγράφεται με +L4.",
+        "source": {
+          "authors": "Classen M, Tytgat GNJ, Lightdale CJ (eds)",
+          "title": "Gastroenterological Endoscopy",
+          "journal": "2η έκδ. Stuttgart: Thieme",
+          "year": "2010",
+          "doi": null,
+          "license": "© του εκδότη — αναπαραγωγή μόνο για προσωπική μελέτη, όχι για αναδιανομή",
+          "link": "",
+          "original": "Fig. 48.26a"
+        }
+      },
+      {
+        "file": "images/LE01_TAB_01.png",
+        "kind": "πίνακας",
+        "caption": "Πίνακας 1. Ταξινόμηση Montreal για τη νόσο Crohn"
+      },
+      {
+        "file": "images/LE01_TAB_02.png",
+        "kind": "πίνακας",
+        "caption": "Πίνακας 2. Ταξινόμηση Montreal για την ελκώδη κολίτιδα"
+      },
+      {
+        "file": "images/LE01_TAB_03.png",
+        "kind": "πίνακας",
+        "caption": "Πίνακας 3. Αποτελέσματα και κλινικός χειρισμός ανά φαινότυπο"
+      }
+    ],
+    "pearl": "<ul style='margin:6px 0 0 18px;padding:0;'><li style='margin:4px 0;'><b>Μόνο η μέγιστη έκταση πριν από εκτομή</b> μετρά για το L· η συμπεριφορά B <b>αλλάζει</b> με τον χρόνο.</li><li style='margin:4px 0;'><b>Μετεγχειρητικό συρίγγιο ≠ B3.</b></li><li style='margin:4px 0;'><b>A1 + B3 ή +p</b> = επιθετική νόσος: πρώιμη εντατική αγωγή και διακοπή καπνίσματος.</li><li style='margin:4px 0;'>Ορθό που <b>διαφυλάσσεται</b> → σκέψου νόσο Crohn (L2), όχι ελκώδη κολίτιδα.</li></ul>",
+    "verification": [
+      {
+        "type": "ok",
+        "text": "Όρια ηλικίας A1 ≤ 16, A2 17–40, A3 > 40 και ο ρόλος των L4 και p ως τροποποιητών: σύμφωνα με τη δημοσίευση της Montreal (Silverberg 2005)."
+      },
+      {
+        "type": "add",
+        "text": "Προστέθηκε η κλίμακα <b>βαρύτητας S0–S3</b> της Montreal για την ελκώδη κολίτιδα, που έλειπε από τις πηγές."
+      },
+      {
+        "type": "fix",
+        "text": "Επιτήρηση για καρκίνο: οι πηγές έγραφαν έναρξη στα 8–10 έτη (E3) και 12–15 έτη (E2)· οι σύγχρονες οδηγίες (ECCO [Ευρωπαϊκός Οργανισμός Νόσου Crohn και Κολίτιδας, European Crohn’s and Colitis Organisation], BSG [Βρετανική Εταιρεία Γαστρεντερολογίας, British Society of Gastroenterology]) συνιστούν κολονοσκόπηση <b>8 έτη μετά την έναρξη για κάθε έκταση πέρα από ορθίτιδα</b>, και ετήσια από τη διάγνωση σε PSC (πρωτοπαθής σκληρυντική χολαγγειίτιδα, primary sclerosing cholangitis)."
+      },
+      {
+        "type": "ok",
+        "text": "Στρατηγική top-down (infliximab + αζαθειοπρίνη) έναντι step-up: ύφεση χωρίς στεροειδή στις 26 εβδομάδες 60% έναντι 35,9% (D’Haens, Lancet 2008)."
+      }
+    ],
+    "sources": [
+      "Silverberg MS, et al. Toward an integrated clinical, molecular and serological classification of IBD: Montreal Working Party. Can J Gastroenterol 2005;19 Suppl A:5A–36A.",
+      "Satsangi J, et al. The Montreal classification of IBD. Gut 2006;55:749–53.",
+      "Hameed M, et al. ESR Essentials: luminal Crohn’s disease. Eur Radiol 2025.",
+      "Sabiston Textbook of Surgery, 21η έκδ., κεφ. 50 και 52."
+    ],
+    "richHtml": true
+  },
+  {
+    "id": "LE02",
+    "order": 2,
+    "specialty": "surgery",
+    "organ": "Λεπτό έντερο",
+    "organIcon": "fa-kit-medical",
+    "disease": "Νόσος Crohn",
+    "title": "Δείκτης Ενεργότητας Νόσου Crohn (CDAI)",
+    "subtitle": "Crohn's Disease Activity Index — Best και συν., 1976",
+    "tags": [
+      "ΙΦΝΕ",
+      "Νόσος Crohn",
+      "Κλινική ενεργότητα",
+      "Κλινικές μελέτες"
+    ],
+    "tag": "ΙΦΝΕ · Νόσος Crohn",
+    "summary": "Ο <b>CDAI</b> (δείκτης ενεργότητας της νόσου Crohn, Crohn’s Disease Activity Index) αθροίζει <b>8 σταθμισμένες μεταβλητές</b> των τελευταίων <b>7 ημερών</b> (0–600 περίπου). <b>< 150 = ύφεση</b>, <b>150–219 ήπια–μέτρια</b>, <b>220–449 μέτρια–βαριά</b>, <b>> 450 βαριά</b>. <b>Ανταπόκριση = μείωση ≥ 70</b> (ή ≥ 100) μονάδων. Είναι το πρότυπο των κλινικών μελετών, αλλά βασίζεται σε συμπτώματα: δεν «βλέπει» τη φλεγμονή και πρέπει να συνδυάζεται με ενδοσκόπηση, καλπροτεκτίνη και απεικόνιση.",
+    "intro": {
+      "Ανάγκη που εξυπηρετεί": "Δεν υπάρχει ένα μόνο «χρυσό» μέτρο της ενεργότητας της νόσου Crohn. Ο CDAI δημιουργήθηκε (Best, National Cooperative Crohn’s Disease Study, 1976) για να ποσοτικοποιεί με τυποποιημένο τρόπο τη βαρύτητα της νόσου και την επίδρασή της στον ασθενή, κυρίως για τη σύγκριση θεραπειών σε κλινικές μελέτες.",
+      "Πότε εφαρμόζεται": "Στην αρχική εκτίμηση μιας έξαρσης, για τον ορισμό της κλινικής ύφεσης και για την παρακολούθηση της ανταπόκρισης· είναι το κλασικό πρωτεύον καταληκτικό σημείο στις κλινικές δοκιμές βιολογικών παραγόντων.",
+      "Πώς λειτουργεί": "Ο ασθενής κρατά <b>ημερολόγιο 7 ημερών</b> (κενώσεις, άλγος, ευεξία). Κάθε μία από τις 8 μεταβλητές πολλαπλασιάζεται με έναν συντελεστή βαρύτητας και τα γινόμενα αθροίζονται.",
+      "Παθοφυσιολογία": "Συνδυάζει: <b>εντερική δυσλειτουργία</b> (υδαρείς κενώσεις, ανάγκη αντιδιαρροϊκών), <b>σπλαχνικό/διατοιχωματικό άλγος</b>, <b>συστηματική φλεγμονή</b> (πυρετός, εξωεντερικές εκδηλώσεις), <b>διατιτραίνουσες επιπλοκές</b> (συρίγγια, απόστημα, μάζα), <b>χρόνια απώλεια αίματος</b> (αιματοκρίτης) και <b>δυσαπορρόφηση</b> (σωματικό βάρος)."
+    },
+    "tableTitle": "Πίνακας 1. Υπολογισμός του CDAI (8 μεταβλητές, 7 ημέρες)",
+    "columns": [
+      "#",
+      "Μεταβλητή",
+      "Βαθμολόγηση",
+      "Συντελεστής"
+    ],
+    "rows": [
+      {
+        "cells": [
+          "1",
+          "Υδαρείς / πολύ μαλακές κενώσεις",
+          "Άθροισμα του αριθμού τους στις 7 ημέρες",
+          "× 2"
+        ],
+        "level": "info"
+      },
+      {
+        "cells": [
+          "2",
+          "Κοιλιακό άλγος",
+          "<div class=\"cl\"><b>Άθροισμα 7 ημερήσιων βαθμών:</b></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>0 = κανένα</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>1 = ήπιο</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>2 = μέτριο</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>3 = σοβαρό</span></div>",
+          "× 5"
+        ],
+        "level": "info"
+      },
+      {
+        "cells": [
+          "3",
+          "Γενική ευεξία",
+          "<div class=\"cl\"><b>Άθροισμα 7 ημερήσιων βαθμών:</b></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>0 = καλή</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>1 = λίγο κάτω από το φυσιολογικό</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>2 = κακή</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>3 = πολύ κακή</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>4 = τρομερή</span></div>",
+          "× 7"
+        ],
+        "level": "info"
+      },
+      {
+        "cells": [
+          "4",
+          "Επιπλοκές",
+          "<div class=\"cl\"><b>1 βαθμός για καθεμία:</b></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>αρθρίτιδα / αρθραλγία</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ιρίτιδα / ραγοειδίτιδα</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>οζώδες ερύθημα / γαγγραινώδες πυόδερμα / αφθώδης στοματίτιδα</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ραγάδα / συρίγγιο / περιεδρικό απόστημα</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>άλλο συρίγγιο</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>πυρετός &gt; 37,8 °C την προηγούμενη εβδομάδα</span></div>",
+          "× 20"
+        ],
+        "level": "info"
+      },
+      {
+        "cells": [
+          "5",
+          "Αντιδιαρροϊκά",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Λήψη διφαινοξυλάτης</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>λοπεραμίδης ή οπιοειδών: 0 = όχι</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>1 = ναι</span></div>",
+          "× 30"
+        ],
+        "level": "info"
+      },
+      {
+        "cells": [
+          "6",
+          "Κοιλιακή μάζα",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>0 = απούσα</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>2 = αμφίβολη</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>5 = σαφής</span></div>",
+          "× 10"
+        ],
+        "level": "info"
+      },
+      {
+        "cells": [
+          "7",
+          "Αιματοκρίτης",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Άνδρες: 47 − Ht</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>Γυναίκες: 42 − Ht</span></div>",
+          "× 6"
+        ],
+        "level": "info"
+      },
+      {
+        "cells": [
+          "8",
+          "Σωματικό βάρος",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>100 × (1 − πραγματικό / πρότυπο βάρος)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>μπορεί να είναι αρνητικό</span></div>",
+          "× 1"
+        ],
+        "level": "info"
+      }
+    ],
+    "extraTables": [
+      {
+        "title": "Πίνακας 2. Κατηγορίες βαρύτητας",
+        "columns": [
+          "Κατηγορία",
+          "CDAI",
+          "Κλινική εικόνα (ACG)"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Ύφεση",
+              "&lt; 150",
+              "Ασυμπτωματικός, χωρίς φλεγμονώδη επακόλουθα. Αν χρειάζεται στεροειδή για να μένει έτσι → «στεροειδοεξαρτώμενος», όχι σε ύφεση."
+            ],
+            "level": "ok"
+          },
+          {
+            "cells": [
+              "Ήπια–μέτρια",
+              "150–219",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Περιπατητικός</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>τρώει και πίνει</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>χωρίς αφυδάτωση</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>υψηλό πυρετό</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ευαισθησία</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>μάζα</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>απόφραξη ή απώλεια βάρους &gt; 10%</span></div>"
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "Μέτρια–βαριά",
+              "220–449",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Αποτυχία θεραπείας ήπιας νόσου ή πυρετός</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>σημαντική απώλεια βάρους</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>άλγος/ευαισθησία</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>διαλείπουσα ναυτία ή έμετος (χωρίς απόφραξη)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>σημαντική αναιμία</span></div>"
+            ],
+            "level": "warn"
+          },
+          {
+            "cells": [
+              "Βαριά / κεραυνοβόλος",
+              "&gt; 450",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Επίμονα συμπτώματα παρά τα στεροειδή</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>υψηλός πυρετός</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>έμετοι</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>απόφραξη</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>περιτοναϊσμός</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>καχεξία ή απόστημα</span></div>"
+            ],
+            "level": "danger"
+          },
+          {
+            "cells": [
+              "Ανταπόκριση",
+              "μείωση ≥ 70 (ή ≥ 100)",
+              "Το συνήθες κριτήριο αποτελεσματικότητας στις κλινικές μελέτες."
+            ],
+            "level": "info"
+          }
+        ]
+      },
+      {
+        "title": "Πίνακας 3. Αποτελέσματα θεραπειών ανά βαρύτητα",
+        "columns": [
+          "Βαρύτητα",
+          "Δεδομένα",
+          "Χειρισμός"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Ήπια–μέτρια (150–219)",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>βουδεσονίδη 9 mg: ανώτερη του εικονικού φαρμάκου και της μεσαλαζίνης στον ειλεό/δεξιό κόλον</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>σουλφασαλαζίνη: ύφεση ~50% στην κολική νόσο</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Βουδεσονίδη (υψηλός ηπατικός μεταβολισμός πρώτης διόδου → λιγότερες συστηματικές ανεπιθύμητες ενέργειες)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>αποτυχία → πρεδνιζολόνη.</span></div>"
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "Μέτρια–βαριά (220–449)",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>πρεδνιζολόνη: ύφεση 50%–70% σε 8–17 εβδομάδες</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>infliximab 5 mg/kg:</span></div><div class=\"cb l1\"><span class=\"mk\">○</span><span>ανταπόκριση ~60%</span></div><div class=\"cb l1\"><span class=\"mk\">○</span><span>ύφεση ~40% στις 4 εβδομάδες</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>θειοπουρίνες: ύφεση χωρίς στεροειδή ~35%–40% (δράση σε ~16 εβδομάδες)</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Στεροειδή μόνο για επαγωγή (μείωση σε 2–4 μήνες, DEXA, ασβέστιο/βιταμίνη D)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>συνδυασμός anti-TNF + αζαθειοπρίνη ανώτερος της μονοθεραπείας (SONIC).</span></div>"
+            ],
+            "level": "warn"
+          },
+          {
+            "cells": [
+              "Βαριά (&gt; 450)",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>υψηλός κίνδυνος αποστήματος ή διάτρησης</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Νοσηλεία</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>CT/MRI</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>παροχέτευση αποστήματος πριν από IV στεροειδή (υδροκορτιζόνη 100 mg × 3–4) ή βιολογικό</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>θρεπτική υποστήριξη</span></div>"
+            ],
+            "level": "danger"
+          }
+        ]
+      }
+    ],
+    "algorithms": [
+      {
+        "caption": "<b>Αλγόριθμος 1.</b> Η κατηγορία του CDAI κατευθύνει την αρχική αγωγή· κάθε κλιμάκωση προϋποθέτει αποκλεισμό αποστήματος ή λοίμωξης.",
+        "abbreviations": [
+          {
+            "abbr": "CDAI",
+            "full": "δείκτης ενεργότητας της νόσου Crohn (Crohn’s Disease Activity Index)"
+          },
+          {
+            "abbr": "CRP",
+            "full": "C-αντιδρώσα πρωτεΐνη"
+          },
+          {
+            "abbr": "CT",
+            "full": "αξονική τομογραφία (computed tomography)"
+          },
+          {
+            "abbr": "MRE",
+            "full": "εντερογραφία με μαγνητική τομογραφία (MR enterography)"
+          },
+          {
+            "abbr": "MRI",
+            "full": "μαγνητική τομογραφία"
+          },
+          {
+            "abbr": "SONIC",
+            "full": "μελέτη infliximab, αζαθειοπρίνης ή συνδυασμού στη νόσο Crohn (Study of Biologic and Immunomodulator Naive Patients in Crohn’s Disease)"
+          },
+          {
+            "abbr": "TNF",
+            "full": "παράγοντας νέκρωσης όγκων (tumor necrosis factor)"
+          }
+        ]
+      }
+    ],
+    "images": [
+      {
+        "file": "images/LE02_CHART_01.png",
+        "kind": "γράφημα",
+        "caption": "Γράφημα 1. Παράδειγμα κατανομής 368 μονάδων σε μέτρια έξαρση: οι κενώσεις, το άλγος και η ευεξία (υποκειμενικά στοιχεία) δίνουν σχεδόν τα τρία τέταρτα της βαθμολογίας."
+      },
+      {
+        "file": "images/LE02_DIAG_01.png",
+        "kind": "αλγόριθμος",
+        "caption": "Αλγόριθμος 1. Η κατηγορία του CDAI κατευθύνει την αρχική αγωγή· κάθε κλιμάκωση προϋποθέτει αποκλεισμό αποστήματος ή λοίμωξης."
+      },
+      {
+        "file": "images/LE02_PHOTO_01.jpg",
+        "kind": "εικόνα",
+        "caption": "Οζώδες ερύθημα σε έξαρση νόσου Crohn.",
+        "analysis": "Ερυθροϊώδη, επώδυνα, υποδόρια οζίδια στην πρόσθια επιφάνεια της κνήμης και στη ραχιαία του άκρου ποδός. Ακολουθεί την ενεργότητα της εντερικής φλεγμονής και υποχωρεί με τη θεραπεία της. Στον CDAI (δείκτης ενεργότητας της νόσου Crohn, Crohn’s Disease Activity Index) μετρά 1 επιπλοκή (= 20 μονάδες).",
+        "source": {
+          "authors": "Townsend CM Jr, Beauchamp RD, Evers BM, Mattox KL (eds)",
+          "title": "Sabiston Textbook of Surgery: The Biological Basis of Modern Surgical Practice",
+          "journal": "21η έκδ. Philadelphia: Elsevier",
+          "year": "2022",
+          "doi": null,
+          "license": "© του εκδότη — αναπαραγωγή μόνο για προσωπική μελέτη, όχι για αναδιανομή",
+          "link": "",
+          "original": "FIG. 52.32"
+        }
+      },
+      {
+        "file": "images/LE02_PHOTO_02.jpg",
+        "kind": "εικόνα",
+        "caption": "Γαγγραινώδες πυόδερμα δίπλα σε τελική ειλεοστομία.",
+        "analysis": "Επώδυνο έλκος με υπονομευμένα, ιώδη χείλη δίπλα στη στομία. Σε αντίθεση με το οζώδες ερύθημα, μπορεί να μην ακολουθεί την εντερική ενεργότητα. Στον CDAI (δείκτης ενεργότητας της νόσου Crohn, Crohn’s Disease Activity Index) μετρά στην ίδια κατηγορία με το οζώδες ερύθημα και την αφθώδη στοματίτιδα.",
+        "source": {
+          "authors": "Townsend CM Jr, Beauchamp RD, Evers BM, Mattox KL (eds)",
+          "title": "Sabiston Textbook of Surgery: The Biological Basis of Modern Surgical Practice",
+          "journal": "21η έκδ. Philadelphia: Elsevier",
+          "year": "2022",
+          "doi": null,
+          "license": "© του εκδότη — αναπαραγωγή μόνο για προσωπική μελέτη, όχι για αναδιανομή",
+          "link": "",
+          "original": "FIG. 52.33"
+        }
+      },
+      {
+        "file": "images/LE02_PHOTO_03.jpg",
+        "kind": "εικόνα",
+        "caption": "Οζώδες ερύθημα και στις δύο κνήμες ασθενούς με νόσο Crohn.",
+        "analysis": "Διάχυτη, συμμετρική κατανομή των οζιδίων. Συνυπάρχει συχνά με αρθραλγία των μεγάλων αρθρώσεων — δεύτερη επιπλοκή του CDAI (δείκτης ενεργότητας της νόσου Crohn, Crohn’s Disease Activity Index).",
+        "source": {
+          "authors": "Townsend CM Jr, Beauchamp RD, Evers BM, Mattox KL (eds)",
+          "title": "Sabiston Textbook of Surgery: The Biological Basis of Modern Surgical Practice",
+          "journal": "21η έκδ. Philadelphia: Elsevier",
+          "year": "2022",
+          "doi": null,
+          "license": "© του εκδότη — αναπαραγωγή μόνο για προσωπική μελέτη, όχι για αναδιανομή",
+          "link": "",
+          "original": "FIG. 50.19"
+        }
+      },
+      {
+        "file": "images/LE02_TAB_01.png",
+        "kind": "πίνακας",
+        "caption": "Πίνακας 1. Υπολογισμός του CDAI (8 μεταβλητές, 7 ημέρες)"
+      },
+      {
+        "file": "images/LE02_TAB_02.png",
+        "kind": "πίνακας",
+        "caption": "Πίνακας 2. Κατηγορίες βαρύτητας"
+      },
+      {
+        "file": "images/LE02_TAB_03.png",
+        "kind": "πίνακας",
+        "caption": "Πίνακας 3. Αποτελέσματα θεραπειών ανά βαρύτητα"
+      }
+    ],
+    "pearl": "<ul style='margin:6px 0 0 18px;padding:0;'><li style='margin:4px 0;'><b>CDAI < 150 με στεροειδή ≠ ύφεση</b> (στεροειδοεξάρτηση).</li><li style='margin:4px 0;'>Ο CDAI <b>υπερεκτιμά</b> τη νόσο όταν συνυπάρχει ευερέθιστο έντερο, χολική διάρροια μετά από ειλεοτυφλεκτομή ή ινώδης στένωση.</li><li style='margin:4px 0;'>Πάντα <b>αντικειμενική επιβεβαίωση</b>: καλπροτεκτίνη, CRP (C-αντιδρώσα πρωτεΐνη), ενδοσκόπηση ή MRE (εντερογραφία με μαγνητική τομογραφία, MR enterography).</li></ul>",
+    "verification": [
+      {
+        "type": "ok",
+        "text": "Οι 8 μεταβλητές και οι συντελεστές (×2, ×5, ×7, ×20, ×30, ×10, ×6, ×1) και τα όρια 150 / 220 / 450: σύμφωνα με τη δημοσίευση των Best και συν. (1976)."
+      },
+      {
+        "type": "fix",
+        "text": "Κοιλιακή μάζα: οι πηγές ανέφεραν δύο κλίμακες (0/2/5 και 0/0,4/1)· η αρχική είναι <b>0/2/5 με συντελεστή ×10</b>."
+      },
+      {
+        "type": "note",
+        "text": "Το γράφημα είναι ενδεικτικό παράδειγμα υπολογισμού, όχι δεδομένα μελέτης."
+      }
+    ],
+    "sources": [
+      "Best WR, Becktel JM, Singleton JW, Kern F Jr. Development of a Crohn’s disease activity index. Gastroenterology 1976;70:439–44.",
+      "Lichtenstein GR, et al. ACG Clinical Guideline: Management of Crohn’s disease in adults. Am J Gastroenterol 2018;113:481–517.",
+      "Colombel JF, et al. Infliximab, azathioprine, or combination therapy for Crohn’s disease (SONIC). N Engl J Med 2010;362:1383–95.",
+      "Sabiston Textbook of Surgery, 21η έκδ., κεφ. 50 και 52."
+    ],
+    "richHtml": true
+  },
+  {
+    "id": "LE03",
+    "order": 3,
+    "specialty": "surgery",
+    "organ": "Λεπτό έντερο",
+    "organIcon": "fa-kit-medical",
+    "disease": "Νόσος Crohn",
+    "title": "Δείκτης Harvey–Bradshaw (HBI)",
+    "subtitle": "Harvey–Bradshaw Index — απλός δείκτης κλινικής ενεργότητας της νόσου Crohn (Harvey & Bradshaw, 1980)",
+    "tags": [
+      "ΙΦΝΕ",
+      "Νόσος Crohn",
+      "Κλινική ενεργότητα",
+      "Ιατρείο"
+    ],
+    "tag": "ΙΦΝΕ · Νόσος Crohn",
+    "summary": "Ο <b>HBI</b> (δείκτης Harvey–Bradshaw, Harvey–Bradshaw Index) είναι η «απλή» εκδοχή του CDAI (δείκτης ενεργότητας της νόσου Crohn, Crohn’s Disease Activity Index): <b>5 παράμετροι ενός μόνο 24ώρου</b>, χωρίς ημερολόγιο και χωρίς εργαστηριακά. <b>< 5 ύφεση · 5–7 ήπια · 8–16 μέτρια · > 16 βαριά</b>. <b>Μείωση ≥ 3</b> = κλινική ανταπόκριση. Συσχετίζεται καλά με τον CDAI (HBI 3–4 ≈ CDAI 150).",
+    "intro": {
+      "Ανάγκη που εξυπηρετεί": "Ο CDAI χρειάζεται ημερολόγιο 7 ημερών, αιματοκρίτη και πρότυπο βάρος — δύσκολο στην καθημερινή πράξη. Οι Harvey και Bradshaw (Lancet 1980) πρότειναν έναν δείκτη που υπολογίζεται στο κρεβάτι του ασθενούς σε ένα λεπτό.",
+      "Πότε εφαρμόζεται": "Σε κάθε επίσκεψη στο ιατρείο ή στον θάλαμο, για να κατατάξει την έξαρση και να παρακολουθήσει την ανταπόκριση· χρησιμοποιείται και σε μελέτες ως δευτερεύον καταληκτικό σημείο.",
+      "Πώς λειτουργεί": "Αθροίζει 5 παραμέτρους της <b>προηγούμενης ημέρας</b>: γενική ευεξία, κοιλιακό άλγος, αριθμός υδαρών κενώσεων, κοιλιακή μάζα και επιπλοκές.",
+      "Παθοφυσιολογία": "Ο αριθμός των υδαρών κενώσεων αντανακλά τη βλεννογονική φλεγμονή και τη δυσαπορρόφηση· το άλγος και η μάζα τη διατοιχωματική και μεσεντέρια φλεγμονή (φλέγμονας, απόστημα)· οι επιπλοκές τη συστηματική και τη διατιτραίνουσα νόσο."
+    },
+    "tableTitle": "Πίνακας 1. Βαθμολόγηση του HBI (προηγούμενες 24 ώρες)",
+    "columns": [
+      "Παράμετρος",
+      "Βαθμολόγηση"
+    ],
+    "rows": [
+      {
+        "cells": [
+          "1. Γενική ευεξία",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>0 = πολύ καλή</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>1 = λίγο κάτω από το φυσιολογικό</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>2 = κακή</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>3 = πολύ κακή</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>4 = τρομερή</span></div>"
+        ],
+        "level": "info"
+      },
+      {
+        "cells": [
+          "2. Κοιλιακό άλγος",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>0 = κανένα</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>1 = ήπιο</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>2 = μέτριο</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>3 = σοβαρό</span></div>"
+        ],
+        "level": "info"
+      },
+      {
+        "cells": [
+          "3. Υδαρείς ή μαλακές κενώσεις",
+          "1 βαθμός ανά κένωση της προηγούμενης ημέρας"
+        ],
+        "level": "info"
+      },
+      {
+        "cells": [
+          "4. Κοιλιακή μάζα",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>0 = καμία</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>1 = αμφίβολη</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>2 = σαφής</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>3 = σαφής και ευαίσθητη</span></div>"
+        ],
+        "level": "info"
+      },
+      {
+        "cells": [
+          "5. Επιπλοκές",
+          "<div class=\"cl\"><b>1 βαθμός για καθεμία:</b></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>αρθραλγία</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ραγοειδίτιδα</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>οζώδες ερύθημα</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>αφθώδη έλκη στόματος</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>γαγγραινώδες πυόδερμα</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ραγάδα δακτυλίου</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>νέο συρίγγιο</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>απόστημα</span></div>"
+        ],
+        "level": "info"
+      }
+    ],
+    "extraTables": [
+      {
+        "title": "Πίνακας 2. Κατώφλια βαρύτητας και αντιστοιχία με τον CDAI",
+        "columns": [
+          "Κατηγορία",
+          "HBI",
+          "Αντιστοιχία CDAI",
+          "Ερμηνεία"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Ύφεση",
+              "&lt; 5",
+              "&lt; 150",
+              "Ο ασθενής δεν πρέπει να παίρνει στεροειδή για να θεωρείται σε ύφεση."
+            ],
+            "level": "ok"
+          },
+          {
+            "cells": [
+              "Ήπια",
+              "5–7",
+              "150–219",
+              "Αγωγή εξωτερικού ιατρείου."
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "Μέτρια",
+              "8–16",
+              "220–450",
+              "Κλιμάκωση αγωγής μετά από αποκλεισμό λοίμωξης."
+            ],
+            "level": "warn"
+          },
+          {
+            "cells": [
+              "Βαριά",
+              "&gt; 16",
+              "&gt; 450",
+              "Νοσηλεία και αναζήτηση επιπλοκών."
+            ],
+            "level": "danger"
+          },
+          {
+            "cells": [
+              "Ανταπόκριση",
+              "μείωση ≥ 3",
+              "μείωση ~100",
+              "Κλινικά σημαντική βελτίωση."
+            ],
+            "level": "info"
+          }
+        ]
+      },
+      {
+        "title": "Πίνακας 3. Αποτελέσματα και χειρισμός",
+        "columns": [
+          "Παράμετρος",
+          "Δεδομένα",
+          "Χειρισμός"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Συσχέτιση με CDAI",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Υψηλή συσχέτιση (r ≈ 0,9 στην αρχική μελέτη)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>HBI 3–4 ≈ CDAI 150</span></div>",
+              "Ο HBI μπορεί να αντικαταστήσει τον CDAI στην καθημερινή πράξη."
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "Επαγωγή και συντήρηση",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>πρεδνιζολόνη: ύφεση 50%–70%</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>θειοπουρίνες: ύφεση χωρίς στεροειδή ~35%–40%</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>infliximab:</span></div><div class=\"cb l1\"><span class=\"mk\">○</span><span>ανταπόκριση ~60%</span></div><div class=\"cb l1\"><span class=\"mk\">○</span><span>ύφεση ~40% στις 4 εβδομάδες</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Στεροειδή μόνο για επαγωγή</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>συνδυασμός anti-TNF + αζαθειοπρίνη στη μέτρια–βαριά νόσο.</span></div>"
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "Χειρουργείο και στενώσεις",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>χειρουργείο σε όλη τη ζωή: ~80% στη νόσο του λεπτού εντέρου</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>διαστολή στενώσεων ≤ 4 cm: διάτρηση έως ~10%</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Συντηρητική εκτομή ή πλαστική στενώσεων</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>EUA και seton πριν από anti-TNF σε περιεδρικά συρίγγια.</span></div>"
+            ],
+            "level": "warn"
+          }
+        ]
+      }
+    ],
+    "algorithms": [
+      {
+        "caption": "<b>Αλγόριθμος 1.</b> Ο HBI κατατάσσει γρήγορα την έξαρση· οι αποφάσεις κλιμάκωσης επιβεβαιώνονται με CRP (C-αντιδρώσα πρωτεΐνη), καλπροτεκτίνη και απεικόνιση.",
+        "abbreviations": [
+          {
+            "abbr": "CDAI",
+            "full": "δείκτης ενεργότητας της νόσου Crohn (Crohn’s Disease Activity Index)"
+          },
+          {
+            "abbr": "CMV",
+            "full": "κυτταρομεγαλοϊός (cytomegalovirus)"
+          },
+          {
+            "abbr": "CRP",
+            "full": "C-αντιδρώσα πρωτεΐνη"
+          },
+          {
+            "abbr": "CT",
+            "full": "αξονική τομογραφία (computed tomography)"
+          },
+          {
+            "abbr": "HBI",
+            "full": "δείκτης Harvey–Bradshaw (Harvey–Bradshaw Index)"
+          },
+          {
+            "abbr": "MRI",
+            "full": "μαγνητική τομογραφία"
+          }
+        ]
+      }
+    ],
+    "images": [
+      {
+        "file": "images/LE03_DIAG_01.png",
+        "kind": "αλγόριθμος",
+        "caption": "Αλγόριθμος 1. Ο HBI κατατάσσει γρήγορα την έξαρση· οι αποφάσεις κλιμάκωσης επιβεβαιώνονται με CRP (C-αντιδρώσα πρωτεΐνη), καλπροτεκτίνη και απεικόνιση."
+      },
+      {
+        "file": "images/LE03_PHOTO_01.jpg",
+        "kind": "εικόνα",
+        "caption": "Αξονική τομογραφία ασθενούς με νόσο Crohn και ψηλαφητή μάζα στον δεξιό λαγόνιο βόθρο.",
+        "analysis": "Παχυσμένες, συγκολλημένες έλικες του άπω ειλεού με διάταση των εγγύτερων ελίκων. Η «κοιλιακή μάζα» του HBI (δείκτης Harvey–Bradshaw, Harvey–Bradshaw Index) αντιστοιχεί συνήθως σε τέτοιο φλεγμονώδες συσσώρευμα ελίκων και μεσεντερίου (φλέγμονα) ή σε απόστημα· όταν είναι σαφής και ευαίσθητη (3 βαθμοί), χρειάζεται απεικόνιση πριν από κάθε ανοσοκαταστολή.",
+        "source": {
+          "authors": "Townsend CM Jr, Beauchamp RD, Evers BM, Mattox KL (eds)",
+          "title": "Sabiston Textbook of Surgery: The Biological Basis of Modern Surgical Practice",
+          "journal": "21η έκδ. Philadelphia: Elsevier",
+          "year": "2022",
+          "doi": null,
+          "license": "© του εκδότη — αναπαραγωγή μόνο για προσωπική μελέτη, όχι για αναδιανομή",
+          "link": "",
+          "original": "FIG. 50.22"
+        }
+      },
+      {
+        "file": "images/LE03_TAB_01.png",
+        "kind": "πίνακας",
+        "caption": "Πίνακας 1. Βαθμολόγηση του HBI (προηγούμενες 24 ώρες)"
+      },
+      {
+        "file": "images/LE03_TAB_02.png",
+        "kind": "πίνακας",
+        "caption": "Πίνακας 2. Κατώφλια βαρύτητας και αντιστοιχία με τον CDAI"
+      },
+      {
+        "file": "images/LE03_TAB_03.png",
+        "kind": "πίνακας",
+        "caption": "Πίνακας 3. Αποτελέσματα και χειρισμός"
+      }
+    ],
+    "pearl": "<ul style='margin:6px 0 0 18px;padding:0;'><li style='margin:4px 0;'><b>HBI υψηλός + φυσιολογική καλπροτεκτίνη</b> → σκέψου ευερέθιστο έντερο, χολική διάρροια ή ινώδη στένωση.</li><li style='margin:4px 0;'>Πριν από κλιμάκωση: <b>αποκλεισμός φυματίωσης</b> (μιμείται τη νόσο Crohn και αναζωπυρώνεται με anti-TNF [παράγοντας νέκρωσης όγκων, tumor necrosis factor]), C. difficile και CMV (κυτταρομεγαλοϊός, cytomegalovirus).</li><li style='margin:4px 0;'>Η <b>διακοπή του καπνίσματος</b> είναι από τις πιο αποτελεσματικές «θεραπείες» συντήρησης.</li></ul>",
+    "verification": [
+      {
+        "type": "ok",
+        "text": "Οι 5 παράμετροι και τα κατώφλια < 5 / 5–7 / 8–16 / > 16: σύμφωνα με τη δημοσίευση των Harvey & Bradshaw (1980) και την επικύρωση των Vermeire και συν. (2010)."
+      },
+      {
+        "type": "add",
+        "text": "Ο αναλυτικός πίνακας βαθμολόγησης και η αντιστοιχία με τον CDAI προστέθηκαν από τη βιβλιογραφία, επειδή οι πηγές του σημειωματαρίου τον περιέγραφαν μόνο γενικά."
+      }
+    ],
+    "sources": [
+      "Harvey RF, Bradshaw JM. A simple index of Crohn’s-disease activity. Lancet 1980;1:514.",
+      "Vermeire S, et al. Correlation between the Crohn’s disease activity and Harvey–Bradshaw indices in assessing Crohn’s disease severity. Clin Gastroenterol Hepatol 2010;8:357–63.",
+      "Sabiston Textbook of Surgery, 21η έκδ., κεφ. 50."
+    ],
+    "richHtml": true
+  },
+  {
+    "id": "LE04",
+    "order": 4,
+    "specialty": "surgery",
+    "organ": "Λεπτό έντερο",
+    "organIcon": "fa-kit-medical",
+    "disease": "Νόσος Crohn",
+    "title": "Απλή Ενδοσκοπική Κλίμακα για τη Νόσο Crohn (SES-CD)",
+    "subtitle": "Simple Endoscopic Score for Crohn’s Disease — Daperno και συν., 2004",
+    "tags": [
+      "ΙΦΝΕ",
+      "Νόσος Crohn",
+      "Ενδοσκόπηση",
+      "Treat-to-target"
+    ],
+    "tag": "ΙΦΝΕ · Νόσος Crohn",
+    "summary": "Η <b>SES-CD</b> (απλή ενδοσκοπική κλίμακα για τη νόσο Crohn, Simple Endoscopic Score for Crohn’s Disease) βαθμολογεί <b>4 ενδοσκοπικά ευρήματα</b> (μέγεθος ελκών, επιφάνεια με έλκη, προσβεβλημένη επιφάνεια, στένωση) σε <b>5 τμήματα</b> του ειλεού και του κόλου, με 0–3 βαθμούς το καθένα (σύνολο 0–56). <b>0–2 ύφεση · 3–6 ήπια · 7–15 μέτρια · ≥ 16 βαριά</b>. Είναι απλούστερη από τη CDEIS (ενδοσκοπικός δείκτης βαρύτητας της νόσου Crohn, Crohn’s Disease Endoscopic Index of Severity) και η κλίμακα που χρησιμοποιείται σήμερα για τον στόχο της <b>ενδοσκοπικής επούλωσης</b>.",
+    "intro": {
+      "Ανάγκη που εξυπηρετεί": "Τα συμπτώματα (CDAI [δείκτης ενεργότητας της νόσου Crohn, Crohn’s Disease Activity Index], HBI [δείκτης Harvey–Bradshaw, Harvey–Bradshaw Index]) δεν συμβαδίζουν με τη φλεγμονή του βλεννογόνου. Η ενδοσκοπική επούλωση προβλέπει λιγότερες εξάρσεις, νοσηλείες και χειρουργεία· χρειαζόταν μια αξιόπιστη αλλά απλή κλίμακα για να μετρηθεί.",
+      "Πότε εφαρμόζεται": "Στην ειλεοκολονοσκόπηση κατά τη διάγνωση, πριν και 6–12 μήνες μετά την έναρξη ή αλλαγή θεραπείας (στρατηγική treat-to-target, STRIDE-II [διεθνής πρωτοβουλία καθορισμού θεραπευτικών στόχων στις ΙΦΝΕ, Selecting Therapeutic Targets in IBD]) και ως καταληκτικό σημείο σε κλινικές μελέτες.",
+      "Πώς λειτουργεί": "Σε καθένα από τα 5 τμήματα βαθμολογούνται 4 μεταβλητές από 0 έως 3. Το άθροισμα όλων είναι η SES-CD.",
+      "Παθοφυσιολογία": "Το <b>μέγεθος και η επιφάνεια των ελκών</b> αντανακλούν το βάθος και την έκταση της βλεννογονικής καταστροφής· η <b>προσβεβλημένη επιφάνεια</b> την έκταση της φλεγμονής· η <b>στένωση</b> τη διατοιχωματική ίνωση ή το οίδημα που στενεύει τον αυλό."
+    },
+    "tableTitle": "Πίνακας 1. Οι 4 μεταβλητές της SES-CD (ανά τμήμα)",
+    "columns": [
+      "Μεταβλητή",
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "rows": [
+      {
+        "cells": [
+          "Μέγεθος ελκών",
+          "Κανένα",
+          "Αφθώδη έλκη (0,1–0,5 cm)",
+          "Μεγάλα έλκη (0,5–2 cm)",
+          "Πολύ μεγάλα έλκη (&gt; 2 cm)"
+        ],
+        "level": "info"
+      },
+      {
+        "cells": [
+          "Επιφάνεια με έλκη",
+          "Καμία",
+          "&lt; 10%",
+          "10%–30%",
+          "&gt; 30%"
+        ],
+        "level": "info"
+      },
+      {
+        "cells": [
+          "Προσβεβλημένη επιφάνεια",
+          "Καθόλου",
+          "&lt; 50%",
+          "50%–75%",
+          "&gt; 75%"
+        ],
+        "level": "info"
+      },
+      {
+        "cells": [
+          "Στένωση",
+          "Καμία",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Μία</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>διαβατή</span></div>",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Πολλαπλές</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>διαβατές</span></div>",
+          "Μη διαβατή από το ενδοσκόπιο"
+        ],
+        "level": "info"
+      }
+    ],
+    "extraTables": [
+      {
+        "title": "Πίνακας 2. Ερμηνεία",
+        "columns": [
+          "Κατηγορία",
+          "SES-CD",
+          "Σημασία"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Ενδοσκοπική ύφεση",
+              "0–2",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Στόχος της θεραπείας (STRIDE-II)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>συνδέεται με παρατεταμένη ύφεση χωρίς στεροειδή.</span></div>"
+            ],
+            "level": "ok"
+          },
+          {
+            "cells": [
+              "Ήπια",
+              "3–6",
+              "Ήπια ενεργός νόσος."
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "Μέτρια",
+              "7–15",
+              "Ένδειξη κλιμάκωσης."
+            ],
+            "level": "warn"
+          },
+          {
+            "cells": [
+              "Βαριά",
+              "≥ 16",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Εκτεταμένη ελκωτική νόσος</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>υψηλός κίνδυνος επιπλοκών.</span></div>"
+            ],
+            "level": "danger"
+          },
+          {
+            "cells": [
+              "Ενδοσκοπική ανταπόκριση",
+              "μείωση &gt; 50%",
+              "Ορισμός σε κλινικές μελέτες."
+            ],
+            "level": "info"
+          }
+        ]
+      },
+      {
+        "title": "Πίνακας 3. Αποτελέσματα και χειρισμός",
+        "columns": [
+          "Παράμετρος",
+          "Δεδομένα",
+          "Χειρισμός"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Αξιοπιστία",
+              "Πολύ υψηλή συσχέτιση με τη CDEIS (r ≈ 0,92) και καλή συμφωνία μεταξύ ενδοσκόπων",
+              "Προτιμάται της CDEIS στην πράξη λόγω απλότητας."
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "Συσχέτιση με απεικόνιση",
+              "Καλή συσχέτιση με MRE (δείκτης MaRIA) και υπερηχογράφημα (πάχος τοιχώματος)",
+              "Η απεικόνιση συμπληρώνει την ενδοσκόπηση στις κεντρικές έλικες."
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "Επούλωση βλεννογόνου",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Η ενδοσκοπική ύφεση προβλέπει λιγότερες εξάρσεις</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>νοσηλείες και χειρουργεία</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Στόχος θεραπείας κατά STRIDE-II</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>επανεκτίμηση σε 6–12 μήνες.</span></div>"
+            ],
+            "level": "ok"
+          }
+        ]
+      }
+    ],
+    "algorithms": [
+      {
+        "caption": "<b>Αλγόριθμος 1.</b> Η SES-CD στη στρατηγική treat-to-target: κλιμάκωση έως ότου επιτευχθεί ενδοσκοπική ύφεση.",
+        "abbreviations": [
+          {
+            "abbr": "SES-CD",
+            "full": "απλή ενδοσκοπική κλίμακα για τη νόσο Crohn (Simple Endoscopic Score for Crohn’s Disease)"
+          }
+        ]
+      }
+    ],
+    "images": [
+      {
+        "file": "images/LE04_CHART_01.png",
+        "kind": "γράφημα",
+        "caption": "Γράφημα 1. Οι κατηγορίες της SES-CD· η κλίμακα φτάνει θεωρητικά ως 56 (ως 11 για τη στένωση, επειδή «μη διαβατή» στένωση σε ένα τμήμα δεν επιτρέπει τη βαθμολόγηση των υπολοίπων)."
+      },
+      {
+        "file": "images/LE04_DIAG_01.png",
+        "kind": "αλγόριθμος",
+        "caption": "Αλγόριθμος 1. Η SES-CD στη στρατηγική treat-to-target: κλιμάκωση έως ότου επιτευχθεί ενδοσκοπική ύφεση."
+      },
+      {
+        "file": "images/LE04_PHOTO_01.jpg",
+        "kind": "εικόνα",
+        "caption": "Μέγεθος ελκών = 1: πολλαπλά αφθώδη έλκη.",
+        "analysis": "Μικρά (&lt; 0,5 cm), στρογγυλά έλκη με λευκή βάση και ερυθρή άλω, σε κατά τα άλλα φυσιολογικό βλεννογόνο, κοντά σε αναστόμωση. Αντιστοιχούν σε 1 βαθμό στο «μέγεθος ελκών».",
+        "source": {
+          "authors": "Classen M, Tytgat GNJ, Lightdale CJ (eds)",
+          "title": "Gastroenterological Endoscopy",
+          "journal": "2η έκδ. Stuttgart: Thieme",
+          "year": "2010",
+          "doi": null,
+          "license": "© του εκδότη — αναπαραγωγή μόνο για προσωπική μελέτη, όχι για αναδιανομή",
+          "link": "",
+          "original": "Fig. 48.24"
+        }
+      },
+      {
+        "file": "images/LE04_PHOTO_02.jpg",
+        "kind": "εικόνα",
+        "caption": "Μέγεθος ελκών = 3: μεγάλο, ανώμαλο έλκος.",
+        "analysis": "Εκτεταμένο, ακανόνιστο έλκος (&gt; 2 cm) με ινώδες επίχρισμα· η επιφάνεια με έλκη ξεπερνά το 30% του τμήματος. Αντιστοιχεί σε 3 + 3 βαθμούς στις δύο πρώτες μεταβλητές.",
+        "source": {
+          "authors": "Classen M, Tytgat GNJ, Lightdale CJ (eds)",
+          "title": "Gastroenterological Endoscopy",
+          "journal": "2η έκδ. Stuttgart: Thieme",
+          "year": "2010",
+          "doi": null,
+          "license": "© του εκδότη — αναπαραγωγή μόνο για προσωπική μελέτη, όχι για αναδιανομή",
+          "link": "",
+          "original": "Fig. 48.19"
+        }
+      },
+      {
+        "file": "images/LE04_PHOTO_03.jpg",
+        "kind": "εικόνα",
+        "caption": "Βαριά νόσος με εικόνα «πλακόστρωτου» (cobblestone).",
+        "analysis": "Επιμήκη και εγκάρσια βαθιά έλκη χωρίζουν οιδηματώδεις νησίδες βλεννογόνου. Η προσβεβλημένη επιφάνεια είναι &gt; 75% (3 βαθμοί).",
+        "source": {
+          "authors": "Classen M, Tytgat GNJ, Lightdale CJ (eds)",
+          "title": "Gastroenterological Endoscopy",
+          "journal": "2η έκδ. Stuttgart: Thieme",
+          "year": "2010",
+          "doi": null,
+          "license": "© του εκδότη — αναπαραγωγή μόνο για προσωπική μελέτη, όχι για αναδιανομή",
+          "link": "",
+          "original": "Fig. 48.22"
+        }
+      },
+      {
+        "file": "images/LE04_PHOTO_04.jpg",
+        "kind": "εικόνα",
+        "caption": "Στένωση με εξέλκωση.",
+        "analysis": "Στένωση του αυλού με ενεργά έλκη και αυτόματη αιμορραγία σε μακροχρόνια κολική νόσο Crohn. Αν το ενδοσκόπιο δεν περνά, η στένωση παίρνει 3 βαθμούς και τα κεντρικότερα τμήματα δεν μπορούν να βαθμολογηθούν.",
+        "source": {
+          "authors": "Classen M, Tytgat GNJ, Lightdale CJ (eds)",
+          "title": "Gastroenterological Endoscopy",
+          "journal": "2η έκδ. Stuttgart: Thieme",
+          "year": "2010",
+          "doi": null,
+          "license": "© του εκδότη — αναπαραγωγή μόνο για προσωπική μελέτη, όχι για αναδιανομή",
+          "link": "",
+          "original": "Fig. 48.20a"
+        }
+      },
+      {
+        "file": "images/LE04_TAB_01.png",
+        "kind": "πίνακας",
+        "caption": "Πίνακας 1. Οι 4 μεταβλητές της SES-CD (ανά τμήμα)"
+      },
+      {
+        "file": "images/LE04_TAB_02.png",
+        "kind": "πίνακας",
+        "caption": "Πίνακας 2. Ερμηνεία"
+      },
+      {
+        "file": "images/LE04_TAB_03.png",
+        "kind": "πίνακας",
+        "caption": "Πίνακας 3. Αποτελέσματα και χειρισμός"
+      }
+    ],
+    "pearl": "<ul style='margin:6px 0 0 18px;padding:0;'><li style='margin:4px 0;'>Η SES-CD <b>υποεκτιμά</b> τη νόσο του λεπτού εντέρου πέρα από τον τελικό ειλεό → κάψουλα (Lewis) ή MRE (εντερογραφία με μαγνητική τομογραφία, MR enterography).</li><li style='margin:4px 0;'>Τα <b>αφθώδη έλκη</b> μετρούν (1 βαθμός)· το απλό ερύθημα όχι.</li><li style='margin:4px 0;'>Μετεγχειρητικά δεν χρησιμοποιείται η SES-CD αλλά η <b>Rutgeerts</b>.</li></ul>",
+    "verification": [
+      {
+        "type": "ok",
+        "text": "Οι 4 μεταβλητές, τα όρια ανά βαθμό και οι κατηγορίες 0–2 / 3–6 / 7–15 / ≥ 16: σύμφωνα με τους Daperno και συν. (2004) και τις μεταγενέστερες επικυρώσεις."
+      },
+      {
+        "type": "add",
+        "text": "Ο αναλυτικός πίνακας βαθμολόγησης προστέθηκε από τη βιβλιογραφία· οι πηγές του σημειωματαρίου τον περιέγραφαν συνοπτικά."
+      }
+    ],
+    "sources": [
+      "Daperno M, et al. Development and validation of a new, simplified endoscopic activity score for Crohn’s disease: the SES-CD. Gastrointest Endosc 2004;60:505–12.",
+      "Turner D, et al. STRIDE-II. Gastroenterology 2021;160:1570–83.",
+      "Classen M, Tytgat GNJ, Lightdale CJ. Gastroenterological Endoscopy, 2η έκδ., κεφ. 48."
+    ],
+    "richHtml": true
+  },
+  {
+    "id": "LE05",
+    "order": 5,
+    "specialty": "surgery",
+    "organ": "Λεπτό έντερο",
+    "organIcon": "fa-kit-medical",
+    "disease": "Νόσος Crohn",
+    "title": "Ενδοσκοπική Κλίμακα Rutgeerts",
+    "subtitle": "Βαθμολόγηση της μετεγχειρητικής ενδοσκοπικής υποτροπής της νόσου Crohn — Rutgeerts και συν., 1990 (και τροποποίηση i2a/i2b)",
+    "tags": [
+      "ΙΦΝΕ",
+      "Νόσος Crohn",
+      "Μετεγχειρητική υποτροπή",
+      "Ειλεοκολική αναστόμωση"
+    ],
+    "tag": "ΙΦΝΕ · Νόσος Crohn",
+    "summary": "Μετά από ειλεοτυφλική εκτομή η νόσος <b>ξαναεμφανίζεται πρώτα ενδοσκοπικά</b> στον νεοτελικό ειλεό, μήνες ή χρόνια πριν από τα συμπτώματα. Η <b>Rutgeerts</b> βαθμολογεί τις βλάβες από <b>i0 έως i4</b>: <b>i0–i1 = ύφεση</b>, <b>≥ i2 = υποτροπή</b>, <b>i3–i4 = σοβαρή υποτροπή</b> με κλινική υποτροπή στη μεγάλη πλειονότητα μέσα σε λίγα χρόνια. Η <b>κολονοσκόπηση στους 6 μήνες</b> (POCER [μελέτη μετεγχειρητικής υποτροπής της νόσου Crohn, Post-Operative Crohn’s Endoscopic Recurrence]) κατευθύνει την κλιμάκωση.",
+    "intro": {
+      "Ανάγκη που εξυπηρετεί": "Η χειρουργική εκτομή δεν θεραπεύει τη νόσο Crohn. Χωρίς προφύλαξη, ενδοσκοπική υποτροπή εμφανίζεται στο 70%–90% μέσα σε 1 έτος, ενώ κλινική υποτροπή στο 20%–25% ανά έτος. Χρειαζόταν μια κλίμακα που να εντοπίζει νωρίς την υποτροπή και να προβλέπει την πορεία.",
+      "Πότε εφαρμόζεται": "Σε κολονοσκόπηση <b>6–12 μήνες</b> μετά από ειλεοτυφλική εκτομή με ειλεοκολική αναστόμωση (και κατόπιν ανά 1–3 έτη ή όταν εμφανιστούν συμπτώματα).",
+      "Πώς λειτουργεί": "Εξετάζεται ο <b>νεοτελικός ειλεός</b> αμέσως κεντρικά της αναστόμωσης και η ίδια η αναστόμωση· ο αριθμός, το μέγεθος και η κατανομή των αφθωδών βλαβών και ελκών καθορίζουν τον βαθμό i0–i4.",
+      "Παθοφυσιολογία": "Η επαφή του νεοτελικού ειλεού με το περιεχόμενο του κόλου (βακτηριακά αντιγόνα, χολικά οξέα) πυροδοτεί ξανά την ανοσιακή απάντηση. Πρώτες εμφανίζονται <b>αφθώδεις βλάβες</b> πάνω σε λεμφοζίδια, που συρρέουν σε <b>μεγαλύτερα έλκη</b> και, με τη διατοιχωματική φλεγμονή, οδηγούν σε <b>ίνωση και στένωση</b> της αναστόμωσης."
+    },
+    "tableTitle": "Πίνακας 1. Κλίμακα Rutgeerts (με την τροποποίηση i2a / i2b)",
+    "columns": [
+      "Βαθμός",
+      "Ενδοσκοπικά ευρήματα",
+      "Ερμηνεία"
+    ],
+    "rows": [
+      {
+        "cells": [
+          "i0",
+          "Καμία βλάβη στον νεοτελικό ειλεό",
+          "Ενδοσκοπική ύφεση"
+        ],
+        "level": "ok"
+      },
+      {
+        "cells": [
+          "i1",
+          "≤ 5 αφθώδεις βλάβες",
+          "Ενδοσκοπική ύφεση"
+        ],
+        "level": "ok"
+      },
+      {
+        "cells": [
+          "i2",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>&gt; 5 αφθώδεις βλάβες με φυσιολογικό βλεννογόνο ανάμεσα</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ή διάσπαρτες μεγαλύτερες βλάβες</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ή βλάβες περιορισμένες στην αναστόμωση (&lt; 1 cm)</span></div>",
+          "Ήπια υποτροπή"
+        ],
+        "level": "info"
+      },
+      {
+        "cells": [
+          "i2a",
+          "Βλάβες <b>μόνο</b> στη γραμμή της αναστόμωσης (± στένωση της αναστόμωσης)",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Χαμηλότερος κίνδυνος</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>πιθανή ισχαιμική/μηχανική αιτία</span></div>"
+        ],
+        "level": "info"
+      },
+      {
+        "cells": [
+          "i2b",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>&gt; 5 αφθώδεις βλάβες ή μεγαλύτερες βλάβες στον νεοτελικό ειλεό</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>με φυσιολογικό βλεννογόνο ανάμεσα</span></div>",
+          "Αληθής υποτροπή στον ειλεό"
+        ],
+        "level": "warn"
+      },
+      {
+        "cells": [
+          "i3",
+          "Διάχυτη αφθώδης ειλεΐτιδα σε διάχυτα φλεγμαίνοντα βλεννογόνο",
+          "Σοβαρή υποτροπή"
+        ],
+        "level": "danger"
+      },
+      {
+        "cells": [
+          "i4",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Διάχυτη φλεγμονή με μεγάλα έλκη</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>οζίδια και/ή στένωση</span></div>",
+          "Σοβαρή υποτροπή"
+        ],
+        "level": "danger"
+      }
+    ],
+    "extraTables": [
+      {
+        "title": "Πίνακας 2. Αποτελέσματα και χειρισμός",
+        "columns": [
+          "Παράμετρος",
+          "Δεδομένα",
+          "Χειρισμός"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Φυσική ιστορία",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>ενδοσκοπική υποτροπή 70%–90% στον 1ο χρόνο χωρίς αγωγή</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>κλινική υποτροπή ~20%–25% ανά έτος</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>i3–i4: κλινική υποτροπή στη μεγάλη πλειονότητα μέσα σε 3–4 έτη</span></div>",
+              "Η πρώιμη ενδοσκόπηση εντοπίζει την υποτροπή πριν από τα συμπτώματα."
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "Παράγοντες κινδύνου",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>κάπνισμα (ο ισχυρότερος τροποποιήσιμος)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>διατιτραίνουσα νόσος (B3)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>προηγούμενη εκτομή</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>νεαρή ηλικία, περιεδρική νόσος</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Διακοπή καπνίσματος</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>προφύλαξη σε υψηλό κίνδυνο.</span></div>"
+            ],
+            "level": "warn"
+          },
+          {
+            "cells": [
+              "POCER (Lancet 2015)",
+              "Η κολονοσκόπηση στους 6 μήνες με κλιμάκωση βάσει ευρημάτων μείωσε την ενδοσκοπική υποτροπή στους 18 μήνες (49% έναντι 67%)",
+              "Ενδοσκόπηση στους 6 μήνες σε όλους τους ασθενείς."
+            ],
+            "level": "ok"
+          },
+          {
+            "cells": [
+              "Μη επεμβατικοί δείκτες",
+              "Η καλπροτεκτίνη κοπράνων (π.χ. &gt; 100–150 μg/g) και το υπερηχογράφημα έχουν καλή αρνητική προγνωστική αξία",
+              "Χρήσιμοι για τη μεσοδιάστημα παρακολούθηση."
+            ],
+            "level": "info"
+          }
+        ]
+      }
+    ],
+    "algorithms": [
+      {
+        "caption": "<b>Αλγόριθμος 1.</b> Στρατηγική βάσει της μελέτης POCER: προφύλαξη ανάλογα με τον κίνδυνο και κλιμάκωση βάσει της κολονοσκόπησης των 6 μηνών.",
+        "abbreviations": [
+          {
+            "abbr": "POCER",
+            "full": "μελέτη μετεγχειρητικής υποτροπής της νόσου Crohn (Post-Operative Crohn’s Endoscopic Recurrence)"
+          },
+          {
+            "abbr": "TNF",
+            "full": "παράγοντας νέκρωσης όγκων (tumor necrosis factor)"
+          }
+        ]
+      }
+    ],
+    "images": [
+      {
+        "file": "images/LE05_CHART_01.png",
+        "kind": "γράφημα",
+        "caption": "Γράφημα 1. Πιθανότητα κλινικής υποτροπής ανάλογα με τον βαθμό Rutgeerts στον 1ο χρόνο (κατά προσέγγιση, από την αρχική σειρά των Rutgeerts και συν., 1990)."
+      },
+      {
+        "file": "images/LE05_DIAG_01.png",
+        "kind": "αλγόριθμος",
+        "caption": "Αλγόριθμος 1. Στρατηγική βάσει της μελέτης POCER: προφύλαξη ανάλογα με τον κίνδυνο και κλιμάκωση βάσει της κολονοσκόπησης των 6 μηνών."
+      },
+      {
+        "file": "images/LE05_PHOTO_01.jpg",
+        "kind": "εικόνα",
+        "caption": "Πολλαπλές αφθώδεις βλάβες κοντά σε αναστόμωση: ενδοσκοπική υποτροπή.",
+        "analysis": "Μικρές, στρογγυλές άφθες με λευκή βάση και ερυθρή άλω πάνω σε κατά τα άλλα φυσιολογικό βλεννογόνο. Αν είναι περισσότερες από 5 στον νεοτελικό ειλεό με υγιή βλεννογόνο ανάμεσα → i2b· αν ήταν ≤ 5 → i1.",
+        "source": {
+          "authors": "Classen M, Tytgat GNJ, Lightdale CJ (eds)",
+          "title": "Gastroenterological Endoscopy",
+          "journal": "2η έκδ. Stuttgart: Thieme",
+          "year": "2010",
+          "doi": null,
+          "license": "© του εκδότη — αναπαραγωγή μόνο για προσωπική μελέτη, όχι για αναδιανομή",
+          "link": "",
+          "original": "Fig. 48.24"
+        }
+      },
+      {
+        "file": "images/LE05_PHOTO_02.jpg",
+        "kind": "εικόνα",
+        "caption": "Στένωση με ενεργή εξέλκωση: η εικόνα του i4.",
+        "analysis": "Στενωμένος αυλός με εξελκώσεις και ερύθημα γύρω από το στόμιο. Στον νεοτελικό ειλεό, μεγάλα έλκη με στένωση αντιστοιχούν σε i4: σχεδόν βέβαιη κλινική υποτροπή αν δεν κλιμακωθεί η θεραπεία.",
+        "source": {
+          "authors": "Classen M, Tytgat GNJ, Lightdale CJ (eds)",
+          "title": "Gastroenterological Endoscopy",
+          "journal": "2η έκδ. Stuttgart: Thieme",
+          "year": "2010",
+          "doi": null,
+          "license": "© του εκδότη — αναπαραγωγή μόνο για προσωπική μελέτη, όχι για αναδιανομή",
+          "link": "",
+          "original": "Fig. 48.20b"
+        }
+      },
+      {
+        "file": "images/LE05_PHOTO_03.jpg",
+        "kind": "εικόνα",
+        "caption": "Ακτινολογική εικόνα στενωτικής νόσου Crohn του ειλεού.",
+        "analysis": "Στη διάβαση λεπτού εντέρου με βάριο, στενωμένο τμήμα του τελικού ειλεού («σημείο της χορδής») με διάταση των εγγύτερων ελίκων. Είναι η τελική φάση της μετεγχειρητικής υποτροπής που δεν αντιμετωπίστηκε έγκαιρα: ίνωση και απόφραξη.",
+        "source": {
+          "authors": "Townsend CM Jr, Beauchamp RD, Evers BM, Mattox KL (eds)",
+          "title": "Sabiston Textbook of Surgery: The Biological Basis of Modern Surgical Practice",
+          "journal": "21η έκδ. Philadelphia: Elsevier",
+          "year": "2022",
+          "doi": null,
+          "license": "© του εκδότη — αναπαραγωγή μόνο για προσωπική μελέτη, όχι για αναδιανομή",
+          "link": "",
+          "original": "FIG. 50.20"
+        }
+      },
+      {
+        "file": "images/LE05_TAB_01.png",
+        "kind": "πίνακας",
+        "caption": "Πίνακας 1. Κλίμακα Rutgeerts (με την τροποποίηση i2a / i2b)"
+      },
+      {
+        "file": "images/LE05_TAB_02.png",
+        "kind": "πίνακας",
+        "caption": "Πίνακας 2. Αποτελέσματα και χειρισμός"
+      }
+    ],
+    "pearl": "<ul style='margin:6px 0 0 18px;padding:0;'><li style='margin:4px 0;'><b>≥ i2 = υποτροπή</b> (τα i0–i1 θεωρούνται ύφεση).</li><li style='margin:4px 0;'><b>i2a</b> (μόνο αναστόμωση) έχει καλύτερη πρόγνωση από το <b>i2b</b>.</li><li style='margin:4px 0;'>Η <b>κάψουλα</b> ανιχνεύει υποτροπή κεντρικότερα του νεοτελικού ειλεού που δεν φτάνει το κολονοσκόπιο.</li><li style='margin:4px 0;'><b>Κάπνισμα</b> = ο σημαντικότερος τροποποιήσιμος παράγοντας υποτροπής.</li></ul>",
+    "verification": [
+      {
+        "type": "ok",
+        "text": "Ορισμοί i0–i4: σύμφωνα με τους Rutgeerts και συν. (Gastroenterology 1990)· η διάκριση i2a / i2b από τους Domènech και συν. και Bayart και συν."
+      },
+      {
+        "type": "ok",
+        "text": "POCER: ενδοσκοπική υποτροπή 49% έναντι 67% στους 18 μήνες (De Cruz, Lancet 2015)."
+      },
+      {
+        "type": "note",
+        "text": "Τα ποσοστά του γραφήματος είναι στρογγυλεμένα από την αρχική σειρά και διαφέρουν μεταξύ μελετών."
+      }
+    ],
+    "sources": [
+      "Rutgeerts P, et al. Predictability of the postoperative course of Crohn’s disease. Gastroenterology 1990;99:956–63.",
+      "De Cruz P, et al. Crohn’s disease management after intestinal resection: a randomised trial (POCER). Lancet 2015;385:1406–17.",
+      "Classen M, Tytgat GNJ, Lightdale CJ. Gastroenterological Endoscopy, 2η έκδ., κεφ. 48.",
+      "Sabiston Textbook of Surgery, 21η έκδ., κεφ. 50."
+    ],
+    "richHtml": true
+  },
+  {
+    "id": "LE06",
+    "order": 6,
+    "specialty": "surgery",
+    "organ": "Λεπτό έντερο",
+    "organIcon": "fa-kit-medical",
+    "disease": "Νόσος Crohn",
+    "title": "Ενδοσκοπικός Δείκτης Βαρύτητας της Νόσου Crohn (CDEIS)",
+    "subtitle": "Crohn’s Disease Endoscopic Index of Severity — Mary & Modigliani, GETAID, 1989",
+    "tags": [
+      "ΙΦΝΕ",
+      "Νόσος Crohn",
+      "Ενδοσκόπηση",
+      "Κλινικές μελέτες"
+    ],
+    "tag": "ΙΦΝΕ · Νόσος Crohn",
+    "summary": "Η <b>CDEIS</b> (ενδοσκοπικός δείκτης βαρύτητας της νόσου Crohn, Crohn’s Disease Endoscopic Index of Severity) ήταν η πρώτη επικυρωμένη ενδοσκοπική κλίμακα της νόσου Crohn και παραμένει <b>πρότυπο αναφοράς</b>. Μετρά βαθιά και επιφανειακά έλκη, προσβεβλημένη και ελκωμένη επιφάνεια (σε οπτική αναλογική κλίμακα 0–10 cm) ανά τμήμα, διαιρεί με τον αριθμό των τμημάτων και προσθέτει βαθμούς για στενώσεις (0–44). <b>< 3 ύφεση · 3–9 ήπια · 9–12 μέτρια · > 12 βαριά</b>. Είναι ακριβής αλλά πολύπλοκη — γι’ αυτό στην πράξη προτιμάται η SES-CD (απλή ενδοσκοπική κλίμακα για τη νόσο Crohn, Simple Endoscopic Score for Crohn’s Disease).",
+    "intro": {
+      "Ανάγκη που εξυπηρετεί": "Η γαλλική ομάδα GETAID (Γαλλική ομάδα θεραπευτικών μελετών στις ΙΦΝΕ, Groupe d’Étude Thérapeutique des Affections Inflammatoires du tube Digestif · 1989) ήθελε ένα αντικειμενικό, αναπαραγώγιμο μέτρο της βλεννογονικής βλάβης, ανεξάρτητο από τα συμπτώματα, για να συγκρίνει θεραπείες (κορτικοειδή, ανοσοτροποποιητές).",
+      "Πότε εφαρμόζεται": "Κυρίως σε κλινικές μελέτες ως καταληκτικό σημείο ενδοσκοπικής ανταπόκρισης και επούλωσης· σπανιότερα στην καθημερινή πράξη.",
+      "Πώς λειτουργεί": "Σε κάθε από τα 5 τμήματα που εξετάστηκαν καταγράφεται η παρουσία βαθιών ελκών (12 βαθμοί) και επιφανειακών ελκών (6 βαθμοί) και εκτιμάται σε οπτική αναλογική κλίμακα 0–10 cm η επιφάνεια που προσβάλλεται από τη νόσο και η επιφάνεια με έλκη. Το άθροισμα διαιρείται με τον αριθμό των τμημάτων και προστίθενται 3 βαθμοί για κάθε τύπο στένωσης.",
+      "Παθοφυσιολογία": "Τα <b>βαθιά έλκη</b> (που διαπερνούν τη βλεννογόνια μυϊκή στιβάδα) δηλώνουν διατοιχωματική φλεγμονή και κίνδυνο συριγγίων· γι’ αυτό έχουν διπλάσιο βάρος από τα επιφανειακά. Η <b>στένωση</b> δηλώνει ίνωση ή οίδημα."
+    },
+    "tableTitle": "Πίνακας 1. Υπολογισμός της CDEIS",
+    "columns": [
+      "Στοιχείο",
+      "Βαθμολόγηση",
+      "Σημείωση"
+    ],
+    "rows": [
+      {
+        "cells": [
+          "Βαθιά έλκη",
+          "12 βαθμοί ανά τμήμα όπου υπάρχουν",
+          "Το βαρύτερο εύρημα"
+        ],
+        "level": "info"
+      },
+      {
+        "cells": [
+          "Επιφανειακά έλκη",
+          "6 βαθμοί ανά τμήμα όπου υπάρχουν",
+          ""
+        ],
+        "level": "info"
+      },
+      {
+        "cells": [
+          "Επιφάνεια που προσβάλλεται από τη νόσο",
+          "0–10 cm σε οπτική αναλογική κλίμακα ανά τμήμα",
+          "Περιλαμβάνει έλκη και μη ελκωτικές βλάβες"
+        ],
+        "level": "info"
+      },
+      {
+        "cells": [
+          "Επιφάνεια με έλκη",
+          "0–10 cm σε οπτική αναλογική κλίμακα ανά τμήμα",
+          ""
+        ],
+        "level": "info"
+      },
+      {
+        "cells": [
+          "Άθροισμα",
+          "Σύνολο των 4 στοιχείων όλων των τμημάτων ÷ αριθμό εξετασθέντων τμημάτων (1–5)",
+          ""
+        ],
+        "level": "info"
+      },
+      {
+        "cells": [
+          "Στένωση με έλκη",
+          "+ 3",
+          "Οπουδήποτε"
+        ],
+        "level": "info"
+      },
+      {
+        "cells": [
+          "Στένωση χωρίς έλκη",
+          "+ 3",
+          "Οπουδήποτε"
+        ],
+        "level": "info"
+      },
+      {
+        "cells": [
+          "Συνολική CDEIS",
+          "0–44",
+          ""
+        ],
+        "level": "info"
+      }
+    ],
+    "extraTables": [
+      {
+        "title": "Πίνακας 2. Ερμηνεία",
+        "columns": [
+          "Κατηγορία",
+          "CDEIS",
+          "Σημασία"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Πλήρης ενδοσκοπική ύφεση",
+              "&lt; 3",
+              "Σε μελέτες: απουσία ελκών."
+            ],
+            "level": "ok"
+          },
+          {
+            "cells": [
+              "Ήπια",
+              "3–9",
+              ""
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "Μέτρια",
+              "9–12",
+              ""
+            ],
+            "level": "warn"
+          },
+          {
+            "cells": [
+              "Βαριά",
+              "&gt; 12",
+              ""
+            ],
+            "level": "danger"
+          },
+          {
+            "cells": [
+              "Ενδοσκοπική ανταπόκριση",
+              "μείωση &gt; 5 μονάδων",
+              "Συνήθης ορισμός σε μελέτες"
+            ],
+            "level": "info"
+          }
+        ]
+      },
+      {
+        "title": "Πίνακας 3. CDEIS και SES-CD",
+        "columns": [
+          "Χαρακτηριστικό",
+          "CDEIS",
+          "SES-CD"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Έτος / ομάδα",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>1989</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>GETAID</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>2004</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>Daperno και συν</span></div>"
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "Μεταβλητές",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>4 + στενώσεις</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>οπτική αναλογική κλίμακα</span></div>",
+              "4 μεταβλητές 0–3"
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "Χρόνος υπολογισμού",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Μεγάλος</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>απαιτεί εκπαίδευση</span></div>",
+              "Μικρός"
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "Συσχέτιση",
+              "r ≈ 0,92 μεταξύ τους",
+              ""
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "Χρήση σήμερα",
+              "Κλινικές μελέτες (ιστορικό πρότυπο)",
+              "Κλινική πράξη και μελέτες"
+            ],
+            "level": "info"
+          }
+        ]
+      }
+    ],
+    "algorithms": [
+      {
+        "caption": "<b>Αλγόριθμος 1.</b> Τα βήματα του υπολογισμού της CDEIS.",
+        "abbreviations": [
+          {
+            "abbr": "CDEIS",
+            "full": "ενδοσκοπικός δείκτης βαρύτητας της νόσου Crohn (Crohn’s Disease Endoscopic Index of Severity)"
+          }
+        ]
+      }
+    ],
+    "images": [
+      {
+        "file": "images/LE06_DIAG_01.png",
+        "kind": "αλγόριθμος",
+        "caption": "Αλγόριθμος 1. Τα βήματα του υπολογισμού της CDEIS."
+      },
+      {
+        "file": "images/LE06_PHOTO_01.jpg",
+        "kind": "εικόνα",
+        "caption": "Βαριά εξέλκωση με εύθρυπτο βλεννογόνο.",
+        "analysis": "Εκτεταμένες, συρρέουσες εξελκώσεις με κοκκιώδη, εύθρυπτο βλεννογόνο και απώλεια του αγγειακού σχεδίου. Στη CDEIS (ενδοσκοπικός δείκτης βαρύτητας της νόσου Crohn, Crohn’s Disease Endoscopic Index of Severity), η προσβεβλημένη επιφάνεια και η επιφάνεια με έλκη πλησιάζουν τα 10 cm της αναλογικής κλίμακας.",
+        "source": {
+          "authors": "Classen M, Tytgat GNJ, Lightdale CJ (eds)",
+          "title": "Gastroenterological Endoscopy",
+          "journal": "2η έκδ. Stuttgart: Thieme",
+          "year": "2010",
+          "doi": null,
+          "license": "© του εκδότη — αναπαραγωγή μόνο για προσωπική μελέτη, όχι για αναδιανομή",
+          "link": "",
+          "original": "Fig. 48.23"
+        }
+      },
+      {
+        "file": "images/LE06_PHOTO_02.jpg",
+        "kind": "εικόνα",
+        "caption": "Στόμιο συριγγίου στο σιγμοειδές.",
+        "analysis": "Το στόμιο αντιστοιχεί σε βαθύ έλκος που διαπέρασε το τοίχωμα — εύρημα που παίρνει 12 βαθμούς στη CDEIS (ενδοσκοπικός δείκτης βαρύτητας της νόσου Crohn, Crohn’s Disease Endoscopic Index of Severity) και δείχνει διατιτραίνουσα συμπεριφορά (B3 κατά Montreal).",
+        "source": {
+          "authors": "Classen M, Tytgat GNJ, Lightdale CJ (eds)",
+          "title": "Gastroenterological Endoscopy",
+          "journal": "2η έκδ. Stuttgart: Thieme",
+          "year": "2010",
+          "doi": null,
+          "license": "© του εκδότη — αναπαραγωγή μόνο για προσωπική μελέτη, όχι για αναδιανομή",
+          "link": "",
+          "original": "Fig. 48.25"
+        }
+      },
+      {
+        "file": "images/LE06_PHOTO_03.jpg",
+        "kind": "εικόνα",
+        "caption": "Μεγάλοι νηματοειδείς πολύποδες εγγύς στένωσης.",
+        "analysis": "Μεταφλεγμονώδεις (ψευδο)πολύποδες χωρίς ενεργό φλεγμονή. Δεν βαθμολογούνται ως έλκη· δείχνουν προηγούμενη βαριά νόσο που επουλώθηκε.",
+        "source": {
+          "authors": "Classen M, Tytgat GNJ, Lightdale CJ (eds)",
+          "title": "Gastroenterological Endoscopy",
+          "journal": "2η έκδ. Stuttgart: Thieme",
+          "year": "2010",
+          "doi": null,
+          "license": "© του εκδότη — αναπαραγωγή μόνο για προσωπική μελέτη, όχι για αναδιανομή",
+          "link": "",
+          "original": "Fig. 48.21"
+        }
+      },
+      {
+        "file": "images/LE06_TAB_01.png",
+        "kind": "πίνακας",
+        "caption": "Πίνακας 1. Υπολογισμός της CDEIS"
+      },
+      {
+        "file": "images/LE06_TAB_02.png",
+        "kind": "πίνακας",
+        "caption": "Πίνακας 2. Ερμηνεία"
+      },
+      {
+        "file": "images/LE06_TAB_03.png",
+        "kind": "πίνακας",
+        "caption": "Πίνακας 3. CDEIS και SES-CD"
+      }
+    ],
+    "pearl": "<ul style='margin:6px 0 0 18px;padding:0;'><li style='margin:4px 0;'>Τα <b>βαθιά έλκη</b> έχουν το μεγαλύτερο βάρος (12 βαθμοί).</li><li style='margin:4px 0;'>Η διαίρεση με τον <b>αριθμό των τμημάτων</b> σημαίνει ότι η CDEIS εκφράζει μέση βαρύτητα, όχι συνολική έκταση.</li><li style='margin:4px 0;'>Για την καθημερινή πράξη προτίμησε τη <b>SES-CD</b>.</li></ul>",
+    "verification": [
+      {
+        "type": "ok",
+        "text": "Δομή της CDEIS (12 / 6 βαθμοί, αναλογική κλίμακα 0–10 cm, διαίρεση με τον αριθμό των τμημάτων, + 3 + 3 για στενώσεις): σύμφωνα με τους Mary & Modigliani (Gut 1989)."
+      },
+      {
+        "type": "note",
+        "text": "Τα όρια βαρύτητας (3 / 9 / 12) διαφέρουν ελαφρώς μεταξύ μελετών· παρατίθενται τα συνηθέστερα."
+      }
+    ],
+    "sources": [
+      "Mary JY, Modigliani R. Development and validation of an endoscopic index of the severity for Crohn’s disease: a prospective multicentre study (GETAID). Gut 1989;30:983–9.",
+      "Daperno M, et al. Gastrointest Endosc 2004;60:505–12.",
+      "Classen M, Tytgat GNJ, Lightdale CJ. Gastroenterological Endoscopy, 2η έκδ., κεφ. 48."
+    ],
+    "richHtml": true
+  },
+  {
+    "id": "LE07",
+    "order": 7,
+    "specialty": "surgery",
+    "organ": "Λεπτό έντερο",
+    "organIcon": "fa-kit-medical",
+    "disease": "Νόσος Crohn",
+    "title": "Δείκτης Lewis (ενδοσκόπηση με κάψουλα)",
+    "subtitle": "Lewis score — βαθμολόγηση της φλεγμονής του λεπτού εντέρου στην ενδοσκόπηση με κάψουλα (Gralnek και συν., 2008)",
+    "tags": [
+      "ΙΦΝΕ",
+      "Νόσος Crohn",
+      "Λεπτό έντερο",
+      "Κάψουλα"
+    ],
+    "tag": "ΙΦΝΕ · Νόσος Crohn",
+    "summary": "Ο <b>δείκτης Lewis</b> βαθμολογεί τη φλεγμονή <b>όλου του λεπτού εντέρου</b> στην ενδοσκόπηση με κάψουλα, εκεί όπου δεν φτάνουν το γαστροσκόπιο και το κολονοσκόπιο. Το λεπτό έντερο χωρίζεται σε <b>3 τριτημόρια</b>· βαθμολογούνται <b>οίδημα λαχνών, έλκη και στένωση</b>. <b>< 135 φυσιολογικό · 135–790 ήπια · ≥ 790 μέτρια–βαριά φλεγμονή</b>. Πριν από την κάψουλα πρέπει να <b>αποκλειστεί στένωση</b> (κίνδυνος κατακράτησης).",
+    "intro": {
+      "Ανάγκη που εξυπηρετεί": "Περίπου το 1/3 των ασθενών με νόσο Crohn έχει προσβολή του λεπτού εντέρου κεντρικά του τελικού ειλεού, αόρατη στην ειλεοκολονοσκόπηση. Η κάψουλα τη βλέπει, αλλά χρειαζόταν ένας κοινός τρόπος περιγραφής και ποσοτικοποίησης.",
+      "Πότε εφαρμόζεται": "• διάγνωση νόσου Crohn του λεπτού εντέρου όταν η ειλεοκολονοσκόπηση είναι αρνητική\n• εκτίμηση έκτασης και βαρύτητας\n• παρακολούθηση της επούλωσης\n• μετεγχειρητική υποτροπή κεντρικότερα του νεοτελικού ειλεού",
+      "Πώς λειτουργεί": "Ο χρόνος διέλευσης της κάψουλας από τον πυλωρό ως την ειλεοτυφλική βαλβίδα χωρίζεται σε 3 ίσα τριτημόρια. Σε κάθε τριτημόριο βαθμολογούνται η εμφάνιση των λαχνών (οίδημα) και τα έλκη (αριθμός, έκταση, μέγεθος)· η στένωση βαθμολογείται για όλο το λεπτό έντερο. Ο δείκτης = <b>το υψηλότερο τριτημόριο</b> (λάχνες + έλκη) <b>+ στένωση</b>.",
+      "Παθοφυσιολογία": "Το <b>οίδημα των λαχνών</b> είναι η πρώτη, αναστρέψιμη απάντηση του βλεννογόνου στη φλεγμονή (διαρροή τριχοειδών)· τα <b>έλκη</b> δηλώνουν απώλεια επιθηλίου· η <b>στένωση</b> δηλώνει ίνωση ή οίδημα του τοιχώματος."
+    },
+    "tableTitle": "Πίνακας 1. Παράμετροι του δείκτη Lewis",
+    "columns": [
+      "Παράμετρος",
+      "Αριθμός",
+      "Έκταση κατά μήκος",
+      "Περιγραφή"
+    ],
+    "rows": [
+      {
+        "cells": [
+          "Εμφάνιση λαχνών (ανά τριτημόριο)",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Φυσιολογικές 0</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>οιδηματώδεις 1</span></div>",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Μικρό τμήμα 8</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>μεγάλο τμήμα 12</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>όλο το τριτημόριο 20</span></div>",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Μεμονωμένη 1</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>κατά τόπους 14</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>διάχυτη 17</span></div>"
+        ],
+        "level": "info"
+      },
+      {
+        "cells": [
+          "Έλκη (ανά τριτημόριο)",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Κανένα 0</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ένα 3</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>λίγα 5</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>πολλά 10</span></div>",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Μικρό τμήμα 5</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>μεγάλο τμήμα 10</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>όλο το τριτημόριο 15</span></div>",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>&lt; 1/4 της περιφέρειας 9</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>1/4–1/2: 12</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>&gt; 1/2: 18</span></div>"
+        ],
+        "level": "info"
+      },
+      {
+        "cells": [
+          "Στένωση (όλη η μελέτη)",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Καμία 0</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>μία 14</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>πολλαπλές 20</span></div>",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Με έλκη 24</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>χωρίς έλκη 2</span></div>",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Διαβατή 7</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>μη διαβατή 10</span></div>"
+        ],
+        "level": "info"
+      }
+    ],
+    "extraTables": [
+      {
+        "title": "Πίνακας 2. Υπολογισμός και ερμηνεία",
+        "columns": [
+          "Βήμα / κατηγορία",
+          "Τιμή",
+          "Σημασία"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Βαθμός τριτημορίου",
+              "λάχνες (αριθμός × έκταση × περιγραφή) + έλκη (αριθμός × έκταση × περιγραφή)",
+              ""
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "Δείκτης Lewis",
+              "υψηλότερο τριτημόριο + στένωση (αριθμός × έλκη × διαβατότητα)",
+              ""
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "Φυσιολογικό ή ασήμαντη φλεγμονή",
+              "&lt; 135",
+              "Αποκλείει ουσιαστικά ενεργό νόσο του λεπτού εντέρου."
+            ],
+            "level": "ok"
+          },
+          {
+            "cells": [
+              "Ήπια φλεγμονή",
+              "135–790",
+              ""
+            ],
+            "level": "warn"
+          },
+          {
+            "cells": [
+              "Μέτρια–βαριά φλεγμονή",
+              "≥ 790",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Κλιμάκωση</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>αναζήτηση στενώσεων.</span></div>"
+            ],
+            "level": "danger"
+          }
+        ]
+      },
+      {
+        "title": "Πίνακας 3. Αποτελέσματα και χειρισμός",
+        "columns": [
+          "Παράμετρος",
+          "Δεδομένα",
+          "Χειρισμός"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Διαγνωστική απόδοση",
+              "Η κάψουλα ανιχνεύει βλάβες λεπτού εντέρου συχνότερα από τη MRE και τη διάβαση με βάριο, κυρίως τις επιφανειακές",
+              "Πρώτη επιλογή όταν δεν υπάρχει στένωση."
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "Κατακράτηση κάψουλας",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>~1%–2% στις υποψίες</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>έως ~5%–13% σε γνωστή στενωτική νόσο Crohn</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Κάψουλα βατότητας ή MRE πριν</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>αφαίρεση με μπαλονοεντεροσκόπηση ή χειρουργείο.</span></div>"
+            ],
+            "level": "danger"
+          },
+          {
+            "cells": [
+              "Ειδικότητα",
+              "Μικρές άφθες εμφανίζονται και σε υγιείς ή με ΜΣΑΦ",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Διακοπή ΜΣΑΦ τουλάχιστον 1 μήνα πριν</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ερμηνεία με την κλινική εικόνα.</span></div>"
+            ],
+            "level": "info"
+          }
+        ]
+      }
+    ],
+    "algorithms": [
+      {
+        "caption": "<b>Αλγόριθμος 1.</b> Ασφαλής χρήση της κάψουλας και ερμηνεία του δείκτη Lewis.",
+        "abbreviations": [
+          {
+            "abbr": "CTE",
+            "full": "εντερογραφία με αξονική τομογραφία (CT enterography)"
+          },
+          {
+            "abbr": "MRE",
+            "full": "εντερογραφία με μαγνητική τομογραφία (MR enterography)"
+          }
+        ]
+      }
+    ],
+    "images": [
+      {
+        "file": "images/LE07_CHART_01.png",
+        "kind": "γράφημα",
+        "caption": "Γράφημα 1. Τα κατώφλια του δείκτη Lewis."
+      },
+      {
+        "file": "images/LE07_DIAG_01.png",
+        "kind": "αλγόριθμος",
+        "caption": "Αλγόριθμος 1. Ασφαλής χρήση της κάψουλας και ερμηνεία του δείκτη Lewis."
+      },
+      {
+        "file": "images/LE07_PHOTO_01.jpg",
+        "kind": "εικόνα",
+        "caption": "Φυσιολογικός βλεννογόνος λεπτού εντέρου στην κάψουλα.",
+        "analysis": "Πτυχές με ομοιόμορφες, «βελούδινες» λάχνες, χωρίς οίδημα ή έλκη: λάχνες = 0 βαθμοί.",
+        "source": {
+          "authors": "Classen M, Tytgat GNJ, Lightdale CJ (eds)",
+          "title": "Gastroenterological Endoscopy",
+          "journal": "2η έκδ. Stuttgart: Thieme",
+          "year": "2010",
+          "doi": null,
+          "license": "© του εκδότη — αναπαραγωγή μόνο για προσωπική μελέτη, όχι για αναδιανομή",
+          "link": "",
+          "original": "Fig. 48.47b"
+        }
+      },
+      {
+        "file": "images/LE07_PHOTO_02.jpg",
+        "kind": "εικόνα",
+        "caption": "Μικρές αφθώδεις εξελκώσεις στον άπω ειλεό.",
+        "analysis": "Λίγες μικρές άφθες με λευκή βάση: ήπια φλεγμονή (έλκη: «λίγα», μικρό τμήμα, &lt; 1/4 της περιφέρειας).",
+        "source": {
+          "authors": "Classen M, Tytgat GNJ, Lightdale CJ (eds)",
+          "title": "Gastroenterological Endoscopy",
+          "journal": "2η έκδ. Stuttgart: Thieme",
+          "year": "2010",
+          "doi": null,
+          "license": "© του εκδότη — αναπαραγωγή μόνο για προσωπική μελέτη, όχι για αναδιανομή",
+          "link": "",
+          "original": "Fig. 48.51"
+        }
+      },
+      {
+        "file": "images/LE07_PHOTO_03.jpg",
+        "kind": "εικόνα",
+        "caption": "Εξέλκωση του τελικού ειλεού με στένωση του αυλού.",
+        "analysis": "Μεγάλο έλκος με ινώδες επίχρισμα που καταλαμβάνει πάνω από το μισό της περιφέρειας, με στένωση του αυλού. Στον δείκτη Lewis προστίθεται η στένωση με έλκη (24) — εύρημα που ανεβάζει τον δείκτη πάνω από 790 και αυξάνει τον κίνδυνο κατακράτησης της κάψουλας.",
+        "source": {
+          "authors": "Classen M, Tytgat GNJ, Lightdale CJ (eds)",
+          "title": "Gastroenterological Endoscopy",
+          "journal": "2η έκδ. Stuttgart: Thieme",
+          "year": "2010",
+          "doi": null,
+          "license": "© του εκδότη — αναπαραγωγή μόνο για προσωπική μελέτη, όχι για αναδιανομή",
+          "link": "",
+          "original": "Fig. 48.48"
+        }
+      },
+      {
+        "file": "images/LE07_PHOTO_04.jpg",
+        "kind": "εικόνα",
+        "caption": "Κάψουλα σε ασθενή με νόσο Crohn του ειλεού: εξελκώσεις και στένωση.",
+        "analysis": "Λευκωπό έλκος και στενωμένος αυλός. Πριν από την κάψουλα σε γνωστή νόσο Crohn, η βατότητα ελέγχεται με MRE (εντερογραφία με μαγνητική τομογραφία, MR enterography) ή κάψουλα βατότητας.",
+        "source": {
+          "authors": "Longo DL, Fauci AS (eds)",
+          "title": "Harrison's Gastroenterology and Hepatology",
+          "journal": "2η έκδ. New York: McGraw-Hill",
+          "year": "2013",
+          "doi": null,
+          "license": "© του εκδότη — αναπαραγωγή μόνο για προσωπική μελέτη, όχι για αναδιανομή",
+          "link": "",
+          "original": "Figure 17-6"
+        }
+      },
+      {
+        "file": "images/LE07_TAB_01.png",
+        "kind": "πίνακας",
+        "caption": "Πίνακας 1. Παράμετροι του δείκτη Lewis"
+      },
+      {
+        "file": "images/LE07_TAB_02.png",
+        "kind": "πίνακας",
+        "caption": "Πίνακας 2. Υπολογισμός και ερμηνεία"
+      },
+      {
+        "file": "images/LE07_TAB_03.png",
+        "kind": "πίνακας",
+        "caption": "Πίνακας 3. Αποτελέσματα και χειρισμός"
+      }
+    ],
+    "pearl": "<ul style='margin:6px 0 0 18px;padding:0;'><li style='margin:4px 0;'><b>Πρώτα βατότητα, μετά κάψουλα.</b></li><li style='margin:4px 0;'>Ο δείκτης μετρά <b>το χειρότερο τριτημόριο</b>, όχι το σύνολο.</li><li style='margin:4px 0;'>Τα <b>ΜΣΑΦ</b> (μη στεροειδή αντιφλεγμονώδη φάρμακα) μιμούνται τη νόσο Crohn στην κάψουλα.</li></ul>",
+    "verification": [
+      {
+        "type": "ok",
+        "text": "Παράμετροι, βάρη και κατώφλια 135 / 790: σύμφωνα με τους Gralnek και συν. (Aliment Pharmacol Ther 2008) και τη μελέτη επικύρωσης των Cotter και συν. (2015)."
+      },
+      {
+        "type": "add",
+        "text": "Ο αναλυτικός πίνακας βαθμολόγησης προστέθηκε από τη βιβλιογραφία."
+      }
+    ],
+    "sources": [
+      "Gralnek IM, et al. Development of a capsule endoscopy scoring index for small bowel mucosal inflammatory change. Aliment Pharmacol Ther 2008;27:146–54.",
+      "Cotter J, et al. Validation of the Lewis score for the evaluation of small-bowel Crohn’s disease activity. Endoscopy 2015;47:330–5.",
+      "Classen M, Tytgat GNJ, Lightdale CJ. Gastroenterological Endoscopy, 2η έκδ., κεφ. 48.",
+      "Longo DL, Fauci AS. Harrison’s Gastroenterology and Hepatology, 2η έκδ., κεφ. 17."
+    ],
+    "richHtml": true
+  },
+  {
+    "id": "LE08",
+    "order": 8,
+    "specialty": "surgery",
+    "organ": "Λεπτό έντερο",
+    "organIcon": "fa-kit-medical",
+    "disease": "Ειλεός λεπτού εντέρου",
+    "title": "Κλινικοακτινολογική κατάταξη βαρύτητας του ειλεού λεπτού εντέρου",
+    "subtitle": "Μερικός, πλήρης και πλήρης με ισχαιμική επιβάρυνση ειλεός — και τα 3 πρότυπα κλειστής έλικας στην CT (Cameron 14η έκδ., SCCM)",
+    "tags": [
+      "Ειλεός λεπτού εντέρου",
+      "SBO",
+      "Κλειστή έλικα",
+      "Gastrografin"
+    ],
+    "tag": "Ειλεός λεπτού εντέρου · SBO",
+    "summary": "Ο ειλεός λεπτού εντέρου κατατάσσεται σε <b>μερικό</b> (περνούν αέρια/κόπρανα), <b>πλήρη</b> (καμία δίοδος) και <b>πλήρη με ισχαιμική επιβάρυνση</b> (στραγγαλισμός, νέκρωση). Η τρίτη κατηγορία — και κάθε <b>κλειστή έλικα</b> — πάει <b>στο χειρουργείο χωρίς δοκιμασία</b>. Οι άλλες δύο δοκιμάζουν <b>συντηρητική αγωγή 48–72 h</b> με <b>Gastrografin</b>: σκιαγραφικό στο τυφλό σε ≤ 24 h προβλέπει λύση. Η CT (αξονική τομογραφία, computed tomography) δεν αποκλείει με βεβαιότητα την πρώιμη ισχαιμία· <b>υπερισχύει η κλινική κρίση</b>.",
+    "intro": {
+      "Ανάγκη που εξυπηρετεί": "Ο ειλεός λεπτού εντέρου (SBO) ευθύνεται για πάνω από 300.000 εισαγωγές τον χρόνο στις ΗΠΑ. Το κρίσιμο δίλημμα είναι ποιος θα λυθεί συντηρητικά και ποιος κινδυνεύει από ισχαιμία, νέκρωση ή διάτρηση. Η κατάταξη χωρίζει από την πρώτη ώρα τους ασθενείς σε τρεις ομάδες κινδύνου.",
+      "Πότε εφαρμόζεται": "Στην αρχική εκτίμηση στο ΤΕΠ (Τμήμα Επειγόντων Περιστατικών), παράλληλα με την αναζωογόνηση, μόλις υπάρξουν ιστορικό, κλινική εξέταση, εργαστηριακά (γενική αίματος, ηλεκτρολύτες, γαλακτικό) και απεικόνιση (απλή α/α κοιλίας και CT με IV σκιαγραφικό). <b>Επανεκτιμάται σειριακά</b> ανά 8–12 ώρες ή σε κάθε κλινική μεταβολή.",
+      "Πώς λειτουργεί": "Τρία κλιμακούμενα στάδια: <b>μερικός SBO (pSBO [μερικός ειλεός λεπτού εντέρου, partial small bowel obstruction]) → πλήρης SBO → πλήρης SBO με ισχαιμική επιβάρυνση</b>. Παράλληλα αναζητείται η <b>κλειστή έλικα</b>, που στην CT εμφανίζεται με τρία πρότυπα: <b>τυπικό</b>, <b>συμπιεσμένο (collapsed)</b> και <b>επίπεδης κοιλίας (flat-belly)</b>.",
+      "Παθοφυσιολογία": "<b>Απόφραξη → διάταση → ισχαιμία:</b>\n• Απόφραξη του αυλού → συσσώρευση καταπινόμενου αέρα και εκκρίσεων (6–8 L/ημέρα) εγγύς → διάταση.\n• Διάταση → ↑ ενδοαυλική πίεση → πρώτα συμπίεση των φλεβών του τοιχώματος → φλεβική στάση και οίδημα → διαρροή υγρού στον αυλό και στην περιτοναϊκή κοιλότητα («τρίτος χώρος»).\n• Απώλεια υγρού και εμέτων → υποογκαιμία → προνεφρική οξεία νεφρική βλάβη· απώλεια H⁺, Cl⁻, K⁺ → υποκαλιαιμική μεταβολική αλκάλωση (εγγύς) ή οξέωση (όψιμα, ισχαιμία).\n• Στάση → βακτηριακή υπερανάπτυξη → κοπρανώδεις έμετοι, βακτηριακή μετατόπιση.\n• Στην <b>κλειστή έλικα</b> η πίεση φθάνει 30–60 cmH₂O γιατί το τμήμα δεν αποσυμπιέζεται ούτε προς τα πάνω ούτε προς τα κάτω → πρόωρη αρτηριακή ισχαιμία → γάγγραινα → διάτρηση."
+    },
+    "tableTitle": "Πίνακας 1. Οι τρεις κατηγορίες βαρύτητας του SBO",
+    "columns": [
+      "Κατηγορία",
+      "Ορισμός",
+      "Κλινικά και εργαστηριακά",
+      "Απεικόνιση (α/α και CT)"
+    ],
+    "rows": [
+      {
+        "cells": [
+          "1. Μερικός ειλεός (pSBO)",
+          "Στένωση του αυλού με διατηρημένη δίοδο μέρους του περιεχομένου",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>ήπια κοιλιακή εξέταση, χωρίς περιτοναϊσμό</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>συνεχίζει να αποβάλλει αέρια ή/και κόπρανα (ενίοτε διάρροια)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>υπεραντιδραστικοί, μεταλλικοί εντερικοί ήχοι</span></div>",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>διατεταμένες έλικες με υδραερικά επίπεδα</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>αέρας ή περιεχόμενο στο παχύ έντερο</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>Gastrografin: φτάνει στο τυφλό ≤ 24 h</span></div>"
+        ],
+        "level": "ok"
+      },
+      {
+        "cells": [
+          "2. Πλήρης ειλεός",
+          "Καμία δίοδος πέρα από το σημείο απόφραξης",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>κολικοειδές άλγος, ναυτία, έμετοι (χολώδεις στον εγγύς, κοπρανώδεις στον άπω)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>πλήρης αδυναμία αποβολής αερίων και κοπράνων (εκτός από υπόλοιπο περιεχόμενο στην αρχή)</span></div>",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>α/α:</span></div><div class=\"cb l1\"><span class=\"mk\">○</span><span>εικόνα «σκάλας» ή «κομπολογιού» (string of beads)</span></div><div class=\"cb l1\"><span class=\"mk\">○</span><span>χωρίς αέρα στο κόλον</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>CT:</span></div><div class=\"cb l1\"><span class=\"mk\">○</span><span>σαφές μεταβατικό σημείο</span></div><div class=\"cb l1\"><span class=\"mk\">○</span><span>διατεταμένο εγγύς</span></div><div class=\"cb l1\"><span class=\"mk\">○</span><span>συμπιεσμένο άπω</span></div>"
+        ],
+        "level": "warn"
+      },
+      {
+        "cells": [
+          "3. Πλήρης ειλεός με ισχαιμική επιβάρυνση",
+          "Απόφραξη ή κλειστή έλικα με ισχαιμία που οδηγεί ή έχει οδηγήσει σε νέκρωση ή διάτρηση",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>συνεχές, έντονο άλγος, δυσανάλογο της εξέτασης</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>πυρετός, ταχυκαρδία, ταχύπνοια, υπόταση, ολιγουρία, σύγχυση</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>περιτοναϊκά σημεία· μη ανατασσόμενη, επώδυνη κήλη με αλλοιώσεις δέρματος</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>λευκοκυττάρωση, ↑ γαλακτικό (το φυσιολογικό γαλακτικό ΔΕΝ την αποκλείει)</span></div>",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>πρώιμα:</span></div><div class=\"cb l1\"><span class=\"mk\">○</span><span>πάχυνση</span></div><div class=\"cb l1\"><span class=\"mk\">○</span><span>οίδημα ή αιμορραγία τοιχώματος</span></div><div class=\"cb l1\"><span class=\"mk\">○</span><span>μειωμένη ή απούσα ενίσχυση</span></div><div class=\"cb l1\"><span class=\"mk\">○</span><span>υγρό ανάμεσα στις έλικες</span></div><div class=\"cb l1\"><span class=\"mk\">○</span><span>θόλωση μεσεντερίου</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>κλειστή έλικα:</span></div><div class=\"cb l1\"><span class=\"mk\">○</span><span>διάταξη U ή C</span></div><div class=\"cb l1\"><span class=\"mk\">○</span><span>σημείο δίνης</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>όψιμα (νέκρωση):</span></div><div class=\"cb l1\"><span class=\"mk\">○</span><span>πνευμάτωση τοιχώματος</span></div><div class=\"cb l1\"><span class=\"mk\">○</span><span>αέρας σε μεσεντέριες φλέβες και πυλαία</span></div><div class=\"cb l1\"><span class=\"mk\">○</span><span>ελεύθερος αέρας</span></div>"
+        ],
+        "level": "danger"
+      }
+    ],
+    "extraTables": [
+      {
+        "title": "Πίνακας 2. Τα τρία πρότυπα κλειστής έλικας στην CT (Rondenet και συν.)",
+        "columns": [
+          "Πρότυπο",
+          "Προσαγωγός έλικα",
+          "Κλειστή έλικα",
+          "Απαγωγός έλικα",
+          "Κλινική σημασία"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Τυπικό",
+              "Διατεταμένη",
+              "Διατεταμένη",
+              "Συμπιεσμένη",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Δύο σημεία απόφραξης στο ίδιο σημείο</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>παγίδευση υγρού και αερίων</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>υψηλός κίνδυνος στραγγαλισμού.</span></div>"
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "Συμπιεσμένο (collapsed)",
+              "Διατεταμένη",
+              "Συμπιεσμένη",
+              "Συμπιεσμένη",
+              "Διαφεύγει εύκολα αν ο ακτινολόγος ψάχνει μόνο μεγάλη διατεταμένη έλικα."
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "Επίπεδης κοιλίας (flat-belly)",
+              "Συμπιεσμένη",
+              "Διατεταμένη",
+              "Συμπιεσμένη",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Δεν υπάρχει διάταση εγγύς</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>η κοιλία φαίνεται «ήσυχη»</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>η παγιδευμένη έλικα μπορεί να ψηλαφάται ως επώδυνη μάζα.</span></div>"
+            ],
+            "level": "info"
+          }
+        ]
+      },
+      {
+        "title": "Πίνακας 3. Αποτελέσματα και χειρισμός",
+        "columns": [
+          "Παράμετρος",
+          "Δεδομένα",
+          "Χειρισμός"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Απεικόνιση",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>απλή α/α: ευαισθησία 66%–85%· &gt; 20% φυσιολογικές ή μη ειδικές</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>CT με IV σκιαγραφικό:</span></div><div class=\"cb l1\"><span class=\"mk\">○</span><span>ευαισθησία 93%</span></div><div class=\"cb l1\"><span class=\"mk\">○</span><span>ειδικότητα 67% για το μεταβατικό σημείο</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>παλαιότερα δεδομένα για στραγγαλισμό: 50% / 80%</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>αρνητική α/α δεν αποκλείει SBO</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>η CT είναι εξέταση εκλογής (EAST επίπεδο 1)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>η CT δεν αποκλείει την πρώιμη ισχαιμία → αποφασίζει η κλινική εικόνα</span></div>"
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "Συντηρητική αγωγή",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>λύση χωρίς χειρουργείο: 65%–90% στον συμφυτικό ειλεό (κυρίως στον μερικό)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>το 85%–95% όσων λύνονται, λύνονται στις πρώτες 48 h</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>στον πλήρη ειλεό η αποτυχία είναι συχνότερη</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Όριο δοκιμασίας 48–72 h</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>μετά αυξάνονται η νοσηρότητα και η θνητότητα χωρίς όφελος.</span></div>"
+            ],
+            "level": "ok"
+          },
+          {
+            "cells": [
+              "Στραγγαλισμός",
+              "Καθυστέρηση της επέμβασης σε στραγγαλισμένο έντερο αυξάνει σημαντικά τη θνητότητα",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Κλειστή έλικα</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>περιτονίτιδα ή σημεία ισχαιμίας στην CT → χειρουργείο</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ακόμη και σε υποψία</span></div>"
+            ],
+            "level": "danger"
+          }
+        ]
+      }
+    ],
+    "algorithms": [
+      {
+        "caption": "<b>Αλγόριθμος 1.</b> Διαχείριση ανάλογα με την κατηγορία βαρύτητας.",
+        "abbreviations": [
+          {
+            "abbr": "CT",
+            "full": "αξονική τομογραφία (computed tomography)"
+          },
+          {
+            "abbr": "mL",
+            "full": "χιλιοστόλιτρα"
+          },
+          {
+            "abbr": "NGT",
+            "full": "ρινογαστρικός σωλήνας (nasogastric tube)"
+          },
+          {
+            "abbr": "NPO",
+            "full": "τίποτα από το στόμα (nil per os)"
+          },
+          {
+            "abbr": "SBO",
+            "full": "ειλεός λεπτού εντέρου (small bowel obstruction)"
+          }
+        ]
+      }
+    ],
+    "images": [
+      {
+        "file": "images/LE08_CHART_01.png",
+        "kind": "γράφημα",
+        "caption": "Γράφημα 1. Διαγνωστική ακρίβεια της απλής ακτινογραφίας και της CT στον SBO."
+      },
+      {
+        "file": "images/LE08_DIAG_01.png",
+        "kind": "αλγόριθμος",
+        "caption": "Αλγόριθμος 1. Διαχείριση ανάλογα με την κατηγορία βαρύτητας."
+      },
+      {
+        "file": "images/LE08_TAB_01.png",
+        "kind": "πίνακας",
+        "caption": "Πίνακας 1. Οι τρεις κατηγορίες βαρύτητας του SBO"
+      },
+      {
+        "file": "images/LE08_TAB_02.png",
+        "kind": "πίνακας",
+        "caption": "Πίνακας 2. Τα τρία πρότυπα κλειστής έλικας στην CT (Rondenet και συν.)"
+      },
+      {
+        "file": "images/LE08_TAB_03.png",
+        "kind": "πίνακας",
+        "caption": "Πίνακας 3. Αποτελέσματα και χειρισμός"
+      }
+    ],
+    "pearl": "<ul style='margin:6px 0 0 18px;padding:0;'><li style='margin:4px 0;'><b>Κλειστή έλικα = χειρουργείο</b> — δεν υπάρχει «δοκιμασία».</li><li style='margin:4px 0;'>Το πρότυπο <b>flat-belly</b> παραπλανά: ήσυχη κοιλία, αλλά παγιδευμένη έλικα.</li><li style='margin:4px 0;'><b>Φυσιολογικό γαλακτικό ≠ βιώσιμο έντερο.</b></li><li style='margin:4px 0;'>Gastrografin στο τυφλό ≤ 24 h: προγνωστικό και πιθανώς θεραπευτικό (υπερωσμωτικό → έλκει υγρό στον αυλό, μειώνει το οίδημα).</li></ul>",
+    "verification": [
+      {
+        "type": "ok",
+        "text": "Οι τρεις κατηγορίες και τα τρία πρότυπα κλειστής έλικας: σύμφωνα με το Cameron 14η έκδ. και τους Rondenet και συν."
+      },
+      {
+        "type": "ok",
+        "text": "Ποσοστά ευαισθησίας/ειδικότητας και επιτυχίας συντηρητικής αγωγής: σύμφωνα με τα συγγράμματα και τις οδηγίες EAST (Ανατολική Ένωση Χειρουργικής Τραύματος των ΗΠΑ, Eastern Association for the Surgery of Trauma)/WSES (Παγκόσμια Εταιρεία Επείγουσας Χειρουργικής, World Society of Emergency Surgery)."
+      },
+      {
+        "type": "note",
+        "text": "Το «SCCM (Εταιρεία Εντατικής Θεραπείας των ΗΠΑ, Society of Critical Care Medicine)» της πηγής αφορά οδηγίες εντατικής θεραπείας για την αναζωογόνηση· η ίδια η τριμερής κατάταξη προέρχεται από τα χειρουργικά συγγράμματα."
+      }
+    ],
+    "sources": [
+      "Cameron JL, Cameron AM. Current Surgical Therapy, 14η έκδ. Elsevier 2023 — Small bowel obstruction.",
+      "Rondenet C, et al. CT diagnosis of closed loop bowel obstruction mechanism is not sufficient to indicate emergent surgery. Eur Radiol 2020;30:1105–12.",
+      "Maung AA, et al. Evaluation and management of small-bowel obstruction: an EAST practice management guideline. J Trauma Acute Care Surg 2012;73:S362–9.",
+      "Townsend CM, et al. Sabiston Textbook of Surgery, 21η έκδ., κεφ. 50.",
+      "Fischer JE. Fischer’s Mastery of Surgery, 7η έκδ., κεφ. 135."
+    ],
+    "richHtml": true
+  },
+  {
+    "id": "LE09",
+    "order": 9,
+    "specialty": "surgery",
+    "organ": "Λεπτό έντερο",
+    "organIcon": "fa-kit-medical",
+    "disease": "Ειλεός λεπτού εντέρου",
+    "title": "Πολυαξονική παθοφυσιολογική και αιτιολογική ταξινόμηση του ειλεού",
+    "subtitle": "Μηχανισμός · θέση της βλάβης · αγγειακή επίπτωση · επίπεδο · χρόνος έναρξης (Sabiston, Sleisenger & Fordtran, Das)",
+    "tags": [
+      "Ειλεός λεπτού εντέρου",
+      "Μηχανικός ειλεός",
+      "Παραλυτικός ειλεός",
+      "ESBO"
+    ],
+    "tag": "Ειλεός λεπτού εντέρου · Μηχανικός ειλεός",
+    "summary": "Ο ειλεός περιγράφεται σε <b>5 άξονες</b>: <b>μηχανικός ή λειτουργικός</b> · <b>ενδοαυλικός/ενδοτοιχωματικός ή εξωτοιχωματικός</b> · <b>απλός, κλειστής έλικας ή στραγγαλιστικός</b> · <b>εγγύς, μέσος ή άπω</b> · <b>οξύς, χρόνιος ή πρώιμος μετεγχειρητικός (ESBO)</b>. Οι <b>συμφύσεις (~75%)</b>, οι <b>κήλες</b> και οι <b>όγκοι</b> (~10% η καθεμιά) είναι τα κύρια αίτια. Ο άξονας που καθορίζει τον χρόνο της επέμβασης είναι ο <b>αγγειακός</b>.",
+    "intro": {
+      "Ανάγκη που εξυπηρετεί": "Ο όρος «ειλεός» καλύπτει καταστάσεις από την παροδική μετεγχειρητική ατονία ως τη στραγγαλιστική νέκρωση. Η πολυαξονική ταξινόμηση απαντά ταυτόχρονα σε τρία ερωτήματα: <b>ποια είναι η φύση</b> της απόφραξης, <b>πού και από τι</b> προκαλείται, και <b>αν απειλείται η αιμάτωση</b>.",
+      "Πότε εφαρμόζεται": "Στην αρχική διαγνωστική προσπέλαση κάθε ασθενούς με οξεία ή υποξεία εικόνα απόφραξης, στο ΤΕΠ (Τμήμα Επειγόντων Περιστατικών) ή στον μετεγχειρητικό θάλαμο· κυρίως για να ξεχωρίσει τον <b>πρώιμο μετεγχειρητικό μηχανικό ειλεό</b> (εντός 6 εβδομάδων) από τον <b>παραλυτικό</b>, και την εγγύς από την άπω απόφραξη.",
+      "Πώς λειτουργεί": "Πέντε αλληλοσυμπληρούμενοι άξονες:\n• <b>Μηχανισμός:</b> μηχανικός ή λειτουργικός (παραλυτικός).\n• <b>Χρόνος έναρξης:</b> οξύς, χρόνιος, ESBO.\n• <b>Θέση της βλάβης:</b> ενδοαυλική/ενδοτοιχωματική (intrinsic) ή εξωτοιχωματική (extrinsic)· και επίπεδο: εγγύς, μέσο, άπω.\n• <b>Βαθμός:</b> μερικός ή πλήρης.\n• <b>Αγγειακή επίπτωση:</b> απλός, κλειστής έλικας, στραγγαλιστικός.",
+      "Παθοφυσιολογία": "<b>Μηχανικός ειλεός:</b> φυσικό εμπόδιο → ο περισταλτισμός <b>ενισχύεται</b> εγγύς για να το ξεπεράσει → κολικοειδές άλγος, μεταλλικοί ήχοι → με τον χρόνο η διάταση εξαντλεί τη μυϊκή στιβάδα → οι ήχοι μειώνονται.\n<b>Λειτουργικός ειλεός:</b> δεν υπάρχει εμπόδιο· η κινητικότητα <b>αναστέλλεται</b> από: ① νευρογενή αναστολή (συμπαθητικά αντανακλαστικά μετά από χειρουργείο ή περιτοναϊκό ερεθισμό), ② φλεγμονώδεις μεσολαβητές (IL-6 [ιντερλευκίνη 6], IL-8 [ιντερλευκίνη 8]) από ενεργοποιημένα μακροφάγα του μυϊκού χιτώνα, ③ υποκαλιαιμία/υπομαγνησιαιμία (μειωμένη διεγερσιμότητα των λείων μυϊκών ινών), ④ οπιοειδή (μ-υποδοχείς του εντερικού νευρικού συστήματος). Γι’ αυτό λείπει ο κολικός.\n<b>Συστηματικές συνέπειες:</b> η διάταση ανυψώνει το διάφραγμα → ατελεκτασία· πιέζει την κάτω κοίλη → ↓ φλεβική επιστροφή → ↓ καρδιακή παροχή."
+    },
+    "tableTitle": "Πίνακας 1. Οι 5 άξονες κατηγοριοποίησης (Sabiston, Turnage–Sleisenger)",
+    "columns": [
+      "Άξονας",
+      "Κατηγορία",
+      "Ορισμός και μηχανισμός",
+      "Παραδείγματα και στοιχεία"
+    ],
+    "rows": [
+      {
+        "cells": [
+          "1. Μηχανισμός",
+          "Μηχανικός",
+          "Φυσική απόφραξη του αυλού από βλάβη μέσα ή έξω από το τοίχωμα",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>συμφύσεις ~75%</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>κήλες ~10%</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>όγκοι ~10%</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>μεσεντέριος ισχαιμία 3%–5%</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>νόσος Crohn &lt; 1%</span></div>"
+        ],
+        "level": "info"
+      },
+      {
+        "cells": [
+          "",
+          "Λειτουργικός (παραλυτικός)",
+          "Γενικευμένη μείωση της κινητικότητας χωρίς μηχανικό εμπόδιο",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>φυσιολογικός μετεγχειρητικός</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>δευτεροπαθής:</span></div><div class=\"cb l1\"><span class=\"mk\">○</span><span>τραύμα</span></div><div class=\"cb l1\"><span class=\"mk\">○</span><span>περιτονίτιδα</span></div><div class=\"cb l1\"><span class=\"mk\">○</span><span>παγκρεατίτιδα</span></div><div class=\"cb l1\"><span class=\"mk\">○</span><span>πνευμονία</span></div><div class=\"cb l1\"><span class=\"mk\">○</span><span>ισχαιμία</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>μεταβολικός/φαρμακευτικός:</span></div><div class=\"cb l1\"><span class=\"mk\">○</span><span>υποκαλιαιμία</span></div><div class=\"cb l1\"><span class=\"mk\">○</span><span>υπομαγνησιαιμία</span></div><div class=\"cb l1\"><span class=\"mk\">○</span><span>οπιοειδή</span></div><div class=\"cb l1\"><span class=\"mk\">○</span><span>τρικυκλικά αντικαταθλιπτικά</span></div>"
+        ],
+        "level": "info"
+      },
+      {
+        "cells": [
+          "2. Θέση της βλάβης",
+          "Ενδοαυλική / ενδοτοιχωματική (intrinsic)",
+          "Η βλάβη βρίσκεται μέσα στον αυλό ή στο ίδιο το τοίχωμα",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>οίδημα, αιμάτωμα τοιχώματος</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ίνωση (Crohn, ακτινική)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>όγκοι, ξένα σώματα</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>χολόλιθος &gt; 2,5 cm (ενσφήνωση στα τελευταία 50 cm του ειλεού)</span></div>"
+        ],
+        "level": "info"
+      },
+      {
+        "cells": [
+          "",
+          "Εξωτοιχωματική (extrinsic)",
+          "Η βλάβη είναι έξω από το έντερο και πιέζει ή στραγγαλίζει τον αυλό",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>συμφύσεις, ταινίες</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>κήλες:</span></div><div class=\"cb l1\"><span class=\"mk\">○</span><span>βουβωνική</span></div><div class=\"cb l1\"><span class=\"mk\">○</span><span>μηριαία</span></div><div class=\"cb l1\"><span class=\"mk\">○</span><span>κοιλιακή</span></div><div class=\"cb l1\"><span class=\"mk\">○</span><span>εσωτερική</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>συστροφή</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>εξωτερικοί όγκοι</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>εγκολεασμός</span></div>"
+        ],
+        "level": "info"
+      },
+      {
+        "cells": [
+          "3. Αγγειακή επίπτωση",
+          "Απλός (ανοικτής έλικας)",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Απόφραξη χωρίς διαταραχή της αιμάτωσης</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>αποσυμπιέζεται εγγύς με εμέτους ή NGT</span></div>",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Διαλείπον κολικοειδές άλγος με ελεύθερα διαστήματα</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>φυσιολογικά ζωτικά σημεία αρχικά.</span></div>"
+        ],
+        "level": "ok"
+      },
+      {
+        "cells": [
+          "",
+          "Κλειστής έλικας",
+          "Το τμήμα αποφράσσεται και στα δύο άκρα από τον ίδιο μηχανισμό (ταινία, δακτύλιος κήλης)",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Πίεση 30–60 cmH₂O</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ταχεία εξέλιξη σε στραγγαλισμό</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ενίοτε ψηλαφητή μάζα.</span></div>"
+        ],
+        "level": "warn"
+      },
+      {
+        "cells": [
+          "",
+          "Στραγγαλιστικός",
+          "Απόφραξη του αυλού μαζί με απόφραξη της αιμάτωσης",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Ο κολικός γίνεται συνεχές, εντοπισμένο άλγος</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>πυρετός, ταχυκαρδία, υπόταση, περιτοναϊσμός, λευκοκυττάρωση.</span></div>"
+        ],
+        "level": "danger"
+      },
+      {
+        "cells": [
+          "4. Επίπεδο",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Εγγύς</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>μέσος</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>άπω</span></div>",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>εγγύς: πυλωρός έως εγγύς νήστιδα</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>μέσος: μέση νήστιδα έως μέσος ειλεός</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>άπω: άπω ειλεός έως ειλεοτυφλική βαλβίδα</span></div>",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Διαφέρουν πόνος</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>έμετος</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>διάταση και ακτινολογική εικόνα (Πίνακας 2)</span></div>"
+        ],
+        "level": "info"
+      },
+      {
+        "cells": [
+          "5. Χρόνος έναρξης",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Οξύς</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>χρόνιος</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ESBO</span></div>",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>οξύς: αιφνίδιος (συστροφή, κήλη, εγκολεασμός)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>χρόνιος: προοδευτικός (όγκοι, στενώσεις)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ESBO: μηχανική απόφραξη εντός 6 εβδομάδων από επέμβαση</span></div>",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Στον ESBO οι συμφύσεις ευθύνονται για &gt; 90%</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>σπανιότερα εσωτερική κήλη, απόστημα, αιμάτωμα, οίδημα αναστόμωσης.</span></div>"
+        ],
+        "level": "info"
+      }
+    ],
+    "extraTables": [
+      {
+        "title": "Πίνακας 2. Εγγύς έναντι άπω μηχανικού ειλεού και παραλυτικός ειλεός",
+        "columns": [
+          "Στοιχείο",
+          "Εγγύς λεπτό έντερο",
+          "Άπω λεπτό έντερο",
+          "Παραλυτικός ειλεός"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Άλγος",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Έντονο κολικοειδές σε σύντομους παροξυσμούς (30 s – 2 min)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>κρεσέντο–ντεκρεσέντο</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Ηπιότερο</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>παροξυσμοί λίγων λεπτών</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>περιομφαλικό</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Χωρίς κολικό</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>μόνο δυσφορία από τη διάταση</span></div>"
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "Έμετος",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Πρώιμος και άφθονος</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>γαστρικός, μετά χολώδης (ποτέ κοπρανώδης)</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Καθυστερημένος</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>γίνεται κοπρανώδης (βακτηριακή υπερανάπτυξη)</span></div>",
+              "Συχνός αλλά σπάνια άφθονος"
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "Διάταση",
+              "Ελάχιστη (μόνο επιγαστρική πληρότητα)",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Έντονη</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>κεντρική</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Διάχυτη</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>προοδευτική</span></div>"
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "Εντερικοί ήχοι",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Υψηλόσυχνοι</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>μεταλλικοί</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Υψηλόσυχνοι</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>μειώνονται όψιμα</span></div>",
+              "Μειωμένοι ή απόντες («σιωπηλή κοιλιά»)"
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "Απλή ακτινογραφία",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Λίγα υδραερικά επίπεδα</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>εικόνα «ακορντεόν» στη νήστιδα (πτυχές)</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Πολλά υδραερικά επίπεδα</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>λεία τοιχώματα στον ειλεό</span></div>",
+              "Διάταση λεπτού ΚΑΙ παχέος με πολλά επίπεδα"
+            ],
+            "level": "info"
+          }
+        ]
+      },
+      {
+        "title": "Πίνακας 3. Χειρισμός ανά οντότητα",
+        "columns": [
+          "Οντότητα",
+          "Δεδομένα",
+          "Χειρισμός"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Παραλυτικός μετεγχειρητικός",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Λεπτό έντερο επανέρχεται σε ώρες</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>στόμαχος σε 24–48 h</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>κόλον σε 3–5 ημέρες</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Διόρθωση ηλεκτρολυτών, περιορισμός οπιοειδών, πρώιμη κινητοποίηση</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ανταγωνιστές μ-υποδοχέων (αλβιμοπάνη) σε επιλεγμένους.</span></div>"
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "ESBO",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Συμφύσεις &gt; 90%</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>οι νωπές συμφύσεις είναι αγγειοβριθείς και εύθρυπτες</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Συντηρητικά έως 10–14 ημέρες (± παρεντερική διατροφή)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>άμεσα χειρουργείο σε κήλη τομής, στραγγαλισμό ή διαφυγή αναστόμωσης.</span></div>"
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "Στραγγαλιστικός / κλειστής έλικας",
+              "Η θνητότητα αυξάνεται με κάθε ώρα καθυστέρησης",
+              "Επείγουσα επέμβαση."
+            ],
+            "level": "danger"
+          },
+          {
+            "cells": [
+              "Χολόλιθος",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Λίθοι &gt; 2,5 cm</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>συνήθως ηλικιωμένες γυναίκες</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Εντεροτομή κεντρικά του λίθου και αφαίρεση</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>το συρίγγιο συνήθως δεν διορθώνεται στην ίδια επέμβαση.</span></div>"
+            ],
+            "level": "info"
+          }
+        ]
+      }
+    ],
+    "algorithms": [
+      {
+        "caption": "<b>Αλγόριθμος 1.</b> Διαχείριση με βάση τον μηχανισμό, την αγγειακή επίπτωση και τον χρόνο.",
+        "abbreviations": [
+          {
+            "abbr": "CT",
+            "full": "αξονική τομογραφία (computed tomography)"
+          },
+          {
+            "abbr": "ESBO",
+            "full": "πρώιμος μετεγχειρητικός ειλεός λεπτού εντέρου (early postoperative small bowel obstruction)"
+          },
+          {
+            "abbr": "NGT",
+            "full": "ρινογαστρικός σωλήνας (nasogastric tube)"
+          },
+          {
+            "abbr": "NPO",
+            "full": "τίποτα από το στόμα (nil per os)"
+          },
+          {
+            "abbr": "ΜΣΑΦ",
+            "full": "μη στεροειδή αντιφλεγμονώδη φάρμακα"
+          }
+        ]
+      }
+    ],
+    "images": [
+      {
+        "file": "images/LE09_CHART_01.png",
+        "kind": "γράφημα",
+        "caption": "Γράφημα 1. Αίτια του ειλεού λεπτού εντέρου σε βιομηχανοποιημένες χώρες (για τη μεσεντέριο ισχαιμία η μέση τιμή του εύρους 3%–5%)."
+      },
+      {
+        "file": "images/LE09_DIAG_01.png",
+        "kind": "αλγόριθμος",
+        "caption": "Αλγόριθμος 1. Διαχείριση με βάση τον μηχανισμό, την αγγειακή επίπτωση και τον χρόνο."
+      },
+      {
+        "file": "images/LE09_TAB_01.png",
+        "kind": "πίνακας",
+        "caption": "Πίνακας 1. Οι 5 άξονες κατηγοριοποίησης (Sabiston, Turnage–Sleisenger)"
+      },
+      {
+        "file": "images/LE09_TAB_02.png",
+        "kind": "πίνακας",
+        "caption": "Πίνακας 2. Εγγύς έναντι άπω μηχανικού ειλεού και παραλυτικός ειλεός"
+      },
+      {
+        "file": "images/LE09_TAB_03.png",
+        "kind": "πίνακας",
+        "caption": "Πίνακας 3. Χειρισμός ανά οντότητα"
+      }
+    ],
+    "pearl": "<ul style='margin:6px 0 0 18px;padding:0;'><li style='margin:4px 0;'><b>Κολικός = μηχανικός· σιωπή = παραλυτικός</b> (ή όψιμος μηχανικός).</li><li style='margin:4px 0;'>Χολώδης έμετος χωρίς διάταση → <b>εγγύς</b>· κοπρανώδης με μεγάλη διάταση → <b>άπω</b>.</li><li style='margin:4px 0;'>Ενήλικας με εγκολεασμό → <b>ψάξε όγκο</b>.</li></ul>",
+    "verification": [
+      {
+        "type": "ok",
+        "text": "Οι πέντε άξονες και τα ποσοστά αιτίων: σύμφωνα με το Sabiston 21η έκδ. και το Sleisenger & Fordtran."
+      },
+      {
+        "type": "add",
+        "text": "Προστέθηκαν οι χρόνοι επαναφοράς της κινητικότητας και ο συντηρητικός χειρισμός του ESBO."
+      }
+    ],
+    "sources": [
+      "Townsend CM, et al. Sabiston Textbook of Surgery, 21η έκδ., κεφ. 50 (Small Intestine).",
+      "Feldman M, Friedman LS, Brandt LJ. Sleisenger and Fordtran’s Gastrointestinal and Liver Disease — Ileus and bowel obstruction (Turnage RH).",
+      "Das S. A Concise Textbook of Surgery — Intestinal obstruction."
+    ],
+    "richHtml": true
+  },
+  {
+    "id": "LE10",
+    "order": 10,
+    "specialty": "surgery",
+    "organ": "Λεπτό έντερο",
+    "organIcon": "fa-kit-medical",
+    "disease": "Ειλεός λεπτού εντέρου",
+    "title": "Οδηγίες WSES Bologna για τον συμφυτικό ειλεό (ASBO)",
+    "subtitle": "Διαγνωστικός και θεραπευτικός αλγόριθμος, κλίμακες συμφύσεων (Zühlke, PAI), κακώσεις κατά τη συμφυσιόλυση και προβλεπτικά scores — αναθεώρηση 2017",
+    "tags": [
+      "Ειλεός λεπτού εντέρου",
+      "Συμφύσεις",
+      "WSES",
+      "Gastrografin"
+    ],
+    "tag": "Ειλεός λεπτού εντέρου · Συμφύσεις",
+    "summary": "Στον <b>συμφυτικό ειλεό</b> χωρίς περιτονίτιδα, στραγγαλισμό ή ισχαιμία ξεκινά <b>συντηρητική αγωγή (NOM [μη χειρουργική, συντηρητική) αντιμετώπιση (non-operative management]) έως 72 h</b> με <b>υδατοδιαλυτό σκιαγραφικό</b>: αν φτάσει στο κόλον σε <b>≤ 24 h</b>, η επιτυχία είναι πολύ πιθανή. Αποτυχία ή ειλεός > 72 h → <b>χειρουργείο</b>. Η <b>λαπαροσκόπηση</b> ενδείκνυται σε επιλεγμένους (κριτήρια Farinella). Διεγχειρητικά οι συμφύσεις βαθμολογούνται με <b>Zühlke</b> (αντοχή) ή <b>PAI</b> (δείκτης περιτοναϊκών συμφύσεων, Peritoneal Adhesion Index · αντοχή + έκταση).",
+    "intro": {
+      "Ανάγκη που εξυπηρετεί": "Ο συμφυτικός ειλεός (ASBO) είναι το 60%–75% των ειλεών λεπτού εντέρου και η κύρια αιτία επείγουσας λαπαροτομίας. Η επιλογή ανάμεσα σε συντηρητική και χειρουργική αγωγή — και η χρήση αντισυμφυτικών φραγμών — βασιζόταν σε προσωπικές προτιμήσεις. Η Παγκόσμια Εταιρεία Επείγουσας Χειρουργικής (WSES) τυποποίησε τη διαδικασία στη Μπολόνια (2013, αναθεώρηση 2017).",
+      "Πότε εφαρμόζεται": "Σε κάθε ενήλικα με υποψία ASBO — δηλαδή ειλεό λεπτού εντέρου σε ασθενή με προηγούμενη κοιλιακή επέμβαση ή ακτινοβολία — αφού αποκλειστούν άλλα αίτια (κήλη, όγκος, Crohn).",
+      "Πώς λειτουργεί": "① Διαλογή: υπάρχουν σημεία περιτονίτιδας, στραγγαλισμού ή ισχαιμίας;\n② Αν όχι: NOM + δοκιμασία υδατοδιαλυτού σκιαγραφικού (WSCA [υδατοδιαλυτό σκιαγραφικό, water-soluble contrast agent]) με έλεγχο στις 24 h.\n③ Χρονικό όριο NOM: 72 h.\n④ Διεγχειρητικά: βαθμολόγηση των συμφύσεων (Zühlke, PAI) και καταγραφή κακώσεων.\n⑤ Πρόληψη υποτροπής: αντισυμφυτικοί φραγμοί.",
+      "Παθοφυσιολογία": "<b>Πώς σχηματίζεται μια σύμφυση:</b> τραύμα του περιτοναίου (χειρισμοί, ξήρανση, θερμότητα, ισχαιμία, ξένα σώματα) → εξίδρωση πλούσια σε ινωδογόνο → θρόμβος ινικής που ενώνει δύο επιφάνειες → φυσιολογικά διαλύεται σε 72 h από το ινωδολυτικό σύστημα (ενεργοποιητής του πλασμινογόνου των μεσοθηλιακών κυττάρων) → όταν η ινωδόλυση καταστέλλεται (ισχαιμία, φλεγμονή, ↑ του αναστολέα του ενεργοποιητή του πλασμινογόνου τύπου 1) → εισβολή ινοβλαστών και αγγείων → μόνιμη ινώδης ή αγγειοβριθής σύμφυση.\n<b>Πώς δρα το Gastrografin:</b> υπερωσμωτικό (~1.900 mOsm/L) → έλκει νερό στον αυλό → ↓ οίδημα τοιχώματος, αραιώνει το περιεχόμενο, διεγείρει τον περισταλτισμό.\n<b>Πώς δρουν οι φραγμοί:</b> κρατούν χωριστά τα τραυματισμένα πέταλα για τις κρίσιμες 5–7 ημέρες της επαναμεσοθηλιοποίησης."
+    },
+    "tableTitle": "Πίνακας 1. Κλίμακα συμφύσεων Zühlke",
+    "columns": [
+      "Βαθμός",
+      "Περιγραφή",
+      "Διαχωρισμός"
+    ],
+    "rows": [
+      {
+        "cells": [
+          "0",
+          "Καμία ή ασήμαντες συμφύσεις",
+          "—"
+        ],
+        "level": "ok"
+      },
+      {
+        "cells": [
+          "1",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Λεπτές</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>υμενώδεις (filmy)</span></div>",
+          "Εύκολος αμβλύς διαχωρισμός"
+        ],
+        "level": "ok"
+      },
+      {
+        "cells": [
+          "2",
+          "Αρχόμενη αγγείωση",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Αμβλύς διαχωρισμός δυνατός</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>αλλά χρειάζεται και οξύς</span></div>"
+        ],
+        "level": "warn"
+      },
+      {
+        "cells": [
+          "3",
+          "Σαφής αγγείωση",
+          "Μόνο οξύς διαχωρισμός"
+        ],
+        "level": "danger"
+      },
+      {
+        "cells": [
+          "4",
+          "Ισχυρή προσκόλληση οργάνων",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Μόνο οξύς διαχωρισμός</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>κάκωση σχεδόν αναπόφευκτη</span></div>"
+        ],
+        "level": "danger"
+      }
+    ],
+    "extraTables": [
+      {
+        "title": "Πίνακας 2. Εργαλεία βαθμολόγησης, κακώσεις και προβλεπτικά scores",
+        "columns": [
+          "Εργαλείο",
+          "Παράμετροι",
+          "Ερμηνεία"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Κλίμακα Zühlke",
+              "Βαθμοί 0–4 (Πίνακας 1)",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Εύχρηστη</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>μετρά μόνο την αντοχή, όχι την έκταση.</span></div>"
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "Peritoneal Adhesion Index (PAI)",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Αντοχή 0–3 σε 10 προκαθορισμένες περιοχές της κοιλίας + έντερο-έντερο</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>άθροισμα 0–30</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Συνδυάζει αντοχή + έκταση</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>προβλέπει τον κίνδυνο εντεροτομής και την ανάρρωση.</span></div>"
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "Κακώσεις συμφυσιόλυσης",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>ορομυϊκή κάκωση (χωρίς ορατό αυλό)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>εντεροτομή (πλήρους πάχους, ορατός βλεννογόνος)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>καθυστερημένα διαγνωσμένη διάτρηση</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Κύρια αιτία νοσηρότητας και θνητότητας</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>στη λαπαροσκοπική συμφυσιόλυση εντεροτομή 6,3%–26,9%.</span></div>"
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "Score Zielinski",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>οίδημα μεσεντερίου</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>απουσία του σημείου «κοπράνων λεπτού εντέρου» (small-bowel feces)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>πλήρης αδυναμία αποβολής αερίων/κοπράνων</span></div>",
+              "C-index 0,77 για την ανάγκη χειρουργείου."
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "Score Baghdadi",
+              "Ακτινολογικά ευρήματα + κριτήρια σήψης + συννοσηρότητα",
+              "AUC 0,80 (351 ασθενείς)."
+            ],
+            "level": "info"
+          }
+        ]
+      },
+      {
+        "title": "Πίνακας 3. Κύριες συστάσεις WSES Bologna 2017",
+        "columns": [
+          "Πεδίο",
+          "Σύσταση (επίπεδο)",
+          "Λεπτομέρειες"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Απεικόνιση",
+              "CT με IV και από του στόματος σκιαγραφικό (IB)",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>αποκλείει μη συμφυτικά αίτια· εντοπίζει κλειστή έλικα/ισχαιμία (~90%)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>η απλή α/α όχι ως μόνη εξέταση (IIC· ευαισθησία ~70%)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>υπερηχογράφημα και MRI στην κύηση</span></div>"
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "Δοκιμασία WSCA",
+              "Απλή α/α στις 24 h (IB)",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Σκιαγραφικό στο κόλον ≤ 24 h → επιτυχία NOM</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>καμία δίοδος → αποτυχία.</span></div>"
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "NOM",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Χωρίς περιτονίτιδα, στραγγαλισμό, ισχαιμία (IIC)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>έως 72 h (IIB)</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>NPO</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>αποσυμπίεση (NGT ή μακρύς σωλήνας, IIC)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>IV υγρά</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>διόρθωση ηλεκτρολυτών (K⁺)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>θρεπτική υποστήριξη</span></div>"
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "Λαπαροσκόπηση",
+              "Επιλεγμένα περιστατικά απλού ASBO (IIC)",
+              "<div class=\"cl\"><b>Κριτήρια Farinella:</b></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>≤ 2 προηγούμενες λαπαροτομίες</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>σκωληκοειδεκτομή στο ιστορικό</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>χωρίς προηγούμενη μέση τομή</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>υποψία μονήρους ταινίας</span></div>"
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "Αντισυμφυτικοί φραγμοί",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>υαλουρονικό–καρβοξυμεθυλοκυτταρίνη (Seprafilm®): IA</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ικοδεξτρίνη 4% (Adept®): IIB</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Seprafilm®: ↓ επανεπεμβάσεις για ASBO (RR 0,49) στην ανοικτή κολοορθική χειρουργική</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>Adept®: υποτροπή 2,19% έναντι 11,11%</span></div>"
+            ],
+            "level": "info"
+          }
+        ]
+      },
+      {
+        "title": "Πίνακας 4. Αποτελέσματα",
+        "columns": [
+          "Παράμετρος",
+          "Δεδομένα",
+          "Χειρισμός"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "WSCA",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Μειώνει την ανάγκη χειρουργείου και τη διάρκεια νοσηλείας</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>η δίοδος στο κόλον ≤ 24 h έχει υψηλή ευαισθησία και ειδικότητα για επιτυχία NOM</span></div>",
+              "Χορηγείται σε όλους τους ασθενείς σε NOM."
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "Υποτροπή μετά NOM",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Συχνότερη από ό</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>τι μετά το χειρουργείο</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>χωρίς όμως διαφορά στον κίνδυνο νέας επέμβασης</span></div>",
+              "Ενημέρωση ασθενούς."
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "Καθυστέρηση &gt; 72 h",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>↑ θνητότητα</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>↑ εκτομές εντέρου</span></div>",
+              "Μετά τις 72 h ο ασθενής πρέπει να χειρουργηθεί."
+            ],
+            "level": "danger"
+          }
+        ]
+      }
+    ],
+    "algorithms": [
+      {
+        "caption": "<b>Αλγόριθμος 1.</b> Διαχείριση ASBO κατά WSES Bologna 2017.",
+        "abbreviations": [
+          {
+            "abbr": "ASBO",
+            "full": "συμφυτικός ειλεός λεπτού εντέρου (adhesive small bowel obstruction)"
+          },
+          {
+            "abbr": "CBC",
+            "full": "γενική εξέταση αίματος"
+          },
+          {
+            "abbr": "CRP",
+            "full": "C-αντιδρώσα πρωτεΐνη"
+          },
+          {
+            "abbr": "CT",
+            "full": "αξονική τομογραφία (computed tomography)"
+          },
+          {
+            "abbr": "IV",
+            "full": "ενδοφλέβια (intravenous)"
+          },
+          {
+            "abbr": "NGT",
+            "full": "ρινογαστρικός σωλήνας (nasogastric tube)"
+          },
+          {
+            "abbr": "NOM",
+            "full": "μη χειρουργική (συντηρητική) αντιμετώπιση (non-operative management)"
+          },
+          {
+            "abbr": "NPO",
+            "full": "τίποτα από το στόμα (nil per os)"
+          },
+          {
+            "abbr": "WSCA",
+            "full": "υδατοδιαλυτό σκιαγραφικό (water-soluble contrast agent)"
+          },
+          {
+            "abbr": "WSES",
+            "full": "Παγκόσμια Εταιρεία Επείγουσας Χειρουργικής (World Society of Emergency Surgery)"
+          }
+        ]
+      }
+    ],
+    "images": [
+      {
+        "file": "images/LE10_CHART_01.png",
+        "kind": "γράφημα",
+        "caption": "Γράφημα 1. Υποτροπή ASBO μετά από χειρουργείο με και χωρίς ικοδεξτρίνη 4%."
+      },
+      {
+        "file": "images/LE10_DIAG_01.png",
+        "kind": "αλγόριθμος",
+        "caption": "Αλγόριθμος 1. Διαχείριση ASBO κατά WSES Bologna 2017."
+      },
+      {
+        "file": "images/LE10_TAB_01.png",
+        "kind": "πίνακας",
+        "caption": "Πίνακας 1. Κλίμακα συμφύσεων Zühlke"
+      },
+      {
+        "file": "images/LE10_TAB_02.png",
+        "kind": "πίνακας",
+        "caption": "Πίνακας 2. Εργαλεία βαθμολόγησης, κακώσεις και προβλεπτικά scores"
+      },
+      {
+        "file": "images/LE10_TAB_03.png",
+        "kind": "πίνακας",
+        "caption": "Πίνακας 3. Κύριες συστάσεις WSES Bologna 2017"
+      },
+      {
+        "file": "images/LE10_TAB_04.png",
+        "kind": "πίνακας",
+        "caption": "Πίνακας 4. Αποτελέσματα"
+      }
+    ],
+    "pearl": "<ul style='margin:6px 0 0 18px;padding:0;'><li style='margin:4px 0;'><b>24 h για την απάντηση του σκιαγραφικού, 72 h για τη συντηρητική αγωγή.</b></li><li style='margin:4px 0;'>Λαπαροσκόπηση: ιδανικός ο ασθενής με <b>μία ταινία</b> και λίγες επεμβάσεις.</li><li style='margin:4px 0;'>Zühlke = <b>πόσο δυνατές</b>· PAI = <b>πόσο δυνατές και πόσο εκτεταμένες</b>.</li></ul>",
+    "verification": [
+      {
+        "type": "ok",
+        "text": "Συστάσεις, επίπεδα τεκμηρίωσης και κριτήρια Farinella: σύμφωνα με τους Ten Broek και συν., World J Emerg Surg 2018."
+      },
+      {
+        "type": "note",
+        "text": "Η πηγή αναφέρει και επικύρωση «SnapSBO 2025»· δεν έγινε δυνατή η επαλήθευση λεπτομερειών, γι’ αυτό δεν περιλαμβάνεται."
+      }
+    ],
+    "sources": [
+      "Ten Broek RPG, et al. Bologna guidelines for diagnosis and management of adhesive small bowel obstruction (ASBO): 2017 update of the evidence-based guidelines from the WSES ASBO working group. World J Emerg Surg 2018;13:24.",
+      "Coccolini F, et al. Peritoneal adhesion index (PAI): proposal of a score for the “ignored iceberg” of medicine and surgery. World J Emerg Surg 2013;8:6.",
+      "Zühlke HV, et al. Pathophysiologie und Klassifikation von Adhäsionen. Langenbecks Arch Chir Suppl II 1990:1009–16.",
+      "Fischer JE. Fischer’s Mastery of Surgery, 7η έκδ., κεφ. 135."
+    ],
+    "richHtml": true
+  },
+  {
+    "id": "LE11",
+    "order": 11,
+    "specialty": "surgery",
+    "organ": "Λεπτό έντερο",
+    "organIcon": "fa-kit-medical",
+    "disease": "Μεσεντέριος ισχαιμία",
+    "title": "Οξεία μεσεντέριος ισχαιμία: οι 4 αιτιολογικές μορφές",
+    "subtitle": "Εμβολή · θρόμβωση · μη αποφρακτική ισχαιμία (NOMI) · φλεβική θρόμβωση (MVT) — και διαστρωμάτωση κινδύνου διατοιχωματικής νέκρωσης (WSES, ESVS)",
+    "tags": [
+      "Μεσεντέριος ισχαιμία",
+      "AMI",
+      "NOMI",
+      "MVT",
+      "SMA"
+    ],
+    "tag": "Μεσεντέριος ισχαιμία · AMI",
+    "summary": "Η οξεία μεσεντέριος ισχαιμία (AMI) έχει <b>4 μορφές</b> με <b>διαφορετική θεραπεία</b>: <b>εμβολή</b> (~40%–50%, καρδιακή πηγή, αιφνίδια), <b>θρόμβωση</b> (~25%, αθηροσκλήρωση στην έκφυση της SMA [άνω μεσεντέρια αρτηρία, superior mesenteric artery], προηγείται εντερική στηθάγχη), <b>NOMI</b> (μη αποφρακτική μεσεντέριος ισχαιμία, non-occlusive mesenteric ischaemia · ~20%, αγγειοσύσπαση σε καταπληξία) και <b>MVT</b> (θρόμβωση μεσεντέριων φλεβών, mesenteric venous thrombosis · ~5%–10%, υποξεία, θρομβοφιλία). Κλειδί: <b>άλγος δυσανάλογο της εξέτασης</b> → <b>CTA (CT αγγειογραφία) αμέσως</b>. Στη λαπαροτομία <b>πρώτα επαναγγείωση, μετά εκτομή</b>, και <b>second-look</b> σε 18–24 h.",
+    "intro": {
+      "Ανάγκη που εξυπηρετεί": "Η AMI είναι αγγειακή καταστροφή με θνητότητα 50%–60% (έως 75% σε καθυστέρηση). Στην αρχή τα αντικειμενικά σημεία είναι πτωχά, ενώ οι τέσσερις μηχανισμοί χρειάζονται ριζικά διαφορετική θεραπεία: εμβολεκτομή, επαναγγείωση/stent, ενδαρτηριακά αγγειοδιασταλτικά ή αντιπηκτική αγωγή.",
+      "Πότε εφαρμόζεται": "Σε κάθε ασθενή με αιφνίδιο κοιλιακό άλγος δυσανάλογο των ευρημάτων, ειδικά με κολπική μαρμαρυγή, πρόσφατο έμφραγμα, γενικευμένη αθηροσκλήρωση, καταπληξία/αγγειοσυσπαστικά ή θρομβοφιλία.",
+      "Πώς λειτουργεί": "<b>Αιτιολογικός άξονας:</b> 3 αρτηριακές μορφές (εμβολή, θρόμβωση, NOMI) + 1 φλεβική (MVT).\n<b>Άξονας βαρύτητας:</b> αναστρέψιμη ισχαιμία βλεννογόνου → διατοιχωματικό έμφρακτο → γάγγραινα/διάτρηση. Σε πνευμάτωση εντέρου, το <b>score PI</b> (5 παράγοντες) προβλέπει διατοιχωματική ισχαιμία.",
+      "Παθοφυσιολογία": "<b>Γιατί ο πόνος είναι δυσανάλογος:</b> ο βλεννογόνος παίρνει το 70% της ροής και είναι ο πιο ευαίσθητος (οι κορυφές των λαχνών έχουν αντίρροπη ανταλλαγή O₂ και ήδη χαμηλή τάση O₂) → ισχαιμία βλεννογόνου → σπλαχνικός πόνος από τις σπλαχνικές ίνες, ενώ το τοιχωματικό περιτόναιο δεν ερεθίζεται ακόμη → «ήσυχη» κοιλιά.\n<b>Εξέλιξη:</b> απώλεια του επιθηλιακού φραγμού (3–6 h) → βακτηριακή μετατόπιση → σήψη· αναερόβιος μεταβολισμός → γαλακτική οξέωση· διατοιχωματική νέκρωση (> 6–12 h) → περιτονίτιδα.\n<b>Ανά μηχανισμό:</b> η <b>εμβολή</b> σφηνώνει άπω της μέσης κολικής (εκεί στενεύει η SMA) → σώζεται η εγγύς νήστιδα· η <b>θρόμβωση</b> κλείνει την έκφυση → ισχαιμία από τη νήστιδα ως το εγκάρσιο· στη <b>NOMI</b> η χαμηλή παροχή ενεργοποιεί το σύστημα ρενίνης–αγγειοτενσίνης και τη βαζοπρεσσίνη → σπασμός των μεσεντέριων αρτηριδίων· στη <b>MVT</b> η φλεβική απόφραξη → συμφόρηση, οίδημα, αιμορραγικό έμφρακτο με διατηρημένες σφύξεις."
+    },
+    "tableTitle": "Πίνακας 1. Οι 4 μορφές της οξείας μεσεντερίου ισχαιμίας",
+    "columns": [
+      "Μορφή",
+      "Συχνότητα",
+      "Αιτιολογία και παράγοντες κινδύνου",
+      "Κλινική εικόνα και εντόπιση",
+      "CTA / αγγειογραφία"
+    ],
+    "rows": [
+      {
+        "cells": [
+          "1. Αρτηριακή εμβολή",
+          "25%–50% (40%–50%)",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>καρδιακή πηγή &gt; 75%:</span></div><div class=\"cb l1\"><span class=\"mk\">○</span><span>κολπική μαρμαρυγή</span></div><div class=\"cb l1\"><span class=\"mk\">○</span><span>πρόσφατο έμφραγμα</span></div><div class=\"cb l1\"><span class=\"mk\">○</span><span>βαλβιδοπάθεια</span></div><div class=\"cb l1\"><span class=\"mk\">○</span><span>προσθετικές βαλβίδες</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>αθηρωματική αορτή</span></div>",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>αιφνίδια, δραματική έναρξη χωρίς προηγούμενο χρόνιο πόνο</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>έμβολο στην SMA άπω της μέσης κολικής → σώζεται η εγγύς νήστιδα</span></div>",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>σκιαγραφείται το εγγύς τμήμα της SMA</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>χωρίς παράπλευρο δίκτυο</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>σημείο ανεστραμμένου μηνίσκου</span></div>"
+        ],
+        "level": "info"
+      },
+      {
+        "cells": [
+          "2. Αρτηριακή θρόμβωση",
+          "~25%",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>αθηροσκλήρωση στην έκφυση της SMA</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>διαχωρισμός αορτής/SMA, αγγειίτιδα Takayasu, ινομυϊκή δυσπλασία</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>εκλύεται από αφυδάτωση/υπόταση</span></div>",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>προηγούνται μεταγευματικό άλγος, σιτοφοβία, απώλεια βάρους</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>όλο το λεπτό έντερο έως το δεξί 1/3 του εγκαρσίου</span></div>",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>καμία σκιαγράφηση ή μόνο το κεντρικότερο τμήμα</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>παράπλευρο δίκτυο</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>διάχυτη αθηρωμάτωση</span></div>"
+        ],
+        "level": "info"
+      },
+      {
+        "cells": [
+          "3. Μη αποφρακτική (NOMI)",
+          "~20%–25%",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>αγγειοσύσπαση σε καταπληξία (σήψη, έμφραγμα, αιμορραγία), αφυδάτωση, καρδιοχειρουργική</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>αγγειοσυσπαστικά:</span></div><div class=\"cb l1\"><span class=\"mk\">○</span><span>νορεπινεφρίνη</span></div><div class=\"cb l1\"><span class=\"mk\">○</span><span>επινεφρίνη</span></div><div class=\"cb l1\"><span class=\"mk\">○</span><span>φαινυλεφρίνη</span></div><div class=\"cb l1\"><span class=\"mk\">○</span><span>δακτυλίτιδα</span></div><div class=\"cb l1\"><span class=\"mk\">○</span><span>βαζοπρεσσίνη</span></div><div class=\"cb l1\"><span class=\"mk\">○</span><span>εργοταμίνη</span></div>",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>βαρέως πάσχοντες, συχνά διασωληνωμένοι</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>διάταση, αιμορραγικές κενώσεις</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>τμηματική, απρόβλεπτη κατανομή· σφύξεις διατηρούνται</span></div>",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>βατά αγγεία με εναλλασσόμενο σπασμό και διάταση («κομπολόι λουκάνικων»)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>περιφερική λέπτυνση («κλαδεμένο δέντρο»)</span></div>"
+        ],
+        "level": "info"
+      },
+      {
+        "cells": [
+          "4. Φλεβική θρόμβωση (MVT)",
+          "~2%–10% (~6%)",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>πρωτοπαθής ή δευτεροπαθής (συχνότερη)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>θρομβοφιλίες:</span></div><div class=\"cb l1\"><span class=\"mk\">○</span><span>έλλειψη πρωτεΐνης C/S</span></div><div class=\"cb l1\"><span class=\"mk\">○</span><span>αντιθρομβίνης III</span></div><div class=\"cb l1\"><span class=\"mk\">○</span><span>παράγοντας V Leiden</span></div><div class=\"cb l1\"><span class=\"mk\">○</span><span>αντιφωσφολιπιδικό</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>αληθής πολυκυτταραιμία, κακοήθεια, πυλαία υπέρταση, ενδοκοιλιακή φλεγμονή</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>οξεία &lt; 4 εβδομάδες · χρόνια &gt; 4 εβδομάδες</span></div>",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>νεότεροι (4η–7η δεκαετία)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>υποξεία έναρξη σε ημέρες</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>συμφορημένο, κυανωτικό, οιδηματώδες έντερο με διατηρημένες αρτηριακές σφύξεις</span></div>",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>έλλειμμα πλήρωσης στη SMV/πυλαία</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>πάχυνση τοιχώματος («στόχος»), ασκίτης</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>παρατεταμένη αρτηριακή φάση</span></div>"
+        ],
+        "level": "info"
+      }
+    ],
+    "extraTables": [
+      {
+        "title": "Πίνακας 2. Score PI — πρόβλεψη διατοιχωματικής ισχαιμίας",
+        "columns": [
+          "Κατηγορία κινδύνου (άθροισμα)",
+          "Παρατηρούμενη διατοιχωματική ισχαιμία"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Χαμηλός (0–4)",
+              "0%"
+            ],
+            "level": "ok"
+          },
+          {
+            "cells": [
+              "Ενδιάμεσος (5–6)",
+              "ενδιάμεσα ποσοστά"
+            ],
+            "level": "warn"
+          },
+          {
+            "cells": [
+              "Υψηλός (7–8)",
+              "ενδιάμεσα ποσοστά"
+            ],
+            "level": "danger"
+          },
+          {
+            "cells": [
+              "Πολύ υψηλός (≥ 9)",
+              "82,4%"
+            ],
+            "level": "danger"
+          }
+        ]
+      },
+      {
+        "title": "Πίνακας 3. Αποτελέσματα και χειρισμός",
+        "columns": [
+          "Παράμετρος",
+          "Δεδομένα",
+          "Χειρισμός"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Διάγνωση",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Η CTA είναι η εξέταση εκλογής (ευαισθησία ~93%, ειδικότητα ~96%)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>το D-διμερές &lt; 0,9 mg/L σχεδόν αποκλείει AMI</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>το γαλακτικό αυξάνεται ΟΨΙΜΑ</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>CTA χωρίς καθυστέρηση</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ακόμη και με αυξημένη κρεατινίνη</span></div>"
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "Θνητότητα",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>50%–60%</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>έως 75% σε καθυστέρηση</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>η NOMI έχει τη χειρότερη πρόγνωση (βαρέως πάσχοντες)</span></div>",
+              "Χρόνος = έντερο."
+            ],
+            "level": "danger"
+          },
+          {
+            "cells": [
+              "Επαναγγείωση",
+              "Η ενδαγγειακή ή υβριδική προσέγγιση σε επιλεγμένους μειώνει τις εκτομές εντέρου",
+              "Πάντα πριν από την εκτίμηση βιωσιμότητας."
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "MVT",
+              "Καλύτερη πρόγνωση (θνητότητα ~20%)",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Ηπαρίνη αμέσως</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>εκτομή μόνο σε νέκρωση</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>αντιπηκτική αγωγή 3–6 μήνες ή εφ’ όρου ζωής σε θρομβοφιλία.</span></div>"
+            ],
+            "level": "ok"
+          }
+        ]
+      }
+    ],
+    "algorithms": [
+      {
+        "caption": "<b>Αλγόριθμος 1.</b> Διαχείριση της AMI.",
+        "abbreviations": [
+          {
+            "abbr": "AMI",
+            "full": "οξεία μεσεντέριος ισχαιμία (acute mesenteric ischaemia)"
+          },
+          {
+            "abbr": "CBC",
+            "full": "γενική εξέταση αίματος"
+          },
+          {
+            "abbr": "CTA",
+            "full": "CT αγγειογραφία"
+          },
+          {
+            "abbr": "ECG",
+            "full": "ηλεκτροκαρδιογράφημα"
+          },
+          {
+            "abbr": "LMWH",
+            "full": "ηπαρίνη χαμηλού μοριακού βάρους (low-molecular-weight heparin)"
+          },
+          {
+            "abbr": "MVT",
+            "full": "θρόμβωση μεσεντέριων φλεβών (mesenteric venous thrombosis)"
+          },
+          {
+            "abbr": "NOMI",
+            "full": "μη αποφρακτική μεσεντέριος ισχαιμία (non-occlusive mesenteric ischaemia)"
+          },
+          {
+            "abbr": "PTA",
+            "full": "διαδερμική διαυλική αγγειοπλαστική (percutaneous transluminal angioplasty)"
+          },
+          {
+            "abbr": "ΜΕΘ",
+            "full": "Μονάδα Εντατικής Θεραπείας"
+          }
+        ]
+      }
+    ],
+    "images": [
+      {
+        "file": "images/LE11_CHART_01.png",
+        "kind": "γράφημα",
+        "caption": "Γράφημα 1. Συχνότητα των 4 μορφών AMI (μέσες τιμές των αναφερόμενων ευρών)."
+      },
+      {
+        "file": "images/LE11_DIAG_01.png",
+        "kind": "αλγόριθμος",
+        "caption": "Αλγόριθμος 1. Διαχείριση της AMI."
+      },
+      {
+        "file": "images/LE11_TAB_01.png",
+        "kind": "πίνακας",
+        "caption": "Πίνακας 1. Οι 4 μορφές της οξείας μεσεντερίου ισχαιμίας"
+      },
+      {
+        "file": "images/LE11_TAB_02.png",
+        "kind": "πίνακας",
+        "caption": "Πίνακας 2. Score PI — πρόβλεψη διατοιχωματικής ισχαιμίας"
+      },
+      {
+        "file": "images/LE11_TAB_03.png",
+        "kind": "πίνακας",
+        "caption": "Πίνακας 3. Αποτελέσματα και χειρισμός"
+      }
+    ],
+    "pearl": "<ul style='margin:6px 0 0 18px;padding:0;'><li style='margin:4px 0;'><b>Πόνος δυσανάλογος της εξέτασης = AMI μέχρι αποδείξεως του αντιθέτου.</b></li><li style='margin:4px 0;'><b>Φυσιολογικό γαλακτικό δεν αποκλείει AMI.</b></li><li style='margin:4px 0;'>Στη NOMI <b>σταμάτα τα αγγειοσυσπαστικά</b>.</li><li style='margin:4px 0;'><b>Πρώτα αίμα, μετά μαχαίρι:</b> επαναγγείωση πριν από την εκτομή.</li></ul>",
+    "verification": [
+      {
+        "type": "ok",
+        "text": "Συχνότητες μορφών, παράγοντες κινδύνου και ευρήματα CTA: σύμφωνα με τις οδηγίες WSES (Παγκόσμια Εταιρεία Επείγουσας Χειρουργικής, World Society of Emergency Surgery) 2017/2022 και ESVS (Ευρωπαϊκή Εταιρεία Αγγειοχειρουργικής, European Society for Vascular Surgery) 2017."
+      },
+      {
+        "type": "add",
+        "text": "Προστέθηκαν τα διαγνωστικά δεδομένα CTA/D-διμερούς και η θνητότητα της MVT από τη βιβλιογραφία."
+      },
+      {
+        "type": "note",
+        "text": "Το score PI (5 παράγοντες) προέρχεται από μελέτη ασθενών με πνευμάτωση εντέρου· τα ποσοστά για τις ενδιάμεσες κατηγορίες δεν δίνονται στην πηγή."
+      }
+    ],
+    "sources": [
+      "Bala M, et al. Acute mesenteric ischemia: guidelines of the World Society of Emergency Surgery. World J Emerg Surg 2017;12:38 (και αναθεώρηση 2022).",
+      "Björck M, et al. Management of the diseases of mesenteric arteries and veins: clinical practice guidelines of the ESVS. Eur J Vasc Endovasc Surg 2017;53:460–510.",
+      "Mishra PK. Textbook of Surgical Gastroenterology. Jaypee 2016 — Mesenteric vascular disease.",
+      "Townsend CM, et al. Sabiston Textbook of Surgery, 21η έκδ."
+    ],
+    "richHtml": true
+  },
+  {
+    "id": "LE12",
+    "order": 12,
+    "specialty": "surgery",
+    "organ": "Λεπτό έντερο",
+    "organIcon": "fa-kit-medical",
+    "disease": "Μεσεντέριος ισχαιμία",
+    "title": "Χρόνια μεσεντέριος ισχαιμία και σύνδρομο μέσου τοξοειδούς συνδέσμου",
+    "subtitle": "Αθηροσκληρωτική CMI · MALS (Dunbar) · χρόνια φλεβική θρόμβωση — κλινικοακτινολογική κατάταξη και θεραπευτική διαστρωμάτωση (Ευρωπαϊκές οδηγίες CMI 2020)",
+    "tags": [
+      "Μεσεντέριος ισχαιμία",
+      "CMI",
+      "MALS",
+      "Dunbar"
+    ],
+    "tag": "Μεσεντέριος ισχαιμία · CMI",
+    "summary": "Τρεις χρόνιες σπλαχνικές οντότητες: η <b>αθηροσκληρωτική CMI</b> (χρόνια μεσεντέριος ισχαιμία, chronic mesenteric ischaemia · «εντερική στηθάγχη»: άλγος 20–40 min μετά το γεύμα, <b>σιτοφοβία, απώλεια βάρους</b>) → <b>stent πρώτης γραμμής</b>· το <b>MALS</b> (σύνδρομο μέσου τοξοειδούς συνδέσμου, median arcuate ligament syndrome · συμπίεση του κοιλιακού άξονα, επιδεινώνεται στην <b>εκπνοή</b>) → <b>χειρουργική διατομή του συνδέσμου</b> (το stent μόνο του αποτυγχάνει)· η <b>χρόνια MVT</b> (θρόμβωση μεσεντέριων φλεβών, mesenteric venous thrombosis) — συνήθως ασυμπτωματική, κίνδυνος αιμορραγίας από κιρσούς.",
+    "intro": {
+      "Ανάγκη που εξυπηρετεί": "Οι χρόνιες διαταραχές της σπλαχνικής αιμάτωσης διαγιγνώσκονται καθυστερημένα, γιατί τα συμπτώματα μιμούνται κακοήθεια ή λειτουργικές διαταραχές. Η κατάταξη ξεχωρίζει τρεις οντότητες με τελείως διαφορετική θεραπεία.",
+      "Πότε εφαρμόζεται": "Σε ασθενή με μεταγευματικό κοιλιακό άλγος και ανεξήγητη απώλεια βάρους μετά από αρνητικό ενδοσκοπικό έλεγχο· πριν από επεμβάσεις όπως η Whipple ή η μεταμόσχευση ήπατος, όταν η αιμάτωση εξαρτάται από τον κοιλιακό άξονα.",
+      "Πώς λειτουργεί": "• <b>Αθηροσκληρωτική CMI:</b> στένωση των αγγείων στην έκφυσή τους.\n• <b>MALS:</b> εξωτερική συμπίεση του κοιλιακού άξονα από τον σύνδεσμο ή γάγγλια.\n• <b>Χρόνια MVT:</b> θρόμβωση φλεβών > 4 εβδομάδων με παράπλευρα.\nΗ διάγνωση απαιτεί <b>συμβατά συμπτώματα + απεικονιστική στένωση + αποκλεισμό άλλων αιτίων</b>.",
+      "Παθοφυσιολογία": "<b>Γιατί πονάει μετά το φαγητό:</b> το γεύμα αυξάνει τη σπλαχνική ροή 2–3 φορές (γαστρίνη, χολοκυστοκινίνη, τοπικά μεταβολικά σήματα) → η στενωμένη αρτηρία δεν μπορεί να καλύψει τη ζήτηση → ισχαιμία βλεννογόνου (όπως η στηθάγχη στην κόπωση) → πόνος 20–40 min μετά → ο ασθενής τρώει λιγότερο (σιτοφοβία) → απώλεια βάρους.\n<b>Γιατί χρειάζονται ≥ 2 αγγεία:</b> κοιλιακός άξονας, SMA (άνω μεσεντέρια αρτηρία, superior mesenteric artery) και IMA (κάτω μεσεντέρια αρτηρία, inferior mesenteric artery) συνδέονται με πλούσιες αναστομώσεις (παγκρεατοδωδεκαδακτυλικά τόξα, αρτηρία Riolan, οριακή) → η στένωση ενός συνήθως αντιρροπείται.\n<b>MALS:</b> ο σύνδεσμος κατεβαίνει στην εκπνοή → πιέζει τον κοιλιακό άξονα (εικόνα «αγκίστρου»)· η αυξημένη ροή από τη SMA μέσω των παγκρεατοδωδεκαδακτυλικών τόξων μπορεί να δημιουργήσει <b>ανευρύσματα</b>. Το άλγος εξηγείται εν μέρει και από ερεθισμό του κοιλιακού πλέγματος."
+    },
+    "tableTitle": "Πίνακας 1. Διαφοροδιάγνωση των χρόνιων σπλαχνικών αγγειακών συνδρόμων",
+    "columns": [
+      "Οντότητα",
+      "Μηχανισμός και ανατομία",
+      "Κλινική εικόνα",
+      "Απεικόνιση"
+    ],
+    "rows": [
+      {
+        "cells": [
+          "Αθηροσκληρωτική CMI (εντερική στηθάγχη)",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>αθηροσκλήρωση στην έκφυση ≥ 2 από τα 3 αγγεία</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ισχαιμική κολίτιδα στις «οριακές ζώνες» (σπληνική καμπή, ορθοσιγμοειδές)</span></div>",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>ηλικιωμένοι με γενικευμένη αθηροσκλήρωση (ΣΔ, ΑΥ, κάπνισμα)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>άλγος 20–40 min μετά το γεύμα, υποχωρεί σε 1–3 h</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>σιτοφοβία και απώλεια βάρους</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>χρόνια διάρροια, φύσημα</span></div>",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Duplex U/S: screening</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>CTA: εκλογής για χαρτογράφηση</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>αγγειογραφία: όταν γίνεται ενδαγγειακή θεραπεία</span></div>"
+        ],
+        "level": "info"
+      },
+      {
+        "cells": [
+          "MALS (Dunbar)",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>χαμηλός μέσος τοξοειδής σύνδεσμος (ανατομικά 16%–25%) ή υψηλή έκφυση του κοιλιακού άξονα ή υπερτροφικά γάγγλια</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ανευρύσματα παγκρεατοδωδεκαδακτυλικών αρτηριών</span></div>",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>συνήθως μέση ηλικία (και παιδιά)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>τριάδα:</span></div><div class=\"cb l1\"><span class=\"mk\">○</span><span>μεταγευματικό επιγαστρικό άλγος (&gt; 80%)</span></div><div class=\"cb l1\"><span class=\"mk\">○</span><span>απώλεια βάρους</span></div><div class=\"cb l1\"><span class=\"mk\">○</span><span>ναυτία/έμετος</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>επιγαστρικό φύσημα στο 1/3</span></div>",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Duplex U/S</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>CTA</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>MRA με δυναμική μελέτη: επιδείνωση στην εκπνοή</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>εικόνα «αγκίστρου»</span></div>"
+        ],
+        "level": "info"
+      },
+      {
+        "cells": [
+          "Χρόνια MVT",
+          "Θρόμβωση SMV/πυλαίας &gt; 4 εβδομάδων με πλούσιο παράπλευρο φλεβικό δίκτυο",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>συνήθως ασυμπτωματική</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>σπάνια έμφρακτο</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>αιμορραγία από κιρσούς (πυλαία υπέρταση)</span></div>",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>CT με σκιαγραφικό</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>MR φλεβογραφία</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>Doppler: έλλειμμα πλήρωσης</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>σηραγγώδης μετατροπή της πυλαίας</span></div>"
+        ],
+        "level": "info"
+      }
+    ],
+    "extraTables": [
+      {
+        "title": "Πίνακας 2. Θεραπευτική επιλογή",
+        "columns": [
+          "Κατάσταση",
+          "Πρώτη γραμμή",
+          "Εναλλακτική / οριστική"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Εστιακή συμπτωματική στένωση (CMI)",
+              "PTA + stent — καλύτερα από την απλή αγγειοπλαστική",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Ανοικτή επαναγγείωση (αορτοσπλαχνική παράκαμψη ή διααορτική ενδαρτηρεκτομή): πλήρεις αποφράξεις</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>βαριές ασβεστώσεις</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>αποτυχία stent</span></div>"
+            ],
+            "level": "warn"
+          },
+          {
+            "cells": [
+              "Συμπτωματικό MALS",
+              "Χειρουργική αποσυμπίεση: διατομή του συνδέσμου και των νευρικών ινών γύρω από τον άξονα",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Λαπαροσκοπική, ρομποτική ή ανοικτή</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>± επαναγγείωση (παράκαμψη) αν μένει εγγενής στένωση</span></div>"
+            ],
+            "level": "warn"
+          },
+          {
+            "cells": [
+              "Στένωση κοιλιακού άξονα/SMA πριν από Whipple ή μεταμόσχευση ήπατος",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>ενδογενής (αθηρωματική): προεγχειρητικό stent</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>από τον σύνδεσμο (θετική δοκιμασία αποκλεισμού της GDA): διεγχειρητική διατομή του συνδέσμου</span></div>"
+            ],
+            "level": "info"
+          }
+        ]
+      },
+      {
+        "title": "Πίνακας 3. Αποτελέσματα",
+        "columns": [
+          "Παράμετρος",
+          "Δεδομένα",
+          "Σημασία"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "PTA + stent",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Τεχνική επιτυχία &gt; 90%</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>επαναστένωση ~30%–40% στα 2–3 χρόνια</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Παρακολούθηση με Duplex</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>επανεπέμβαση σε υποτροπή συμπτωμάτων.</span></div>"
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "Ανοικτή επαναγγείωση",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Μεγαλύτερη βατότητα</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>μεγαλύτερη περιεγχειρητική νοσηρότητα</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Νέοι</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>καλής φυσικής κατάστασης ασθενείς ή αποτυχία stent</span></div>"
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "MALS",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Ανακούφιση από τη διατομή στο ~70%–85%</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>καλύτερα αποτελέσματα με μεταγευματικό πόνο και απώλεια βάρους ≥ 10 kg</span></div>",
+              "Το stent χωρίς διατομή αποτυγχάνει (η εξωτερική συμπίεση παραμένει)."
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "Μη θεραπευμένη CMI",
+              "Κίνδυνος μετάπτωσης σε οξεία θρόμβωση με υψηλή θνητότητα",
+              "Επαναγγείωση και στους συμπτωματικούς με μονήρη στένωση."
+            ],
+            "level": "danger"
+          }
+        ]
+      }
+    ],
+    "algorithms": [
+      {
+        "caption": "<b>Αλγόριθμος 1.</b> Διερεύνηση και θεραπεία ανά οντότητα.",
+        "abbreviations": [
+          {
+            "abbr": "CMI",
+            "full": "χρόνια μεσεντέριος ισχαιμία (chronic mesenteric ischaemia)"
+          },
+          {
+            "abbr": "CTA",
+            "full": "CT αγγειογραφία"
+          },
+          {
+            "abbr": "MALS",
+            "full": "σύνδρομο μέσου τοξοειδούς συνδέσμου (median arcuate ligament syndrome)"
+          },
+          {
+            "abbr": "MVT",
+            "full": "θρόμβωση μεσεντέριων φλεβών (mesenteric venous thrombosis)"
+          },
+          {
+            "abbr": "PTA",
+            "full": "διαδερμική διαυλική αγγειοπλαστική (percutaneous transluminal angioplasty)"
+          },
+          {
+            "abbr": "SMA",
+            "full": "άνω μεσεντέρια αρτηρία (superior mesenteric artery)"
+          }
+        ]
+      }
+    ],
+    "images": [
+      {
+        "file": "images/LE12_DIAG_01.png",
+        "kind": "αλγόριθμος",
+        "caption": "Αλγόριθμος 1. Διερεύνηση και θεραπεία ανά οντότητα."
+      },
+      {
+        "file": "images/LE12_TAB_01.png",
+        "kind": "πίνακας",
+        "caption": "Πίνακας 1. Διαφοροδιάγνωση των χρόνιων σπλαχνικών αγγειακών συνδρόμων"
+      },
+      {
+        "file": "images/LE12_TAB_02.png",
+        "kind": "πίνακας",
+        "caption": "Πίνακας 2. Θεραπευτική επιλογή"
+      },
+      {
+        "file": "images/LE12_TAB_03.png",
+        "kind": "πίνακας",
+        "caption": "Πίνακας 3. Αποτελέσματα"
+      }
+    ],
+    "pearl": "<ul style='margin:6px 0 0 18px;padding:0;'><li style='margin:4px 0;'><b>Μεταγευματικό άλγος + σιτοφοβία + απώλεια βάρους = CMI</b> μέχρι αποδείξεως του αντιθέτου.</li><li style='margin:4px 0;'><b>MALS: διατομή, όχι stent.</b></li><li style='margin:4px 0;'>Η στένωση του κοιλιακού άξονα είναι συχνή σε ασυμπτωματικούς — μετρά μόνο με συμβατά συμπτώματα.</li></ul>",
+    "verification": [
+      {
+        "type": "ok",
+        "text": "Κλινικά κριτήρια και θεραπευτικές επιλογές: σύμφωνα με τις Ευρωπαϊκές οδηγίες CMI (Terlouw και συν., UEG [Ευρωπαϊκή Ένωση Γαστρεντερολογίας, United European Gastroenterology] Journal 2020)."
+      },
+      {
+        "type": "add",
+        "text": "Προστέθηκαν ποσοστά επαναστένωσης και επιτυχίας της διατομής από τη βιβλιογραφία."
+      }
+    ],
+    "sources": [
+      "Terlouw LG, et al. European guidelines on chronic mesenteric ischaemia. United European Gastroenterol J 2020;8:371–95.",
+      "Björck M, et al. ESVS clinical practice guidelines on mesenteric arteries and veins. Eur J Vasc Endovasc Surg 2017;53:460–510.",
+      "Townsend CM, et al. Sabiston Textbook of Surgery, 21η έκδ."
+    ],
+    "richHtml": true
+  },
+  {
+    "id": "LE13",
+    "order": 13,
+    "specialty": "surgery",
+    "organ": "Λεπτό έντερο",
+    "organIcon": "fa-kit-medical",
+    "disease": "Όγκοι λεπτού εντέρου",
+    "title": "GIST λεπτού εντέρου: διαστρωμάτωση κινδύνου και σταδιοποίηση",
+    "subtitle": "Fletcher (NIH 2002) · Miettinen–Lasota (AFIP 2006) · Modified NIH (Joensuu 2008) · AJCC TNM 8η έκδ.",
+    "tags": [
+      "Όγκοι λεπτού εντέρου",
+      "GIST",
+      "Ιματινίμπη",
+      "Διαστρωμάτωση κινδύνου"
+    ],
+    "tag": "Όγκοι λεπτού εντέρου · GIST",
+    "summary": "Ο κίνδυνος του GIST (γαστρεντερικός στρωματικός όγκος, gastrointestinal stromal tumour) εξαρτάται από <b>3 παράγοντες: μέγεθος, μιτώσεις (/50 HPF [οπτικό πεδίο μεγάλης μεγέθυνσης, high-power field] = 5 mm²) και θέση</b>. Για το ίδιο μέγεθος και ρυθμό μιτώσεων, <b>τα GIST του λεπτού εντέρου είναι πιο επιθετικά από τα γαστρικά</b> (π.χ. 5–10 cm, ≤ 5 μιτώσεις: 24% έναντι 3,6%). Η <b>ρήξη</b> του όγκου τον κατατάσσει αυτόματα στον <b>υψηλό κίνδυνο</b> (Joensuu). Υψηλός κίνδυνος → <b>επικουρικό ιματινίμπη 3 έτη</b>.",
+    "intro": {
+      "Ανάγκη που εξυπηρετεί": "Οι γαστρεντερικοί στρωματικοί όγκοι (GIST) δεν διαχωρίζονται σε «καλοήθεις» και «κακοήθεις»: κάθε GIST έχει κάποιο δυναμικό. Χρειαζόταν μια κλίμακα κινδύνου που να αποφασίζει <b>ποιος θα πάρει επικουρική θεραπεία</b> και <b>πόσο στενή θα είναι η παρακολούθηση</b>.",
+      "Πότε εφαρμόζεται": "Μετά την πλήρη (R0 [εκτομή με ιστολογικά ελεύθερα όρια]) εκτομή εντοπισμένου GIST, στην ιστολογική έκθεση. Δεν εφαρμόζεται σε μεταστατική νόσο ή μετά από νεοεπικουρική θεραπεία (αλλοιώνεται ο μιτωτικός δείκτης).",
+      "Πώς λειτουργεί": "• <b>Fletcher (NIH 2002):</b> μέγεθος + μιτώσεις.\n• <b>Miettinen–Lasota (AFIP [Ινστιτούτο Παθολογοανατομίας των Ενόπλων Δυνάμεων των ΗΠΑ, Armed Forces Institute of Pathology] 2006):</b> προσθέτει τη <b>θέση</b> και δίνει ποσοστό προόδου.\n• <b>Modified NIH (Εθνικά Ινστιτούτα Υγείας των ΗΠΑ, National Institutes of Health · Joensuu 2008):</b> προσθέτει τη <b>ρήξη</b> του όγκου.\n• <b>AJCC (Αμερικανική Μικτή Επιτροπή για τον Καρκίνο, American Joint Committee on Cancer) TNM (όγκος – λεμφαδένες – μεταστάσεις, Tumour – Node – Metastasis):</b> T (μέγεθος), N, M και G (μιτώσεις), με διαφορετικούς πίνακες σταδίων για τα γαστρικά και τα εντερικά.",
+      "Παθοφυσιολογία": "Τα GIST προέρχονται από τα <b>διάμεσα κύτταρα του Cajal</b> (βηματοδότες του περισταλτισμού). <b>Ενεργοποιητική μετάλλαξη του KIT (~80%) ή του PDGFRA (υποδοχέας α του αυξητικού παράγοντα από αιμοπετάλια, platelet-derived growth factor receptor alpha · ~5%–10%)</b> → ο υποδοχέας τυροσινικής κινάσης ενεργοποιείται χωρίς τον συνδέτη του → συνεχής σηματοδότηση (RAS [στένωση νεφρικής αρτηρίας]–MAPK [κινάση πρωτεϊνών ενεργοποιούμενη από μιτογόνα, mitogen-activated protein kinase], PI3K [κινάση της φωσφατιδυλοϊνοσιτόλης-3]–AKT [πρωτεϊνική κινάση B, AKT]) → πολλαπλασιασμός και αναστολή απόπτωσης. Γι’ αυτό το <b>ιματινίμπη</b> (αναστολέας KIT/PDGFRA) δρα· η μετάλλαξη <b>εξωνίου 9</b> (συχνότερη στο λεπτό έντερο) χρειάζεται διπλή δόση, ενώ η <b>PDGFRA D842V</b> είναι ανθεκτική. Τα GIST αναπτύσσονται <b>εξωφυτικά</b> και σπάνια δίνουν λεμφαδενικές μεταστάσεις· διασπείρονται αιματογενώς (ήπαρ) ή περιτοναϊκά — και η <b>ρήξη</b> σπέρνει κύτταρα στο περιτόναιο."
+    },
+    "tableTitle": "Πίνακας 1. Fletcher (NIH 2002) και Modified NIH (Joensuu 2008)",
+    "columns": [
+      "Κίνδυνος",
+      "Μέγεθος",
+      "Μιτώσεις /50 HPF",
+      "Modified NIH (Joensuu)"
+    ],
+    "rows": [
+      {
+        "cells": [
+          "Πολύ χαμηλός",
+          "&lt; 2 cm",
+          "&lt; 5",
+          "≤ 2 cm και ≤ 5 μιτώσεις"
+        ],
+        "level": "ok"
+      },
+      {
+        "cells": [
+          "Χαμηλός",
+          "2–5 cm",
+          "&lt; 5",
+          "2,1–5 cm και ≤ 5 μιτώσεις"
+        ],
+        "level": "ok"
+      },
+      {
+        "cells": [
+          "Ενδιάμεσος",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>&lt; 5 cm</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>5–10 cm</span></div>",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>6–10</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>&lt; 5</span></div>",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>≤ 2 cm και 6–10 μιτώσεις</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>5,1–10 cm και ≤ 5 μιτώσεις — ΜΟΝΟ γαστρικά</span></div>"
+        ],
+        "level": "warn"
+      },
+      {
+        "cells": [
+          "Υψηλός",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>&gt; 5 cm</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>&gt; 10 cm</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>οποιοδήποτε</span></div>",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>&gt; 5</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>οποιοσδήποτε</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>&gt; 10</span></div>",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>ρήξη όγκου (αυτόματη ή διεγχειρητική)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>&gt; 10 cm · &gt; 10 μιτώσεις · &gt; 5 cm και &gt; 5 μιτώσεις</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ΜΗ γαστρικά: 2,1–5 cm με &gt; 5 μιτώσεις ή 5,1–10 cm με ≤ 5 μιτώσεις</span></div>"
+        ],
+        "level": "danger"
+      }
+    ],
+    "extraTables": [
+      {
+        "title": "Πίνακας 2. Miettinen–Lasota (AFIP 2006): κίνδυνος προόδου ανά θέση",
+        "columns": [
+          "Μέγεθος",
+          "Μιτώσεις /50 HPF",
+          "Στόμαχος",
+          "Δωδεκαδάκτυλο",
+          "Νήστιδα / ειλεός",
+          "Ορθό"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "≤ 2 cm",
+              "≤ 5",
+              "Κανένας (0%)",
+              "Κανένας (0%)",
+              "Κανένας (0%)",
+              "Κανένας (0%)"
+            ],
+            "level": "ok"
+          },
+          {
+            "cells": [
+              "2–5 cm",
+              "≤ 5",
+              "Πολύ χαμηλός (1,9%)",
+              "Χαμηλός (8,3%)",
+              "Χαμηλός (4,3%)",
+              "Χαμηλός (8,5%)"
+            ],
+            "level": "ok"
+          },
+          {
+            "cells": [
+              "5–10 cm",
+              "≤ 5",
+              "Χαμηλός (3,6%)",
+              "Ανεπαρκή δεδομένα",
+              "Μέτριος (24%)",
+              "Ανεπαρκή δεδομένα"
+            ],
+            "level": "warn"
+          },
+          {
+            "cells": [
+              "&gt; 10 cm",
+              "≤ 5",
+              "Μέτριος (10%)",
+              "Υψηλός (34%)",
+              "Υψηλός (52%)",
+              "Υψηλός (57%)"
+            ],
+            "level": "danger"
+          },
+          {
+            "cells": [
+              "≤ 2 cm",
+              "&gt; 5",
+              "Κανένας* (0%)",
+              "Ανεπαρκή δεδομένα",
+              "Υψηλός (50%)",
+              "Υψηλός (54%)"
+            ],
+            "level": "danger"
+          },
+          {
+            "cells": [
+              "2–5 cm",
+              "&gt; 5",
+              "Μέτριος (16%)",
+              "Υψηλός (50%)",
+              "Υψηλός (73%)",
+              "Υψηλός (52%)"
+            ],
+            "level": "danger"
+          },
+          {
+            "cells": [
+              "5–10 cm",
+              "&gt; 5",
+              "Υψηλός (55%)",
+              "Ανεπαρκή δεδομένα",
+              "Υψηλός (85%)",
+              "Ανεπαρκή δεδομένα"
+            ],
+            "level": "danger"
+          },
+          {
+            "cells": [
+              "&gt; 10 cm",
+              "&gt; 5",
+              "Υψηλός (86%)",
+              "Υψηλός (86%)",
+              "Υψηλός (90%)",
+              "Υψηλός (71%)"
+            ],
+            "level": "danger"
+          }
+        ]
+      },
+      {
+        "title": "Πίνακας 3. AJCC TNM 8η έκδ. για τα GIST",
+        "columns": [
+          "Παράμετρος",
+          "Κατηγορίες",
+          "Σημείωση για το λεπτό έντερο"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "T",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>T1: ≤ 2 cm</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>T2: &gt; 2 έως ≤ 5 cm</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>T3: &gt; 5 έως ≤ 10 cm</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>T4: &gt; 10 cm</span></div>",
+              "—"
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "N",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>N0: χωρίς λεμφαδένες</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>N1: επιχώριοι λεμφαδένες</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Πολύ σπάνιοι (κυρίως &lt; 40 ετών, SDH-ανεπαρκή)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>γι’ αυτό δεν γίνεται λεμφαδενεκτομή.</span></div>"
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "M",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>M0 · M1 (κυρίως ήπαρ, περιτόναιο)</span></div>",
+              "—"
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "G (μιτώσεις)",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>χαμηλός: ≤ 5 / 5 mm²</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>υψηλός: &gt; 5 / 5 mm²</span></div>",
+              "Στο δωδεκαδάκτυλο ακόμη και &gt; 2 μιτώσεις σχετίζονται με κακοήθη συμπεριφορά."
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "Στάδια",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>εντερικά: I (T1–2 χαμηλός) · II (T3 χαμηλός) · IIIA (T1 υψηλός ή T4 χαμηλός) · IIIB (T2–4 υψηλός)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>στάδιο IV: N1 ή M1</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Για τον ίδιο συνδυασμό T και G</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>τα εντερικά GIST παίρνουν υψηλότερο στάδιο από τα γαστρικά</span></div>"
+            ],
+            "level": "info"
+          }
+        ]
+      },
+      {
+        "title": "Πίνακας 4. Αποτελέσματα και χειρισμός",
+        "columns": [
+          "Παράμετρος",
+          "Δεδομένα",
+          "Χειρισμός"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Επικουρικό ιματινίμπη",
+              "SSG XVIII: 3 έτη έναντι 1 έτους → καλύτερη ελεύθερη υποτροπής και συνολική επιβίωση σε υψηλό κίνδυνο",
+              "Υψηλός κίνδυνος ή ρήξη: 3 έτη (όχι σε PDGFRA D842V ή άγριου τύπου/SDH)."
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "Χειρουργική",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>R0 τμηματική εκτομή</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>όχι λεμφαδενεκτομή</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>αποφυγή ρήξης</span></div>",
+              "Λαπαροσκοπικά όταν ο όγκος είναι μικρός και ο χειρισμός ασφαλής."
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "Ρήξη όγκου",
+              "Υποτροπή σχεδόν σε όλους χωρίς θεραπεία",
+              "Υψηλός κίνδυνος ανεξάρτητα από μέγεθος/μιτώσεις."
+            ],
+            "level": "danger"
+          },
+          {
+            "cells": [
+              "Μεταστατική νόσος",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Διάμεση επιβίωση &gt; 5 έτη με ιματινίμπη</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>δεύτερη γραμμή σουνιτινίμπη, τρίτη ρεγκοραφενίμπη, τέταρτη ριπρετινίμπη</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Συνεχής θεραπεία</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>όχι διακοπή.</span></div>"
+            ],
+            "level": "info"
+          }
+        ]
+      }
+    ],
+    "algorithms": [
+      {
+        "caption": "<b>Αλγόριθμος 1.</b> Διαχείριση GIST λεπτού εντέρου (ESMO [Ευρωπαϊκή Εταιρεία Παθολογικής Ογκολογίας, European Society for Medical Oncology] / NCCN [National Comprehensive Cancer Network]).",
+        "abbreviations": [
+          {
+            "abbr": "CD117",
+            "full": "υποδοχέας KIT (c-KIT)"
+          },
+          {
+            "abbr": "CT",
+            "full": "αξονική τομογραφία (computed tomography)"
+          },
+          {
+            "abbr": "DOG1",
+            "full": "πρωτεΐνη «discovered on GIST-1» (ανοσοϊστοχημικός δείκτης GIST)"
+          },
+          {
+            "abbr": "ESMO",
+            "full": "Ευρωπαϊκή Εταιρεία Παθολογικής Ογκολογίας (European Society for Medical Oncology)"
+          },
+          {
+            "abbr": "GIST",
+            "full": "γαστρεντερικός στρωματικός όγκος (gastrointestinal stromal tumour)"
+          },
+          {
+            "abbr": "KIT",
+            "full": "υποδοχέας τυροσινικής κινάσης KIT (CD117)"
+          },
+          {
+            "abbr": "MRI",
+            "full": "μαγνητική τομογραφία"
+          },
+          {
+            "abbr": "NCCN",
+            "full": "National Comprehensive Cancer Network"
+          },
+          {
+            "abbr": "PDGFRA",
+            "full": "υποδοχέας α του αυξητικού παράγοντα από αιμοπετάλια (platelet-derived growth factor receptor alpha)"
+          },
+          {
+            "abbr": "PET",
+            "full": "τομογραφία εκπομπής ποζιτρονίων"
+          },
+          {
+            "abbr": "R0",
+            "full": "εκτομή με ιστολογικά ελεύθερα όρια"
+          }
+        ]
+      }
+    ],
+    "images": [
+      {
+        "file": "images/LE13_CHART_01.png",
+        "kind": "γράφημα",
+        "caption": "Γράφημα 1. Κίνδυνος προόδου ανά μέγεθος (Miettinen–Lasota): τα GIST νήστιδας/ειλεού έναντι των γαστρικών."
+      },
+      {
+        "file": "images/LE13_DIAG_01.png",
+        "kind": "αλγόριθμος",
+        "caption": "Αλγόριθμος 1. Διαχείριση GIST λεπτού εντέρου (ESMO [Ευρωπαϊκή Εταιρεία Παθολογικής Ογκολογίας, European Society for Medical Oncology] / NCCN [National Comprehensive Cancer Network])."
+      },
+      {
+        "file": "images/LE13_TAB_01.png",
+        "kind": "πίνακας",
+        "caption": "Πίνακας 1. Fletcher (NIH 2002) και Modified NIH (Joensuu 2008)"
+      },
+      {
+        "file": "images/LE13_TAB_02.png",
+        "kind": "πίνακας",
+        "caption": "Πίνακας 2. Miettinen–Lasota (AFIP 2006): κίνδυνος προόδου ανά θέση"
+      },
+      {
+        "file": "images/LE13_TAB_03.png",
+        "kind": "πίνακας",
+        "caption": "Πίνακας 3. AJCC TNM 8η έκδ. για τα GIST"
+      },
+      {
+        "file": "images/LE13_TAB_04.png",
+        "kind": "πίνακας",
+        "caption": "Πίνακας 4. Αποτελέσματα και χειρισμός"
+      }
+    ],
+    "pearl": "<ul style='margin:6px 0 0 18px;padding:0;'><li style='margin:4px 0;'><b>Μέγεθος + μιτώσεις + θέση (+ ρήξη).</b></li><li style='margin:4px 0;'>Το <b>λεπτό έντερο είναι «χειρότερη θέση»</b> από τον στόμαχο.</li><li style='margin:4px 0;'><b>Όχι λεμφαδενεκτομή</b>, <b>όχι ρήξη</b>.</li><li style='margin:4px 0;'>Μοριακός έλεγχος πριν από τη θεραπεία: <b>εξώνιο 9 → 800 mg</b>, <b>D842V → αβαπριτινίμπη</b>.</li></ul>",
+    "verification": [
+      {
+        "type": "ok",
+        "text": "Πίνακες Miettinen–Lasota και Modified NIH: σύμφωνα με τους Miettinen & Lasota (Semin Diagn Pathol 2006) και Joensuu (Hum Pathol 2008)."
+      },
+      {
+        "type": "note",
+        "text": "Στον στόμαχο, η κατηγορία «≤ 2 cm, > 5 μιτώσεις» (0%) αφορά πολύ λίγους ασθενείς· σημειώθηκε κάτω από τον πίνακα."
+      },
+      {
+        "type": "add",
+        "text": "Προστέθηκαν ομαδοποίηση σταδίων AJCC για εντερικά GIST, μοριακή καθοδήγηση και θεραπευτικές γραμμές."
+      }
+    ],
+    "sources": [
+      "Miettinen M, Lasota J. Gastrointestinal stromal tumors: pathology and prognosis at different sites. Semin Diagn Pathol 2006;23:70–83.",
+      "Joensuu H. Risk stratification of patients diagnosed with gastrointestinal stromal tumor. Hum Pathol 2008;39:1411–9.",
+      "Fletcher CDM, et al. Diagnosis of gastrointestinal stromal tumors: a consensus approach. Hum Pathol 2002;33:459–65.",
+      "Casali PG, et al. Gastrointestinal stromal tumours: ESMO–EURACAN–GENTURIS Clinical Practice Guidelines. Ann Oncol 2022;33:20–33.",
+      "Amin MB, et al. AJCC Cancer Staging Manual, 8η έκδ. Springer 2017.",
+      "Townsend CM, et al. Sabiston Textbook of Surgery, 21η έκδ., κεφ. 50.",
+      "Mishra PK. Textbook of Surgical Gastroenterology. Jaypee 2016."
+    ],
+    "richHtml": true
+  },
+  {
+    "id": "LE14",
+    "order": 14,
+    "specialty": "surgery",
+    "organ": "Λεπτό έντερο",
+    "organIcon": "fa-kit-medical",
+    "disease": "Όγκοι λεπτού εντέρου",
+    "title": "Νευροενδοκρινείς όγκοι λεπτού εντέρου: βαθμός WHO, TNM και ηπατικές μεταστάσεις",
+    "subtitle": "Βαθμός WHO (Ki-67, μιτώσεις) · AJCC/ENETS TNM νήστιδας–ειλεού · εμβρυολογική διάκριση foregut/midgut · κατάταξη ηπατικών μεταστάσεων Frilling",
+    "tags": [
+      "Όγκοι λεπτού εντέρου",
+      "NET",
+      "Καρκινοειδές",
+      "Ki-67"
+    ],
+    "tag": "Όγκοι λεπτού εντέρου · NET",
+    "summary": "Τα NET (νευροενδοκρινής όγκος) του λεπτού εντέρου είναι <b>ο συχνότερος κακοήθης όγκος του λεπτού εντέρου</b> (κυρίως άπω ειλεός). Βαθμός WHO (Παγκόσμιος Οργανισμός Υγείας): <b>G1 Ki-67 < 3%</b>, <b>G2 (λεμφαδενικός σταθμός 2 (αριστεροί παρακαρδιακοί) — αρίθμηση JGCA) 3%–20%</b>, <b>G3 (λεμφαδενικός σταθμός 3 (ελάσσονος τόξου) — αρίθμηση JGCA) > 20%</b> (καλώς διαφοροποιημένο), ενώ το <b>NEC</b> (νευροενδοκρινές καρκίνωμα, neuroendocrine carcinoma) είναι πτωχώς διαφοροποιημένο και θεραπεύεται με χημειοθεραπεία. Μικρός πρωτοπαθής όγκος, αλλά <b>μεγάλη δεσμοπλαστική μάζα μεσεντερίου</b> που προκαλεί ειλεό και ισχαιμία. Οι ηπατικές μεταστάσεις χωρίζονται σε <b>3 τύπους (Frilling)</b> που ορίζουν αν είναι εξαιρέσιμες.",
+    "intro": {
+      "Ανάγκη που εξυπηρετεί": "Τα NET έχουν πολύ ευρύ φάσμα συμπεριφοράς — από όγκους που ζουν δεκαετίες ως καρκινώματα με επιβίωση μηνών. Χρειάζονται τρία εργαλεία: βαθμό (βιολογία), στάδιο (έκταση) και κατάταξη των ηπατικών μεταστάσεων (χειρουργική απόφαση).",
+      "Πότε εφαρμόζεται": "Σε κάθε ιστολογικά επιβεβαιωμένο νευροενδοκρινές νεόπλασμα του λεπτού εντέρου, στη διάγνωση και μετά την εκτομή· η κατάταξη Frilling όταν υπάρχουν ηπατικές μεταστάσεις.",
+      "Πώς λειτουργεί": "• <b>WHO:</b> διαφοροποίηση (NET έναντι NEC) + βαθμός από Ki-67 και μιτώσεις ανά 2 mm² (λαμβάνεται ο υψηλότερος).\n• <b>TNM (όγκος – λεμφαδένες – μεταστάσεις, Tumour – Node – Metastasis · AJCC [Αμερικανική Μικτή Επιτροπή για τον Καρκίνο, American Joint Committee on Cancer] 8η / ENETS [Ευρωπαϊκή Εταιρεία Νευροενδοκρινών Όγκων, European Neuroendocrine Tumor Society]):</b> βάθος διήθησης και μέγεθος, λεμφαδένες (N1 < 12, N2 ≥ 12 ή μάζες μεσεντερίου > 2 cm), M1a/b/c.\n• <b>Frilling:</b> τύπος I (μονήρης), II (κύρια μάζα + δορυφόροι), III (διάχυτη).",
+      "Παθοφυσιολογία": "Τα NET προέρχονται από τα <b>εντεροχρωμαφινικά κύτταρα</b> που παράγουν σεροτονίνη (5-HT).\n<b>Ίνωση μεσεντερίου:</b> η 5-HT και ο μετασχηματιστικός αυξητικός παράγοντας β ενεργοποιούν τους ινοβλάστες → δεσμοπλαστική αντίδραση → συρρίκνωση και «κάμψη» του μεσεντερίου → ειλεός και <b>ισχαιμία από εγκλωβισμό των αγγείων</b> (όχι από διήθηση).\n<b>Καρκινοειδές σύνδρομο:</b> η 5-HT από τον ειλεό καταστρέφεται στο ήπαρ (μονοαμινοξειδάση) → σύνδρομο <b>μόνο όταν υπάρχουν ηπατικές μεταστάσεις</b> που εκκρίνουν απευθείας στη συστηματική κυκλοφορία → έξαψη, διάρροια, βρογχόσπασμος· ίνωση των δεξιών καρδιακών βαλβίδων (καρκινοειδής καρδιοπάθεια· οι αριστερές προστατεύονται από την αποδόμηση στους πνεύμονες).\n<b>Θεραπευτικός στόχος:</b> εκφράζουν υποδοχείς σωματοστατίνης (SSTR2 [υποδοχέας σωματοστατίνης τύπου 2]) → απεικόνιση με ⁶⁸Ga-DOTATATE (πεπτιδικό ανάλογο σωματοστατίνης για PET, DOTA-octreotate) και θεραπεία με ανάλογα (SSA [ανάλογα σωματοστατίνης, somatostatin analogues]) και ραδιενεργά ανάλογα (PRRT [ραδιοθεραπεία με ραδιοσημασμένα πεπτίδια, peptide receptor radionuclide therapy])."
+    },
+    "tableTitle": "Πίνακας 1. Βαθμός WHO (2019) των νευροενδοκρινών νεοπλασμάτων του πεπτικού",
+    "columns": [
+      "Κατηγορία",
+      "Μιτώσεις / 2 mm²",
+      "Ki-67",
+      "Συμπεριφορά και θεραπεία"
+    ],
+    "rows": [
+      {
+        "cells": [
+          "NET G1 (καλώς διαφοροποιημένο)",
+          "&lt; 2",
+          "&lt; 3%",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Βραδεία εξέλιξη</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>εκτομή πρωτοπαθούς και κυτταρομείωση ηπατικών μεταστάσεων.</span></div>"
+        ],
+        "level": "ok"
+      },
+      {
+        "cells": [
+          "NET G2 (καλώς διαφοροποιημένο)",
+          "2–20",
+          "3%–20%",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Ενδιάμεση εξέλιξη</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>κατάλληλο για εκτομή πρωτοπαθούς και ηπατικών μεταστάσεων (Frilling I/II).</span></div>"
+        ],
+        "level": "warn"
+      },
+      {
+        "cells": [
+          "NET G3 (καλώς διαφοροποιημένο, υψηλού βαθμού)",
+          "&gt; 20",
+          "&gt; 20%",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Διακριτή οντότητα από το NEC</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>εκτομή μόνο σε επιλεγμένους (Ki-67 21%–54%).</span></div>"
+        ],
+        "level": "danger"
+      },
+      {
+        "cells": [
+          "NEC (πτωχώς διαφοροποιημένο: μικρο- ή μεγαλοκυτταρικό)",
+          "&gt; 20",
+          "&gt; 20% (συνήθως &gt; 50%)",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Επιθετικό</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>συστηματική χημειοθεραπεία (διάμεση επιβίωση ~11 μήνες).</span></div>"
+        ],
+        "level": "danger"
+      },
+      {
+        "cells": [
+          "MiNEN (μεικτό νευροενδοκρινές–μη νευροενδοκρινές)",
+          "—",
+          "—",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Κάθε συνιστώσα ≥ 30%</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>θεραπεία κατά το επιθετικότερο στοιχείο.</span></div>"
+        ],
+        "level": "info"
+      }
+    ],
+    "extraTables": [
+      {
+        "title": "Πίνακας 2. AJCC TNM 8η έκδ. για NET νήστιδας και ειλεού",
+        "columns": [
+          "Κατηγορία",
+          "Ορισμός"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "T1",
+              "Διήθηση χορίου ή υποβλεννογόνιου και μέγεθος ≤ 1 cm"
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "T2",
+              "Διήθηση μυϊκού χιτώνα ή μέγεθος &gt; 1 cm"
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "T3",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Διήθηση μέσα από τον μυϊκό χιτώνα στον υποορογόνιο</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>χωρίς διάτρηση του ορογόνου</span></div>"
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "T4",
+              "Διάτρηση του σπλαχνικού περιτοναίου ή διήθηση γειτονικών οργάνων"
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "N1 / N2",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>N1: &lt; 12 θετικοί λεμφαδένες</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>N2: ≥ 12 λεμφαδένες ή/και μεγάλες μάζες μεσεντερίου (&gt; 2 cm)</span></div>"
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "M1",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>M1a: μόνο ήπαρ</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>M1b: τουλάχιστον μία εξωηπατική θέση (πνεύμονας, οστά, περιτόναιο)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>M1c: ηπατικές + εξωηπατικές</span></div>"
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "Στάδιο I",
+              "T1 N0 M0"
+            ],
+            "level": "ok"
+          },
+          {
+            "cells": [
+              "Στάδιο II",
+              "T2–T3 N0 M0"
+            ],
+            "level": "ok"
+          },
+          {
+            "cells": [
+              "Στάδιο III",
+              "T4 N0 M0 ή οποιοδήποτε T με N1–N2, M0"
+            ],
+            "level": "warn"
+          },
+          {
+            "cells": [
+              "Στάδιο IV",
+              "Οποιοδήποτε T, οποιοδήποτε N, M1"
+            ],
+            "level": "danger"
+          }
+        ]
+      },
+      {
+        "title": "Πίνακας 3. Εμβρυολογική προέλευση και ηπατικές μεταστάσεις (Frilling)",
+        "columns": [
+          "Άξονας",
+          "Κατηγορία",
+          "Χαρακτηριστικά και κλινική σημασία"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Εμβρυολογική προέλευση",
+              "Foregut (δωδεκαδάκτυλο)",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Συνήθως &lt; 2 cm, ασυμπτωματικά</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>τα γαστρινώματα σχετίζονται με σύνδρομο Zollinger–Ellison (σε 40%–50%).</span></div>"
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "",
+              "Midgut (νήστιδα, ειλεός)",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>κυρίως άπω ειλεός, εντός 60 cm από την ειλεοτυφλική βαλβίδα</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>πολυεστιακοί στο 25%–40%</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>παράγουν 5-HT· κλινικά πιο επιθετικοί</span></div>"
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "Ηπατικές μεταστάσεις (Frilling)",
+              "Τύπος I (απλός)",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Μονήρης μετάσταση οποιουδήποτε μεγέθους</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>σε έναν λοβό → εκτομή σε 1 στάδιο (± κατάλυση)</span></div>"
+            ],
+            "level": "ok"
+          },
+          {
+            "cells": [
+              "",
+              "Τύπος II (σύνθετος)",
+              "Κύρια μάζα με μικρότερες εστίες, και στον άλλο λοβό → εκτομή σε 2 στάδια / ALPPS ή μείζων εκτομή + κατάλυση/TACE/SIRT."
+            ],
+            "level": "warn"
+          },
+          {
+            "cells": [
+              "",
+              "Τύπος III (διάχυτος)",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Διάχυτη διασπορά και στους 2 λοβούς → εκτομή αντενδείκνυται</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>SSA, στοχευμένοι παράγοντες, PRRT, χημειοθεραπεία ή μεταμόσχευση ήπατος (&lt; 1%).</span></div>"
+            ],
+            "level": "danger"
+          }
+        ]
+      },
+      {
+        "title": "Πίνακας 4. Αποτελέσματα και χειρισμός",
+        "columns": [
+          "Παράμετρος",
+          "Δεδομένα",
+          "Χειρισμός"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Πρόγνωση G1/G2",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Μέση συνολική επιβίωση ~8 έτη από την έναρξη των συμπτωμάτων</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>5ετής &gt; 80% σε εντοπισμένη νόσο</span></div>",
+              "Εκτομή πρωτοπαθούς ακόμη και με μεταστάσεις (προλαμβάνει ειλεό/ισχαιμία)."
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "Μεταστατικό NET G3",
+              "Διάμεση επιβίωση ~5 μήνες χωρίς θεραπεία",
+              "Εκτομή/κατάλυση μόνο σε επιλεγμένους."
+            ],
+            "level": "danger"
+          },
+          {
+            "cells": [
+              "Ανάλογα σωματοστατίνης",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>PROMID (οκτρεοτίδη)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>CLARINET (λανρεοτίδη): παράταση του χρόνου χωρίς πρόοδο</span></div>",
+              "Πρώτη γραμμή σε SSTR-θετική μεταστατική νόσο."
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "PRRT (¹⁷⁷Lu-DOTATATE)",
+              "NETTER-1: σημαντική παράταση του χρόνου χωρίς πρόοδο έναντι υψηλής δόσης οκτρεοτίδης",
+              "Δεύτερη γραμμή σε midgut NET με πρόοδο."
+            ],
+            "level": "info"
+          }
+        ]
+      }
+    ],
+    "algorithms": [
+      {
+        "caption": "<b>Αλγόριθμος 1.</b> Διαχείριση NET λεπτού εντέρου (ENETS / NANETS [Βορειοαμερικανική Εταιρεία Νευροενδοκρινών Όγκων, North American Neuroendocrine Tumor Society]).",
+        "abbreviations": [
+          {
+            "abbr": "5-HIAA",
+            "full": "5-υδροξυινδολοξικό οξύ"
+          },
+          {
+            "abbr": "CT",
+            "full": "αξονική τομογραφία (computed tomography)"
+          },
+          {
+            "abbr": "DOTATATE",
+            "full": "πεπτιδικό ανάλογο σωματοστατίνης για PET (DOTA-octreotate)"
+          },
+          {
+            "abbr": "ENETS",
+            "full": "Ευρωπαϊκή Εταιρεία Νευροενδοκρινών Όγκων (European Neuroendocrine Tumor Society)"
+          },
+          {
+            "abbr": "G2",
+            "full": "λεμφαδενικός σταθμός 2 (αριστεροί παρακαρδιακοί) — αρίθμηση JGCA"
+          },
+          {
+            "abbr": "G3",
+            "full": "λεμφαδενικός σταθμός 3 (ελάσσονος τόξου) — αρίθμηση JGCA"
+          },
+          {
+            "abbr": "MRI",
+            "full": "μαγνητική τομογραφία"
+          },
+          {
+            "abbr": "NANETS",
+            "full": "Βορειοαμερικανική Εταιρεία Νευροενδοκρινών Όγκων (North American Neuroendocrine Tumor Society)"
+          },
+          {
+            "abbr": "NEC",
+            "full": "νευροενδοκρινές καρκίνωμα (neuroendocrine carcinoma)"
+          },
+          {
+            "abbr": "NET",
+            "full": "νευροενδοκρινής όγκος"
+          },
+          {
+            "abbr": "PET",
+            "full": "τομογραφία εκπομπής ποζιτρονίων"
+          },
+          {
+            "abbr": "PET-CT",
+            "full": "τομογραφία εκπομπής ποζιτρονίων με αξονική τομογραφία"
+          },
+          {
+            "abbr": "PRRT",
+            "full": "ραδιοθεραπεία με ραδιοσημασμένα πεπτίδια (peptide receptor radionuclide therapy)"
+          },
+          {
+            "abbr": "SIRT",
+            "full": "εκλεκτική εσωτερική ακτινοθεραπεία (selective internal radiation therapy)"
+          },
+          {
+            "abbr": "SSA",
+            "full": "ανάλογα σωματοστατίνης (somatostatin analogues)"
+          },
+          {
+            "abbr": "TACE",
+            "full": "διαρτηριακός χημειοεμβολισμός (transarterial chemoembolisation)"
+          }
+        ]
+      }
+    ],
+    "images": [
+      {
+        "file": "images/LE14_CHART_01.png",
+        "kind": "γράφημα",
+        "caption": "Γράφημα 1. Χαρακτηριστικά των NET του λεπτού εντέρου κατά τη διάγνωση."
+      },
+      {
+        "file": "images/LE14_DIAG_01.png",
+        "kind": "αλγόριθμος",
+        "caption": "Αλγόριθμος 1. Διαχείριση NET λεπτού εντέρου (ENETS / NANETS [Βορειοαμερικανική Εταιρεία Νευροενδοκρινών Όγκων, North American Neuroendocrine Tumor Society])."
+      },
+      {
+        "file": "images/LE14_TAB_01.png",
+        "kind": "πίνακας",
+        "caption": "Πίνακας 1. Βαθμός WHO (2019) των νευροενδοκρινών νεοπλασμάτων του πεπτικού"
+      },
+      {
+        "file": "images/LE14_TAB_02.png",
+        "kind": "πίνακας",
+        "caption": "Πίνακας 2. AJCC TNM 8η έκδ. για NET νήστιδας και ειλεού"
+      },
+      {
+        "file": "images/LE14_TAB_03.png",
+        "kind": "πίνακας",
+        "caption": "Πίνακας 3. Εμβρυολογική προέλευση και ηπατικές μεταστάσεις (Frilling)"
+      },
+      {
+        "file": "images/LE14_TAB_04.png",
+        "kind": "πίνακας",
+        "caption": "Πίνακας 4. Αποτελέσματα και χειρισμός"
+      }
+    ],
+    "pearl": "<ul style='margin:6px 0 0 18px;padding:0;'><li style='margin:4px 0;'><b>Μικρός όγκος, μεγάλο μεσεντέριο.</b></li><li style='margin:4px 0;'><b>Καρκινοειδές σύνδρομο από ειλεό = ηπατικές μεταστάσεις.</b></li><li style='margin:4px 0;'><b>Ψηλάφησε όλο το έντερο</b> — πολυεστιακοί στο 1/3.</li><li style='margin:4px 0;'><b>NET G3 ≠ NEC.</b></li></ul>",
+    "verification": [
+      {
+        "type": "ok",
+        "text": "Βαθμός WHO και TNM: σύμφωνα με WHO Classification of Digestive System Tumours 2019 και AJCC 8η έκδ."
+      },
+      {
+        "type": "fix",
+        "text": "Η πηγή έδινε τις μιτώσεις «ανά 50 HPF (οπτικό πεδίο μεγάλης μεγέθυνσης, high-power field)» για τα NET· ο σωστός παρονομαστής στο WHO 2019 είναι τα 2 mm² (≈ 10 HPF). Διορθώθηκε."
+      },
+      {
+        "type": "ok",
+        "text": "Κατάταξη Frilling: σύμφωνα με τους Frilling και συν., Br J Surg 2009."
+      },
+      {
+        "type": "add",
+        "text": "Προστέθηκαν ο πίνακας TNM, η ομαδοποίηση σταδίων και τα δεδομένα PROMID/CLARINET/NETTER-1."
+      }
+    ],
+    "sources": [
+      "WHO Classification of Tumours Editorial Board. Digestive System Tumours, 5η έκδ. IARC 2019.",
+      "Amin MB, et al. AJCC Cancer Staging Manual, 8η έκδ. Springer 2017 — Neuroendocrine tumors of the jejunum and ileum.",
+      "Frilling A, et al. Liver transplantation for metastatic neuroendocrine tumours: the role of surgery. Br J Surg 2009;96:175–84.",
+      "Frilling A, et al. Recommendations for management of patients with neuroendocrine liver metastases. Lancet Oncol 2014;15:e8–21.",
+      "Niederle B, et al. ENETS consensus guidelines update for neuroendocrine neoplasms of the jejunum and ileum. Neuroendocrinology 2016;103:125–38.",
+      "Strosberg J, et al. Phase 3 trial of ¹⁷⁷Lu-Dotatate for midgut neuroendocrine tumors (NETTER-1). N Engl J Med 2017;376:125–35.",
+      "Townsend CM, et al. Sabiston Textbook of Surgery, 21η έκδ., κεφ. 50."
+    ],
+    "richHtml": true
+  },
+  {
+    "id": "LE15",
+    "order": 15,
+    "specialty": "surgery",
+    "organ": "Λεπτό έντερο",
+    "organIcon": "fa-kit-medical",
+    "disease": "Όγκοι λεπτού εντέρου",
+    "title": "Αδενοκαρκίνωμα λεπτού εντέρου: σταδιοποίηση AJCC TNM",
+    "subtitle": "AJCC 8η έκδ. (T, N, M και στάδια), ανατομικές ιδιαιτερότητες δωδεκαδακτύλου και νήστιδας–ειλεού, χειρουργικές αρχές NCCN",
+    "tags": [
+      "Όγκοι λεπτού εντέρου",
+      "Αδενοκαρκίνωμα",
+      "TNM",
+      "NCCN"
+    ],
+    "tag": "Όγκοι λεπτού εντέρου · Αδενοκαρκίνωμα",
+    "summary": "Το αδενοκαρκίνωμα του λεπτού εντέρου (SBA) σταδιοποιείται με το <b>AJCC (Αμερικανική Μικτή Επιτροπή για τον Καρκίνο, American Joint Committee on Cancer) TNM (όγκος – λεμφαδένες – μεταστάσεις, Tumour – Node – Metastasis) 8ης έκδοσης</b>: το <b>T</b> ορίζεται από το <b>βάθος διήθησης</b>, το <b>N</b> από τον <b>αριθμό</b> λεμφαδένων (<b>N1: 1–2 · N2: ≥ 3</b>) και απαιτούνται <b>≥ 8 λεμφαδένες</b> για επαρκή εκτίμηση. Το <b>δωδεκαδάκτυλο</b> είναι η συχνότερη εντόπιση και έχει τη χειρότερη πρόγνωση. Στάδιο <b>III → επικουρική χημειοθεραπεία</b>· σε όλους έλεγχος <b>MMR (σύστημα επιδιόρθωσης αταίριαστων βάσεων DNA, mismatch repair)/MSI</b> (μικροδορυφορική αστάθεια · σύνδρομο Lynch, ανοσοθεραπεία).",
+    "intro": {
+      "Ανάγκη που εξυπηρετεί": "Το λεπτό έντερο αποτελεί το 75% του μήκους του πεπτικού αλλά δίνει < 5% των καρκίνων του. Το SBA είναι σπάνιο, διαγιγνώσκεται αργά, και οι θεραπευτικές αποφάσεις στηρίζονται σε αναλογία με τον καρκίνο του παχέος εντέρου. Η σταδιοποίηση TNM ενοποιεί την πρόγνωση και την επιλογή επικουρικής θεραπείας.",
+      "Πότε εφαρμόζεται": "Κλινικά (cTNM) πριν από τη θεραπεία, με CT (αξονική τομογραφία, computed tomography) και ενδοσκόπηση· παθολογοανατομικά (pTNM [παθολογοανατομική σταδιοποίηση TNM]) μετά την εκτομή. Δεν εφαρμόζεται σε όγκους του φύματος του Vater (έχουν δικό τους σύστημα), σε NET (νευροενδοκρινής όγκος), GIST (γαστρεντερικός στρωματικός όγκος, gastrointestinal stromal tumour) ή λεμφώματα.",
+      "Πώς λειτουργεί": "• <b>T:</b> βάθος διήθησης του τοιχώματος (Tis → T4).\n• <b>N:</b> αριθμός επιχώριων λεμφαδένων.\n• <b>M:</b> απομακρυσμένες μεταστάσεις — στο δωδεκαδάκτυλο οι κοιλιακοί και οι αορτοκοιλιακοί λεμφαδένες θεωρούνται M1.\n• Ομαδοποίηση σε στάδια 0–IV.",
+      "Παθοφυσιολογία": "<b>Γιατί είναι σπάνιο:</b> γρήγορη διέλευση (μικρή έκθεση σε καρκινογόνα) · υδαρές περιεχόμενο (λιγότερος ερεθισμός) · χαμηλό βακτηριακό φορτίο (λιγότερη μετατροπή χολικών οξέων σε καρκινογόνα) · άφθονο λεμφικό ιστό και IgA (ανοσοσφαιρίνη A) · ταχεία ανανέωση του επιθηλίου.\n<b>Γιατί στο δωδεκαδάκτυλο:</b> εκεί η χολή και τα παγκρεατικά υγρά έρχονται σε επαφή με τον βλεννογόνο → η ακολουθία <b>αδένωμα → καρκίνωμα</b> (όπως στο κόλον) είναι συχνότερη, ειδικά στην FAP (οικογενής αδενωματώδης πολυποδίαση).\n<b>Γιατί διαγιγνώσκεται αργά:</b> το περιεχόμενο είναι υγρό → ο όγκος προκαλεί απόφραξη μόνο όταν γίνει δακτυλιοειδής· η ενδοσκόπηση δεν φτάνει εύκολα στη νήστιδα και τον ειλεό.\n<b>Προδιαθεσικές καταστάσεις:</b> FAP, σύνδρομο Lynch, Peutz–Jeghers, νόσος Crohn (χρόνια φλεγμονή → δυσπλασία, κυρίως στον ειλεό), κοιλιοκάκη."
+    },
+    "tableTitle": "Πίνακας 1. AJCC TNM 8η έκδ. — αδενοκαρκίνωμα λεπτού εντέρου",
+    "columns": [
+      "Κατηγορία",
+      "Ορισμός",
+      "Σχόλια"
+    ],
+    "rows": [
+      {
+        "cells": [
+          "Tis",
+          "Υψηλόβαθμη δυσπλασία / καρκίνωμα in situ",
+          "—"
+        ],
+        "level": "info"
+      },
+      {
+        "cells": [
+          "T1a",
+          "Διήθηση χορίου",
+          "Ενδοσκοπική εκτομή μόνο σε επιλεγμένους."
+        ],
+        "level": "info"
+      },
+      {
+        "cells": [
+          "T1b",
+          "Διήθηση υποβλεννογόνιου",
+          "—"
+        ],
+        "level": "info"
+      },
+      {
+        "cells": [
+          "T2",
+          "Διήθηση μυϊκού χιτώνα",
+          "—"
+        ],
+        "level": "info"
+      },
+      {
+        "cells": [
+          "T3",
+          "Διήθηση μέσα από τον μυϊκό χιτώνα στον υποορογόνιο ή στους μη περιτοναϊκούς ιστούς (μεσεντέριο, οπισθοπεριτόναιο), χωρίς διάτρηση του ορογόνου",
+          "—"
+        ],
+        "level": "info"
+      },
+      {
+        "cells": [
+          "T4",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Διάτρηση του σπλαχνικού περιτοναίου ή άμεση διήθηση άλλων οργάνων (άλλες έλικες, μεσεντέριο γειτονικών ελίκων, κοιλιακό τοίχωμα</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>στο δωδεκαδάκτυλο:</span></div><div class=\"cb l1\"><span class=\"mk\">○</span><span>πάγκρεας</span></div><div class=\"cb l1\"><span class=\"mk\">○</span><span>χοληφόρα)</span></div>",
+          "Κριτήριο υψηλού κινδύνου στο στάδιο II."
+        ],
+        "level": "danger"
+      },
+      {
+        "cells": [
+          "N0 · N1 · N2",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>N0: κανένας επιχώριος λεμφαδένας</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>N1: 1–2 λεμφαδένες</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>N2: ≥ 3 λεμφαδένες</span></div>",
+          "Ελάχιστος αριθμός εξεταζόμενων λεμφαδένων: ≥ 8 (NCCN)."
+        ],
+        "level": "info"
+      },
+      {
+        "cells": [
+          "M0 · M1",
+          "Απομακρυσμένες μεταστάσεις (ήπαρ, περιτόναιο)",
+          "Οι περιτοναϊκές είναι συχνότερες στα SBA νήστιδας–ειλεού."
+        ],
+        "level": "info"
+      }
+    ],
+    "extraTables": [
+      {
+        "title": "Πίνακας 2. Ομαδοποίηση σε στάδια",
+        "columns": [
+          "Στάδιο",
+          "T",
+          "N",
+          "M",
+          "Θεραπεία"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "0",
+              "Tis",
+              "N0",
+              "M0",
+              "Ενδοσκοπική ή τοπική εκτομή."
+            ],
+            "level": "ok"
+          },
+          {
+            "cells": [
+              "I",
+              "T1–T2",
+              "N0",
+              "M0",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Εκτομή</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>παρακολούθηση.</span></div>"
+            ],
+            "level": "ok"
+          },
+          {
+            "cells": [
+              "IIA",
+              "T3",
+              "N0",
+              "M0",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Εκτομή</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>παρακολούθηση.</span></div>"
+            ],
+            "level": "ok"
+          },
+          {
+            "cells": [
+              "IIB",
+              "T4",
+              "N0",
+              "M0",
+              "Συζήτηση επικουρικής χημειοθεραπείας (ιδίως με &lt; 8 λεμφαδένες ή θετικά όρια)."
+            ],
+            "level": "warn"
+          },
+          {
+            "cells": [
+              "IIIA",
+              "Οποιοδήποτε T",
+              "N1",
+              "M0",
+              "Επικουρική χημειοθεραπεία."
+            ],
+            "level": "danger"
+          },
+          {
+            "cells": [
+              "IIIB",
+              "Οποιοδήποτε T",
+              "N2",
+              "M0",
+              "Επικουρική χημειοθεραπεία."
+            ],
+            "level": "danger"
+          },
+          {
+            "cells": [
+              "IV",
+              "Οποιοδήποτε T",
+              "Οποιοδήποτε N",
+              "M1",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Συστηματική θεραπεία</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ανοσοθεραπεία σε dMMR/MSI-H.</span></div>"
+            ],
+            "level": "danger"
+          }
+        ]
+      },
+      {
+        "title": "Πίνακας 3. Ανατομικές ιδιαιτερότητες",
+        "columns": [
+          "Εντόπιση",
+          "Χαρακτηριστικά",
+          "Χειρουργική"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Δωδεκαδάκτυλο (~45%–55%)",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>συχνότερη εντόπιση</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>χειρότερη πρόγνωση στα νομογράμματα SEER</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>κοιλιακοί/αορτοκοιλιακοί λεμφαδένες = M1</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>D1–D2: παγκρεατοδωδεκαδακτυλεκτομή</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>D3–D4:</span></div><div class=\"cb l1\"><span class=\"mk\">○</span><span>τμηματική εκτομή</span></div><div class=\"cb l1\"><span class=\"mk\">○</span><span>αν επιτυγχάνεται R0</span></div>"
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "Νήστιδα / ειλεός",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>συχνά δακτυλιοειδής στενωτική μορφή με προοδευτικό ειλεό</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>στη νόσο Crohn κυρίως ειλεός</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Τμηματική εκτομή με ευρεία εκτομή μεσεντερίου</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>τελικός ειλεός → δεξιά κολεκτομή.</span></div>"
+            ],
+            "level": "info"
+          }
+        ]
+      },
+      {
+        "title": "Πίνακας 4. Αποτελέσματα",
+        "columns": [
+          "Παράμετρος",
+          "Δεδομένα",
+          "Χειρισμός"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "5ετής επιβίωση στάδιο I",
+              "~80%",
+              "Παρακολούθηση με CT και CEA."
+            ],
+            "level": "ok"
+          },
+          {
+            "cells": [
+              "5ετής επιβίωση στάδιο III",
+              "~40%–50%",
+              "Επικουρική χημειοθεραπεία με οξαλιπλατίνη (αναλογία με το κόλον)."
+            ],
+            "level": "warn"
+          },
+          {
+            "cells": [
+              "Στάδιο IV",
+              "Διάμεση επιβίωση ~1–2 έτη",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>FOLFOX/CAPOX</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>dMMR/MSI-H (~5%–35%, συχνότερα στο Lynch/Crohn) → αναστολείς σημείων ελέγχου.</span></div>"
+            ],
+            "level": "danger"
+          },
+          {
+            "cells": [
+              "Λεμφαδενεκτομή",
+              "≥ 8 λεμφαδένες βελτιώνουν τη σταδιοποίηση και την επιβίωση",
+              "Ευρεία εκτομή μεσεντερίου."
+            ],
+            "level": "info"
+          }
+        ]
+      }
+    ],
+    "algorithms": [
+      {
+        "caption": "<b>Αλγόριθμος 1.</b> Διαχείριση του SBA ανά εντόπιση και στάδιο (NCCN [National Comprehensive Cancer Network]).",
+        "abbreviations": [
+          {
+            "abbr": "CAPOX",
+            "full": "καπεσιταβίνη + οξαλιπλατίνη"
+          },
+          {
+            "abbr": "CEA",
+            "full": "καρκινοεμβρυϊκό αντιγόνο"
+          },
+          {
+            "abbr": "CT",
+            "full": "αξονική τομογραφία (computed tomography)"
+          },
+          {
+            "abbr": "dMMR",
+            "full": "ανεπάρκεια του συστήματος επιδιόρθωσης αταίριαστων βάσεων (deficient mismatch repair)"
+          },
+          {
+            "abbr": "FOLFOX",
+            "full": "σχήμα φολινικό οξύ, 5-φθοριοουρακίλη, οξαλιπλατίνη"
+          },
+          {
+            "abbr": "MMR",
+            "full": "σύστημα επιδιόρθωσης αταίριαστων βάσεων DNA (mismatch repair)"
+          },
+          {
+            "abbr": "MSI",
+            "full": "μικροδορυφορική αστάθεια"
+          },
+          {
+            "abbr": "MSI-H",
+            "full": "υψηλού βαθμού μικροδορυφορική αστάθεια"
+          },
+          {
+            "abbr": "NCCN",
+            "full": "National Comprehensive Cancer Network"
+          },
+          {
+            "abbr": "pTNM",
+            "full": "παθολογοανατομική σταδιοποίηση TNM"
+          },
+          {
+            "abbr": "R0",
+            "full": "εκτομή με ιστολογικά ελεύθερα όρια"
+          },
+          {
+            "abbr": "SBA",
+            "full": "αδενοκαρκίνωμα λεπτού εντέρου (small bowel adenocarcinoma)"
+          }
+        ]
+      }
+    ],
+    "images": [
+      {
+        "file": "images/LE15_CHART_01.png",
+        "kind": "γράφημα",
+        "caption": "Γράφημα 1. Εντόπιση του SBA (ενδεικτική κατανομή από μεγάλες σειρές· το δωδεκαδάκτυλο κυμαίνεται 45%–55%)."
+      },
+      {
+        "file": "images/LE15_DIAG_01.png",
+        "kind": "αλγόριθμος",
+        "caption": "Αλγόριθμος 1. Διαχείριση του SBA ανά εντόπιση και στάδιο (NCCN [National Comprehensive Cancer Network])."
+      },
+      {
+        "file": "images/LE15_TAB_01.png",
+        "kind": "πίνακας",
+        "caption": "Πίνακας 1. AJCC TNM 8η έκδ. — αδενοκαρκίνωμα λεπτού εντέρου"
+      },
+      {
+        "file": "images/LE15_TAB_02.png",
+        "kind": "πίνακας",
+        "caption": "Πίνακας 2. Ομαδοποίηση σε στάδια"
+      },
+      {
+        "file": "images/LE15_TAB_03.png",
+        "kind": "πίνακας",
+        "caption": "Πίνακας 3. Ανατομικές ιδιαιτερότητες"
+      },
+      {
+        "file": "images/LE15_TAB_04.png",
+        "kind": "πίνακας",
+        "caption": "Πίνακας 4. Αποτελέσματα"
+      }
+    ],
+    "pearl": "<ul style='margin:6px 0 0 18px;padding:0;'><li style='margin:4px 0;'><b>N1 = 1–2, N2 = ≥ 3</b> λεμφαδένες (8η έκδ.).</li><li style='margin:4px 0;'><b>≥ 8 λεμφαδένες</b> για αξιόπιστο N.</li><li style='margin:4px 0;'><b>MMR/MSI σε όλους.</b></li><li style='margin:4px 0;'>Στο δωδεκαδάκτυλο: <b>κοιλιακοί λεμφαδένες = M1</b>.</li></ul>",
+    "verification": [
+      {
+        "type": "fix",
+        "text": "Η πηγή έδινε N1 = 1–3 και N2 = ≥ 4 λεμφαδένες, που ισχύουν για την 7η έκδοση. Στην 8η έκδοση του AJCC: N1 = 1–2, N2 = ≥ 3. Διορθώθηκε."
+      },
+      {
+        "type": "add",
+        "text": "Προστέθηκαν οι πλήρεις ορισμοί T, η ομαδοποίηση σε στάδια και ο έλεγχος MMR/MSI."
+      }
+    ],
+    "sources": [
+      "Amin MB, et al. AJCC Cancer Staging Manual, 8η έκδ. Springer 2017 — Small intestine.",
+      "Benson AB, et al. Small Bowel Adenocarcinoma, Version 1.2020, NCCN Clinical Practice Guidelines in Oncology. J Natl Compr Canc Netw 2019;17:1109–33.",
+      "Townsend CM, et al. Sabiston Textbook of Surgery, 21η έκδ., κεφ. 50.",
+      "Cameron JL, Cameron AM. Current Surgical Therapy, 14η έκδ. — Small bowel tumors.",
+      "Classen M, et al. Gastroenterological Endoscopy, 2η έκδ., κεφ. 44."
+    ],
+    "richHtml": true
+  },
+  {
+    "id": "LE16",
+    "order": 16,
+    "specialty": "surgery",
+    "organ": "Λεπτό έντερο",
+    "organIcon": "fa-kit-medical",
+    "disease": "Όγκοι λεπτού εντέρου",
+    "title": "Ταξινόμηση Spigelman της δωδεκαδακτυλικής πολυποδίασης στην FAP",
+    "subtitle": "Κλασική (1989) και τροποποιημένη ταξινόμηση — αριθμός, μέγεθος, ιστολογία, δυσπλασία — και διαστήματα επιτήρησης",
+    "tags": [
+      "Όγκοι λεπτού εντέρου",
+      "FAP",
+      "Spigelman",
+      "Δωδεκαδάκτυλο"
+    ],
+    "tag": "Όγκοι λεπτού εντέρου · FAP",
+    "summary": "Μετά την προφυλακτική κολεκτομή, ο <b>καρκίνος του δωδεκαδακτύλου</b> (και του φύματος του Vater) είναι η <b>κύρια αιτία θανάτου</b> από καρκίνο στην FAP (οικογενής αδενωματώδης πολυποδίαση). Η Spigelman βαθμολογεί <b>4 παραμέτρους</b> (1–3 βαθμοί η καθεμιά): <b>αριθμό, μέγεθος, ιστολογία, δυσπλασία</b> → σύνολο <b>0–12</b> → <b>στάδια 0–IV</b>. Το στάδιο <b>IV</b> (9–12) έχει κίνδυνο καρκίνου <b>~30%</b> → <b>προφυλακτική δωδεκαδακτυλεκτομή</b>.",
+    "intro": {
+      "Ανάγκη που εξυπηρετεί": "Σχεδόν όλοι οι ασθενείς με FAP αναπτύσσουν αδενώματα δωδεκαδακτύλου (> 90%), αλλά μόνο λίγοι καρκίνο (δια βίου κίνδυνος ~5%–10%). Χρειαζόταν ένας τρόπος να ξεχωρίζουν όσοι χρειάζονται συχνή επιτήρηση ή χειρουργείο από όσους αρκεί αραιός έλεγχος.",
+      "Πότε εφαρμόζεται": "Σε κάθε ασθενή με FAP (και MAP [μέση αρτηριακή πίεση]) κατά την ενδοσκοπική επιτήρηση του ανώτερου πεπτικού, που ξεκινά στην ηλικία 20–25 ετών ή στην κολεκτομή. Χρειάζεται <b>ενδοσκόπιο πλάγιας όρασης</b> για το φύμα του Vater.",
+      "Πώς λειτουργεί": "Τέσσερις παράμετροι, η καθεμιά 1–3 βαθμοί (0 αν δεν υπάρχουν πολύποδες):\n• <b>αριθμός</b> πολυπόδων · <b>μέγεθος</b> του μεγαλύτερου · <b>ιστολογία</b> (σωληνώδες → λαχνωτό) · <b>δυσπλασία</b> (χαμηλόβαθμη → υψηλόβαθμη).\nΤο άθροισμα (0–12) δίνει το στάδιο. Στην <b>τροποποιημένη</b> μορφή η δυσπλασία είναι 1 (χαμηλόβαθμη) ή 3 (υψηλόβαθμη) — δεν υπάρχει «μέτρια».",
+      "Παθοφυσιολογία": "<b>Πρώτο χτύπημα:</b> γαμετική μετάλλαξη του APC (πήξη με πλάσμα αργού, argon plasma coagulation) σε όλα τα κύτταρα.\n<b>Δεύτερο χτύπημα:</b> απώλεια του δεύτερου αλληλόμορφου → η β-κατενίνη δεν αποικοδομείται → συσσωρεύεται στον πυρήνα → ενεργοποιεί γονίδια πολλαπλασιασμού (MYC [ογκογονίδιο MYC], κυκλίνη D1) → αδένωμα.\n<b>Γιατί στο δωδεκαδάκτυλο:</b> η χολή (δευτερογενή χολικά οξέα) και τα παγκρεατικά ένζυμα δρουν ως προαγωγοί· γι’ αυτό τα αδενώματα συγκεντρώνονται γύρω από το φύμα του Vater και στο D2.\n<b>Γιατί οι 4 παράμετροι:</b> μεγαλύτερος αριθμός και μέγεθος = περισσότερα κύτταρα σε κίνδυνο· η λαχνωτή αρχιτεκτονική και η υψηλόβαθμη δυσπλασία δηλώνουν πιο προχωρημένα βήματα της ακολουθίας αδενώματος → καρκινώματος."
+    },
+    "tableTitle": "Πίνακας 1. Παράμετροι Spigelman",
+    "columns": [
+      "Παράμετρος",
+      "1 βαθμός",
+      "2 βαθμοί",
+      "3 βαθμοί"
+    ],
+    "rows": [
+      {
+        "cells": [
+          "Αριθμός πολυπόδων",
+          "1–4",
+          "5–20",
+          "&gt; 20"
+        ],
+        "level": "info"
+      },
+      {
+        "cells": [
+          "Μέγεθος (mm)",
+          "1–4",
+          "5–10",
+          "&gt; 10"
+        ],
+        "level": "info"
+      },
+      {
+        "cells": [
+          "Ιστολογία",
+          "Σωληνώδες",
+          "Σωληνολαχνωτό",
+          "Λαχνωτό"
+        ],
+        "level": "info"
+      },
+      {
+        "cells": [
+          "Δυσπλασία — κλασική",
+          "Ήπια",
+          "Μέτρια",
+          "Βαριά"
+        ],
+        "level": "info"
+      },
+      {
+        "cells": [
+          "Δυσπλασία — τροποποιημένη",
+          "Χαμηλόβαθμη",
+          "— (δεν χρησιμοποιείται)",
+          "Υψηλόβαθμη"
+        ],
+        "level": "info"
+      }
+    ],
+    "extraTables": [
+      {
+        "title": "Πίνακας 2. Στάδια και επιτήρηση",
+        "columns": [
+          "Σύνολο βαθμών",
+          "Στάδιο",
+          "Επιτήρηση / παρέμβαση"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "0",
+              "0",
+              "Γαστροδωδεκαδακτυλοσκόπηση κάθε 5 έτη."
+            ],
+            "level": "ok"
+          },
+          {
+            "cells": [
+              "1–4",
+              "I",
+              "Κάθε (3–)5 έτη."
+            ],
+            "level": "ok"
+          },
+          {
+            "cells": [
+              "5–6",
+              "II",
+              "Κάθε 3 έτη."
+            ],
+            "level": "warn"
+          },
+          {
+            "cells": [
+              "7–8",
+              "III",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Κάθε 1 έτος</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ενδοσκοπική εκτομή μεγάλων ή δυσπλαστικών πολυπόδων.</span></div>"
+            ],
+            "level": "danger"
+          },
+          {
+            "cells": [
+              "9–12",
+              "IV",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Κίνδυνος καρκίνου ~30% → προφυλακτική δωδεκαδακτυλεκτομή (με διατήρηση παγκρέατος ή Whipple)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>αν δεν χειρουργηθεί, έλεγχος ανά 6 μήνες.</span></div>"
+            ],
+            "level": "danger"
+          }
+        ]
+      },
+      {
+        "title": "Πίνακας 3. Αποτελέσματα",
+        "columns": [
+          "Παράμετρος",
+          "Δεδομένα",
+          "Σημασία"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Εξέλιξη σταδίου",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Τα περισσότερα στάδια ανεβαίνουν αργά με την ηλικία</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>στάδιο IV στα 70 έτη ~50% των ασθενών</span></div>",
+              "Δια βίου επιτήρηση."
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "Στάδιο IV",
+              "Κίνδυνος καρκίνου ~36% σε 10 έτη",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Χειρουργείο πριν εμφανιστεί καρκίνος</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>μετά τη διάγνωση καρκίνου η πρόγνωση είναι κακή.</span></div>"
+            ],
+            "level": "danger"
+          },
+          {
+            "cells": [
+              "Ενδοσκοπική θεραπεία",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Εκτομή ή κατάλυση μεγάλων πολυπόδων</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>υψηλή υποτροπή</span></div>",
+              "Δεν μειώνει αξιόπιστα το στάδιο μακροπρόθεσμα."
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "Ολική δωδεκαδακτυλεκτομή με διατήρηση παγκρέατος",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Νοσηρότητα ~50%</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>υποτροπή αδενωμάτων στο νεοδωδεκαδάκτυλο</span></div>",
+              "Σε κέντρα αναφοράς."
+            ],
+            "level": "info"
+          }
+        ]
+      }
+    ],
+    "algorithms": [
+      {
+        "caption": "<b>Αλγόριθμος 1.</b> Επιτήρηση του δωδεκαδακτύλου στην FAP ανά στάδιο Spigelman.",
+        "abbreviations": [
+          {
+            "abbr": "FAP",
+            "full": "οικογενής αδενωματώδης πολυποδίαση"
+          }
+        ]
+      }
+    ],
+    "images": [
+      {
+        "file": "images/LE16_CHART_01.png",
+        "kind": "γράφημα",
+        "caption": "Γράφημα 1. Κίνδυνος καρκίνου δωδεκαδακτύλου ανά στάδιο Spigelman (Groves και συν.)."
+      },
+      {
+        "file": "images/LE16_DIAG_01.png",
+        "kind": "αλγόριθμος",
+        "caption": "Αλγόριθμος 1. Επιτήρηση του δωδεκαδακτύλου στην FAP ανά στάδιο Spigelman."
+      },
+      {
+        "file": "images/LE16_TAB_01.png",
+        "kind": "πίνακας",
+        "caption": "Πίνακας 1. Παράμετροι Spigelman"
+      },
+      {
+        "file": "images/LE16_TAB_02.png",
+        "kind": "πίνακας",
+        "caption": "Πίνακας 2. Στάδια και επιτήρηση"
+      },
+      {
+        "file": "images/LE16_TAB_03.png",
+        "kind": "πίνακας",
+        "caption": "Πίνακας 3. Αποτελέσματα"
+      }
+    ],
+    "pearl": "<ul style='margin:6px 0 0 18px;padding:0;'><li style='margin:4px 0;'><b>Μετά την κολεκτομή, το δωδεκαδάκτυλο σκοτώνει.</b></li><li style='margin:4px 0;'>Χρειάζεται <b>ενδοσκόπιο πλάγιας όρασης</b> για το φύμα του Vater.</li><li style='margin:4px 0;'><b>Στάδιο IV → χειρουργείο.</b></li></ul>",
+    "verification": [
+      {
+        "type": "ok",
+        "text": "Παράμετροι και όρια σταδίων: σύμφωνα με Spigelman και συν., Lancet 1989."
+      },
+      {
+        "type": "note",
+        "text": "Τα διαστήματα επιτήρησης διαφέρουν ελαφρά ανάμεσα σε οδηγίες (BSG [Βρετανική Εταιρεία Γαστρεντερολογίας, British Society of Gastroenterology]/ACPGBI [Εταιρεία Κολοπρωκτολογίας Μεγάλης Βρετανίας και Ιρλανδίας, Association of Coloproctology of Great Britain and Ireland]/UKCGG [Ομάδα Γενετικής του Καρκίνου του Ηνωμένου Βασιλείου, UK Cancer Genetics Group] 2020, ESGE [Ευρωπαϊκή Εταιρεία Γαστρεντερικής Ενδοσκόπησης, European Society of Gastrointestinal Endoscopy] 2019, NCCN [National Comprehensive Cancer Network]): για το στάδιο I αναφέρονται 3–5 έτη και για το στάδιο III 6–12 μήνες έως 1 έτος."
+      },
+      {
+        "type": "add",
+        "text": "Προστέθηκαν οι ποσοστιαίοι κίνδυνοι καρκίνου ανά στάδιο (Groves και συν., Gut 2002)."
+      }
+    ],
+    "sources": [
+      "Spigelman AD, et al. Upper gastrointestinal cancer in patients with familial adenomatous polyposis. Lancet 1989;2:783–5.",
+      "Groves CJ, et al. Duodenal cancer in patients with familial adenomatous polyposis (FAP): results of a 10 year prospective study. Gut 2002;50:636–41.",
+      "Monahan KJ, et al. Guidelines for the management of hereditary colorectal cancer from the BSG/ACPGBI/UKCGG. Gut 2020;69:411–44.",
+      "Classen M, et al. Gastroenterological Endoscopy, 2η έκδ., κεφ. 44."
+    ],
+    "richHtml": true
+  },
+  {
+    "id": "LE17",
+    "order": 17,
+    "specialty": "surgery",
+    "organ": "Λεπτό έντερο",
+    "organIcon": "fa-kit-medical",
+    "disease": "Όγκοι λεπτού εντέρου",
+    "title": "Πρωτοπαθή λεμφώματα λεπτού εντέρου: Ann Arbor/Musshoff, Lugano και Paris",
+    "subtitle": "Τα τρία συστήματα σταδιοποίησης των γαστρεντερικών λεμφωμάτων και οι κύριοι ιστολογικοί τύποι (DLBCL, MALT, EATL, Burkitt, μανδύα)",
+    "tags": [
+      "Όγκοι λεπτού εντέρου",
+      "Λέμφωμα",
+      "Lugano",
+      "EATL"
+    ],
+    "tag": "Όγκοι λεπτού εντέρου · Λέμφωμα",
+    "summary": "Το κλασικό Ann Arbor δεν περιγράφει καλά τα εξωλεμφαδενικά λεμφώματα του πεπτικού. Χρησιμοποιούνται: <b>Musshoff</b> (IE1 βλεννογόνος/υποβλεννογόνιος, IE2 βαθύτερα), <b>Lugano</b> (I1/I2 βάθος, II1/II2 τοπικοί ή απομακρυσμένοι κοιλιακοί λεμφαδένες, IIE διήθηση γειτονικών οργάνων, <b>IV</b> διάχυτη νόσος — <b>δεν υπάρχει στάδιο III</b>) και <b>Paris (TNM [όγκος – λεμφαδένες – μεταστάσεις, Tumour – Node – Metastasis])</b>. Ο <b>ιστολογικός τύπος</b> καθορίζει τη θεραπεία περισσότερο από το στάδιο: <b>DLBCL (διάχυτο λέμφωμα από μεγάλα Β-κύτταρα) → R-CHOP</b> (ριτουξιμάμπη, κυκλοφωσφαμίδη, δοξορουβικίνη, βινκριστίνη, πρεδνιζόνη), <b>EATL</b> (Τ-λέμφωμα σχετιζόμενο με εντεροπάθεια, enteropathy-associated T-cell lymphoma · κοιλιοκάκη) → κακή πρόγνωση.",
+    "intro": {
+      "Ανάγκη που εξυπηρετεί": "Το πεπτικό είναι η συχνότερη εξωλεμφαδενική εντόπιση λεμφώματος· το λεπτό έντερο είναι η δεύτερη μετά τον στόμαχο. Το βάθος διήθησης του τοιχώματος και οι κοιλιακοί λεμφαδένες έχουν προγνωστική σημασία που το Ann Arbor αγνοεί.",
+      "Πότε εφαρμόζεται": "Σε κάθε πρωτοπαθές λέμφωμα του πεπτικού — δηλαδή όταν η κύρια μάζα βρίσκεται στο έντερο και οι λεμφαδένες που προσβάλλονται είναι μόνο οι επιχώριοι (κριτήρια Dawson) — μετά τη βιοψία και την απεικονιστική σταδιοποίηση.",
+      "Πώς λειτουργεί": "• <b>Musshoff (τροποποίηση Ann Arbor):</b> IE1/IE2 κατά βάθος· IIE1/IIE2 κατά απόσταση λεμφαδένων.\n• <b>Lugano (1994):</b> I1–I2, II1–II2, IIE, IV.\n• <b>Paris (TNM):</b> T (βάθος), N (λεμφαδένες), M, B (μυελός).",
+      "Παθοφυσιολογία": "<b>Πού γεννιέται:</b> ο ειλεός έχει τις περισσότερες πλάκες Peyer → γι’ αυτό τα Β-λεμφώματα προτιμούν τον ειλεό και την ειλεοτυφλική περιοχή.\n<b>MALT (λεμφικός ιστός των βλεννογόνων, mucosa-associated lymphoid tissue):</b> χρόνια αντιγονική διέγερση (H. pylori [ελικοβακτηρίδιο του πυλωρού, Helicobacter pylori] στον στόμαχο, Campylobacter jejuni στην IPSID [ανοσοπολλαπλασιαστική νόσος του λεπτού εντέρου, immunoproliferative small intestinal disease]) → πολυκλωνικός πολλαπλασιασμός Β-κυττάρων → μεταλλάξεις → μονοκλωνικό λέμφωμα, αρχικά ακόμη εξαρτώμενο από το αντιγόνο.\n<b>EATL:</b> η γλιαδίνη στην κοιλιοκάκη ενεργοποιεί τα ενδοεπιθηλιακά Τ-λεμφοκύτταρα μέσω IL-15 (ιντερλευκίνη 15) → αν η κοιλιοκάκη δεν ελέγχεται (ανθεκτική τύπου II) → ανώμαλος κλώνος → λέμφωμα.\n<b>Γιατί διατρυπάται:</b> ο όγκος αντικαθιστά όλο το τοίχωμα, χωρίς δεσμοπλαστική αντίδραση· όταν η χημειοθεραπεία καταστρέφει τον όγκο, μένει λεπτό τοίχωμα → διάτρηση κατά τη θεραπεία."
+    },
+    "tableTitle": "Πίνακας 1. Αντιστοίχιση των τριών συστημάτων σταδιοποίησης",
+    "columns": [
+      "Ann Arbor (Musshoff)",
+      "Lugano",
+      "Paris (TNM)",
+      "Έκταση της νόσου"
+    ],
+    "rows": [
+      {
+        "cells": [
+          "IE1",
+          "I1",
+          "T1 N0 M0",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Βλεννογόνος και υποβλεννογόνιος</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>χωρίς λεμφαδένες</span></div>"
+        ],
+        "level": "ok"
+      },
+      {
+        "cells": [
+          "IE2",
+          "I2",
+          "T2 N0 M0",
+          "Μυϊκός χιτώνας και υποορογόνιος"
+        ],
+        "level": "ok"
+      },
+      {
+        "cells": [
+          "IE2",
+          "I2",
+          "T3 N0 M0",
+          "Διάτρηση του ορογόνου"
+        ],
+        "level": "ok"
+      },
+      {
+        "cells": [
+          "IE2",
+          "IIE",
+          "T4 N0 M0",
+          "Διήθηση γειτονικών οργάνων ή ιστών κατά συνέχεια ιστού"
+        ],
+        "level": "warn"
+      },
+      {
+        "cells": [
+          "IIE1",
+          "II1",
+          "T1–4 N1 M0",
+          "Επιχώριοι λεμφαδένες (περιεντερικοί)"
+        ],
+        "level": "warn"
+      },
+      {
+        "cells": [
+          "IIE2",
+          "II2",
+          "T1–4 N2 M0",
+          "<div class=\"cl\"><b>Απομακρυσμένοι κοιλιακοί λεμφαδένες:</b></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>μεσεντέριοι</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>παρααορτικοί</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>οπισθοπεριτοναϊκοί</span></div>"
+        ],
+        "level": "warn"
+      },
+      {
+        "cells": [
+          "IIIE",
+          "— (IV)",
+          "T1–4 N3 M0",
+          "Λεμφαδένες και πάνω από το διάφραγμα"
+        ],
+        "level": "danger"
+      },
+      {
+        "cells": [
+          "IVE",
+          "IV",
+          "T1–4 N0–3 M1",
+          "Διάχυτη εξωλεμφαδενική νόσος (ήπαρ, μυελός, πνεύμονες)"
+        ],
+        "level": "danger"
+      }
+    ],
+    "extraTables": [
+      {
+        "title": "Πίνακας 2. Κύριοι ιστολογικοί τύποι στο λεπτό έντερο",
+        "columns": [
+          "Τύπος (WHO)",
+          "Χαρακτηριστικά",
+          "Εντόπιση και επιπλοκές",
+          "Θεραπεία"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "DLBCL (διάχυτο από μεγάλα Β-κύτταρα)",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>υψηλού βαθμού Β</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>de novo ή μετατροπή από MALT</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ο συχνότερος τύπος</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>ειλεός και μεσεντέριο</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ειλεός 37,5%, διάτρηση 9,4% (γαστρικό 1,8%)</span></div>",
+              "R-CHOP"
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "MALT / οριακής ζώνης, θυλακιώδες",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>χαμηλού βαθμού Β</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>IPSID (ασθένεια α-βαριών αλύσεων):</span></div><div class=\"cb l1\"><span class=\"mk\">○</span><span>μεσογειακό</span></div><div class=\"cb l1\"><span class=\"mk\">○</span><span>σχετίζεται με Campylobacter</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>βραδεία πορεία</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>το θυλακιώδες: λευκωπά οζίδια στο D2 και στη νήστιδα</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Παρακολούθηση</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ριτουξιμάμπη</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>αντιβιοτικά (IPSID)</span></div>"
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "EATL (Τ-λέμφωμα σχετιζόμενο με εντεροπάθεια)",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>~15% των λεμφωμάτων λεπτού εντέρου</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>κοιλιοκάκη (κίνδυνος 25–100 φορές)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>CD3+, CD7+, CD8+, CD4−, CD103+</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>νήστιδα· ελκωτική νηστιδίτιδα</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>διάρροια, άλγος, απώλεια βάρους, διάτρηση</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Ανθεκτικό</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>πτωχή πρόγνωση</span></div>"
+            ],
+            "level": "danger"
+          },
+          {
+            "cells": [
+              "Burkitt · μανδύα",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>πολύ επιθετικά Β-λεμφώματα</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>το Burkitt:</span></div><div class=\"cb l1\"><span class=\"mk\">○</span><span>παιδιά και νέοι</span></div><div class=\"cb l1\"><span class=\"mk\">○</span><span>ειλεοτυφλική περιοχή (εγκολεασμός)</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>ταχεία διόγκωση μάζας</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>το μανδύα: πολλαπλή λεμφωματώδης πολυποδίαση</span></div>",
+              "Εντατικά σχήματα"
+            ],
+            "level": "info"
+          }
+        ]
+      },
+      {
+        "title": "Πίνακας 3. Αποτελέσματα",
+        "columns": [
+          "Τύπος",
+          "Πρόγνωση",
+          "Σχόλιο"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "MALT / θυλακιώδες",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Η καλύτερη</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>5ετής επιβίωση &gt; 80%–90%</span></div>",
+              "Μη ιάσιμο αλλά ελέγξιμο."
+            ],
+            "level": "ok"
+          },
+          {
+            "cells": [
+              "DLBCL",
+              "5ετής επιβίωση ~60%–70% με R-CHOP",
+              "Εντοπισμένη νόσος: καλύτερη έκβαση."
+            ],
+            "level": "warn"
+          },
+          {
+            "cells": [
+              "EATL",
+              "Διάμεση επιβίωση ~7–10 μήνες",
+              "Αυστηρή δίαιτα χωρίς γλουτένη στους κοιλιοκακικούς μειώνει τον κίνδυνο."
+            ],
+            "level": "danger"
+          }
+        ]
+      }
+    ],
+    "algorithms": [
+      {
+        "caption": "<b>Αλγόριθμος 1.</b> Διαχείριση ανά ιστολογικό τύπο.",
+        "abbreviations": [
+          {
+            "abbr": "CT",
+            "full": "αξονική τομογραφία (computed tomography)"
+          },
+          {
+            "abbr": "DLBCL",
+            "full": "διάχυτο λέμφωμα από μεγάλα Β-κύτταρα"
+          },
+          {
+            "abbr": "EATL",
+            "full": "Τ-λέμφωμα σχετιζόμενο με εντεροπάθεια (enteropathy-associated T-cell lymphoma)"
+          },
+          {
+            "abbr": "HBV",
+            "full": "ιός ηπατίτιδας Β"
+          },
+          {
+            "abbr": "HCV",
+            "full": "ιός της ηπατίτιδας C"
+          },
+          {
+            "abbr": "HIV",
+            "full": "ιός ανθρώπινης ανοσοανεπάρκειας"
+          },
+          {
+            "abbr": "LDH",
+            "full": "γαλακτική αφυδρογονάση"
+          },
+          {
+            "abbr": "MALT",
+            "full": "λεμφικός ιστός των βλεννογόνων (mucosa-associated lymphoid tissue)"
+          },
+          {
+            "abbr": "PET",
+            "full": "τομογραφία εκπομπής ποζιτρονίων"
+          },
+          {
+            "abbr": "PET-CT",
+            "full": "τομογραφία εκπομπής ποζιτρονίων με αξονική τομογραφία"
+          },
+          {
+            "abbr": "R-CHOP",
+            "full": "ριτουξιμάμπη, κυκλοφωσφαμίδη, δοξορουβικίνη, βινκριστίνη, πρεδνιζόνη"
+          },
+          {
+            "abbr": "WHO",
+            "full": "Παγκόσμιος Οργανισμός Υγείας"
+          }
+        ]
+      }
+    ],
+    "images": [
+      {
+        "file": "images/LE17_CHART_01.png",
+        "kind": "γράφημα",
+        "caption": "Γράφημα 1. Κλινική εκδήλωση των λεμφωμάτων του λεπτού εντέρου."
+      },
+      {
+        "file": "images/LE17_DIAG_01.png",
+        "kind": "αλγόριθμος",
+        "caption": "Αλγόριθμος 1. Διαχείριση ανά ιστολογικό τύπο."
+      },
+      {
+        "file": "images/LE17_TAB_01.png",
+        "kind": "πίνακας",
+        "caption": "Πίνακας 1. Αντιστοίχιση των τριών συστημάτων σταδιοποίησης"
+      },
+      {
+        "file": "images/LE17_TAB_02.png",
+        "kind": "πίνακας",
+        "caption": "Πίνακας 2. Κύριοι ιστολογικοί τύποι στο λεπτό έντερο"
+      },
+      {
+        "file": "images/LE17_TAB_03.png",
+        "kind": "πίνακας",
+        "caption": "Πίνακας 3. Αποτελέσματα"
+      }
+    ],
+    "pearl": "<ul style='margin:6px 0 0 18px;padding:0;'><li style='margin:4px 0;'><b>Lugano: δεν υπάρχει στάδιο III.</b></li><li style='margin:4px 0;'><b>Λέμφωμα = παχύ τοίχωμα, χωρίς απόφραξη·</b> αδενοκαρκίνωμα = στένωση.</li><li style='margin:4px 0;'>Κοιλιοκάκη που δεν απαντά στη δίαιτα → σκέψου <b>EATL</b>.</li></ul>",
+    "verification": [
+      {
+        "type": "fix",
+        "text": "Στην αντιστοίχιση της πηγής, τα IIE1 και IIE2 αντιστοιχίζονταν και τα δύο σε «II1 E» του Lugano. Σωστό: N1 (επιχώριοι) → II1, N2 (απομακρυσμένοι κοιλιακοί) → II2. Διορθώθηκε."
+      },
+      {
+        "type": "ok",
+        "text": "Ιστολογικοί τύποι και ανοσοφαινότυπος EATL: σύμφωνα με WHO (Παγκόσμιος Οργανισμός Υγείας) 2016/2022."
+      },
+      {
+        "type": "add",
+        "text": "Προστέθηκαν θεραπεία και πρόγνωση ανά τύπο, τα κριτήρια Dawson και η IPSID."
+      }
+    ],
+    "sources": [
+      "Rohatiner A, et al. Report on a workshop convened to discuss the pathological and staging classifications of gastrointestinal tract lymphoma. Ann Oncol 1994;5:397–400.",
+      "Musshoff K. Klinische Stadieneinteilung der Nicht-Hodgkin-Lymphome. Strahlentherapie 1977;153:218–21.",
+      "Ruskoné-Fourmestraux A, et al. Paris staging system for primary gastrointestinal lymphomas. Gut 2003;52:912–3.",
+      "Townsend CM, et al. Sabiston Textbook of Surgery, 21η έκδ., κεφ. 50.",
+      "Cameron JL, Cameron AM. Current Surgical Therapy, 14η έκδ.",
+      "Classen M, et al. Gastroenterological Endoscopy, 2η έκδ., κεφ. 44."
+    ],
+    "richHtml": true
+  },
+  {
+    "id": "LE18",
+    "order": 18,
+    "specialty": "surgery",
+    "organ": "Λεπτό έντερο",
+    "organIcon": "fa-kit-medical",
+    "disease": "Συρίγγια και εντερική ανεπάρκεια",
+    "title": "Εντερικά, εντεροδερματικά και εντεροατμοσφαιρικά συρίγγια",
+    "subtitle": "Ταξινόμηση κατά παροχή, ανατομία και αιτιολογία — παράγοντες αυτόματης σύγκλεισης (FRIENDS) και πρωτόκολλο SNAP",
+    "tags": [
+      "Συρίγγια",
+      "ECF",
+      "EAF",
+      "Εντερική ανεπάρκεια"
+    ],
+    "tag": "Συρίγγια · ECF",
+    "summary": "Τα εντερικά συρίγγια ταξινομούνται κατά <b>παροχή</b> (<b>< 200 · 200–500 · > 500 mL [χιλιοστόλιτρα]/24 h</b>), <b>ανατομία</b> (εσωτερικά, εξωτερικά/ECF [εντεροδερματικό συρίγγιο], μεικτά, εντεροατμοσφαιρικά/EAF) και <b>αιτιολογία</b> (<b>75%–85% μετεγχειρητικά</b>). Η αυτόματη σύγκλειση εμποδίζεται από <b>FRIENDS</b>: ξένο σώμα, ακτινοβολία, φλεγμονή/λοίμωξη/IBD (ιδιοπαθής φλεγμονώδης νόσος του εντέρου, inflammatory bowel disease), επιθηλιοποίηση, νεόπλασμα, άπω απόφραξη, βραχύ πόρο ή στεροειδή. Θεραπεία κατά <b>SNAP</b>: σήψη → θρέψη → ανατομία → επέμβαση (μετά από <b>3–6 μήνες</b>).",
+    "intro": {
+      "Ανάγκη που εξυπηρετεί": "Συρίγγιο είναι η μη φυσιολογική επικοινωνία δύο επιθηλιοποιημένων επιφανειών. Τα εντερικά συρίγγια έχουν θνητότητα 5%–20%, κυρίως από σήψη, υποθρεψία και ηλεκτρολυτικές διαταραχές. Η ταξινόμηση προβλέπει ποια θα κλείσουν μόνα τους και ποια χρειάζονται χειρουργείο.",
+      "Πότε εφαρμόζεται": "Από τη στιγμή που εμφανίζεται εντερικό περιεχόμενο στο δέρμα, σε παροχέτευση ή στο τραύμα — συνήθως 5–10 ημέρες μετά από επέμβαση — και επαναλαμβάνεται όσο μεταβάλλεται η παροχή.",
+      "Πώς λειτουργεί": "• <b>Παροχή</b> (σε νηστεία): χαμηλή, μέτρια, υψηλή.\n• <b>Ανατομία:</b> εσωτερικά · εξωτερικά (ECF) · μεικτά · εντεροατμοσφαιρικά (EAF, σε ανοικτή κοιλιά, χωρίς πόρο).\n• <b>Αιτιολογία:</b> μετεγχειρητικά/ιατρογενή ή αυτόματα.\n• <b>Παράγοντες πρόβλεψης σύγκλεισης</b> (FRIENDS).",
+      "Παθοφυσιολογία": "<b>Γιατί το εγγύς συρίγγιο είναι επικίνδυνο:</b> το λεπτό έντερο δέχεται ~8–9 L/ημέρα (σάλιο, γαστρικό, χολή, παγκρεατικό)· ένα εγγύς συρίγγιο τα χάνει πριν απορροφηθούν → αφυδάτωση, απώλεια Na⁺, K⁺, Mg²⁺, HCO₃⁻ → μεταβολική οξέωση, προνεφρική νεφρική βλάβη· απώλεια πρωτεϊνών και θερμίδων → υποθρεψία → κακή επούλωση.\n<b>Γιατί καταστρέφει το δέρμα:</b> τα ενεργοποιημένα παγκρεατικά ένζυμα και τα χολικά άλατα πέπτουν την επιδερμίδα.\n<b>Γιατί δεν κλείνει:</b> ο πόρος επουλώνεται με κοκκιώδη ιστό που συρρικνώνεται· αν ο πόρος είναι <b>βραχύς</b> (< 2 cm) ή <b>επιθηλιοποιημένος</b>, αν υπάρχει <b>άπω απόφραξη</b> (η πίεση κρατά ανοικτή την έξοδο), <b>ξένο σώμα/πλέγμα</b>, <b>όγκος</b>, <b>ακτινοβολία</b> ή <b>Crohn</b> (μόνιμη φλεγμονή), η σύγκλειση δεν ολοκληρώνεται. Στο <b>EAF</b> δεν υπάρχει καθόλου πόρος — ο βλεννογόνος βρίσκεται στο ίδιο επίπεδο με το τραύμα."
+    },
+    "tableTitle": "Πίνακας 1. Οι άξονες ταξινόμησης",
+    "columns": [
+      "Άξονας",
+      "Κατηγορία",
+      "Ορισμός",
+      "Σημασία"
+    ],
+    "rows": [
+      {
+        "cells": [
+          "1. Παροχή (σε νηστεία)",
+          "Χαμηλής παροχής",
+          "&lt; 200 mL/24 h",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>3 φορές πιθανότερη η αυτόματη σύγκλειση</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>συχνότερα άπω ή παχέος εντέρου</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>20 kcal/kg/ημέρα, πρωτεΐνη 1 g/kg/ημέρα</span></div>"
+        ],
+        "level": "ok"
+      },
+      {
+        "cells": [
+          "",
+          "Μέτριας παροχής",
+          "200–500 mL/24 h",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Ενδιάμεσος κίνδυνος</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>συχνά απαντά σε συντηρητική/εντερική υποστήριξη.</span></div>"
+        ],
+        "level": "warn"
+      },
+      {
+        "cells": [
+          "",
+          "Υψηλής παροχής",
+          "&gt; 500 mL/24 h",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>συνήθως εγγύς λεπτό έντερο</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>αφυδάτωση, ηλεκτρολυτικές διαταραχές, υποθρεψία</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>30 kcal/kg/ημέρα, πρωτεΐνη 1,5–2,5 g/kg/ημέρα</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ειδικό σύστημα συλλογής</span></div>"
+        ],
+        "level": "danger"
+      },
+      {
+        "cells": [
+          "2. Ανατομία",
+          "Εσωτερικά",
+          "<div class=\"cl\"><b>Επικοινωνία με γειτονικό σπλάγχνο:</b></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>εντεροεντερικό</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>εντεροκολικό</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>εντεροκυστικό</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>εντεροκολπικό</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>αορτοεντερικό</span></div>",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>εντεροεντερικά χωρίς απόστημα: όχι πάντα χειρουργείο</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>εντεροκυστικά (πνευματουρία, κοπρανουρία): χειρουργική αποκατάσταση</span></div>"
+        ],
+        "level": "info"
+      },
+      {
+        "cells": [
+          "",
+          "Εξωτερικά (ECF)",
+          "<div class=\"cl\"><b>Επικοινωνία με το δέρμα:</b></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>γαστρικά</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>δωδεκαδακτυλικά</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>λεπτού εντέρου (συχνότερα ειλεού)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>κολοδερματικά</span></div>",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Εγγύς → υψηλή παροχή, βαριά διάβρωση δέρματος</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>άπω → χαμηλή παροχή.</span></div>"
+        ],
+        "level": "info"
+      },
+      {
+        "cells": [
+          "",
+          "Μεικτά",
+          "≥ 2 κοίλα σπλάγχνα + επικοινωνία με το δέρμα",
+          "Σχεδόν πάντα με ενδοκοιλιακό απόστημα."
+        ],
+        "level": "info"
+      },
+      {
+        "cells": [
+          "",
+          "Εντεροατμοσφαιρικά (EAF)",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Άμεση επικοινωνία του αυλού με το περιβάλλον σε ανοικτή κοιλιά</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>χωρίς πόρο</span></div>",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Υψηλός κίνδυνος σήψης</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>αυτόματη σύγκλειση εξαιρετικά απίθανη.</span></div>"
+        ],
+        "level": "danger"
+      },
+      {
+        "cells": [
+          "3. Αιτιολογία",
+          "Μετεγχειρητικά / ιατρογενή (75%–85%)",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Διαφυγή αναστόμωσης</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>μη αναγνωρισμένη εντεροτομή</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>κάκωση κατά τη συμφυσιόλυση ή τη σύγκλειση</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>διαδερμικός καθετήρας</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>διάβρωση από πλέγμα</span></div>",
+          "5 φορές πιθανότερη η αυτόματη σύγκλειση σε σύγκριση με IBD ή τραύμα."
+        ],
+        "level": "info"
+      },
+      {
+        "cells": [
+          "",
+          "Αυτόματα (15%–25%)",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Νόσος Crohn</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ακτινοβολία</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>κακοήθεια</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ενδοκοιλιακή σήψη</span></div>",
+          "Πολύ μικρή πιθανότητα αυτόματης επούλωσης."
+        ],
+        "level": "danger"
+      }
+    ],
+    "extraTables": [
+      {
+        "title": "Πίνακας 2. Παράγοντες πρόβλεψης αυτόματης σύγκλεισης (FRIENDS)",
+        "columns": [
+          "Παράμετρος",
+          "Ευνοϊκοί (↑ σύγκλειση)",
+          "Δυσμενείς (↓ σύγκλειση)"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Ανατομία πόρου",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>μακρύς πόρος (&gt; 2 cm)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>έλλειμμα τοιχώματος &lt; 1 cm²</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>μονήρης, μη επιθηλιοποιημένος</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>πλάγιο συρίγγιο</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>βραχύς πόρος (&lt; 2 cm) ή EAF</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>έλλειμμα &gt; 1 cm²</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span><b>E</b>πιθηλιοποίηση (βλεννογόνος στο δέρμα)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>τελικό συρίγγιο, πολλαπλοί πόροι</span></div>"
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "Εντόπιση",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Οισοφάγος</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>κολόβωμα δωδεκαδακτύλου</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>πάγκρεας</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>χοληφόρα</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>νήστιδα</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Στόμαχος</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>πλάγιο δωδεκαδάκτυλο</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>σύνδεσμος Treitz</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ειλεός</span></div>"
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "Τοπικό περιβάλλον",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>χωρίς άπω απόφραξη</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>χωρίς απόστημα</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>υγιές έντερο</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span><b>D</b>istal (άπω) απόφραξη</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span><b>F</b>oreign body (ξένο σώμα, πλέγμα)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span><b>R</b>adiation (ακτινοβολία)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span><b>I</b>nfection / IBD / φλεγμονή</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span><b>N</b>eoplasm (κακοήθεια)</span></div>"
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "Ασθενής",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Καλή θρέψη (αλβουμίνη &gt; 3,5 g/dL)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>χωρίς σήψη</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span><b>S</b>teroids (κορτικοστεροειδή)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>τρανσφερρίνη &lt; 200 mg/dL</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>σήψη, υποθρεψία</span></div>"
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "Παροχή",
+              "Χαμηλή (&lt; 200 mL/24 h)",
+              "Υψηλή (&gt; 500 mL/24 h)"
+            ],
+            "level": "info"
+          }
+        ]
+      },
+      {
+        "title": "Πίνακας 3. Αποτελέσματα",
+        "columns": [
+          "Παράμετρος",
+          "Δεδομένα",
+          "Χειρισμός"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Αυτόματη σύγκλειση",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>~20%–75% ανάλογα με τους παράγοντες</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>το 90% όσων κλείνουν, κλείνουν μέσα σε 4–6 εβδομάδες από τον έλεγχο της σήψης</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Αν δεν κλείσει σε 6–8 εβδομάδες</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>μάλλον δεν θα κλείσει</span></div>"
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "Θνητότητα",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>5%–20%</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>κυρίως από σήψη</span></div>",
+              "Έγκαιρη παροχέτευση αποστημάτων."
+            ],
+            "level": "danger"
+          },
+          {
+            "cells": [
+              "Οριστική επέμβαση",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Επιτυχία ~80%–90%</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>υποτροπή ~10%–20%</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Μετά από 3–6 μήνες (ή 6–12 σε EAF/ανοικτή κοιλιά)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>με θρεπτική αποκατάσταση</span></div>"
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "Οκτρεοτίδη",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Μειώνει την παροχή</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>όχι σταθερά τον χρόνο σύγκλεισης</span></div>",
+              "Δοκιμή 48–72 h σε υψηλή παροχή."
+            ],
+            "level": "info"
+          }
+        ]
+      }
+    ],
+    "algorithms": [
+      {
+        "caption": "<b>Αλγόριθμος 1.</b> Πρωτόκολλο SNAP για τα εντερικά συρίγγια.",
+        "abbreviations": [
+          {
+            "abbr": "CT",
+            "full": "αξονική τομογραφία (computed tomography)"
+          },
+          {
+            "abbr": "EAF",
+            "full": "εντεροατμοσφαιρικό συρίγγιο"
+          },
+          {
+            "abbr": "ECF",
+            "full": "εντεροδερματικό συρίγγιο"
+          },
+          {
+            "abbr": "mL",
+            "full": "χιλιοστόλιτρα"
+          },
+          {
+            "abbr": "PN",
+            "full": "παρεντερική θρέψη (parenteral nutrition)"
+          },
+          {
+            "abbr": "PPI",
+            "full": "αναστολείς της αντλίας πρωτονίων (proton pump inhibitors)"
+          },
+          {
+            "abbr": "VAC",
+            "full": "σύγκλειση με αρνητική πίεση"
+          }
+        ]
+      }
+    ],
+    "images": [
+      {
+        "file": "images/LE18_CHART_01.png",
+        "kind": "γράφημα",
+        "caption": "Γράφημα 1. Θερμιδικές και πρωτεϊνικές ανάγκες ανά κατηγορία παροχής (η πρωτεΐνη ×10 για να φαίνεται στην ίδια κλίμακα· για τη μέτρια παροχή ενδιάμεσες τιμές)."
+      },
+      {
+        "file": "images/LE18_DIAG_01.png",
+        "kind": "αλγόριθμος",
+        "caption": "Αλγόριθμος 1. Πρωτόκολλο SNAP για τα εντερικά συρίγγια."
+      },
+      {
+        "file": "images/LE18_TAB_01.png",
+        "kind": "πίνακας",
+        "caption": "Πίνακας 1. Οι άξονες ταξινόμησης"
+      },
+      {
+        "file": "images/LE18_TAB_02.png",
+        "kind": "πίνακας",
+        "caption": "Πίνακας 2. Παράγοντες πρόβλεψης αυτόματης σύγκλεισης (FRIENDS)"
+      },
+      {
+        "file": "images/LE18_TAB_03.png",
+        "kind": "πίνακας",
+        "caption": "Πίνακας 3. Αποτελέσματα"
+      }
+    ],
+    "pearl": "<ul style='margin:6px 0 0 18px;padding:0;'><li style='margin:4px 0;'><b>Σήψη πρώτα — χειρουργείο τελευταίο.</b></li><li style='margin:4px 0;'><b>FRIENDS</b> = γιατί δεν κλείνει.</li><li style='margin:4px 0;'><b>EAF δεν κλείνει μόνο του.</b></li><li style='margin:4px 0;'>Αναμονή <b>3–6 μηνών</b> πριν από την οριστική επέμβαση.</li></ul>",
+    "verification": [
+      {
+        "type": "ok",
+        "text": "Όρια παροχής, αιτιολογικά ποσοστά και παράγοντες σύγκλεισης: σύμφωνα με Sabiston (πίνακας 12.18) και Cameron 14η έκδ."
+      },
+      {
+        "type": "add",
+        "text": "Προστέθηκαν το μνημονικό FRIENDS, το πρωτόκολλο SNAP και τα αποτελέσματα της οριστικής επέμβασης."
+      }
+    ],
+    "sources": [
+      "Townsend CM, et al. Sabiston Textbook of Surgery, 21η έκδ., κεφ. 12 (πίνακας 12.18) και κεφ. 50.",
+      "Cameron JL, Cameron AM. Current Surgical Therapy, 14η έκδ. — Management of enterocutaneous fistulas.",
+      "Visschers RG, et al. Treatment strategies in 135 consecutive patients with enterocutaneous fistulas. World J Surg 2008;32:445–53.",
+      "Fischer JE. Fischer’s Mastery of Surgery, 7η έκδ., κεφ. 139."
+    ],
+    "richHtml": true
+  },
+  {
+    "id": "LE19",
+    "order": 19,
+    "specialty": "surgery",
+    "organ": "Λεπτό έντερο",
+    "organIcon": "fa-kit-medical",
+    "disease": "Συρίγγια και εντερική ανεπάρκεια",
+    "title": "Ταξινόμηση ESPEN της εντερικής ανεπάρκειας",
+    "subtitle": "Λειτουργικοί τύποι 1–3 · παθοφυσιολογικές κατηγορίες · κλινική ταξινόμηση της χρόνιας εντερικής ανεπάρκειας (16 κατηγορίες) · βαρύτητα",
+    "tags": [
+      "Εντερική ανεπάρκεια",
+      "ESPEN",
+      "Παρεντερική θρέψη",
+      "HPN"
+    ],
+    "tag": "Εντερική ανεπάρκεια · ESPEN",
+    "summary": "Εντερική ανεπάρκεια (IF) = μείωση της λειτουργίας του εντέρου κάτω από το ελάχιστο ώστε <b>χρειάζονται IV συμπληρώματα</b>. Τρεις <b>λειτουργικοί τύποι</b>: <b>1</b> οξεία αυτοπεριοριζόμενη (ειλεός) · <b>2</b> παρατεταμένη οξεία σε ασταθή ασθενή (συρίγγια, σήψη) · <b>3</b> χρόνια σε σταθερό ασθενή (βραχύ έντερο → κατ’ οίκον PN [παρεντερική θρέψη, parenteral nutrition]). Πέντε <b>παθοφυσιολογικές</b> κατηγορίες και <b>16 κλινικές</b> κατηγορίες της χρόνιας μορφής (θερμίδες × όγκος της IV υποστήριξης).",
+    "intro": {
+      "Ανάγκη που εξυπηρετεί": "Ο όρος «εντερική ανεπάρκεια» χρησιμοποιούνταν ασαφώς. Η ESPEN (Ευρωπαϊκή Εταιρεία Κλινικής Διατροφής και Μεταβολισμού, European Society for Clinical Nutrition and Metabolism · 2015, 2016) όρισε την έννοια και την ταξινόμησε ώστε να κατευθύνει το πλαίσιο φροντίδας (θάλαμος, εξειδικευμένο κέντρο, σπίτι), να συγκρίνονται μελέτες και να αναγνωρίζονται οι υποψήφιοι για αποκατάσταση ή μεταμόσχευση.",
+      "Πότε εφαρμόζεται": "Σε κάθε ασθενή που δεν μπορεί να διατηρήσει ισοζύγιο υγρών, ηλεκτρολυτών ή θρεπτικών συστατικών χωρίς IV υποστήριξη. Η «εντερική ανεπάρκεια απορρόφησης» (intestinal insufficiency) — όταν αρκούν τα από του στόματος/εντερικά συμπληρώματα — δεν είναι IF.",
+      "Πώς λειτουργεί": "• <b>Λειτουργική</b> (τύποι 1–3): έναρξη, μεταβολική κατάσταση, αναμενόμενη πορεία.\n• <b>Παθοφυσιολογική:</b> βραχύ έντερο · συρίγγιο · δυσκινησία · μηχανική απόφραξη · εκτεταμένη νόσος του βλεννογόνου.\n• <b>Κλινική ταξινόμηση της χρόνιας IF:</b> θερμίδες της IV υποστήριξης (A–D) × όγκος (1–4).",
+      "Παθοφυσιολογία": "Η απορρόφηση εξαρτάται από: <b>επιφάνεια</b> (μήκος, λάχνες) × <b>χρόνο επαφής</b> (κινητικότητα) × <b>ακεραιότητα του βλεννογόνου</b>. Η IF προκύπτει όταν ένα από αυτά πέσει κάτω από το κρίσιμο όριο:\n• <b>Βραχύ έντερο</b> → λιγότερη επιφάνεια.\n• <b>Συρίγγιο</b> → το περιεχόμενο «παρακάμπτει» το άπω έντερο.\n• <b>Δυσκινησία / απόφραξη</b> → αδυναμία σίτισης, στάση, βακτηριακή υπερανάπτυξη.\n• <b>Νόσος βλεννογόνου</b> (ακτινική, εκτεταμένη Crohn, συγγενείς εντεροπάθειες) → φυσιολογικό μήκος αλλά μη λειτουργικό.\n<b>Προσαρμογή:</b> μετά από εκτομή, η γλυκαγονόμορφη πεπτιδική ορμόνη 2 (από τα L-κύτταρα του ειλεού/κόλου) και η τροφή στον αυλό προκαλούν υπερπλασία των λαχνών και επιβράδυνση της διέλευσης → γι’ αυτό ο τύπος 3 μπορεί να βελτιωθεί σε 1–2 έτη."
+    },
+    "tableTitle": "Πίνακας 1. Λειτουργικοί τύποι ESPEN",
+    "columns": [
+      "Τύπος",
+      "Χρόνος και μεταβολική κατάσταση",
+      "Τυπικά αίτια",
+      "Υποστήριξη και πλαίσιο"
+    ],
+    "rows": [
+      {
+        "cells": [
+          "Τύπος 1",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Οξεία</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>βραχυπρόθεσμη</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>συνήθως αυτοπεριοριζόμενη</span></div>",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>μετεγχειρητικός/παραλυτικός ειλεός</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>οξεία απόφραξη</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>παροδική εντερίτιδα (λοιμώδης, από χημειοθεραπεία)</span></div>",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Βραχυπρόθεσμα IV υγρά/θρέψη στο νοσοκομείο</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ως την επάνοδο της λειτουργίας</span></div>"
+        ],
+        "level": "ok"
+      },
+      {
+        "cells": [
+          "Τύπος 2",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Παρατεταμένη οξεία</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>σε μεταβολικά ασταθείς</span></div>",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>εντεροδερματικά/εντεροατμοσφαιρικά συρίγγια</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>επιπλεγμένη κοιλιακή επέμβαση με σήψη</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>εκτεταμένη εκτομή στην οξεία φάση</span></div>",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Πολυεπιστημονική φροντίδα, IV υποστήριξη για εβδομάδες–μήνες</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>γέφυρα προς χειρουργείο</span></div>"
+        ],
+        "level": "warn"
+      },
+      {
+        "cells": [
+          "Τύπος 3",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Χρόνια</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>σε μεταβολικά σταθερούς</span></div>",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>σύνδρομο βραχέος εντέρου</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>νόσος Crohn, χρόνια ακτινική εντερίτιδα</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>δυσκινησία (ψευδοαπόφραξη, Hirschsprung μακρού τμήματος)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>νόσοι εντεροκυττάρων</span></div>",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Κατ’ οίκον PN (HPN) για μήνες</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>χρόνια ή μόνιμα</span></div>"
+        ],
+        "level": "danger"
+      }
+    ],
+    "extraTables": [
+      {
+        "title": "Πίνακας 2. Παθοφυσιολογική ταξινόμηση (ESPEN)",
+        "columns": [
+          "Κατηγορία",
+          "Μηχανισμός",
+          "Παραδείγματα"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Βραχύ έντερο",
+              "Μειωμένη απορροφητική επιφάνεια",
+              "Εκτεταμένη εκτομή (ισχαιμία, Crohn, συστροφή)"
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "Συρίγγιο",
+              "Παράκαμψη του εντέρου άπω του συριγγίου",
+              "Εγγύς ECF υψηλής παροχής"
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "Δυσκινησία",
+              "Διαταραχή προώθησης",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Χρόνια ψευδοαπόφραξη</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>σκληρόδερμα</span></div>"
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "Μηχανική απόφραξη",
+              "Αδυναμία σίτισης",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Καρκινωμάτωση περιτοναίου</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>εκτεταμένες συμφύσεις</span></div>"
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "Εκτεταμένη νόσος βλεννογόνου",
+              "Μη λειτουργικός βλεννογόνος σε φυσιολογικό μήκος",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Ακτινική εντερίτιδα</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ανθεκτική κοιλιοκάκη</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>συγγενείς εντεροπάθειες</span></div>"
+            ],
+            "level": "info"
+          }
+        ]
+      },
+      {
+        "title": "Πίνακας 3. Κλινική ταξινόμηση της χρόνιας IF (ESPEN 2016) — θερμίδες × όγκος της IV υποστήριξης",
+        "columns": [
+          "Θερμίδες IV (kcal/kg/ημέρα)",
+          "≤ 1.000 mL",
+          "1.001–2.000 mL",
+          "2.001–3.000 mL",
+          "> 3.000 mL"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "A: 0 (μόνο υγρά/ηλεκτρολύτες)",
+              "A1",
+              "A2",
+              "A3",
+              "A4"
+            ],
+            "level": "ok"
+          },
+          {
+            "cells": [
+              "B: 1–10",
+              "B1",
+              "B2",
+              "B3",
+              "B4"
+            ],
+            "level": "ok"
+          },
+          {
+            "cells": [
+              "C: 11–20",
+              "C1",
+              "C2",
+              "C3",
+              "C4"
+            ],
+            "level": "warn"
+          },
+          {
+            "cells": [
+              "D: &gt; 20",
+              "D1",
+              "D2",
+              "D3",
+              "D4"
+            ],
+            "level": "danger"
+          }
+        ]
+      },
+      {
+        "title": "Πίνακας 4. Διαβάθμιση βαρύτητας",
+        "columns": [
+          "Βαθμός",
+          "Οδός υποστήριξης",
+          "Σημασία"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Ήπια",
+              "Από του στόματος συμπληρώματα ± υγρά",
+              "Εντερική ανεπάρκεια απορρόφησης (intestinal insufficiency) — όχι IF."
+            ],
+            "level": "ok"
+          },
+          {
+            "cells": [
+              "Μέτρια",
+              "Εντερική σίτιση (ρινογαστρικός, ρινονηστιδικός σωλήνας)",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Διατήρηση της εντερικής οδού</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>πρόληψη ατροφίας λαχνών.</span></div>"
+            ],
+            "level": "warn"
+          },
+          {
+            "cells": [
+              "Βαριά",
+              "Παρεντερική θρέψη",
+              "Μπορεί να βελτιωθεί προς μέτρια ή ήπια με την εντερική προσαρμογή."
+            ],
+            "level": "danger"
+          }
+        ]
+      },
+      {
+        "title": "Πίνακας 5. Αποτελέσματα",
+        "columns": [
+          "Παράμετρος",
+          "Δεδομένα",
+          "Χειρισμός"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Απογαλακτισμός από PN",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Τα περισσότερα επιτυγχάνονται στα πρώτα 2 έτη</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>μικρή πιθανότητα μετά τα 5 έτη</span></div>",
+              "Εντατική αποκατάσταση νωρίς."
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "Τεδουγλουτίδη (ανάλογο GLP-2)",
+              "Μείωση του όγκου PN ≥ 20% σε ~60%–65% (STEPS)",
+              "Σε σταθερό τύπο 3 με βραχύ έντερο."
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "Επιπλοκές HPN",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Λοιμώξεις κεντρικού καθετήρα</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>θρόμβωση</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ηπατοπάθεια σχετιζόμενη με IF (IFALD)</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>μεταβολική οστεοπάθεια</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Παραπομπή σε κέντρο IF</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>μεταμόσχευση σε απειλητικές επιπλοκές.</span></div>"
+            ],
+            "level": "danger"
+          },
+          {
+            "cells": [
+              "Επιβίωση σε HPN",
+              "5ετής ~70%–80% (εξαρτάται κυρίως από την υποκείμενη νόσο)",
+              "—"
+            ],
+            "level": "info"
+          }
+        ]
+      }
+    ],
+    "algorithms": [
+      {
+        "caption": "<b>Αλγόριθμος 1.</b> Πορεία της εντερικής ανεπάρκειας κατά τύπο ESPEN.",
+        "abbreviations": [
+          {
+            "abbr": "ESPEN",
+            "full": "Ευρωπαϊκή Εταιρεία Κλινικής Διατροφής και Μεταβολισμού (European Society for Clinical Nutrition and Metabolism)"
+          },
+          {
+            "abbr": "GLP-2",
+            "full": "γλυκαγονόμορφο πεπτίδιο 2"
+          },
+          {
+            "abbr": "HPN",
+            "full": "κατ' οίκον παρεντερική διατροφή"
+          },
+          {
+            "abbr": "IF",
+            "full": "εντερική ανεπάρκεια (intestinal failure)"
+          },
+          {
+            "abbr": "IV",
+            "full": "ενδοφλέβια (intravenous)"
+          },
+          {
+            "abbr": "PN",
+            "full": "παρεντερική θρέψη (parenteral nutrition)"
+          }
+        ]
+      }
+    ],
+    "images": [
+      {
+        "file": "images/LE19_DIAG_01.png",
+        "kind": "αλγόριθμος",
+        "caption": "Αλγόριθμος 1. Πορεία της εντερικής ανεπάρκειας κατά τύπο ESPEN."
+      },
+      {
+        "file": "images/LE19_TAB_01.png",
+        "kind": "πίνακας",
+        "caption": "Πίνακας 1. Λειτουργικοί τύποι ESPEN"
+      },
+      {
+        "file": "images/LE19_TAB_02.png",
+        "kind": "πίνακας",
+        "caption": "Πίνακας 2. Παθοφυσιολογική ταξινόμηση (ESPEN)"
+      },
+      {
+        "file": "images/LE19_TAB_03.png",
+        "kind": "πίνακας",
+        "caption": "Πίνακας 3. Κλινική ταξινόμηση της χρόνιας IF (ESPEN 2016) — θερμίδες × όγκος της IV υποστήριξης"
+      },
+      {
+        "file": "images/LE19_TAB_04.png",
+        "kind": "πίνακας",
+        "caption": "Πίνακας 4. Διαβάθμιση βαρύτητας"
+      },
+      {
+        "file": "images/LE19_TAB_05.png",
+        "kind": "πίνακας",
+        "caption": "Πίνακας 5. Αποτελέσματα"
+      }
+    ],
+    "pearl": "<ul style='margin:6px 0 0 18px;padding:0;'><li style='margin:4px 0;'><b>IF = χρειάζεται IV.</b> Αν αρκεί το στόμα ή ο σωλήνας, είναι ανεπάρκεια απορρόφησης.</li><li style='margin:4px 0;'><b>Τύπος 2 = ασταθής, τύπος 3 = σταθερός.</b></li><li style='margin:4px 0;'>Η κατηγορία <b>A–D × 1–4</b> δείχνει πόση IV υποστήριξη χρειάζεται.</li></ul>",
+    "verification": [
+      {
+        "type": "ok",
+        "text": "Λειτουργικοί τύποι και ορισμός: σύμφωνα με Pironi και συν., Clin Nutr 2015 (ESPEN)."
+      },
+      {
+        "type": "add",
+        "text": "Προστέθηκαν η παθοφυσιολογική ταξινόμηση και η κλινική ταξινόμηση 16 κατηγοριών (Pironi και συν., Clin Nutr 2016) και δεδομένα τεδουγλουτίδης."
+      },
+      {
+        "type": "note",
+        "text": "Η «διαβάθμιση βαρύτητας» ήπια/μέτρια/βαριά της πηγής είναι περιγραφική και όχι επίσημο σύστημα της ESPEN."
+      }
+    ],
+    "sources": [
+      "Pironi L, et al. ESPEN endorsed recommendations. Definition and classification of intestinal failure in adults. Clin Nutr 2015;34:171–80.",
+      "Pironi L, et al. ESPEN guidelines on chronic intestinal failure in adults. Clin Nutr 2016;35:247–307 (και αναθεώρηση 2023).",
+      "Jeppesen PB, et al. Teduglutide reduces need for parenteral support among patients with short bowel syndrome with intestinal failure (STEPS). Gastroenterology 2012;143:1473–81."
+    ],
+    "richHtml": true
+  },
+  {
+    "id": "LE20",
+    "order": 20,
+    "specialty": "surgery",
+    "organ": "Λεπτό έντερο",
+    "organIcon": "fa-kit-medical",
+    "disease": "Συρίγγια και εντερική ανεπάρκεια",
+    "title": "Σύνδρομο βραχέος εντέρου: ανατομική και χειρουργική ταξινόμηση",
+    "subtitle": "Οι 3 ανατομικές ομάδες (τελική νηστιδοστομία, νηστιδοκολική, νηστιδοειλεϊκή) με κρίσιμα μήκη, και χειρουργική κατάταξη κατά διάμετρο και μήκος (Cameron, Fischer)",
+    "tags": [
+      "Εντερική ανεπάρκεια",
+      "Βραχύ έντερο",
+      "STEP",
+      "Bianchi"
+    ],
+    "tag": "Εντερική ανεπάρκεια · Βραχύ έντερο",
+    "summary": "Στο σύνδρομο βραχέος εντέρου (SBS) μετρούν <b>το μήκος που απομένει</b> και <b>τι διατηρήθηκε</b>. Ομάδες: <b>τελική νηστιδοστομία</b> (χρειάζεται <b>> 100 cm</b> για να αποφύγει τα IV [ενδοφλέβια, intravenous] υγρά) · <b>νηστιδοκολική</b> (<b>> 50 cm</b>) · <b>νηστιδοειλεϊκή</b> με βαλβίδα και κόλον (<b>> 35 cm</b>). Το <b>κόλον αξίζει ~50 cm λεπτού εντέρου</b>. Χειρουργικά: φυσιολογική διάμετρος → επιβράδυνση διέλευσης· <b>διατεταμένο</b> έντερο → <b>Bianchi ή STEP</b> (σειριακή εγκάρσια εντεροπλαστική)· αποτυχία → <b>μεταμόσχευση</b>.",
+    "intro": {
+      "Ανάγκη που εξυπηρετεί": "Το φυσιολογικό λεπτό έντερο έχει μήκος ~275–850 cm. Μετά από εκτεταμένη εκτομή, η πρόγνωση (εξάρτηση από PN [παρεντερική θρέψη, parenteral nutrition] ή αυτονομία) και οι επιλογές αποκατάστασης εξαρτώνται από την ανατομία που απομένει. Η ταξινόμηση το προβλέπει από τη στιγμή του χειρουργείου.",
+      "Πότε εφαρμόζεται": "Αμέσως μετά από εκτεταμένη εκτομή (ο χειρουργός πρέπει <b>να μετρά και να καταγράφει</b> το υπόλοιπο μήκος κατά μήκος του αντιμεσεντερίου χείλους) και ξανά πριν από κάθε σχεδιασμό αποκατάστασης.",
+      "Πώς λειτουργεί": "• <b>Ανατομικός άξονας:</b> 3 ομάδες ανάλογα με το αν διατηρείται κόλον, ειλεός και ειλεοτυφλική βαλβίδα.\n• <b>Μήκος:</b> κρίσιμα όρια για κάθε ομάδα.\n• <b>Χειρουργικός άξονας:</b> διάμετρος (φυσιολογική ή διατεταμένη) × μήκος → επιλογή επέμβασης.",
+      "Παθοφυσιολογία": "<b>Νήστιδα:</b> «διαπερατός» βλεννογόνος με χαλαρές συνδέσεις → νερό και Na⁺ κινούνται ελεύθερα προς τον αυλό· δεν μπορεί να συμπυκνώσει το περιεχόμενο → στην τελική νηστιδοστομία μεγάλη απώλεια υγρών και Na⁺ (εκκριτικοί ασθενείς).\n<b>Ειλεός:</b> απορροφά B12 (βιταμίνη B12, κοβαλαμίνη) και χολικά άλατα· παράγει GLP-1 (γλυκαγονόμορφο πεπτίδιο 1, glucagon-like peptide 1)/GLP-2 (γλυκαγονόμορφο πεπτίδιο 2) και πεπτίδιο YY («φρένο του ειλεού») → επιβραδύνει την κένωση του στομάχου και τη διέλευση. Απώλεια ειλεού → ταχεία διέλευση, έλλειψη B12, χολορροϊκή διάρροια, λιθίαση χολής.\n<b>Ειλεοτυφλική βαλβίδα:</b> επιβραδύνει τη διέλευση και εμποδίζει την παλινδρόμηση βακτηρίων → προστατεύει από βακτηριακή υπερανάπτυξη.\n<b>Κόλον:</b> απορροφά νερό και Na⁺ και μετατρέπει τους μη απορροφημένους υδατάνθρακες σε βραχείας αλύσου λιπαρά οξέα (έως 500–1.000 kcal/ημέρα) → γι’ αυτό «αξίζει» μήκος. Μειονέκτημα: τα ελεύθερα λιπαρά δεσμεύουν το ασβέστιο → τα οξαλικά μένουν ελεύθερα → απορρόφηση στο κόλον → <b>λίθοι οξαλικού ασβεστίου</b>· ζύμωση από γαλακτοβακίλλους → <b>D-γαλακτική οξέωση</b>."
+    },
+    "tableTitle": "Πίνακας 1. Οι 3 ανατομικές ομάδες (ενήλικες)",
+    "columns": [
+      "Ομάδα",
+      "Ανατομία",
+      "Κρίσιμο μήκος",
+      "Προφίλ και κίνδυνοι"
+    ],
+    "rows": [
+      {
+        "cells": [
+          "1. Τελική νηστιδοστομία",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Χωρίς ειλεό</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ειλεοτυφλική βαλβίδα και κόλον</span></div>",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>&lt; 100 cm: μακροχρόνια IV υγρά/ηλεκτρολύτες</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>&lt; 75 cm: πιθανώς μόνιμη PN</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>&lt; 200 cm: IV υποστήριξη στη φάση προσαρμογής</span></div>",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>μέγιστη απώλεια υγρών, Na⁺, K⁺, Mg²⁺</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ταχεία διέλευση</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>προστασία από λίθους οξαλικών (τα οξαλικά φεύγουν από τη στομία)</span></div>"
+        ],
+        "level": "danger"
+      },
+      {
+        "cells": [
+          "2. Νηστιδοκολική αναστόμωση",
+          "Νήστιδα σε συνέχεια με το κόλον (χωρίς ειλεό και βαλβίδα)",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>&lt; 50 cm: μέγιστος κίνδυνος μόνιμης PN</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>50–100 cm με ακέραιο κόλον: συνήθως όχι μακροχρόνια PN</span></div>",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>το κόλον απορροφά νερό, Na⁺ και SCFA</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>κίνδυνοι:</span></div><div class=\"cb l1\"><span class=\"mk\">○</span><span>λίθοι χολής</span></div><div class=\"cb l1\"><span class=\"mk\">○</span><span>D-γαλακτική οξέωση</span></div><div class=\"cb l1\"><span class=\"mk\">○</span><span>SIBO</span></div><div class=\"cb l1\"><span class=\"mk\">○</span><span>λίθοι οξαλικού ασβεστίου</span></div>"
+        ],
+        "level": "warn"
+      },
+      {
+        "cells": [
+          "3. Νηστιδοειλεϊκή / ειλεοκολική",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Διατηρείται τμήμα ειλεού</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ειλεοτυφλική βαλβίδα και κόλον</span></div>",
+          "&lt; 35 cm: απαιτείται PN παρά τη βαλβίδα και το κόλον",
+          "<div class=\"cb l0\"><span class=\"mk\">•</span><span>η καλύτερη προσαρμογή</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>μέγιστη πιθανότητα αυτονομίας</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>η βαλβίδα επιβραδύνει τη διέλευση και περιορίζει το SIBO</span></div>"
+        ],
+        "level": "ok"
+      }
+    ],
+    "extraTables": [
+      {
+        "title": "Πίνακας 2. Χειρουργική ταξινόμηση κατά διάμετρο και μήκος (Cameron, Fischer)",
+        "columns": [
+          "Διάμετρος",
+          "Μήκος και κλινική εικόνα",
+          "Επέμβαση"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Φυσιολογική",
+              "&gt; 120 cm (ή &gt; 180 cm)",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Μόνο εντερική σίτιση</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>αποκατάσταση συνέχειας αν υπάρχει στομία (≥ 60 cm).</span></div>"
+            ],
+            "level": "ok"
+          },
+          {
+            "cells": [
+              "Φυσιολογική",
+              "90–120 cm με ταχεία διέλευση",
+              "<div class=\"cl\"><b>Επιβράδυνση:</b></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>ανεστραμμένο τμήμα 10–15 cm</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>μεσοθέση κόλου</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>τεχνητή βαλβίδα</span></div>"
+            ],
+            "level": "warn"
+          },
+          {
+            "cells": [
+              "Φυσιολογική",
+              "60–90 cm (ανάγκη PN)",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Ιατρική αποκατάσταση</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>επεμβάσεις επιβράδυνσης σε επιλεγμένους.</span></div>"
+            ],
+            "level": "warn"
+          },
+          {
+            "cells": [
+              "Φυσιολογική",
+              "&lt; 60 cm + επιπλοκές PN",
+              "Μεταμόσχευση εντέρου (μεμονωμένη ή με ήπαρ)."
+            ],
+            "level": "danger"
+          },
+          {
+            "cells": [
+              "Διατεταμένη (&gt; 3–4 cm)",
+              "Επαρκές μήκος με στάση και SIBO (ή στένωση αναστόμωσης)",
+              "Tapering (εκτομή ή πτύχωση του αντιμεσεντερίου χείλους) ή πλαστική στένωσης."
+            ],
+            "level": "warn"
+          },
+          {
+            "cells": [
+              "Διατεταμένη (≥ 3–5 cm)",
+              "Βραχύ υπόλειμμα (&lt; 90 cm ενήλικες, &lt; 30 cm παιδιά) με συνεχή ανάγκη PN",
+              "Επιμήκυνση + tapering: LILT (Bianchi) ή STEP."
+            ],
+            "level": "danger"
+          }
+        ]
+      },
+      {
+        "title": "Πίνακας 3. Αποτελέσματα",
+        "columns": [
+          "Παράμετρος",
+          "Δεδομένα",
+          "Σημασία"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Bianchi / STEP",
+              "Απογαλακτισμός από PN σε ~50%–60% (κυρίως παιδιά)",
+              "Η STEP είναι τεχνικά απλούστερη και επαναλήψιμη."
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "Μεταμόσχευση εντέρου",
+              "5ετής επιβίωση μοσχεύματος ~50%–60%",
+              "Για όσους αποτυγχάνει η αποκατάσταση και έχουν απειλητικές επιπλοκές PN."
+            ],
+            "level": "info"
+          },
+          {
+            "cells": [
+              "Τελική νηστιδοστομία",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Υψηλή παροχή</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>υπονατριαιμία</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>υπομαγνησιαιμία</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Περιορισμός υποτονικών υγρών</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>διάλυμα επανυδάτωσης με Na ≥ 90 mmol/L.</span></div>"
+            ],
+            "level": "danger"
+          },
+          {
+            "cells": [
+              "Νηστιδοκολική",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Λίθοι οξαλικών</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>D-γαλακτική οξέωση</span></div>",
+              "<div class=\"cb l0\"><span class=\"mk\">•</span><span>Δίαιτα πλούσια σε υδατάνθρακες</span></div><div class=\"cb l0\"><span class=\"mk\">•</span><span>χαμηλή σε λίπος και οξαλικά</span></div>"
+            ],
+            "level": "warn"
+          }
+        ]
+      }
+    ],
+    "algorithms": [
+      {
+        "caption": "<b>Αλγόριθμος 1.</b> Ιατρική και χειρουργική αποκατάσταση του SBS.",
+        "abbreviations": [
+          {
+            "abbr": "LILT",
+            "full": "διαμήκης επιμήκυνση και ράμφωση (Bianchi)"
+          },
+          {
+            "abbr": "PN",
+            "full": "παρεντερική θρέψη (parenteral nutrition)"
+          },
+          {
+            "abbr": "PPI",
+            "full": "αναστολείς της αντλίας πρωτονίων (proton pump inhibitors)"
+          },
+          {
+            "abbr": "SBS",
+            "full": "σύνδρομο βραχέος εντέρου"
+          },
+          {
+            "abbr": "STEP",
+            "full": "σειριακή εγκάρσια εντεροπλαστική"
+          }
+        ]
+      }
+    ],
+    "images": [
+      {
+        "file": "images/LE20_CHART_01.png",
+        "kind": "γράφημα",
+        "caption": "Γράφημα 1. Ελάχιστο υπολειπόμενο μήκος λεπτού εντέρου για αποφυγή μακροχρόνιας PN ανά ανατομική ομάδα (ενήλικες)."
+      },
+      {
+        "file": "images/LE20_DIAG_01.png",
+        "kind": "αλγόριθμος",
+        "caption": "Αλγόριθμος 1. Ιατρική και χειρουργική αποκατάσταση του SBS."
+      },
+      {
+        "file": "images/LE20_TAB_01.png",
+        "kind": "πίνακας",
+        "caption": "Πίνακας 1. Οι 3 ανατομικές ομάδες (ενήλικες)"
+      },
+      {
+        "file": "images/LE20_TAB_02.png",
+        "kind": "πίνακας",
+        "caption": "Πίνακας 2. Χειρουργική ταξινόμηση κατά διάμετρο και μήκος (Cameron, Fischer)"
+      },
+      {
+        "file": "images/LE20_TAB_03.png",
+        "kind": "πίνακας",
+        "caption": "Πίνακας 3. Αποτελέσματα"
+      }
+    ],
+    "pearl": "<ul style='margin:6px 0 0 18px;padding:0;'><li style='margin:4px 0;'><b>Μέτρα και γράψε</b> το υπόλοιπο μήκος σε κάθε εκτομή.</li><li style='margin:4px 0;'><b>Κόλον ≈ 50 cm λεπτού εντέρου.</b></li><li style='margin:4px 0;'><b>100 / 50 / 35 cm</b> για τις τρεις ομάδες.</li><li style='margin:4px 0;'>Διατεταμένο έντερο = <b>υλικό για επιμήκυνση</b>.</li></ul>",
+    "verification": [
+      {
+        "type": "ok",
+        "text": "Κρίσιμα μήκη ανά ανατομική ομάδα: σύμφωνα με τις οδηγίες ESPEN (Ευρωπαϊκή Εταιρεία Κλινικής Διατροφής και Μεταβολισμού, European Society for Clinical Nutrition and Metabolism) για τη χρόνια IF και τον Messing και συν. (1999)."
+      },
+      {
+        "type": "ok",
+        "text": "Χειρουργική ταξινόμηση κατά διάμετρο/μήκος: σύμφωνα με Thompson (Cameron 14η έκδ.) και Fischer 7η έκδ."
+      },
+      {
+        "type": "add",
+        "text": "Προστέθηκαν τα αποτελέσματα Bianchi/STEP και μεταμόσχευσης."
+      }
+    ],
+    "sources": [
+      "Pironi L, et al. ESPEN guidelines on chronic intestinal failure in adults. Clin Nutr 2016;35:247–307.",
+      "Messing B, et al. Long-term survival and parenteral nutrition dependence in adult patients with the short bowel syndrome. Gastroenterology 1999;117:1043–50.",
+      "Thompson JS, et al. Surgical approach to short-bowel syndrome. Ann Surg 1995;222:600–7.",
+      "Cameron JL, Cameron AM. Current Surgical Therapy, 14η έκδ. — Short bowel syndrome.",
+      "Fischer JE. Fischer’s Mastery of Surgery, 7η έκδ., κεφ. 169."
+    ],
+    "richHtml": true
   },
   {
     "id": "TECH_01",

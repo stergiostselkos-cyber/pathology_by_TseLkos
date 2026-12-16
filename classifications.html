@@ -734,7 +734,7 @@
     const DATA = window.CLASSIFICATIONS_DATA || [];
     const SPECS = {
       pathology: { key: "pathology", label: "Παθολογία", icon: "fa-stethoscope", desc: "Καρδιολογία, Πνευμονολογία, Ηπατολογία, Νεφρολογία, Λοιμωξιολογία, Νευρολογία, Αιματολογία." },
-      surgery:   { key: "surgery",   label: "Χειρουργική", icon: "fa-user-doctor", desc: "Στόμαχος & Δωδεκαδάκτυλο (22 συστήματα), Ήπαρ/Χοληφόρα, Πάγκρεας, Έντερο, Αγγεία, Τραύμα, Μαστός." }
+      surgery:   { key: "surgery",   label: "Χειρουργική", icon: "fa-user-doctor", desc: "Στόμαχος & Δωδεκαδάκτυλο (22 + 14 τεχν.), Λεπτό έντερο (20), Ήπαρ/Χοληφόρα, Πάγκρεας, Παχύ έντερο, Αγγεία, Τραύμα, Μαστός." }
     };
 
     const state = { spec: null, kind: "classification", organ: null, disease: null, itemId: null, query: "" };
@@ -766,7 +766,7 @@
     function getEponymLabel(it) {
       const t = it.title || "";
       // Prefer exact Latin eponym/acronym tokens when present (e.g. Johnson, Forrest, Strasberg, Child–Pugh, NYHA, KDIGO)
-      const m = t.match(/\b(AIMS65|Alvarado|Ann Arbor|ASA|Atlanta|BI-RADS|Bismuth[–-]Corlette|Boey|Borrmann|CEAP|CHA₂DS₂-VASc|Child[–-]Pugh|Clavien[–-]Dindo|Couinaud|CURB-65|Duke|Fontaine|Forrest|GAVE|GCS|Glasgow-Blatchford|GOLD|Goligher|Hill|Hinchey|ISGPS|JGCA|Johnson|KDIGO|Killip|Kim|Lauren|Light|Los Angeles|NYHA|OLGA|Parks|PHG|qSOFA|Ranson|Rockall|Sarin|Siewert-Stein|Siewert|Stanford|Strasberg|Sydney|TNM|Todani|Tokyo|Visick|Wells|West Haven|Zargar)\b/i);
+      const m = t.match(/\b(AIMS65|Alvarado|Ann Arbor|ASA|Atlanta|BI-RADS|Bianchi|Bismuth[–-]Corlette|Boey|Borrmann|CDAI|CDEIS|CEAP|CHA₂DS₂-VASc|Child[–-]Pugh|Clavien[–-]Dindo|Couinaud|CURB-65|Duke|Dunbar|ESPEN|Fontaine|Forrest|GAVE|GCS|Glasgow-Blatchford|GOLD|Goligher|Harvey[–-]Bradshaw|HBI|Hill|Hinchey|ISGPS|JGCA|Johnson|KDIGO|Killip|Kim|Lauren|Lewis|Light|Los Angeles|Lugano|Montreal|Musshoff|NYHA|OLGA|Parks|PHG|qSOFA|Ranson|Rockall|Rutgeerts|Sarin|SES-CD|Siewert-Stein|Siewert|Spigelman|Stanford|STEP|Strasberg|Sydney|TNM|Todani|Tokyo|Visick|Wells|West Haven|WHO|WSES|Zargar)\b/i);
       if (m) return m[1];
       if (/Παρισιού/i.test(t)) return "Παρισιού (Paris)";
       if (/Εγκαυμάτων/i.test(t)) return "Κανόνας των 9 / Wallace (Εγκαύματα)";
@@ -954,7 +954,9 @@
 
         // Eyebrow & Hero tags
         const isTechItem = getKind(it) === "technique";
-        const denom = isTechItem ? String(it.id || "").startsWith("TECH_") ? "/14" : "" : (String(it.id || "").startsWith("STOM_") ? "/20" : "");
+        const denom = isTechItem
+          ? (String(it.id || "").startsWith("TECH_") ? "/14" : "")
+          : ((String(it.id || "").startsWith("STOM_") || /^LE\d+$/.test(String(it.id || ""))) ? "/20" : "");
         const numStr = it.order ? ` · ${String(it.order).padStart(2, "0")}${denom}` : "";
         const eyebrow = `${sp.label.toUpperCase()} · ${it.organ.toUpperCase()}${isTechItem ? " · ΤΕΧΝΙΚΗ" : ""}${numStr}`;
         const heroTags = (it.tags && it.tags.length ? it.tags : [it.tag]).map(t => `<span class="hero-tag">${escapeHtml(t)}</span>`).join("");
