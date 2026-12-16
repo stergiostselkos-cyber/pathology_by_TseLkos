@@ -653,12 +653,12 @@
       box-shadow: 0 4px 14px rgba(0,0,0,0.3); z-index: 10000;
     }
 
-    /* Preserve exact PDF royal-blue table colors & layout inside the HD Zoom Inspector */
-    .med-zoom-custom-wrap {
+    /* Preserve exact PDF royal-blue table colors & layout inside the HD Zoom Inspector (#id beats external CSS!) */
+    #med-zoom-modal .med-zoom-custom-wrap {
       padding: 18px !important;
       border-radius: 12px !important;
     }
-    .med-zoom-custom-wrap table {
+    #med-zoom-modal .med-zoom-custom-wrap table {
       width: 100% !important;
       border-collapse: collapse !important;
       font-size: 14px !important;
@@ -668,7 +668,7 @@
       box-shadow: none !important;
       background: #fff !important;
     }
-    .med-zoom-custom-wrap thead th {
+    #med-zoom-modal .med-zoom-custom-wrap thead th {
       background: linear-gradient(90deg, #1d4ed8, #2563eb) !important;
       background-color: #1d4ed8 !important;
       color: #ffffff !important;
@@ -679,11 +679,11 @@
       border: none !important;
       border-right: 1px solid rgba(255,255,255,0.18) !important;
     }
-    .med-zoom-custom-wrap thead th:last-child { border-right: none !important; }
-    .med-zoom-custom-wrap thead th * {
+    #med-zoom-modal .med-zoom-custom-wrap thead th:last-child { border-right: none !important; }
+    #med-zoom-modal .med-zoom-custom-wrap thead th * {
       color: #ffffff !important;
     }
-    .med-zoom-custom-wrap tbody td {
+    #med-zoom-modal .med-zoom-custom-wrap tbody td {
       padding: 10px 14px !important;
       border: none !important;
       border-top: 1px solid #cbd5e1 !important;
@@ -695,8 +695,13 @@
       background-color: transparent !important;
       text-align: left !important;
     }
-    .med-zoom-custom-wrap tbody td:last-child { border-right: none !important; }
-    .med-zoom-custom-wrap tbody td:first-child {
+    #med-zoom-modal .med-zoom-custom-wrap tbody td:last-child { border-right: none !important; }
+    #med-zoom-modal .med-zoom-custom-wrap tbody td:first-child,
+    #med-zoom-modal .med-zoom-custom-wrap tbody tr:nth-child(even) td:first-child,
+    #med-zoom-modal .med-zoom-custom-wrap tbody tr:hover td:first-child,
+    #med-zoom-modal .med-zoom-custom-wrap tbody tr.lvl-danger td:first-child,
+    #med-zoom-modal .med-zoom-custom-wrap tbody tr.lvl-warn td:first-child,
+    #med-zoom-modal .med-zoom-custom-wrap tbody tr.lvl-ok td:first-child {
       background-color: #dceaf9 !important;
       font-weight: 800 !important;
       color: #1e3a8a !important;
@@ -704,16 +709,23 @@
       vertical-align: middle !important;
       white-space: normal !important;
     }
-    .med-zoom-custom-wrap tbody tr { background-color: #ffffff !important; }
-    .med-zoom-custom-wrap tbody tr:nth-child(even) { background-color: #f1f5f9 !important; }
-    .med-zoom-custom-wrap tbody tr:nth-child(even) td:not(:first-child) { background-color: transparent !important; }
-    .med-zoom-custom-wrap tbody tr.lvl-danger,
-    .med-zoom-custom-wrap tbody tr.lvl-danger td:not(:first-child) { background-color: #fee2e2 !important; }
-    .med-zoom-custom-wrap tbody tr.lvl-warn,
-    .med-zoom-custom-wrap tbody tr.lvl-warn td:not(:first-child) { background-color: #fef3c7 !important; }
-    .med-zoom-custom-wrap tbody tr.lvl-ok,
-    .med-zoom-custom-wrap tbody tr.lvl-ok td:not(:first-child) { background-color: #dcfce7 !important; }
-    .med-zoom-custom-wrap tbody tr:hover td:not(:first-child) { background-color: transparent !important; }
+    #med-zoom-modal .med-zoom-custom-wrap tbody td:first-child * {
+      color: #1e3a8a !important;
+    }
+    #med-zoom-modal .med-zoom-custom-wrap .cb .mk {
+      color: var(--teal) !important;
+      font-weight: 800 !important;
+    }
+    #med-zoom-modal .med-zoom-custom-wrap tbody tr { background-color: #ffffff !important; }
+    #med-zoom-modal .med-zoom-custom-wrap tbody tr:nth-child(even) { background-color: #f1f5f9 !important; }
+    #med-zoom-modal .med-zoom-custom-wrap tbody tr:nth-child(even) td:not(:first-child) { background-color: transparent !important; }
+    #med-zoom-modal .med-zoom-custom-wrap tbody tr.lvl-danger,
+    #med-zoom-modal .med-zoom-custom-wrap tbody tr.lvl-danger td:not(:first-child) { background-color: #fee2e2 !important; }
+    #med-zoom-modal .med-zoom-custom-wrap tbody tr.lvl-warn,
+    #med-zoom-modal .med-zoom-custom-wrap tbody tr.lvl-warn td:not(:first-child) { background-color: #fef3c7 !important; }
+    #med-zoom-modal .med-zoom-custom-wrap tbody tr.lvl-ok,
+    #med-zoom-modal .med-zoom-custom-wrap tbody tr.lvl-ok td:not(:first-child) { background-color: #dcfce7 !important; }
+    #med-zoom-modal .med-zoom-custom-wrap tbody tr:hover td:not(:first-child) { background-color: transparent !important; }
   </style>
 </head>
 <body>
@@ -791,7 +803,7 @@
   </div>
 
   <script src="SURGERY/image_zoom_viewer.js?v=2"></script>
-  <script src="classifications_data.js?v=260"></script>
+  <script src="classifications_data.js?v=262"></script>
   <script>
     const DATA = window.CLASSIFICATIONS_DATA || [];
     const SPECS = {
