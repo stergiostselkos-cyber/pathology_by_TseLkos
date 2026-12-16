@@ -8608,6 +8608,136 @@ window.CLASSIFICATIONS_DATA = [
         "caption": "Αλγόριθμος 1. Διαχείριση ανάλογα με την κατηγορία βαρύτητας."
       },
       {
+        "file": "images/LE08_PHOTO_01.jpg",
+        "kind": "εικόνα",
+        "caption": "Πλήρης ειλεός λεπτού εντέρου — ύπτια απλή ακτινογραφία.",
+        "analysis": "Διατεταμένες έλικες λεπτού εντέρου σε «τακτοποιημένη» διάταξη στο κέντρο της κοιλίας· οι πτυχές του βλεννογόνου (valvulae conniventes) διασχίζουν όλο το πλάτος του αυλού. Δεν υπάρχει αέρας στο παχύ έντερο — αυτό το εύρημα κατατάσσει τον ειλεό ως πλήρη (κατηγορία 2).",
+        "source": {
+          "authors": "Townsend CM Jr, Beauchamp RD, Evers BM, Mattox KL (eds)",
+          "title": "Sabiston Textbook of Surgery: The Biological Basis of Modern Surgical Practice",
+          "journal": "21η έκδ. Philadelphia: Elsevier",
+          "year": "2022",
+          "doi": null,
+          "license": "© του εκδότη — αναπαραγωγή μόνο για προσωπική μελέτη, όχι για αναδιανομή",
+          "link": "",
+          "original": "FIG. 50.12A"
+        }
+      },
+      {
+        "file": "images/LE08_PHOTO_02.jpg",
+        "kind": "εικόνα",
+        "caption": "Ο ίδιος ασθενής — όρθια ακτινογραφία.",
+        "analysis": "Πολλαπλά, κοντά υδραερικά επίπεδα σε διάταξη «σκάλας» (step-ladder). Κάθε επίπεδο είναι μια έλικα με υγρό στο κάτω και αέρα στο πάνω μέρος· όσο πιο άπω η απόφραξη, τόσο περισσότερα τα επίπεδα.",
+        "source": {
+          "authors": "Townsend CM Jr, Beauchamp RD, Evers BM, Mattox KL (eds)",
+          "title": "Sabiston Textbook of Surgery: The Biological Basis of Modern Surgical Practice",
+          "journal": "21η έκδ. Philadelphia: Elsevier",
+          "year": "2022",
+          "doi": null,
+          "license": "© του εκδότη — αναπαραγωγή μόνο για προσωπική μελέτη, όχι για αναδιανομή",
+          "link": "",
+          "original": "FIG. 50.12B"
+        }
+      },
+      {
+        "file": "images/LE08_PHOTO_03.jpg",
+        "kind": "εικόνα",
+        "caption": "Ειλεός λεπτού εντέρου — σημεία οιδήματος τοιχώματος.",
+        "analysis": "Στην ύπτια λήψη το βέλος δείχνει απόσταση ανάμεσα στις έλικες — σημείο ότι το τοίχωμα έχει πάχυνση από οίδημα (φλεβική στάση). Στην όρθια λήψη φαίνονται εκτεταμένα υδραερικά επίπεδα.",
+        "panels": [
+          {
+            "label": "A",
+            "text": "Ύπτια λήψη: απομάκρυνση των ελίκων (βέλος) → οίδημα τοιχώματος."
+          },
+          {
+            "label": "B",
+            "text": "Όρθια λήψη: υδραερικά επίπεδα (βέλος)."
+          }
+        ],
+        "source": {
+          "authors": "Fischer JE (ed)",
+          "title": "Fischer's Mastery of Surgery",
+          "journal": "7η έκδ. Philadelphia: Wolters Kluwer",
+          "year": "2019",
+          "doi": null,
+          "license": "© του εκδότη — αναπαραγωγή μόνο για προσωπική μελέτη, όχι για αναδιανομή",
+          "link": "",
+          "original": "Figure 135.3"
+        }
+      },
+      {
+        "file": "images/LE08_PHOTO_04.jpg",
+        "kind": "εικόνα",
+        "caption": "CT (αξονική τομογραφία, computed tomography): μεταβατικό σημείο.",
+        "analysis": "Το λευκό βέλος δείχνει το μεταβατικό σημείο: εγγύς διατεταμένες, γεμάτες υγρό έλικες, άπω συμπιεσμένο έντερο. Ο εντοπισμός του δείχνει τη θέση και συχνά το αίτιο της απόφραξης.",
+        "panels": [
+          {
+            "label": "A",
+            "text": "Εγκάρσια τομή."
+          },
+          {
+            "label": "B",
+            "text": "Στεφανιαία ανασύνθεση."
+          }
+        ],
+        "source": {
+          "authors": "Fischer JE (ed)",
+          "title": "Fischer's Mastery of Surgery",
+          "journal": "7η έκδ. Philadelphia: Wolters Kluwer",
+          "year": "2019",
+          "doi": null,
+          "license": "© του εκδότη — αναπαραγωγή μόνο για προσωπική μελέτη, όχι για αναδιανομή",
+          "link": "",
+          "original": "Figure 135.5"
+        }
+      },
+      {
+        "file": "images/LE08_PHOTO_05.jpg",
+        "kind": "εικόνα",
+        "caption": "Συστροφή λεπτού εντέρου από συγγενή ταινία — σημεία κλειστής έλικας στην CT (αξονική τομογραφία, computed tomography).",
+        "analysis": "Διατεταμένες έλικες με υδραερικά επίπεδα (αστερίσκοι) πριν από ένα εστιακό μεταβατικό σημείο που λεπταίνει σαν ράμφος (βέλος). Η περιστροφή των ελίκων και των μεσεντέριων αγγείων δίνει το σημείο δίνης (κεφαλή βέλους). Στο ίδιο επίπεδο φαίνεται εγκόλπωση λίπους του μεσεντερίου στο σημείο της στροφής (fatty notch). Το σημείο δίνης σημαίνει κλειστή έλικα → χειρουργείο χωρίς συντηρητική δοκιμασία.",
+        "source": {
+          "authors": "Ibelkouchene O, Ajerame A, Messaoud O et al.",
+          "title": "Small bowel volvulus caused by a congenital band in a young adult: indirect computed tomography signs and surgical correlation",
+          "journal": "Journal of Surgical Case Reports",
+          "year": "2026",
+          "doi": "10.1093/jscr/rjag785",
+          "license": "CC BY 4.0",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13553591/",
+          "original": "Fig. 2"
+        }
+      },
+      {
+        "file": "images/LE08_PHOTO_06.jpg",
+        "kind": "εικόνα",
+        "caption": "Συστροφή έλικας λεπτού εντέρου — CT (αξονική τομογραφία, computed tomography) και χειρουργική συσχέτιση.",
+        "analysis": "Η ίδια οντότητα από άλλον ασθενή: η CT δείχνει την περιστραμμένη έλικα και η διεγχειρητική φωτογραφία επιβεβαιώνει τη συστροφή.",
+        "panels": [
+          {
+            "label": "A",
+            "text": "Εγκάρσια CT: συστροφή (βέλος)."
+          },
+          {
+            "label": "B",
+            "text": "Στεφανιαία CT: συστροφή (βέλος)."
+          },
+          {
+            "label": "C",
+            "text": "Χειρουργικό εύρημα."
+          }
+        ],
+        "source": {
+          "authors": "Fischer JE (ed)",
+          "title": "Fischer's Mastery of Surgery",
+          "journal": "7η έκδ. Philadelphia: Wolters Kluwer",
+          "year": "2019",
+          "doi": null,
+          "license": "© του εκδότη — αναπαραγωγή μόνο για προσωπική μελέτη, όχι για αναδιανομή",
+          "link": "",
+          "original": "Figure 135.1"
+        }
+      },
+      {
         "file": "images/LE08_TAB_01.png",
         "kind": "πίνακας",
         "caption": "Πίνακας 1. Οι τρεις κατηγορίες βαρύτητας του SBO"
@@ -8897,6 +9027,70 @@ window.CLASSIFICATIONS_DATA = [
         "file": "images/LE09_DIAG_01.png",
         "kind": "αλγόριθμος",
         "caption": "Αλγόριθμος 1. Διαχείριση με βάση τον μηχανισμό, την αγγειακή επίπτωση και τον χρόνο."
+      },
+      {
+        "file": "images/LE09_PHOTO_01.jpg",
+        "kind": "εικόνα",
+        "caption": "Ενδοαυλικό αίτιο: ειλεός από χολόλιθο.",
+        "analysis": "Πλήρης απόφραξη από μεγάλο ακτινοσκιερό χολόλιθο (βέλος) στον άπω ειλεό. Ο λίθος περνά στο έντερο από χολοκυστοδωδεκαδακτυλικό συρίγγιο και ενσφηνώνεται στο στενότερο σημείο, κοντά στην ειλεοτυφλική βαλβίδα. Αν υπάρχει και αέρας στα χοληφόρα, συμπληρώνεται η τριάδα του Rigler (απόφραξη + πνευμοχολία + έκτοπος λίθος).",
+        "source": {
+          "authors": "Townsend CM Jr, Beauchamp RD, Evers BM, Mattox KL (eds)",
+          "title": "Sabiston Textbook of Surgery: The Biological Basis of Modern Surgical Practice",
+          "journal": "21η έκδ. Philadelphia: Elsevier",
+          "year": "2022",
+          "doi": null,
+          "license": "© του εκδότη — αναπαραγωγή μόνο για προσωπική μελέτη, όχι για αναδιανομή",
+          "link": "",
+          "original": "FIG. 50.13A"
+        }
+      },
+      {
+        "file": "images/LE09_PHOTO_02.jpg",
+        "kind": "εικόνα",
+        "caption": "Ο χολόλιθος μετά την αφαίρεση.",
+        "analysis": "Λίθος περίπου 5 cm — πολύ μεγαλύτερος από το όριο των 2,5 cm πάνω από το οποίο ένας λίθος δεν περνά την ειλεοτυφλική βαλβίδα.",
+        "source": {
+          "authors": "Townsend CM Jr, Beauchamp RD, Evers BM, Mattox KL (eds)",
+          "title": "Sabiston Textbook of Surgery: The Biological Basis of Modern Surgical Practice",
+          "journal": "21η έκδ. Philadelphia: Elsevier",
+          "year": "2022",
+          "doi": null,
+          "license": "© του εκδότη — αναπαραγωγή μόνο για προσωπική μελέτη, όχι για αναδιανομή",
+          "link": "",
+          "original": "FIG. 50.13B"
+        }
+      },
+      {
+        "file": "images/LE09_PHOTO_03.jpg",
+        "kind": "εικόνα",
+        "caption": "Εξωτοιχωματικό αίτιο: ενδοκοιλιακό απόστημα.",
+        "analysis": "Απόστημα στον δεξιό λαγόνιο βόθρο (βέλος) πιέζει και «δένει» τις γειτονικές έλικες· εγγύς πολλαπλές διατεταμένες έλικες γεμάτες υγρό. Το αίτιο αντιμετωπίζεται πρώτα (παροχέτευση), όχι η απόφραξη.",
+        "source": {
+          "authors": "Townsend CM Jr, Beauchamp RD, Evers BM, Mattox KL (eds)",
+          "title": "Sabiston Textbook of Surgery: The Biological Basis of Modern Surgical Practice",
+          "journal": "21η έκδ. Philadelphia: Elsevier",
+          "year": "2022",
+          "doi": null,
+          "license": "© του εκδότη — αναπαραγωγή μόνο για προσωπική μελέτη, όχι για αναδιανομή",
+          "link": "",
+          "original": "FIG. 50.14"
+        }
+      },
+      {
+        "file": "images/LE09_PHOTO_04.jpg",
+        "kind": "εικόνα",
+        "caption": "Εγκολεασμός νηστιδονηστιδικός (μελέτη με βάριο).",
+        "analysis": "Το τμήμα που εγκολεάζεται δίνει την εικόνα «ελατηρίου» (coiled spring). Στους ενήλικες ο εγκολεασμός έχει σχεδόν πάντα οδηγό σημείο (όγκος, πολύποδας, εκκόλπωμα Meckel) → εκτομή χωρίς προσπάθεια ανάταξης.",
+        "source": {
+          "authors": "Townsend CM Jr, Beauchamp RD, Evers BM, Mattox KL (eds)",
+          "title": "Sabiston Textbook of Surgery: The Biological Basis of Modern Surgical Practice",
+          "journal": "21η έκδ. Philadelphia: Elsevier",
+          "year": "2022",
+          "doi": null,
+          "license": "© του εκδότη — αναπαραγωγή μόνο για προσωπική μελέτη, όχι για αναδιανομή",
+          "link": "",
+          "original": "FIG. 50.15"
+        }
       },
       {
         "file": "images/LE09_TAB_01.png",
@@ -9198,6 +9392,38 @@ window.CLASSIFICATIONS_DATA = [
         "caption": "Αλγόριθμος 1. Διαχείριση ASBO κατά WSES Bologna 2017."
       },
       {
+        "file": "images/LE10_PHOTO_01.jpg",
+        "kind": "εικόνα",
+        "caption": "CT (αξονική τομογραφία, computed tomography) σε ειλεό λεπτού εντέρου: πολύ διατεταμένες έλικες.",
+        "analysis": "Οι έλικες είναι γεμάτες υγρό με υδραερικά επίπεδα και εκτείνονται σε όλη την κοιλία. Χωρίς ελεύθερο υγρό, πνευμάτωση ή διαταραχή ενίσχυσης, ο ασθενής είναι υποψήφιος για NOM (μη χειρουργική, συντηρητική) αντιμετώπιση (non-operative management) + WSCA (υδατοδιαλυτό σκιαγραφικό, water-soluble contrast agent).",
+        "source": {
+          "authors": "Fischer JE (ed)",
+          "title": "Fischer's Mastery of Surgery",
+          "journal": "7η έκδ. Philadelphia: Wolters Kluwer",
+          "year": "2019",
+          "doi": null,
+          "license": "© του εκδότη — αναπαραγωγή μόνο για προσωπική μελέτη, όχι για αναδιανομή",
+          "link": "",
+          "original": "Figure 135.4"
+        }
+      },
+      {
+        "file": "images/LE10_PHOTO_02.jpg",
+        "kind": "εικόνα",
+        "caption": "Διεγχειρητική αγγειογραφία με ινδοκυανίνη (ICG [πράσινο της ινδοκυανίνης, indocyanine green]).",
+        "analysis": "Μετά τη συμφυσιόλυση, η ενδοφλέβια ICG φθορίζει στο υπέρυθρο εκεί όπου υπάρχει αιμάτωση. Τα βέλη δείχνουν περιοχή σχετικής υποάρδευσης: βοηθά να αποφασιστεί αν η έλικα είναι βιώσιμη ή χρειάζεται εκτομή, αντί να βασιστούμε μόνο στο χρώμα και τον περισταλτισμό.",
+        "source": {
+          "authors": "Fischer JE (ed)",
+          "title": "Fischer's Mastery of Surgery",
+          "journal": "7η έκδ. Philadelphia: Wolters Kluwer",
+          "year": "2019",
+          "doi": null,
+          "license": "© του εκδότη — αναπαραγωγή μόνο για προσωπική μελέτη, όχι για αναδιανομή",
+          "link": "",
+          "original": "Figure 135.12"
+        }
+      },
+      {
         "file": "images/LE10_TAB_01.png",
         "kind": "πίνακας",
         "caption": "Πίνακας 1. Κλίμακα συμφύσεων Zühlke"
@@ -9447,6 +9673,96 @@ window.CLASSIFICATIONS_DATA = [
         "caption": "Αλγόριθμος 1. Διαχείριση της AMI."
       },
       {
+        "file": "images/LE11_PHOTO_01.jpg",
+        "kind": "εικόνα",
+        "caption": "Συνήθεις θέσεις θρόμβωσης και εμβολής στην άνω μεσεντέρια αρτηρία.",
+        "analysis": "Ο θρόμβος σχηματίζεται πάνω σε αθήρωμα στην έκφυση της SMA (άνω μεσεντέρια αρτηρία, superior mesenteric artery) → ισχαιμία όλου του λεπτού εντέρου και του δεξιού κόλου. Τα έμβολα σφηνώνουν πιο περιφερικά, συνήθως αμέσως μετά την έκφυση της μέσης κολικής αρτηρίας ή στους περιφερικούς κλάδους → η εγγύς νήστιδα (από τους πρώτους νηστιδικούς κλάδους και την κάτω παγκρεατοδωδεκαδακτυλική) σώζεται. Η εντόπιση εξηγεί γιατί στην εμβολή η ισχαιμία «αρχίζει» λίγα εκατοστά μετά τον σύνδεσμο Treitz.",
+        "source": {
+          "authors": "Mishra PK (ed)",
+          "title": "Textbook of Surgical Gastroenterology",
+          "journal": "New Delhi: Jaypee Brothers Medical Publishers",
+          "year": "2016",
+          "doi": null,
+          "license": "© του εκδότη — αναπαραγωγή μόνο για προσωπική μελέτη, όχι για αναδιανομή",
+          "link": "",
+          "original": "Figure 7"
+        }
+      },
+      {
+        "file": "images/LE11_PHOTO_02.jpg",
+        "kind": "εικόνα",
+        "caption": "Εμβολική απόφραξη της SMA (άνω μεσεντέρια αρτηρία, superior mesenteric artery) στην CTA (CT αγγειογραφία).",
+        "analysis": "Το βέλος δείχνει τη διακοπή της σκιαγράφησης στο μέσο τμήμα της SMA· η τρισδιάστατη ανασύνθεση επιβεβαιώνει την απόφραξη μετά την έκφυση των πρώτων κλάδων — τυπική θέση εμβολής.",
+        "source": {
+          "authors": "Bala M, Kashuk J, Moore EE et al.",
+          "title": "Acute mesenteric ischemia: guidelines of the World Society of Emergency Surgery",
+          "journal": "World Journal of Emergency Surgery",
+          "year": "2017",
+          "doi": "10.1186/s13017-017-0150-5",
+          "license": "CC BY 4.0",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5545843/",
+          "original": "Fig. 1"
+        }
+      },
+      {
+        "file": "images/LE11_PHOTO_03.jpg",
+        "kind": "εικόνα",
+        "caption": "Οξεία θρόμβωση της άνω μεσεντέριας φλέβας και της πυλαίας.",
+        "analysis": "Νέος ασθενής (30 ετών) με θρομβοφιλία: έλλειμμα πλήρωσης στη SMV (άνω μεσεντέρια φλέβα, superior mesenteric vein · a) και στην πυλαία (b). Χωρίς σημεία ισχαιμίας εντέρου → αντιμετωπίστηκε επιτυχώς μόνο με μακροχρόνια αντιπηκτική αγωγή. Δείχνει ότι στη MVT (θρόμβωση μεσεντέριων φλεβών, mesenteric venous thrombosis) η αντιπηκτική αγωγή είναι η κύρια θεραπεία.",
+        "panels": [
+          {
+            "label": "a",
+            "text": "Θρόμβωση SMV (βέλος)."
+          },
+          {
+            "label": "b",
+            "text": "Θρόμβωση πυλαίας (βέλος)."
+          }
+        ],
+        "source": {
+          "authors": "Bala M, Kashuk J, Moore EE et al.",
+          "title": "Acute mesenteric ischemia: guidelines of the World Society of Emergency Surgery",
+          "journal": "World Journal of Emergency Surgery",
+          "year": "2017",
+          "doi": "10.1186/s13017-017-0150-5",
+          "license": "CC BY 4.0",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5545843/",
+          "original": "Fig. 2"
+        }
+      },
+      {
+        "file": "images/LE11_PHOTO_04.jpg",
+        "kind": "εικόνα",
+        "caption": "Θρόμβωση της SMA (άνω μεσεντέρια αρτηρία, superior mesenteric artery).",
+        "analysis": "Θρόμβος στη SMA και στη δεξιά νεφρική αρτηρία, με μικρό θρόμβο και στην αορτή· μπροστά φαίνεται μεγάλη διατεταμένη έλικα. Η συνύπαρξη θρόμβων σε πολλά αγγεία δείχνει γενικευμένη αθηρωματική νόσο.",
+        "source": {
+          "authors": "Mishra PK (ed)",
+          "title": "Textbook of Surgical Gastroenterology",
+          "journal": "New Delhi: Jaypee Brothers Medical Publishers",
+          "year": "2016",
+          "doi": null,
+          "license": "© του εκδότη — αναπαραγωγή μόνο για προσωπική μελέτη, όχι για αναδιανομή",
+          "link": "",
+          "original": "Figure 9"
+        }
+      },
+      {
+        "file": "images/LE11_PHOTO_05.jpg",
+        "kind": "εικόνα",
+        "caption": "Γαγγραινώδεις έλικες στη λαπαροτομία.",
+        "analysis": "Μαυροπράσινο χρώμα, απώλεια λάμψης του ορογόνου, χωρίς περισταλτισμό — μη βιώσιμο έντερο. Το έντερο με αμφίβολη βιωσιμότητα διατηρείται και επανεκτιμάται στο second-look.",
+        "source": {
+          "authors": "Mishra PK (ed)",
+          "title": "Textbook of Surgical Gastroenterology",
+          "journal": "New Delhi: Jaypee Brothers Medical Publishers",
+          "year": "2016",
+          "doi": null,
+          "license": "© του εκδότη — αναπαραγωγή μόνο για προσωπική μελέτη, όχι για αναδιανομή",
+          "link": "",
+          "original": "Figure 10"
+        }
+      },
+      {
         "file": "images/LE11_TAB_01.png",
         "kind": "πίνακας",
         "caption": "Πίνακας 1. Οι 4 μορφές της οξείας μεσεντερίου ισχαιμίας"
@@ -9658,6 +9974,38 @@ window.CLASSIFICATIONS_DATA = [
         "file": "images/LE12_DIAG_01.png",
         "kind": "αλγόριθμος",
         "caption": "Αλγόριθμος 1. Διερεύνηση και θεραπεία ανά οντότητα."
+      },
+      {
+        "file": "images/LE12_PHOTO_01.jpg",
+        "kind": "εικόνα",
+        "caption": "Τα συχνότερα αίτια χρόνιας μεσεντερίου ισχαιμίας.",
+        "analysis": "Σχηματική απεικόνιση από τις Ευρωπαϊκές οδηγίες: αριστερά οι αποφρακτικές μορφές — αθηρωματική πλάκα στην έκφυση των αγγείων και συμπίεση του κοιλιακού άξονα από τον μέσο τοξοειδή σύνδεσμο (MALS [σύνδρομο μέσου τοξοειδούς συνδέσμου, median arcuate ligament syndrome])· δεξιά η χρόνια μη αποφρακτική ισχαιμία, από καρδιακή ανεπάρκεια, χρόνια αναπνευστική νόσο ή νεφρική ανεπάρκεια, όπου τα αγγεία είναι βατά αλλά η ροή ανεπαρκής.",
+        "source": {
+          "authors": "Terlouw LG, Moelker A, Abrahamsen J et al.",
+          "title": "European guidelines on chronic mesenteric ischaemia – joint UEG, EAGEN, ESGAR, NVGE, HSG, CIRSE and DMIS clinical guidelines on the diagnosis and treatment of patients with chronic mesenteric ischaemia",
+          "journal": "United European Gastroenterology Journal",
+          "year": "2020",
+          "doi": "10.1177/2050640620916681",
+          "license": "CC BY-NC 4.0",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7226699/",
+          "original": "Fig. 2"
+        }
+      },
+      {
+        "file": "images/LE12_PHOTO_02.jpg",
+        "kind": "εικόνα",
+        "caption": "Συμπίεση του κοιλιακού άξονα στο MALS (σύνδρομο μέσου τοξοειδούς συνδέσμου, median arcuate ligament syndrome).",
+        "analysis": "Αριστερά η φυσιολογική ανατομία: ο σύνδεσμος περνά πάνω από την έκφυση του κοιλιακού άξονα. Δεξιά, στο MALS, ο σύνδεσμος (ή η χαμηλή του θέση) πιέζει τον άξονα από πάνω → εστιακή στένωση με μεταστενωτική διάταση και πορεία «αγκίστρου», που επιδεινώνεται στην εκπνοή.",
+        "source": {
+          "authors": "Terlouw LG, Moelker A, Abrahamsen J et al.",
+          "title": "European guidelines on chronic mesenteric ischaemia – joint UEG, EAGEN, ESGAR, NVGE, HSG, CIRSE and DMIS clinical guidelines on the diagnosis and treatment of patients with chronic mesenteric ischaemia",
+          "journal": "United European Gastroenterology Journal",
+          "year": "2020",
+          "doi": "10.1177/2050640620916681",
+          "license": "CC BY-NC 4.0",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7226699/",
+          "original": "Fig. 3"
+        }
       },
       {
         "file": "images/LE12_TAB_01.png",
@@ -10017,6 +10365,70 @@ window.CLASSIFICATIONS_DATA = [
         "file": "images/LE13_DIAG_01.png",
         "kind": "αλγόριθμος",
         "caption": "Αλγόριθμος 1. Διαχείριση GIST λεπτού εντέρου (ESMO [Ευρωπαϊκή Εταιρεία Παθολογικής Ογκολογίας, European Society for Medical Oncology] / NCCN [National Comprehensive Cancer Network])."
+      },
+      {
+        "file": "images/LE13_PHOTO_01.jpg",
+        "kind": "εικόνα",
+        "caption": "GIST (γαστρεντερικός στρωματικός όγκος, gastrointestinal stromal tumour) λεπτού εντέρου με αιμορραγική νέκρωση — μακροσκοπικό παρασκεύασμα.",
+        "analysis": "Ο όγκος αναπτύσσεται από το μυϊκό τοίχωμα και προβάλλει έξω από το έντερο· η τομή του δείχνει αιμορραγική νέκρωση. Η νέκρωση δηλώνει ταχεία ανάπτυξη και συνοδεύεται συχνά από υψηλό μιτωτικό δείκτη. Η ψευδοκάψα είναι εύθρυπτη: η ρήξη της κατά την εκτομή ανεβάζει τον ασθενή σε υψηλό κίνδυνο.",
+        "source": {
+          "authors": "Townsend CM Jr, Beauchamp RD, Evers BM, Mattox KL (eds)",
+          "title": "Sabiston Textbook of Surgery: The Biological Basis of Modern Surgical Practice",
+          "journal": "21η έκδ. Philadelphia: Elsevier",
+          "year": "2022",
+          "doi": null,
+          "license": "© του εκδότη — αναπαραγωγή μόνο για προσωπική μελέτη, όχι για αναδιανομή",
+          "link": "",
+          "original": "FIG. 50.36"
+        }
+      },
+      {
+        "file": "images/LE13_PHOTO_02.jpg",
+        "kind": "εικόνα",
+        "caption": "GIST (γαστρεντερικός στρωματικός όγκος, gastrointestinal stromal tumour) νήστιδας στην ενδοσκόπηση.",
+        "analysis": "Μεγάλος πολυποειδής όγκος με βαθιά κεντρική εξέλκωση (βέλος) που αιμορραγεί. Η εξέλκωση του βλεννογόνου πάνω από υποβλεννογόνιο όγκο εξηγεί γιατί η αιμορραγία πεπτικού είναι η συχνότερη εκδήλωση των GIST του λεπτού εντέρου.",
+        "source": {
+          "authors": "Mishra PK (ed)",
+          "title": "Textbook of Surgical Gastroenterology",
+          "journal": "New Delhi: Jaypee Brothers Medical Publishers",
+          "year": "2016",
+          "doi": null,
+          "license": "© του εκδότη — αναπαραγωγή μόνο για προσωπική μελέτη, όχι για αναδιανομή",
+          "link": "",
+          "original": "Figure 12"
+        }
+      },
+      {
+        "file": "images/LE13_PHOTO_03.jpg",
+        "kind": "εικόνα",
+        "caption": "GIST (γαστρεντερικός στρωματικός όγκος, gastrointestinal stromal tumour) — ιστολογία (αιματοξυλίνη–ηωσίνη, μεγάλη μεγέθυνση).",
+        "analysis": "Αριστερά επιθηλιοειδή (πλασματοκυτταροειδή) κύτταρα, δεξιά ατρακτοειδή κύτταρα σε δεσμίδες. Το επιθηλιοειδές πρότυπο είναι συχνότερο στις μεταλλάξεις του PDGFRA (υποδοχέας α του αυξητικού παράγοντα από αιμοπετάλια, platelet-derived growth factor receptor alpha).",
+        "source": {
+          "authors": "Mishra PK (ed)",
+          "title": "Textbook of Surgical Gastroenterology",
+          "journal": "New Delhi: Jaypee Brothers Medical Publishers",
+          "year": "2016",
+          "doi": null,
+          "license": "© του εκδότη — αναπαραγωγή μόνο για προσωπική μελέτη, όχι για αναδιανομή",
+          "link": "",
+          "original": "Figure 14"
+        }
+      },
+      {
+        "file": "images/LE13_PHOTO_04.jpg",
+        "kind": "εικόνα",
+        "caption": "GIST (γαστρεντερικός στρωματικός όγκος, gastrointestinal stromal tumour) — ανοσοϊστοχημεία CD117 (υποδοχέας KIT, c-KIT · c-KIT [υποδοχέας τυροσινικής κινάσης KIT, CD117]).",
+        "analysis": "Όλα τα κύτταρα δείχνουν έντονη κυτταροπλασματική/μεμβρανική χρώση για CD117 (θετική στο ~95%). Το DOG1 (πρωτεΐνη «discovered on GIST-1», ανοσοϊστοχημικός δείκτης GIST) είναι θετικό σε &gt; 95% και βοηθά στα CD117-αρνητικά (συχνά PDGFRA [υποδοχέας α του αυξητικού παράγοντα από αιμοπετάλια, platelet-derived growth factor receptor alpha]). Η χρώση επιβεβαιώνει τη διάγνωση, όχι όμως την ευαισθησία στο ιματινίμπη — αυτή κρίνεται από τον μοριακό έλεγχο.",
+        "source": {
+          "authors": "Mishra PK (ed)",
+          "title": "Textbook of Surgical Gastroenterology",
+          "journal": "New Delhi: Jaypee Brothers Medical Publishers",
+          "year": "2016",
+          "doi": null,
+          "license": "© του εκδότη — αναπαραγωγή μόνο για προσωπική μελέτη, όχι για αναδιανομή",
+          "link": "",
+          "original": "Figure 15"
+        }
       },
       {
         "file": "images/LE13_TAB_01.png",
@@ -10398,6 +10810,54 @@ window.CLASSIFICATIONS_DATA = [
         "caption": "Αλγόριθμος 1. Διαχείριση NET λεπτού εντέρου (ENETS / NANETS [Βορειοαμερικανική Εταιρεία Νευροενδοκρινών Όγκων, North American Neuroendocrine Tumor Society])."
       },
       {
+        "file": "images/LE14_PHOTO_01.jpg",
+        "kind": "εικόνα",
+        "caption": "NET (νευροενδοκρινής όγκος) άπω ειλεού: δεσμοπλαστική αντίδραση.",
+        "analysis": "Ο πρωτοπαθής όγκος είναι μικρός, αλλά γύρω του το τοίχωμα και το μεσεντέριο έχουν έντονη ίνωση που «μαζεύει» και κάμπτει τις έλικες. Αυτός ο μηχανισμός (5-HT [σεροτονίνη, 5-υδροξυτρυπταμίνη] → ινοβλάστες) εξηγεί τον ειλεό και την ισχαιμία από εγκλωβισμό των αγγείων.",
+        "source": {
+          "authors": "Townsend CM Jr, Beauchamp RD, Evers BM, Mattox KL (eds)",
+          "title": "Sabiston Textbook of Surgery: The Biological Basis of Modern Surgical Practice",
+          "journal": "21η έκδ. Philadelphia: Elsevier",
+          "year": "2022",
+          "doi": null,
+          "license": "© του εκδότη — αναπαραγωγή μόνο για προσωπική μελέτη, όχι για αναδιανομή",
+          "link": "",
+          "original": "FIG. 50.30A"
+        }
+      },
+      {
+        "file": "images/LE14_PHOTO_02.jpg",
+        "kind": "εικόνα",
+        "caption": "Μεταστάσεις NET (νευροενδοκρινής όγκος) στο μεσεντέριο.",
+        "analysis": "Μεγάλες, σκληρές, κιτρινόλευκες μάζες λεμφαδένων στο μεσεντέριο — συχνά μεγαλύτερες από τον πρωτοπαθή όγκο. Μάζες &gt; 2 cm κατατάσσονται ως N2 στο TNM (όγκος – λεμφαδένες – μεταστάσεις, Tumour – Node – Metastasis).",
+        "source": {
+          "authors": "Townsend CM Jr, Beauchamp RD, Evers BM, Mattox KL (eds)",
+          "title": "Sabiston Textbook of Surgery: The Biological Basis of Modern Surgical Practice",
+          "journal": "21η έκδ. Philadelphia: Elsevier",
+          "year": "2022",
+          "doi": null,
+          "license": "© του εκδότη — αναπαραγωγή μόνο για προσωπική μελέτη, όχι για αναδιανομή",
+          "link": "",
+          "original": "FIG. 50.30B"
+        }
+      },
+      {
+        "file": "images/LE14_PHOTO_03.jpg",
+        "kind": "εικόνα",
+        "caption": "NET (νευροενδοκρινής όγκος) τελικού ειλεού σε μελέτη με βάριο.",
+        "analysis": "Ίνωση με πολλαπλά ελλείμματα πλήρωσης και υψηλού βαθμού μερική απόφραξη (βέλη). Η ακτινολογική εικόνα αντανακλά τη δεσμοπλαστική αντίδραση και την πολυεστιακότητα.",
+        "source": {
+          "authors": "Townsend CM Jr, Beauchamp RD, Evers BM, Mattox KL (eds)",
+          "title": "Sabiston Textbook of Surgery: The Biological Basis of Modern Surgical Practice",
+          "journal": "21η έκδ. Philadelphia: Elsevier",
+          "year": "2022",
+          "doi": null,
+          "license": "© του εκδότη — αναπαραγωγή μόνο για προσωπική μελέτη, όχι για αναδιανομή",
+          "link": "",
+          "original": "FIG. 50.31"
+        }
+      },
+      {
         "file": "images/LE14_TAB_01.png",
         "kind": "πίνακας",
         "caption": "Πίνακας 1. Βαθμός WHO (2019) των νευροενδοκρινών νεοπλασμάτων του πεπτικού"
@@ -10762,6 +11222,70 @@ window.CLASSIFICATIONS_DATA = [
         "caption": "Αλγόριθμος 1. Διαχείριση του SBA ανά εντόπιση και στάδιο (NCCN [National Comprehensive Cancer Network])."
       },
       {
+        "file": "images/LE15_PHOTO_01.jpg",
+        "kind": "εικόνα",
+        "caption": "Αδενοκαρκίνωμα νήστιδας — χειρουργικό παρασκεύασμα.",
+        "analysis": "Μεγάλος, περιμετρικός, βλεννώδης όγκος που αντικαθιστά το τοίχωμα και στενεύει τον αυλό. Η δακτυλιοειδής ανάπτυξη εξηγεί γιατί το SBA (αδενοκαρκίνωμα λεπτού εντέρου, small bowel adenocarcinoma) εκδηλώνεται συνήθως με απόφραξη ή χρόνια αιμορραγία και όχι νωρίς.",
+        "source": {
+          "authors": "Townsend CM Jr, Beauchamp RD, Evers BM, Mattox KL (eds)",
+          "title": "Sabiston Textbook of Surgery: The Biological Basis of Modern Surgical Practice",
+          "journal": "21η έκδ. Philadelphia: Elsevier",
+          "year": "2022",
+          "doi": null,
+          "license": "© του εκδότη — αναπαραγωγή μόνο για προσωπική μελέτη, όχι για αναδιανομή",
+          "link": "",
+          "original": "FIG. 50.32"
+        }
+      },
+      {
+        "file": "images/LE15_PHOTO_02.jpg",
+        "kind": "εικόνα",
+        "caption": "Αδενοκαρκίνωμα του 4ου τμήματος του δωδεκαδακτύλου (CT [αξονική τομογραφία, computed tomography], στεφανιαία ανασύνθεση).",
+        "analysis": "Συμπαγής μάζα στο D4 (βέλος), αριστερά της αορτής, κάτω από το πάγκρεας. Στο D3–D4 η τμηματική εκτομή δωδεκαδακτύλου είναι εναλλακτική της παγκρεατοδωδεκαδακτυλεκτομής, αρκεί να επιτευχθούν ελεύθερα όρια και επαρκής λεμφαδενεκτομή.",
+        "source": {
+          "authors": "Cameron JL, Cameron AM (eds)",
+          "title": "Current Surgical Therapy",
+          "journal": "14η έκδ. Philadelphia: Elsevier",
+          "year": "2023",
+          "doi": null,
+          "license": "© του εκδότη — αναπαραγωγή μόνο για προσωπική μελέτη, όχι για αναδιανομή",
+          "link": "",
+          "original": "FIG. 1 (Small bowel tumors)"
+        }
+      },
+      {
+        "file": "images/LE15_PHOTO_03.jpg",
+        "kind": "εικόνα",
+        "caption": "Καρκίνος δωδεκαδακτύλου στον βολβό (λευκό φως).",
+        "analysis": "Επιπεδοϋπερυψωμένη, ανώμαλη βλάβη με εξέλκωση στο πρόσθιο τοίχωμα του βολβού. Στο δωδεκαδάκτυλο η διαφορική διάγνωση πρέπει να περιλαμβάνει και διήθηση από καρκίνο του παγκρέατος.",
+        "source": {
+          "authors": "Classen M, Tytgat GNJ, Lightdale CJ (eds)",
+          "title": "Gastroenterological Endoscopy",
+          "journal": "2η έκδ. Stuttgart: Thieme",
+          "year": "2010",
+          "doi": null,
+          "license": "© του εκδότη — αναπαραγωγή μόνο για προσωπική μελέτη, όχι για αναδιανομή",
+          "link": "",
+          "original": "Fig. 44.5"
+        }
+      },
+      {
+        "file": "images/LE15_PHOTO_04.jpg",
+        "kind": "εικόνα",
+        "caption": "Μονήρες σωληνώδες αδένωμα της εγγύς νήστιδας.",
+        "analysis": "Το αδένωμα είναι ο πρόδρομος του SBA (αδενοκαρκίνωμα λεπτού εντέρου, small bowel adenocarcinoma · ακολουθία αδενώματος → καρκινώματος). Τα αδενώματα του λεπτού εντέρου είναι συνήθως άμισχα — σε αντίθεση με τους αμαρτωματώδεις πολύποδες, που έχουν μίσχο — και αφαιρούνται ενδοσκοπικά.",
+        "source": {
+          "authors": "Classen M, Tytgat GNJ, Lightdale CJ (eds)",
+          "title": "Gastroenterological Endoscopy",
+          "journal": "2η έκδ. Stuttgart: Thieme",
+          "year": "2010",
+          "doi": null,
+          "license": "© του εκδότη — αναπαραγωγή μόνο για προσωπική μελέτη, όχι για αναδιανομή",
+          "link": "",
+          "original": "Fig. 44.3"
+        }
+      },
+      {
         "file": "images/LE15_TAB_01.png",
         "kind": "πίνακας",
         "caption": "Πίνακας 1. AJCC TNM 8η έκδ. — αδενοκαρκίνωμα λεπτού εντέρου"
@@ -10994,6 +11518,38 @@ window.CLASSIFICATIONS_DATA = [
         "file": "images/LE16_DIAG_01.png",
         "kind": "αλγόριθμος",
         "caption": "Αλγόριθμος 1. Επιτήρηση του δωδεκαδακτύλου στην FAP ανά στάδιο Spigelman."
+      },
+      {
+        "file": "images/LE16_PHOTO_01.jpg",
+        "kind": "εικόνα",
+        "caption": "Πολλαπλοί δωδεκαδακτυλικοί πολύποδες σε σύνδρομο Gardner (παραλλαγή της FAP [οικογενής αδενωματώδης πολυποδίαση]).",
+        "analysis": "Δεκάδες λευκωποί, άμισχοι πολύποδες διαφόρων μεγεθών στο δωδεκαδάκτυλο. Με &gt; 20 πολύποδες (3 βαθμοί) και αρκετούς &gt; 10 mm (3 βαθμοί), ακόμη και με σωληνώδη ιστολογία και χαμηλόβαθμη δυσπλασία, ο ασθενής φτάνει τουλάχιστον στο στάδιο III. Οι βιοψίες λαμβάνονται από τους μεγαλύτερους πολύποδες, γιατί εκεί είναι πιθανότερη η λαχνωτή αρχιτεκτονική και η υψηλόβαθμη δυσπλασία.",
+        "source": {
+          "authors": "Classen M, Tytgat GNJ, Lightdale CJ (eds)",
+          "title": "Gastroenterological Endoscopy",
+          "journal": "2η έκδ. Stuttgart: Thieme",
+          "year": "2010",
+          "doi": null,
+          "license": "© του εκδότη — αναπαραγωγή μόνο για προσωπική μελέτη, όχι για αναδιανομή",
+          "link": "",
+          "original": "Fig. 44.4"
+        }
+      },
+      {
+        "file": "images/LE16_PHOTO_02.jpg",
+        "kind": "εικόνα",
+        "caption": "Μονήρες σωληνώδες αδένωμα.",
+        "analysis": "Για σύγκριση: ένας μόνο μικρός σωληνώδης πολύποδας δίνει 1 βαθμό αριθμού + 1–2 μεγέθους + 1 ιστολογίας + 1 δυσπλασίας ≈ στάδιο I.",
+        "source": {
+          "authors": "Classen M, Tytgat GNJ, Lightdale CJ (eds)",
+          "title": "Gastroenterological Endoscopy",
+          "journal": "2η έκδ. Stuttgart: Thieme",
+          "year": "2010",
+          "doi": null,
+          "license": "© του εκδότη — αναπαραγωγή μόνο για προσωπική μελέτη, όχι για αναδιανομή",
+          "link": "",
+          "original": "Fig. 44.3"
+        }
       },
       {
         "file": "images/LE16_TAB_01.png",
@@ -11288,6 +11844,70 @@ window.CLASSIFICATIONS_DATA = [
         "caption": "Αλγόριθμος 1. Διαχείριση ανά ιστολογικό τύπο."
       },
       {
+        "file": "images/LE17_PHOTO_01.jpg",
+        "kind": "εικόνα",
+        "caption": "Πρωτοπαθές λέμφωμα ειλεού — μακροσκοπικό παρασκεύασμα.",
+        "analysis": "Ο όγκος αντικαθιστά όλες τις στιβάδες του τοιχώματος και ο αυλός είναι διατεταμένος αντί για στενωμένος («ανευρυσματική» μορφή), γιατί το λέμφωμα καταστρέφει τον μυϊκό χιτώνα χωρίς ίνωση. Κατά Lugano τουλάχιστον I2 (μυϊκός χιτώνας).",
+        "source": {
+          "authors": "Townsend CM Jr, Beauchamp RD, Evers BM, Mattox KL (eds)",
+          "title": "Sabiston Textbook of Surgery: The Biological Basis of Modern Surgical Practice",
+          "journal": "21η έκδ. Philadelphia: Elsevier",
+          "year": "2022",
+          "doi": null,
+          "license": "© του εκδότη — αναπαραγωγή μόνο για προσωπική μελέτη, όχι για αναδιανομή",
+          "link": "",
+          "original": "FIG. 50.34"
+        }
+      },
+      {
+        "file": "images/LE17_PHOTO_02.jpg",
+        "kind": "εικόνα",
+        "caption": "Λέμφωμα λεπτού εντέρου με διάτρηση και περιτονίτιδα.",
+        "analysis": "Περιμετρική, εξελκωμένη μάζα με διάτρηση. Η διάτρηση είναι πολύ συχνότερη στο λεπτό έντερο απ’ ό,τι στον στόμαχο, και μπορεί να συμβεί και κατά τη χημειοθεραπεία (καταστροφή του όγκου που υποκαθιστά το τοίχωμα).",
+        "source": {
+          "authors": "Townsend CM Jr, Beauchamp RD, Evers BM, Mattox KL (eds)",
+          "title": "Sabiston Textbook of Surgery: The Biological Basis of Modern Surgical Practice",
+          "journal": "21η έκδ. Philadelphia: Elsevier",
+          "year": "2022",
+          "doi": null,
+          "license": "© του εκδότη — αναπαραγωγή μόνο για προσωπική μελέτη, όχι για αναδιανομή",
+          "link": "",
+          "original": "FIG. 50.35"
+        }
+      },
+      {
+        "file": "images/LE17_PHOTO_03.jpg",
+        "kind": "εικόνα",
+        "caption": "Λέμφωμα λεπτού εντέρου στην CT (αξονική τομογραφία, computed tomography).",
+        "analysis": "Κυκλοτερής πάχυνση του τοιχώματος μιας έλικας (βέλος) χωρίς απόφραξη ούτε εγγύς διάταση — τυπικό για λέμφωμα, γιατί δεν προκαλεί ίνωση. Αντίθετα, το αδενοκαρκίνωμα προκαλεί στενωτική «δακτυλιοειδή» βλάβη με εγγύς διάταση.",
+        "source": {
+          "authors": "Cameron JL, Cameron AM (eds)",
+          "title": "Current Surgical Therapy",
+          "journal": "14η έκδ. Philadelphia: Elsevier",
+          "year": "2023",
+          "doi": null,
+          "license": "© του εκδότη — αναπαραγωγή μόνο για προσωπική μελέτη, όχι για αναδιανομή",
+          "link": "",
+          "original": "FIG. 7 (Small bowel tumors)"
+        }
+      },
+      {
+        "file": "images/LE17_PHOTO_04.jpg",
+        "kind": "εικόνα",
+        "caption": "Θυλακιώδες λέμφωμα νήστιδας (ενδοσκόπηση).",
+        "analysis": "Πολλαπλά μικρά λευκωπά οζίδια συγκεντρωμένα στην εγγύς νήστιδα: χαρακτηριστική εικόνα του θυλακιώδους λεμφώματος του λεπτού εντέρου, που συχνά ανακαλύπτεται τυχαία και έχει βραδεία πορεία.",
+        "source": {
+          "authors": "Classen M, Tytgat GNJ, Lightdale CJ (eds)",
+          "title": "Gastroenterological Endoscopy",
+          "journal": "2η έκδ. Stuttgart: Thieme",
+          "year": "2010",
+          "doi": null,
+          "license": "© του εκδότη — αναπαραγωγή μόνο για προσωπική μελέτη, όχι για αναδιανομή",
+          "link": "",
+          "original": "Fig. 44.7"
+        }
+      },
+      {
         "file": "images/LE17_TAB_01.png",
         "kind": "πίνακας",
         "caption": "Πίνακας 1. Αντιστοίχιση των τριών συστημάτων σταδιοποίησης"
@@ -11580,6 +12200,70 @@ window.CLASSIFICATIONS_DATA = [
         "file": "images/LE18_DIAG_01.png",
         "kind": "αλγόριθμος",
         "caption": "Αλγόριθμος 1. Πρωτόκολλο SNAP για τα εντερικά συρίγγια."
+      },
+      {
+        "file": "images/LE18_PHOTO_01.jpg",
+        "kind": "εικόνα",
+        "caption": "CT (αξονική τομογραφία, computed tomography) σε εντεροδερματικό συρίγγιο χωρίς παροχετεύσιμες συλλογές.",
+        "analysis": "Ο πόρος φαίνεται να επικοινωνεί με το πρόσθιο κοιλιακό τοίχωμα, χωρίς απόστημα. Η απουσία αποστήματος σημαίνει ότι η φάση «S» του SNAP έχει ελεγχθεί → ο ασθενής περνά σε θρεπτική υποστήριξη και αναμονή.",
+        "source": {
+          "authors": "Cameron JL, Cameron AM (eds)",
+          "title": "Current Surgical Therapy",
+          "journal": "14η έκδ. Philadelphia: Elsevier",
+          "year": "2023",
+          "doi": null,
+          "license": "© του εκδότη — αναπαραγωγή μόνο για προσωπική μελέτη, όχι για αναδιανομή",
+          "link": "",
+          "original": "FIG. 1 (Enterocutaneous fistula)"
+        }
+      },
+      {
+        "file": "images/LE18_PHOTO_02.jpg",
+        "kind": "εικόνα",
+        "caption": "Πολλαπλά εντεροδερματικά και εντεροατμοσφαιρικά συρίγγια στη μέση τομή.",
+        "analysis": "Ο βλεννογόνος βρίσκεται στο επίπεδο του τραύματος (EAF [εντεροατμοσφαιρικό συρίγγιο], χωρίς πόρο) — δυσμενής παράγοντας. Γύρω από τα στόμια το δέρμα έχει έντονη διάβρωση από τα παγκρεατικά ένζυμα. Κάτω δεξιά υπάρχει ειλεοστομία άπω των συριγγίων.",
+        "source": {
+          "authors": "Cameron JL, Cameron AM (eds)",
+          "title": "Current Surgical Therapy",
+          "journal": "14η έκδ. Philadelphia: Elsevier",
+          "year": "2023",
+          "doi": null,
+          "license": "© του εκδότη — αναπαραγωγή μόνο για προσωπική μελέτη, όχι για αναδιανομή",
+          "link": "",
+          "original": "FIG. 4A"
+        }
+      },
+      {
+        "file": "images/LE18_PHOTO_03.jpg",
+        "kind": "εικόνα",
+        "caption": "Προστασία του δέρματος.",
+        "analysis": "Πάστα στομίας και δακτύλιοι φραγμού που διαμορφώνονται στο σχήμα του τραύματος: προστατεύουν το δέρμα και απομονώνουν τα κύρια συρίγγια.",
+        "source": {
+          "authors": "Cameron JL, Cameron AM (eds)",
+          "title": "Current Surgical Therapy",
+          "journal": "14η έκδ. Philadelphia: Elsevier",
+          "year": "2023",
+          "doi": null,
+          "license": "© του εκδότη — αναπαραγωγή μόνο για προσωπική μελέτη, όχι για αναδιανομή",
+          "link": "",
+          "original": "FIG. 4B"
+        }
+      },
+      {
+        "file": "images/LE18_PHOTO_04.jpg",
+        "kind": "εικόνα",
+        "caption": "Σύστημα συλλογής.",
+        "analysis": "Σάκοι στομίας πάνω από τα συρίγγια και την ειλεοστομία συλλέγουν το περιεχόμενο. Η ακριβής μέτρηση της παροχής επιτρέπει την ταξινόμηση (χαμηλή/μέτρια/υψηλή) και την αναπλήρωση υγρών και ηλεκτρολυτών.",
+        "source": {
+          "authors": "Cameron JL, Cameron AM (eds)",
+          "title": "Current Surgical Therapy",
+          "journal": "14η έκδ. Philadelphia: Elsevier",
+          "year": "2023",
+          "doi": null,
+          "license": "© του εκδότη — αναπαραγωγή μόνο για προσωπική μελέτη, όχι για αναδιανομή",
+          "link": "",
+          "original": "FIG. 4C"
+        }
       },
       {
         "file": "images/LE18_TAB_01.png",
@@ -12138,6 +12822,74 @@ window.CLASSIFICATIONS_DATA = [
         "file": "images/LE20_DIAG_01.png",
         "kind": "αλγόριθμος",
         "caption": "Αλγόριθμος 1. Ιατρική και χειρουργική αποκατάσταση του SBS."
+      },
+      {
+        "file": "images/LE20_PHOTO_01.jpg",
+        "kind": "εικόνα",
+        "caption": "Επιμήκυνση κατά Bianchi (LILT — διαμήκης επιμήκυνση και διαμόρφωση).",
+        "analysis": "Η διατεταμένη έλικα «χωρίζεται» κατά μήκος σε δύο στενότερους σωλήνες, ο καθένας με το δικό του μισό μεσεντέριο, που ενώνονται ισοπερισταλτικά → διπλάσιο μήκος, μισή διάμετρος. Απαιτεί διάταση και επαρκές μεσεντέριο που να διαχωρίζεται σε δύο φύλλα.",
+        "panels": [
+          {
+            "label": "A",
+            "text": "Δημιουργία επιπέδου μέσα στο μεσεντέριο, δίπλα στη διατεταμένη έλικα."
+          },
+          {
+            "label": "B",
+            "text": "Συρραπτικό GIA (γραμμικός κοπτοσυρραπτήρας, gastrointestinal anastomosis) ανάμεσα στο επίπεδο αυτό και στο αντιμεσεντέριο χείλος."
+          },
+          {
+            "label": "C",
+            "text": "Δύο «ημιέλικες»."
+          },
+          {
+            "label": "D–E",
+            "text": "Ισοπερισταλτική αναστόμωση των ημιελίκων."
+          }
+        ],
+        "source": {
+          "authors": "Fischer JE (ed)",
+          "title": "Fischer's Mastery of Surgery",
+          "journal": "7η έκδ. Philadelphia: Wolters Kluwer",
+          "year": "2019",
+          "doi": null,
+          "license": "© του εκδότη — αναπαραγωγή μόνο για προσωπική μελέτη, όχι για αναδιανομή",
+          "link": "",
+          "original": "Figure 169.7"
+        }
+      },
+      {
+        "file": "images/LE20_PHOTO_02.jpg",
+        "kind": "εικόνα",
+        "caption": "Σειριακή εγκάρσια εντεροπλαστική (STEP).",
+        "analysis": "Εναλλασσόμενες εγκάρσιες γραμμές συρραφής (κάθετες στο μεσεντέριο), από τη μία και την άλλη πλευρά, δημιουργούν ένα ζιγκ-ζαγκ κανάλι ~2 cm. Η διάμετρος μειώνεται και το μήκος αυξάνεται χωρίς διαχωρισμό του μεσεντερίου και χωρίς αναστόμωση· μπορεί να επαναληφθεί αν το έντερο ξαναδιαταθεί.",
+        "panels": [
+          {
+            "label": "A",
+            "text": "Διατεταμένη νήστιδα σε νεογνό με ατρησία."
+          },
+          {
+            "label": "B",
+            "text": "Σχήμα: κανάλι 2 cm."
+          },
+          {
+            "label": "C",
+            "text": "Συρραπτικό GIA (γραμμικός κοπτοσυρραπτήρας, gastrointestinal anastomosis) εναλλάξ από τις δύο πλευρές."
+          },
+          {
+            "label": "D",
+            "text": "Το έντερο μετά τη STEP."
+          }
+        ],
+        "source": {
+          "authors": "Fischer JE (ed)",
+          "title": "Fischer's Mastery of Surgery",
+          "journal": "7η έκδ. Philadelphia: Wolters Kluwer",
+          "year": "2019",
+          "doi": null,
+          "license": "© του εκδότη — αναπαραγωγή μόνο για προσωπική μελέτη, όχι για αναδιανομή",
+          "link": "",
+          "original": "Figure 169.8"
+        }
       },
       {
         "file": "images/LE20_TAB_01.png",
