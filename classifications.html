@@ -653,6 +653,9 @@
       box-shadow: 0 4px 14px rgba(0,0,0,0.3); z-index: 10000;
     }
 
+    /* Hide empty img element when zooming a table */
+    #med-zoom-modal .med-zoom-img[src=""] { display: none !important; }
+
     /* Preserve exact PDF royal-blue table colors & layout inside the HD Zoom Inspector (#id beats external CSS!) */
     #med-zoom-modal .med-zoom-custom-wrap {
       padding: 18px !important;
