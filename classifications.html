@@ -289,10 +289,10 @@
       letter-spacing: -0.01em;
     }
     .tbl-caption {
-      font-size: 14px;
+      font-size: 14.5px;
       font-weight: 700;
       color: var(--ink);
-      margin: 14px 0 8px;
+      margin: 28px 0 10px;
     }
 
     /* 2x2 Intro Grid */
@@ -319,19 +319,19 @@
       color: var(--teal-dark);
     }
 
-    /* Teal Textbook Tables */
+    /* Exact PDF Royal-Blue Tables with generous spacing */
     .tbl-wrap {
       overflow-x: auto;
-      border-radius: 8px;
-      border: 1px solid #cfdce0;
-      margin-bottom: 16px;
+      border-radius: 10px;
+      border: 1px solid #cbd5e1;
+      margin-bottom: 34px;
       position: relative;
       cursor: zoom-in;
       transition: box-shadow .15s, border-color .15s;
     }
     .tbl-wrap:hover {
-      border-color: #0d9488;
-      box-shadow: 0 6px 18px -6px rgba(13,148,136,0.22);
+      border-color: #2563eb;
+      box-shadow: 0 8px 22px -6px rgba(37,99,235,0.22);
     }
     .zoom-hint {
       display: inline-flex;
@@ -356,25 +356,38 @@
       font-size: 13.5px;
     }
     thead th {
-      background: #0d6e66;
+      background: linear-gradient(90deg, #1d4ed8, #2563eb);
       color: #fff;
-      text-align: left;
-      padding: 10px 13px;
+      text-align: center;
+      padding: 11px 13px;
       font-weight: 700;
-      font-size: 13px;
+      font-size: 13.5px;
+      border-right: 1px solid rgba(255,255,255,0.18);
     }
+    thead th:last-child { border-right: none; }
     tbody td {
       padding: 10px 13px;
-      border-top: 1px solid #e2e8f0;
+      border-top: 1px solid #cbd5e1;
+      border-right: 1px solid #e2e8f0;
       vertical-align: top;
-      line-height: 1.48;
+      line-height: 1.5;
       color: #1e293b;
     }
-    tbody tr:nth-child(even) { background: #f8fbfb; }
-    tbody tr.lvl-danger { background: #fdf2f2; }
-    tbody tr.lvl-warn { background: #fffbeb; }
-    tbody tr.lvl-ok { background: #f0fdf7; }
-    tbody td:first-child { font-weight: 800; color: var(--ink); white-space: nowrap; }
+    tbody td:last-child { border-right: none; }
+    tbody tr { background: #ffffff; }
+    tbody tr:nth-child(even) { background: #f8fafc; }
+    tbody tr.lvl-danger { background: #fdf0f0; }
+    tbody tr.lvl-warn { background: #fef6e6; }
+    tbody tr.lvl-ok { background: #eefaf3; }
+    tbody td:first-child {
+      background: #eaf2fb;
+      font-weight: 800;
+      color: #1e3a8a;
+      text-align: center;
+      vertical-align: middle;
+      white-space: normal;
+      min-width: 120px;
+    }
 
     /* Inline Full-Width Figure (CHART / DIAG only!) */
     .pdf-figure {
@@ -416,31 +429,37 @@
     }
     @media (max-width: 680px) { .tech-photos-grid { grid-template-columns: 1fr; } }
     .tech-photo-card {
-      background: #fff;
-      border: 1px solid #d5e2e6;
+      background: transparent;
+      border: none;
       border-radius: 12px;
-      overflow: hidden;
+      overflow: visible;
       display: flex;
       flex-direction: column;
-      box-shadow: 0 4px 14px -8px rgba(15,23,42,0.14);
+      gap: 10px;
     }
     .tech-photo-imgwrap {
-      background: #f8fafc;
+      background: #ffffff;
       padding: 10px;
       text-align: center;
-      border-bottom: 1px solid #e2e8f0;
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+      box-shadow: 0 4px 14px -8px rgba(15,23,42,0.14);
     }
     .tech-photo-imgwrap img {
       max-width: 100%;
-      max-height: 360px;
+      max-height: 380px;
       object-fit: contain;
       cursor: zoom-in;
       border-radius: 6px;
     }
     .tech-photo-body {
-      padding: 13px 15px 14px;
+      padding: 13px 16px 14px;
+      background: #f8fbfa;
+      border: 1px solid #dbe8e5;
+      border-left: 4.5px solid #0d9488;
+      border-radius: 8px;
       font-size: 13.2px;
-      line-height: 1.5;
+      line-height: 1.52;
       color: #1e293b;
       display: flex;
       flex-direction: column;
@@ -449,16 +468,13 @@
     }
     .tech-photo-cap {
       font-weight: 700;
-      color: var(--teal-dark);
+      color: #0f172a;
       font-size: 13.5px;
     }
     .tech-photo-analysis {
-      background: #f0fdfa;
-      border-left: 3.5px solid #0d9488;
-      padding: 8px 11px;
-      border-radius: 6px;
-      color: #134e4a;
-      font-size: 12.8px;
+      color: #1e293b;
+      font-size: 13px;
+      line-height: 1.52;
     }
     .tech-panels {
       list-style: none;
@@ -535,31 +551,38 @@
     .ver-table {
       width: 100%;
       border-collapse: collapse;
-      border: 1px solid #e2e8f0;
+      border: 1px solid #cbd5e1;
       border-radius: 10px;
       overflow: hidden;
       font-size: 13px;
+      margin-bottom: 24px;
     }
     .ver-table td {
-      padding: 9px 12px;
-      border-top: 1px solid #e2e8f0;
-      vertical-align: top;
-      line-height: 1.45;
+      padding: 10px 13px;
+      border-top: 1px solid #cbd5e1;
+      vertical-align: middle;
+      line-height: 1.48;
+    }
+    .ver-table td:first-child {
+      background: #eaf2fb;
+      text-align: center;
+      border-right: 1px solid #e2e8f0;
     }
     .ver-table tr:first-child td { border-top: none; }
     .ver-badge {
       display: inline-block;
-      min-width: 108px;
+      min-width: 112px;
       text-align: center;
       font-size: 11.5px;
       font-weight: 700;
-      padding: 3px 9px;
+      padding: 4px 10px;
       border-radius: 6px;
       color: #fff;
     }
     .ver-ok { background: #16a34a; }
     .ver-fix { background: #dc2626; }
-    .ver-note, .ver-add { background: #d97706; }
+    .ver-add { background: #2563eb; }
+    .ver-note { background: #d97706; }
 
     .src-list {
       margin: 8px 0 0;
@@ -597,7 +620,7 @@
       box-shadow: 0 4px 14px rgba(0,0,0,0.3); z-index: 10000;
     }
 
-    /* Preserve exact original table colors & layout inside the HD Zoom Inspector */
+    /* Preserve exact PDF royal-blue table colors & layout inside the HD Zoom Inspector */
     .med-zoom-custom-wrap {
       padding: 18px !important;
       border-radius: 12px !important;
@@ -606,52 +629,58 @@
       width: 100% !important;
       border-collapse: collapse !important;
       font-size: 14px !important;
-      border-radius: 8px !important;
-      border: 1px solid #cfdce0 !important;
+      border-radius: 10px !important;
+      border: 1px solid #cbd5e1 !important;
       overflow: hidden !important;
       box-shadow: none !important;
       background: #fff !important;
     }
     .med-zoom-custom-wrap thead th {
-      background: #0d6e66 !important;
-      background-color: #0d6e66 !important;
+      background: linear-gradient(90deg, #1d4ed8, #2563eb) !important;
+      background-color: #1d4ed8 !important;
       color: #ffffff !important;
-      text-align: left !important;
-      padding: 11px 14px !important;
+      text-align: center !important;
+      padding: 12px 14px !important;
       font-weight: 700 !important;
       font-size: 13.5px !important;
       border: none !important;
-      border-bottom: 1px solid #0b5c55 !important;
+      border-right: 1px solid rgba(255,255,255,0.18) !important;
     }
+    .med-zoom-custom-wrap thead th:last-child { border-right: none !important; }
     .med-zoom-custom-wrap thead th * {
       color: #ffffff !important;
     }
     .med-zoom-custom-wrap tbody td {
       padding: 10px 14px !important;
       border: none !important;
-      border-top: 1px solid #e2e8f0 !important;
+      border-top: 1px solid #cbd5e1 !important;
+      border-right: 1px solid #e2e8f0 !important;
       vertical-align: top !important;
-      line-height: 1.48 !important;
+      line-height: 1.5 !important;
       font-size: 13.5px !important;
       color: #1e293b !important;
       background-color: transparent !important;
       text-align: left !important;
     }
+    .med-zoom-custom-wrap tbody td:last-child { border-right: none !important; }
     .med-zoom-custom-wrap tbody td:first-child {
+      background-color: #eaf2fb !important;
       font-weight: 800 !important;
-      color: var(--ink) !important;
-      white-space: nowrap !important;
+      color: #1e3a8a !important;
+      text-align: center !important;
+      vertical-align: middle !important;
+      white-space: normal !important;
     }
     .med-zoom-custom-wrap tbody tr { background-color: #ffffff !important; }
-    .med-zoom-custom-wrap tbody tr:nth-child(even) { background-color: #f8fbfb !important; }
-    .med-zoom-custom-wrap tbody tr:nth-child(even) td { background-color: transparent !important; }
+    .med-zoom-custom-wrap tbody tr:nth-child(even) { background-color: #f8fafc !important; }
+    .med-zoom-custom-wrap tbody tr:nth-child(even) td:not(:first-child) { background-color: transparent !important; }
     .med-zoom-custom-wrap tbody tr.lvl-danger,
-    .med-zoom-custom-wrap tbody tr.lvl-danger td { background-color: #fdf2f2 !important; }
+    .med-zoom-custom-wrap tbody tr.lvl-danger td:not(:first-child) { background-color: #fdf0f0 !important; }
     .med-zoom-custom-wrap tbody tr.lvl-warn,
-    .med-zoom-custom-wrap tbody tr.lvl-warn td { background-color: #fffbeb !important; }
+    .med-zoom-custom-wrap tbody tr.lvl-warn td:not(:first-child) { background-color: #fef6e6 !important; }
     .med-zoom-custom-wrap tbody tr.lvl-ok,
-    .med-zoom-custom-wrap tbody tr.lvl-ok td { background-color: #f0fdf7 !important; }
-    .med-zoom-custom-wrap tbody tr:hover td { background-color: transparent !important; }
+    .med-zoom-custom-wrap tbody tr.lvl-ok td:not(:first-child) { background-color: #eefaf3 !important; }
+    .med-zoom-custom-wrap tbody tr:hover td:not(:first-child) { background-color: transparent !important; }
   </style>
 </head>
 <body>
@@ -729,7 +758,7 @@
   </div>
 
   <script src="SURGERY/image_zoom_viewer.js?v=2"></script>
-  <script src="classifications_data.js?v=258"></script>
+  <script src="classifications_data.js?v=259"></script>
   <script>
     const DATA = window.CLASSIFICATIONS_DATA || [];
     const SPECS = {
@@ -983,15 +1012,17 @@
           </div>`).join("");
 
         const photoSection = photoImgs.length ? `
-          <h3 class="sec-title">Χειρουργικές &amp; Κλινικές Εικόνες (${photoImgs.length})</h3>
+          <h3 class="sec-title">${isTechItem ? "Χειρουργικές &amp; Κλινικές Εικόνες" : "Κλινικές &amp; Απεικονιστικές Εικόνες"} (${photoImgs.length})</h3>
           <div class="tech-photos-grid">
-            ${photoImgs.map(im => {
+            ${photoImgs.map((im, idx) => {
               const srcObj = im.source || null;
               let srcHtml = "";
               if (srcObj && typeof srcObj === "object") {
-                const meta = [srcObj.authors, srcObj.journal, srcObj.year, srcObj.original].filter(Boolean).join(" · ");
-                const link = srcObj.link ? `<a href="${escapeHtml(srcObj.link)}" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square"></i> Πηγή${srcObj.original ? " (" + escapeHtml(srcObj.original) + ")" : ""}</a>` : "";
-                srcHtml = `<div class="tech-photo-src">${escapeHtml(meta)}${srcObj.license ? " · " + escapeHtml(srcObj.license) : ""}${link ? " — " + link : ""}</div>`;
+                const origTag = srcObj.original ? ` (${escapeHtml(srcObj.original)})` : "";
+                const meta = [srcObj.authors, srcObj.title, srcObj.journal, srcObj.year].filter(Boolean).join(". ");
+                const lic = srcObj.license ? (/©/.test(srcObj.license) ? ` <span style="color:#b91c1c;font-weight:700;">${escapeHtml(srcObj.license)}</span>` : ` Άδεια: ${escapeHtml(srcObj.license)}.`) : "";
+                const link = srcObj.link ? ` <a href="${escapeHtml(srcObj.link)}" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square"></i> ${escapeHtml(srcObj.link)}</a>` : "";
+                srcHtml = `<div class="tech-photo-src"><strong>Πηγή${origTag}:</strong> ${escapeHtml(meta)}.${lic}${link}</div>`;
               }
               const panelsHtml = (im.panels && im.panels.length)
                 ? `<ul class="tech-panels">${im.panels.map(p => `<li><span class="tech-panel-badge">${escapeHtml(p.label)}</span><span>${escapeHtml(p.text)}</span></li>`).join("")}</ul>`
@@ -1003,7 +1034,7 @@
                     <img src="${escapeHtml(im.file)}" alt="${escapeHtml(im.caption)}" loading="lazy" />
                   </div>
                   <div class="tech-photo-body">
-                    <div class="tech-photo-cap">${escapeHtml(im.caption)} <span class="zoom-hint" onclick="openZoom('${escapeAttr(im.file)}')"><i class="fa-solid fa-magnifying-glass-plus"></i> Ζουμ</span></div>
+                    <div class="tech-photo-cap"><strong>Εικόνα ${idx + 1}.</strong> ${escapeHtml(im.caption)} <span class="zoom-hint" onclick="openZoom('${escapeAttr(im.file)}')"><i class="fa-solid fa-magnifying-glass-plus"></i> Ζουμ</span></div>
                     ${analysisHtml}
                     ${panelsHtml}
                     ${srcHtml}
