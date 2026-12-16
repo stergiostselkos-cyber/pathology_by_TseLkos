@@ -459,6 +459,7 @@
       grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
       gap: 16px;
       margin: 14px 0 20px;
+      align-items: start;
     }
     @media (max-width: 680px) { .tech-photos-grid { grid-template-columns: 1fr; } }
     .tech-photo-card {
@@ -497,7 +498,6 @@
       display: flex;
       flex-direction: column;
       gap: 8px;
-      flex: 1;
     }
     .tech-photo-cap {
       font-weight: 700;
@@ -728,7 +728,7 @@
       <div class="search-row">
         <div class="search-wrap">
           <i class="fa-solid fa-magnifying-glass"></i>
-          <input id="searchInput" type="search" placeholder="Γρήγορη αναζήτηση (π.χ. Johnson, Forrest, Siewert, Child, Strasberg, Hinchey, NYHA)..." autocomplete="off" />
+          <input id="searchInput" type="search" placeholder="Γρήγορη αναζήτηση (π.χ. Johnson, Forrest, Montreal, Child, NYHA)..." autocomplete="off" />
         </div>
         <div class="dd-group">
           <label for="alphaSelect"><i class="fa-solid fa-arrow-down-a-z"></i> Αλφαβητικά (Ιατροί / Επώνυμα / Όλα)</label>
@@ -1249,7 +1249,7 @@
             <div class="card-icon"><i class="fa-solid fa-user-doctor"></i></div>
             <h2>Χειρουργική</h2>
             <p>${SPECS.surgery.desc}</p>
-            <span class="pill surg">${surgCnt} συστήματα ταξινόμησης</span>
+            <span class="pill surg">${surgClsCnt} ταξινομήσεις · ${surgTechCnt} τεχνικές</span>
           </button>
         </div>
       `;
