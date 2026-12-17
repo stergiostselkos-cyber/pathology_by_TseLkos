@@ -106,6 +106,7 @@
       text-transform: uppercase;
       letter-spacing: 0.06em;
       color: #ccfbf1;
+      white-space: nowrap;
     }
     .dd-group select {
       width: 100%;
@@ -389,37 +390,43 @@
       font-size: 13.5px;
     }
     thead th {
-      background: linear-gradient(90deg, #1d4ed8, #2563eb);
+      background: #1d4ed8 !important;
       color: #fff;
-      text-align: center;
-      padding: 11px 13px;
-      font-weight: 700;
+      text-align: center !important;
+      vertical-align: middle;
+      padding: 8px 10px;
+      font-weight: 600;
       font-size: 13.5px;
       border-right: 1px solid rgba(255,255,255,0.18);
     }
     thead th:last-child { border-right: none; }
     tbody td {
-      padding: 10px 13px;
-      border-top: 1px solid #cbd5e1;
+      padding: 8px 10px;
+      border-top: 1px solid #e2e8f0;
       border-right: 1px solid #e2e8f0;
       vertical-align: top;
-      line-height: 1.5;
-      color: #1e293b;
+      line-height: 1.48;
+      color: #0f172a;
+      text-align: left;
     }
     tbody td:last-child { border-right: none; }
     tbody tr { background: #ffffff; }
-    tbody tr:nth-child(even) { background: #f1f5f9; }
-    tbody tr.lvl-danger { background: #fee2e2; }
-    tbody tr.lvl-warn { background: #fef3c7; }
-    tbody tr.lvl-ok { background: #dcfce7; }
-    tbody td:first-child {
-      background: #dceaf9;
-      font-weight: 800;
-      color: #1e3a8a;
+    tbody tr:nth-child(even) td { background: #f8fafc; }
+    tbody tr.lvl-danger td { background: #fef2f2 !important; }
+    tbody tr.lvl-warn td { background: #fffbeb !important; }
+    tbody tr.lvl-ok td { background: #f0fdf4 !important; }
+    tbody td:first-child,
+    tbody tr:nth-child(even) td:first-child,
+    tbody tr.lvl-danger td:first-child,
+    tbody tr.lvl-warn td:first-child,
+    tbody tr.lvl-ok td:first-child {
+      background: #e0f2fe !important;
+      font-weight: 700;
+      color: #0c3a66;
       text-align: center;
       vertical-align: middle;
       white-space: normal;
-      min-width: 120px;
+      min-width: 110px;
     }
 
     /* Inline Full-Width Figure (CHART / DIAG only!) */
@@ -559,25 +566,24 @@
     }
     .tech-photo-src a:hover { text-decoration: underline; }
 
-    /* Key Clinical Points (Exact PDF Mint-Teal Style) */
+    /* Key Clinical Points (Exact par/style.css .pearl) */
     .pearl {
-      margin: 24px 0 18px;
-      background: #eef7f5;
-      border: 1px solid #cce7e1;
-      border-left: 5px solid #0d9488;
-      border-radius: 10px;
-      padding: 15px 18px;
-      font-size: 13.8px;
-      color: #134e4a;
-      line-height: 1.55;
+      margin: 22px 0 18px;
+      background: #fefce8;
+      border: 1px solid #fde68a;
+      border-radius: 8px;
+      padding: 13px 16px;
+      font-size: 14px;
+      color: #0f172a;
+      line-height: 1.5;
     }
     .pearl-title {
-      font-size: 12px;
-      font-weight: 800;
-      letter-spacing: 0.06em;
+      font-size: 12.5px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
       text-transform: uppercase;
       color: #0f766e;
-      margin-bottom: 6px;
+      margin-bottom: 5px;
     }
 
     /* Section 5: Verification Badges */
@@ -656,6 +662,93 @@
     /* Hide empty img element when zooming a table */
     #med-zoom-modal .med-zoom-img[src=""] { display: none !important; }
 
+    /* Sequential Blocks Presentation Styles (PROMPT_2_ANTIGRAVITY) */
+    .blk-sub {
+      font-size: 16px;
+      font-weight: 800;
+      color: #0f766e;
+      margin: 18px 0 8px;
+    }
+    .blk-para {
+      font-size: 15.5px;
+      line-height: 1.55;
+      color: #1e293b;
+      text-align: justify;
+      margin: 0 0 14px;
+    }
+    .blk-para ul, .blk-para ol { margin: 6px 0 10px 22px; padding: 0; }
+    .blk-para li { margin: 4px 0; }
+    .red-flags-box {
+      margin: 22px 0 18px;
+      background: #fef9c3;
+      border: 1px solid #facc15;
+      border-left: 6px solid #eab308;
+      border-radius: 10px;
+      padding: 15px 18px;
+      font-size: 14px;
+      color: #422006;
+      line-height: 1.55;
+    }
+    .red-flags-title {
+      font-size: 12.5px;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: #a16207;
+      margin-bottom: 8px;
+    }
+    .photo-slot-card {
+      margin: 18px auto 24px;
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 6px 18px -10px rgba(15,23,42,0.16);
+    }
+    .photo-slot-imgwrap {
+      background: #f8fafc;
+      padding: 12px;
+      text-align: center;
+      border-bottom: 1px solid #e2e8f0;
+    }
+    .photo-slot-imgwrap img {
+      max-width: 100%;
+      max-height: 520px;
+      object-fit: contain;
+      cursor: zoom-in;
+      border-radius: 6px;
+    }
+    .photo-slot-body {
+      padding: 14px 18px 16px;
+      background: #f8fbfa;
+      border-left: 4.5px solid #0d9488;
+      font-size: 14px;
+      line-height: 1.52;
+      color: #1e293b;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+    .photo-slot-title { font-weight: 800; color: #0f3d3a; font-size: 14.5px; }
+    .photo-slot-panels { list-style: none; margin: 2px 0 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+    .photo-slot-panels li { display: flex; gap: 9px; align-items: flex-start; font-size: 13.5px; }
+    .photo-slot-badge {
+      display: inline-flex; align-items: center; justify-content: center;
+      min-width: 24px; width: auto; min-height: 22px; border-radius: 6px;
+      padding: 2px 8px; white-space: nowrap;
+      background: #0f766e; color: #fff; font-size: 11.5px; font-weight: 700;
+      flex-shrink: 0; margin-top: 1px;
+    }
+    .photo-slot-src {
+      font-size: 12px; color: #475569; padding-top: 6px; border-top: 1px dashed #cbd5e1;
+    }
+    .btn-pdf-dl {
+      display: inline-flex; align-items: center; gap: 8px;
+      margin-top: 18px; padding: 10px 18px; border-radius: 10px;
+      background: #0f766e; color: #fff; text-decoration: none; font-weight: 700; font-size: 13.5px;
+    }
+    .btn-pdf-dl:hover { background: #0f5f58; }
+
     /* Preserve exact PDF royal-blue table colors & layout inside the HD Zoom Inspector (#id beats external CSS!) */
     #med-zoom-modal .med-zoom-custom-wrap {
       padding: 18px !important;
@@ -672,12 +765,13 @@
       background: #fff !important;
     }
     #med-zoom-modal .med-zoom-custom-wrap thead th {
-      background: linear-gradient(90deg, #1d4ed8, #2563eb) !important;
+      background: #1d4ed8 !important;
       background-color: #1d4ed8 !important;
       color: #ffffff !important;
       text-align: center !important;
-      padding: 12px 14px !important;
-      font-weight: 700 !important;
+      vertical-align: middle !important;
+      padding: 10px 12px !important;
+      font-weight: 600 !important;
       font-size: 13.5px !important;
       border: none !important;
       border-right: 1px solid rgba(255,255,255,0.18) !important;
@@ -687,14 +781,14 @@
       color: #ffffff !important;
     }
     #med-zoom-modal .med-zoom-custom-wrap tbody td {
-      padding: 10px 14px !important;
+      padding: 9px 12px !important;
       border: none !important;
-      border-top: 1px solid #cbd5e1 !important;
+      border-top: 1px solid #e2e8f0 !important;
       border-right: 1px solid #e2e8f0 !important;
       vertical-align: top !important;
-      line-height: 1.5 !important;
+      line-height: 1.48 !important;
       font-size: 13.5px !important;
-      color: #1e293b !important;
+      color: #0f172a !important;
       background-color: transparent !important;
       text-align: left !important;
     }
@@ -705,30 +799,25 @@
     #med-zoom-modal .med-zoom-custom-wrap tbody tr.lvl-danger td:first-child,
     #med-zoom-modal .med-zoom-custom-wrap tbody tr.lvl-warn td:first-child,
     #med-zoom-modal .med-zoom-custom-wrap tbody tr.lvl-ok td:first-child {
-      background-color: #dceaf9 !important;
-      font-weight: 800 !important;
-      color: #1e3a8a !important;
+      background-color: #e0f2fe !important;
+      font-weight: 700 !important;
+      color: #0c3a66 !important;
       text-align: center !important;
       vertical-align: middle !important;
       white-space: normal !important;
     }
     #med-zoom-modal .med-zoom-custom-wrap tbody td:first-child * {
-      color: #1e3a8a !important;
+      color: #0c3a66 !important;
     }
     #med-zoom-modal .med-zoom-custom-wrap .cb .mk {
-      color: var(--teal) !important;
-      font-weight: 800 !important;
+      color: #0f766e !important;
+      font-weight: 700 !important;
     }
     #med-zoom-modal .med-zoom-custom-wrap tbody tr { background-color: #ffffff !important; }
-    #med-zoom-modal .med-zoom-custom-wrap tbody tr:nth-child(even) { background-color: #f1f5f9 !important; }
-    #med-zoom-modal .med-zoom-custom-wrap tbody tr:nth-child(even) td:not(:first-child) { background-color: transparent !important; }
-    #med-zoom-modal .med-zoom-custom-wrap tbody tr.lvl-danger,
-    #med-zoom-modal .med-zoom-custom-wrap tbody tr.lvl-danger td:not(:first-child) { background-color: #fee2e2 !important; }
-    #med-zoom-modal .med-zoom-custom-wrap tbody tr.lvl-warn,
-    #med-zoom-modal .med-zoom-custom-wrap tbody tr.lvl-warn td:not(:first-child) { background-color: #fef3c7 !important; }
-    #med-zoom-modal .med-zoom-custom-wrap tbody tr.lvl-ok,
-    #med-zoom-modal .med-zoom-custom-wrap tbody tr.lvl-ok td:not(:first-child) { background-color: #dcfce7 !important; }
-    #med-zoom-modal .med-zoom-custom-wrap tbody tr:hover td:not(:first-child) { background-color: transparent !important; }
+    #med-zoom-modal .med-zoom-custom-wrap tbody tr:nth-child(even) td:not(:first-child) { background-color: #f8fafc !important; }
+    #med-zoom-modal .med-zoom-custom-wrap tbody tr.lvl-danger td:not(:first-child) { background-color: #fef2f2 !important; }
+    #med-zoom-modal .med-zoom-custom-wrap tbody tr.lvl-warn td:not(:first-child) { background-color: #fffbeb !important; }
+    #med-zoom-modal .med-zoom-custom-wrap tbody tr.lvl-ok td:not(:first-child) { background-color: #f0fdf4 !important; }
   </style>
 </head>
 <body>
@@ -806,9 +895,32 @@
   </div>
 
   <script src="SURGERY/image_zoom_viewer.js?v=2"></script>
-  <script src="classifications_data.js?v=262"></script>
+  <script src="stomachos_data.js?v=265"></script>
   <script>
-    const DATA = window.CLASSIFICATIONS_DATA || [];
+    const PHOTO_SLOTS = (typeof stomachosPhotoSlots !== "undefined") ? stomachosPhotoSlots : {};
+    const DATA = (typeof stomachosData !== "undefined" && Array.isArray(stomachosData))
+      ? stomachosData.map(ap => ({
+          id: ap.id,
+          order: ap.order,
+          specialty: "surgery",
+          organ: "Στόμαχος & Δωδεκαδάκτυλο",
+          organIcon: "fa-utensils",
+          disease: (ap.tags && ap.tags[0]) || "Παθήσεις Στομάχου",
+          title: ap.title,
+          subtitle: ap.subtitle || "",
+          kicker: ap.kicker || "",
+          tags: ap.tags || [],
+          tag: (ap.tags || []).slice(0, 2).join(" · ") || "Στόμαχος",
+          summary: ap.summary || "",
+          intro: ap.intro || [],
+          blocks: ap.blocks || [],
+          verification: ap.verification || [],
+          abbreviations: ap.abbreviations || [],
+          sources: ap.sources || [],
+          pdf: ap.pdf || "",
+          richHtml: true
+        }))
+      : [];
     const SPECS = {
       pathology: { key: "pathology", label: "Παθολογία", icon: "fa-stethoscope", desc: "Καρδιολογία, Πνευμονολογία, Ηπατολογία, Νεφρολογία, Λοιμωξιολογία, Νευρολογία, Αιματολογία." },
       surgery:   { key: "surgery",   label: "Χειρουργική", icon: "fa-user-doctor", desc: "Στόμαχος & Δωδεκαδάκτυλο (22 + 14 τεχν.), Λεπτό έντερο (20), Ήπαρ/Χοληφόρα, Πάγκρεας, Παχύ έντερο, Αγγεία, Τραύμα, Μαστός." }
@@ -1038,6 +1150,122 @@
             </div>
             ${fmtAbbrFooter(abbrs)}
           </div>`;
+
+        // NEW Sequential Blocks Renderer (AP01..AP06 and future PROMPT_2_ANTIGRAVITY chapters!)
+        if (it.blocks && it.blocks.length) {
+          const RISK_MAP = { hi: "danger", mid: "warn", lo: "ok" };
+          const eyebrow = it.kicker || `${sp.label.toUpperCase()} · ${it.organ.toUpperCase()} · ΣΥΣΤΗΜΑ ${String(it.order || 0).padStart(2, "0")}`;
+          const heroTags = (it.tags && it.tags.length ? it.tags : [it.tag]).map(t => `<span class="hero-tag">${escapeHtml(t)}</span>`).join("");
+
+          let introHtml = "";
+          if (Array.isArray(it.intro) && it.intro.length) {
+            introHtml = `<h3 class="sec-title">1. Εισαγωγή</h3><div class="intro-grid">` +
+              it.intro.map(card => `<div class="intro-card"><h4>${escapeHtml(card.title || "")}</h4><div>${card.html || ""}</div></div>`).join("") +
+              `</div>`;
+          }
+
+          let photoIdx = 0;
+          const blocksHtml = it.blocks.map(b => {
+            if (b.type === "heading") {
+              return `<h3 class="sec-title">${b.number ? escapeHtml(b.number) + ". " : ""}${escapeHtml(b.text || "")}</h3>`;
+            }
+            if (b.type === "subheading") {
+              return `<h4 class="blk-sub">${escapeHtml(b.text || "")}</h4>`;
+            }
+            if (b.type === "paragraph") {
+              return `<div class="blk-para">${b.html || ""}</div>`;
+            }
+            if (b.type === "table") {
+              const rws = (b.rows || []).map((r, ri) => ({
+                cells: Array.isArray(r) ? r : (r.cells || []),
+                level: RISK_MAP[(b.risk && b.risk[ri]) || (r && r.risk)] || "info"
+              }));
+              if (b.head && rws.length) {
+                return renderTableBlock(b.head, rws, b.title || b.caption || it.title, b.abbreviations);
+              }
+              if (b.image) {
+                return `<div class="pdf-figure"><img src="${escapeHtml(b.image)}" alt="${escapeHtml(b.title || "")}" loading="lazy" /><div class="pdf-fig-cap">${escapeHtml(b.title || "")} <span class="zoom-hint" onclick="openZoom('${escapeAttr(b.image)}')"><i class="fa-solid fa-magnifying-glass-plus"></i> Ζουμ</span></div></div>`;
+              }
+              return b.tableHtml || "";
+            }
+            if (b.type === "algorithm" || b.type === "chart") {
+              if (!b.image) return "";
+              return `<div class="pdf-figure"><img src="${escapeHtml(b.image)}" alt="${escapeHtml(b.caption || "")}" loading="lazy" /><div class="pdf-fig-cap">${b.caption || ""} <span class="zoom-hint" onclick="openZoom('${escapeAttr(b.image)}')"><i class="fa-solid fa-magnifying-glass-plus"></i> Ζουμ</span></div></div>`;
+            }
+            if (b.type === "redFlags") {
+              return `<div class="red-flags-box"><div class="red-flags-title"><i class="fa-solid fa-triangle-exclamation"></i> ${escapeHtml(b.title || "⚠ RED FLAGS — ΣΗΜΕΙΑ ΚΙΝΔΥΝΟΥ")}</div>${b.html || ""}</div>`;
+            }
+            if (b.type === "keyPoints") {
+              return `<div class="pearl"><div class="pearl-title"><i class="fa-solid fa-lightbulb"></i> ${escapeHtml(b.title || "ΚΛΙΝΙΚΑ ΣΗΜΕΙΑ-ΚΛΕΙΔΙΑ")}</div>${b.html || ""}</div>`;
+            }
+            if (b.type === "photo") {
+              const slot = PHOTO_SLOTS[b.code];
+              if (!slot || !slot.file) return "";
+              photoIdx++;
+              const w = slot.width ? `style="max-width:${Number(slot.width)}%;"` : "";
+              const panelsHtml = (slot.panels && slot.panels.length)
+                ? `<ul class="photo-slot-panels">${slot.panels.map(p => `<li><span class="photo-slot-badge">${escapeHtml(p.label)}</span><span>${p.html || escapeHtml(p.text || "")}</span></li>`).join("")}</ul>`
+                : "";
+              const srcHtml = slot.sourceHint
+                ? `<div class="photo-slot-src"><strong>Πηγή:</strong> ${escapeHtml(slot.sourceHint)} — <span style="color:#b91c1c;">© του εκδότη — μόνο για προσωπική μελέτη</span></div>`
+                : "";
+              return `
+                <div class="photo-slot-card" ${w}>
+                  <div class="photo-slot-imgwrap">
+                    <img src="${escapeHtml(slot.file)}" alt="${escapeHtml(slot.title || "")}" loading="lazy" onerror="this.closest('.photo-slot-card').style.display='none'" />
+                  </div>
+                  <div class="photo-slot-body">
+                    <div class="photo-slot-title">Εικόνα ${photoIdx}. ${escapeHtml(slot.title || "")} <span class="zoom-hint" onclick="openZoom('${escapeAttr(slot.file)}')"><i class="fa-solid fa-magnifying-glass-plus"></i> Ζουμ</span></div>
+                    ${slot.analysis ? `<div>${slot.analysis}</div>` : ""}
+                    ${panelsHtml}
+                    ${srcHtml}
+                  </div>
+                </div>`;
+            }
+            return "";
+          }).join("");
+
+          const VER_LABELS = { ok: ["Επιβεβαιώθηκε", "ver-ok"], fix: ["Διορθώθηκε", "ver-fix"], note: ["Επισήμανση", "ver-note"], add: ["Συμπληρώθηκε", "ver-add"] };
+          const verHtml = (it.verification && it.verification.length)
+            ? `<h3 class="sec-title">Έλεγχος της πληροφορίας</h3><table class="ver-table"><tbody>` +
+              it.verification.map(v => {
+                const [lbl, cls] = VER_LABELS[v.type] || ["Σημείωση", "ver-note"];
+                return `<tr><td style="width:140px;"><span class="ver-badge ${cls}">${lbl}</span></td><td>${v.text}</td></tr>`;
+              }).join("") + `</tbody></table>`
+            : "";
+          const abbrHtml = (it.abbreviations && it.abbreviations.length)
+            ? `<h3 class="sec-title">Συντομογραφίες</h3><div class="abbr-grid">` +
+              it.abbreviations.map(a => `<div class="abbr-row"><span class="abbr-key" style="color:#0f766e;">${escapeHtml(a.abbr)}</span><span>${escapeHtml(a.full)}</span></div>`).join("") +
+              `</div>`
+            : "";
+          const srcHtml = (it.sources && it.sources.length)
+            ? `<h3 class="sec-title">Πηγές ελέγχου</h3><ol class="src-list">${it.sources.map(s => `<li>${escapeHtml(s)}</li>`).join("")}</ol>`
+            : "";
+          const pdfBtn = it.pdf ? `<a class="btn-pdf-dl" href="pdf/${escapeHtml(it.pdf)}" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf"></i> Λήψη PDF</a>` : "";
+
+          contentEl.innerHTML = `
+            <button class="btn-back" onclick="goOrgan('${escapeAttr(it.organ)}')"><i class="fa-solid fa-arrow-left"></i> Πίσω στο: ${escapeHtml(it.organ)}</button>
+            <article class="pdf-sheet">
+              <div class="pdf-hero">
+                <div class="pdf-eyebrow">${escapeHtml(eyebrow)}</div>
+                <h2>${escapeHtml(it.title)}</h2>
+                <p class="en-sub">${escapeHtml(it.subtitle)}</p>
+                <div class="hero-tags">${heroTags}</div>
+              </div>
+              <div class="glance-box">
+                <div class="glance-label">Με μια ματιά</div>
+                ${it.summary}
+              </div>
+              ${introHtml}
+              ${blocksHtml}
+              ${verHtml}
+              ${abbrHtml}
+              ${srcHtml}
+              ${pdfBtn}
+            </article>
+          `;
+          return;
+        }
 
         // Eyebrow & Hero tags
         const isTechItem = getKind(it) === "technique";
