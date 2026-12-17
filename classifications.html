@@ -1262,13 +1262,11 @@
               photoIdx++;
               const w = slot.width ? `style="max-width:${Number(slot.width)}%;"` : "";
               const fmtPanelBody = (raw) => {
-                // Split multi-sentence text into clean readable paragraphs and highlight -> arrow chains in green bold italic
+                // Split multi-sentence text into clean readable paragraphs; keep text dark slate and style only → arrows cleanly
                 const s = String(raw || "").trim();
                 const parts = s.split(/(?<=[.!;·])\s+(?=[Α-ΩA-Z0-9])/);
                 return parts.map(pt => {
-                  const styled = pt.includes("→")
-                    ? pt.replace(/([^.!;]*→[^.!;]*)/g, '<span class="arrow-hi">$1</span>')
-                    : pt;
+                  const styled = pt.replace(/→/g, '<span class="arrow-hi">→</span>');
                   return `<p>${styled}</p>`;
                 }).join("");
               };
