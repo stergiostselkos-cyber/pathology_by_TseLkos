@@ -261,22 +261,24 @@
     }
 
     .glance-box {
-      background: var(--mint-bg);
-      border: 1px solid var(--mint-border);
-      border-left: 4px solid var(--teal);
+      background: #e2f5ee;
+      border: 1px solid #a7dfd0;
+      border-left: 5px solid #0f766e;
       border-radius: 10px;
-      padding: 14px 18px;
+      padding: 15px 18px;
       margin-bottom: 24px;
       font-size: 14.5px;
       line-height: 1.55;
-      color: #134e4a;
+      color: #0f3d3a;
+      text-align: justify;
     }
+    .glance-box ul, .glance-box ol { margin: 5px 0; padding-left: 16px; }
     .glance-label {
-      font-size: 11px;
+      font-size: 11.5px;
       font-weight: 800;
       letter-spacing: 0.08em;
       text-transform: uppercase;
-      color: var(--teal);
+      color: #0f766e;
       margin-bottom: 5px;
     }
 
@@ -296,29 +298,35 @@
       margin: 28px 0 10px;
     }
 
-    /* 2x2 Intro Grid */
+    /* 1-column Stacked Intro Cards with crisp grey border & justified text */
     .intro-grid {
       display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 12px;
-      margin-bottom: 10px;
+      grid-template-columns: 1fr;
+      gap: 14px;
+      margin-bottom: 14px;
     }
-    @media (max-width: 680px) { .intro-grid { grid-template-columns: 1fr; } }
     .intro-card {
-      background: #fff;
-      border: 1px solid #d9e4e8;
+      background: #f8fafc;
+      border: 1.5px solid #cbd5e1;
       border-radius: 10px;
-      padding: 14px 16px;
-      font-size: 13.5px;
-      line-height: 1.5;
+      padding: 15px 20px;
+      font-size: 14.5px;
+      line-height: 1.55;
       color: #1e293b;
+      text-align: justify;
+      box-shadow: 0 2px 8px -4px rgba(15,23,42,0.08);
     }
     .intro-card h4 {
-      margin: 0 0 6px;
-      font-size: 13.5px;
+      margin: 0 0 7px;
+      font-size: 14.5px;
       font-weight: 800;
-      color: var(--teal-dark);
+      color: #0f766e;
     }
+    .intro-card ul, .intro-card ol, .pearl ul, .pearl ol, .red-flags-box ul, .red-flags-box ol {
+      margin: 4px 0;
+      padding-left: 16px;
+    }
+    .intro-card li, .pearl li, .red-flags-box li { margin: 3px 0; }
 
     /* Exact PDF Royal-Blue Tables with generous spacing */
     .tbl-wrap {
@@ -343,23 +351,29 @@
     .abbr-grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 8px 28px;
-      margin: 8px 0 18px;
-      font-size: 13px;
-      line-height: 1.48;
+      gap: 6px 28px;
+      margin: 8px 0 20px;
+      font-size: 12.4px;
+      line-height: 1.45;
       color: #334155;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 12px 16px;
     }
     @media (max-width: 680px) { .abbr-grid { grid-template-columns: 1fr; } }
     .abbr-row {
       display: flex;
-      gap: 12px;
+      align-items: baseline;
+      gap: 10px;
       padding: 4px 0;
-      border-bottom: 1px dashed #e2e8f0;
+      border-bottom: 1px dashed #cbd5e1;
+      text-align: left;
     }
     .abbr-key {
-      min-width: 78px;
+      min-width: 82px;
       font-weight: 800;
-      color: #0f172a;
+      color: #0f766e;
       flex-shrink: 0;
     }
     .cl { margin: 2px 0; line-height: 1.45; }
@@ -412,9 +426,9 @@
     tbody td:last-child { border-right: none; }
     tbody tr { background: #ffffff; }
     tbody tr:nth-child(even) td { background: #f8fafc; }
-    tbody tr.lvl-danger td { background: #fef2f2 !important; }
-    tbody tr.lvl-warn td { background: #fffbeb !important; }
-    tbody tr.lvl-ok td { background: #f0fdf4 !important; }
+    tbody tr.lvl-danger td { background: #fee2e2 !important; }
+    tbody tr.lvl-warn td { background: #fef3c7 !important; }
+    tbody tr.lvl-ok td { background: #dcfce7 !important; }
     tbody td:first-child,
     tbody tr:nth-child(even) td:first-child,
     tbody tr.lvl-danger td:first-child,
@@ -429,28 +443,33 @@
       min-width: 110px;
     }
 
-    /* Inline Full-Width Figure (CHART / DIAG only!) */
+    /* Inline Full-Width Figure (CHART / DIAG) — uniform container & readable caption */
     .pdf-figure {
-      margin: 16px 0 18px;
-      padding: 14px;
-      border: 1px solid #dce6e9;
+      width: 100%;
+      max-width: 760px;
+      margin: 20px auto 26px;
+      padding: 16px;
+      border: 1.5px solid #94a3b8;
       border-radius: 12px;
       background: #fff;
       text-align: center;
+      box-shadow: 0 6px 18px -10px rgba(15,23,42,0.16);
     }
     .pdf-figure img {
       max-width: 100%;
-      max-height: 520px;
+      max-height: 460px;
       object-fit: contain;
       cursor: zoom-in;
       border-radius: 6px;
     }
     .pdf-fig-cap {
-      margin-top: 10px;
-      font-size: 13px;
+      margin-top: 12px;
+      padding-top: 10px;
+      border-top: 1px dashed #cbd5e1;
+      font-size: 13.5px;
       color: #334155;
-      text-align: left;
-      line-height: 1.45;
+      text-align: justify;
+      line-height: 1.52;
     }
 
     /* .cb bullet items inside rich HTML tables (TECH_* & future rich items) */
@@ -566,16 +585,18 @@
     }
     .tech-photo-src a:hover { text-decoration: underline; }
 
-    /* Key Clinical Points (Exact par/style.css .pearl) */
+    /* Key Clinical Points (Clear warm yellow + teal border & title) */
     .pearl {
       margin: 22px 0 18px;
-      background: #fefce8;
-      border: 1px solid #fde68a;
-      border-radius: 8px;
-      padding: 13px 16px;
+      background: #fef9db;
+      border: 1.5px solid #fcd34d;
+      border-left: 5px solid #0f766e;
+      border-radius: 10px;
+      padding: 14px 18px;
       font-size: 14px;
       color: #0f172a;
-      line-height: 1.5;
+      line-height: 1.55;
+      text-align: justify;
     }
     .pearl-title {
       font-size: 12.5px;
@@ -676,8 +697,14 @@
       text-align: justify;
       margin: 0 0 14px;
     }
-    .blk-para ul, .blk-para ol { margin: 6px 0 10px 22px; padding: 0; }
-    .blk-para li { margin: 4px 0; }
+    .blk-para ul, .blk-para ol { margin: 4px 0 8px; padding-left: 16px; }
+    .blk-para li { margin: 3px 0; }
+    .tbl-legend {
+      display: flex; flex-wrap: wrap; gap: 14px; align-items: center;
+      font-size: 12px; color: #334155; margin: 6px 2px 0;
+    }
+    .tbl-legend span { display: inline-flex; align-items: center; gap: 5px; font-weight: 600; }
+    .tbl-legend i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; border: 1px solid rgba(15,23,42,0.25); }
     .red-flags-box {
       margin: 22px 0 18px;
       background: #fef9c3;
@@ -698,33 +725,36 @@
       margin-bottom: 8px;
     }
     .photo-slot-card {
-      margin: 18px auto 24px;
+      width: 100%;
+      max-width: 760px;
+      margin: 20px auto 26px;
       background: #ffffff;
-      border: 1px solid #cbd5e1;
+      border: 1.5px solid #94a3b8;
       border-radius: 12px;
       overflow: hidden;
-      box-shadow: 0 6px 18px -10px rgba(15,23,42,0.16);
+      box-shadow: 0 6px 20px -8px rgba(15,23,42,0.18);
     }
     .photo-slot-imgwrap {
       background: #f8fafc;
-      padding: 12px;
+      padding: 14px;
       text-align: center;
-      border-bottom: 1px solid #e2e8f0;
+      border-bottom: 1.5px solid #cbd5e1;
     }
     .photo-slot-imgwrap img {
       max-width: 100%;
-      max-height: 520px;
+      max-height: 440px;
       object-fit: contain;
       cursor: zoom-in;
       border-radius: 6px;
     }
     .photo-slot-body {
-      padding: 14px 18px 16px;
+      padding: 15px 18px 16px;
       background: #f8fbfa;
-      border-left: 4.5px solid #0d9488;
+      border-left: 5px solid #0d9488;
       font-size: 14px;
-      line-height: 1.52;
+      line-height: 1.55;
       color: #1e293b;
+      text-align: justify;
       display: flex;
       flex-direction: column;
       gap: 9px;
@@ -815,9 +845,9 @@
     }
     #med-zoom-modal .med-zoom-custom-wrap tbody tr { background-color: #ffffff !important; }
     #med-zoom-modal .med-zoom-custom-wrap tbody tr:nth-child(even) td:not(:first-child) { background-color: #f8fafc !important; }
-    #med-zoom-modal .med-zoom-custom-wrap tbody tr.lvl-danger td:not(:first-child) { background-color: #fef2f2 !important; }
-    #med-zoom-modal .med-zoom-custom-wrap tbody tr.lvl-warn td:not(:first-child) { background-color: #fffbeb !important; }
-    #med-zoom-modal .med-zoom-custom-wrap tbody tr.lvl-ok td:not(:first-child) { background-color: #f0fdf4 !important; }
+    #med-zoom-modal .med-zoom-custom-wrap tbody tr.lvl-danger td:not(:first-child) { background-color: #fee2e2 !important; }
+    #med-zoom-modal .med-zoom-custom-wrap tbody tr.lvl-warn td:not(:first-child) { background-color: #fef3c7 !important; }
+    #med-zoom-modal .med-zoom-custom-wrap tbody tr.lvl-ok td:not(:first-child) { background-color: #dcfce7 !important; }
   </style>
 </head>
 <body>
@@ -1139,7 +1169,12 @@
             abbrs.map(a => `<strong>${escapeHtml(a.abbr)}:</strong> ${escapeHtml(a.full)}`).join(" · ") +
             `</div>`;
         };
-        const renderTableBlock = (cols, rws, tblTitle, abbrs) => `
+        const renderTableBlock = (cols, rws, tblTitle, abbrs) => {
+          const hasRisk = rws.some(r => r.level === "ok" || r.level === "warn" || r.level === "danger");
+          const legHtml = hasRisk
+            ? `<div class="tbl-legend"><span><i style="background:#dcfce7;"></i> Χαμηλός κίνδυνος</span><span><i style="background:#fef3c7;"></i> Ενδιάμεσος κίνδυνος</span><span><i style="background:#fee2e2;"></i> Υψηλός κίνδυνος</span></div>`
+            : "";
+          return `
           <div class="tbl-block">
             <div class="tbl-caption">${escapeHtml(tblTitle || it.title)} <span class="zoom-hint" onclick="openTableZoom(this.parentElement.nextElementSibling)"><i class="fa-solid fa-magnifying-glass-plus"></i> Ζουμ πίνακα</span></div>
             <div class="tbl-wrap" title="Κλικ για HD ζουμ πίνακα">
@@ -1148,8 +1183,10 @@
                 <tbody>${rws.map(r => `<tr class="lvl-${r.level || 'info'}">` + r.cells.map(c => `<td>${cellFmt(c)}</td>`).join("") + `</tr>`).join("")}</tbody>
               </table>
             </div>
+            ${legHtml}
             ${fmtAbbrFooter(abbrs)}
           </div>`;
+        };
 
         // NEW Sequential Blocks Renderer (AP01..AP06 and future PROMPT_2_ANTIGRAVITY chapters!)
         if (it.blocks && it.blocks.length) {
@@ -1210,7 +1247,7 @@
                 ? `<div class="photo-slot-src"><strong>Πηγή:</strong> ${escapeHtml(slot.sourceHint)} — <span style="color:#b91c1c;">© του εκδότη — μόνο για προσωπική μελέτη</span></div>`
                 : "";
               return `
-                <div class="photo-slot-card" ${w}>
+                <div class="photo-slot-card">
                   <div class="photo-slot-imgwrap">
                     <img src="${escapeHtml(slot.file)}" alt="${escapeHtml(slot.title || "")}" loading="lazy" onerror="this.closest('.photo-slot-card').style.display='none'" />
                   </div>
@@ -1235,7 +1272,7 @@
             : "";
           const abbrHtml = (it.abbreviations && it.abbreviations.length)
             ? `<h3 class="sec-title">Συντομογραφίες</h3><div class="abbr-grid">` +
-              it.abbreviations.map(a => `<div class="abbr-row"><span class="abbr-key" style="color:#0f766e;">${escapeHtml(a.abbr)}</span><span>${escapeHtml(a.full)}</span></div>`).join("") +
+              it.abbreviations.map(a => `<div class="abbr-row"><span class="abbr-key">${escapeHtml(a.abbr)}:</span><span>${escapeHtml(a.full)}</span></div>`).join("") +
               `</div>`
             : "";
           const srcHtml = (it.sources && it.sources.length)
