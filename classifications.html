@@ -946,7 +946,7 @@
   </div>
 
   <script src="SURGERY/image_zoom_viewer.js?v=2"></script>
-  <script src="stomachos_data.js?v=265"></script>
+  <script src="stomachos_data.js?v=278"></script>
   <script>
     const PHOTO_SLOTS = (typeof stomachosPhotoSlots !== "undefined") ? stomachosPhotoSlots : {};
     const DATA = (typeof stomachosData !== "undefined" && Array.isArray(stomachosData))
@@ -1284,6 +1284,7 @@
                   <div class="photo-slot-body">
                     <div class="photo-slot-title">Εικόνα ${photoIdx}. ${escapeHtml(slot.title || "")} <span class="zoom-hint" onclick="openZoom('${escapeAttr(slot.file)}')"><i class="fa-solid fa-magnifying-glass-plus"></i> Ζουμ</span></div>
                     ${slot.analysis ? `<div>${slot.analysis}</div>` : ""}
+                    ${slot.extraHtml || ""}
                     ${panelsHtml}
                     ${srcHtml}
                   </div>
