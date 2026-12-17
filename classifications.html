@@ -799,6 +799,31 @@
       background: #0f766e; color: #fff; text-decoration: none; font-weight: 700; font-size: 13.5px;
     }
     .btn-pdf-dl:hover { background: #0f5f58; }
+    .btn-top-inline {
+      display: inline-flex; align-items: center; gap: 6px;
+      font-size: 12px; font-weight: 700; color: #0f766e;
+      background: #e6f7f5; border: 1px solid #99e2d8; border-radius: 999px;
+      padding: 4px 12px; cursor: pointer; margin: 10px 0 4px;
+      transition: background .15s;
+    }
+    .btn-top-inline:hover { background: #ccfbf1; }
+    .sec-title-row {
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+      margin: 28px 0 13px; padding-bottom: 7px; border-bottom: 2.5px solid #7cd4c8;
+    }
+    .sec-title-row h3 {
+      font-size: 19px; font-weight: 800; color: var(--ink); margin: 0; letter-spacing: -0.01em;
+    }
+    #btnScrollTop {
+      position: fixed; bottom: 22px; right: 22px; z-index: 900;
+      display: none; align-items: center; gap: 7px;
+      padding: 10px 16px; border-radius: 999px; border: none;
+      background: #0f766e; color: #fff; font-size: 13px; font-weight: 700;
+      box-shadow: 0 8px 22px rgba(15,23,42,0.28); cursor: pointer;
+      transition: transform .15s, background .15s;
+    }
+    #btnScrollTop.show { display: inline-flex; }
+    #btnScrollTop:hover { background: #0f5f58; transform: translateY(-2px); }
 
     /* Preserve exact PDF royal-blue table colors & layout inside the HD Zoom Inspector (#id beats external CSS!) */
     #med-zoom-modal .med-zoom-custom-wrap {
@@ -945,6 +970,10 @@
     <div class="lightbox-inner" id="lightboxInner"></div>
   </div>
 
+  <button id="btnScrollTop" type="button" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="Επιστροφή στην αρχή της σελίδας">
+    <i class="fa-solid fa-arrow-up"></i> Κορυφή
+  </button>
+
   <script src="SURGERY/image_zoom_viewer.js?v=2"></script>
   <script src="stomachos_data.js?v=278"></script>
   <script>
@@ -1065,7 +1094,12 @@
         if (state.organ && !DATA.some(x => x.specialty === "surgery" && getKind(x) === state.kind && x.organ === state.organ)) {
           state.organ = null;
         }
-        render();
+        window.addEventListener("scroll", () => {
+      const btn = document.getElementById("btnScrollTop");
+      if (btn) btn.classList.toggle("show", window.scrollY > 300);
+    }, { passive: true });
+
+    render();
       });
     });
 
@@ -1127,7 +1161,12 @@
     function goItem(id) {
       const it = DATA.find(x => x.id === id);
       if (it) { state.spec = it.specialty; state.kind = getKind(it); state.organ = it.organ; state.disease = getDisease(it); state.itemId = id; state.query = ""; searchEl.value = ""; }
-      render();
+      window.addEventListener("scroll", () => {
+      const btn = document.getElementById("btnScrollTop");
+      if (btn) btn.classList.toggle("show", window.scrollY > 300);
+    }, { passive: true });
+
+    render();
       window.scrollTo({ top: 0, behavior: "smooth" });
     }
 
@@ -1225,7 +1264,7 @@
           let photoIdx = 0;
           const blocksHtml = it.blocks.map(b => {
             if (b.type === "heading") {
-              return `<h3 class="sec-title">${b.number ? escapeHtml(b.number) + ". " : ""}${escapeHtml(b.text || "")}</h3>`;
+              return `<div class="sec-title-row"><h3>${b.number ? escapeHtml(b.number) + ". " : ""}${escapeHtml(b.text || "")}</h3><button type="button" class="btn-top-inline" onclick="window.scrollTo({top:0,behavior:'smooth'})"><i class="fa-solid fa-arrow-up"></i> Αρχή σελίδας</button></div>`;
             }
             if (b.type === "subheading") {
               return `<h4 class="blk-sub">${escapeHtml(b.text || "")}</h4>`;
@@ -1310,6 +1349,7 @@
             ? `<h3 class="sec-title">Πηγές ελέγχου</h3><ol class="src-list">${it.sources.map(s => `<li>${escapeHtml(s)}</li>`).join("")}</ol>`
             : "";
           const pdfBtn = it.pdf ? `<a class="btn-pdf-dl" href="pdf/${escapeHtml(it.pdf)}" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf"></i> Λήψη PDF</a>` : "";
+          const bottomActions = `<div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:18px;">${pdfBtn}<button type="button" class="btn-top-inline" style="margin:0;padding:10px 18px;font-size:13.5px;" onclick="window.scrollTo({top:0,behavior:'smooth'})"><i class="fa-solid fa-arrow-up"></i> Επιστροφή στην αρχή της σελίδας</button></div>`;
 
           contentEl.innerHTML = `
             <button class="btn-back" onclick="goOrgan('${escapeAttr(it.organ)}')"><i class="fa-solid fa-arrow-left"></i> Πίσω στο: ${escapeHtml(it.organ)}</button>
@@ -1329,7 +1369,7 @@
               ${verHtml}
               ${abbrHtml}
               ${srcHtml}
-              ${pdfBtn}
+              ${bottomActions}
             </article>
           `;
           return;
@@ -1578,6 +1618,11 @@
         </button>
       `;
     }
+
+    window.addEventListener("scroll", () => {
+      const btn = document.getElementById("btnScrollTop");
+      if (btn) btn.classList.toggle("show", window.scrollY > 300);
+    }, { passive: true });
 
     render();
   </script>
