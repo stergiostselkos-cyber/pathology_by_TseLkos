@@ -766,22 +766,29 @@
       gap: 9px;
     }
     .photo-slot-title { font-weight: 800; color: #0f3d3a; font-size: 14.5px; }
-    .photo-slot-panels { list-style: none; margin: 4px 0 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
-    .photo-slot-panels li { display: flex; gap: 12px; align-items: stretch; font-size: 13.5px; background: #fff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 8px 10px; }
-    .photo-slot-panels li span:last-child { flex: 1; text-align: justify; line-height: 1.5; }
+    .photo-slot-panels { list-style: none; margin: 6px 0 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+    .photo-slot-panels li {
+      display: flex; flex-direction: column; gap: 7px;
+      background: #ffffff; border: 1.5px solid #cbd5e1; border-radius: 10px; padding: 13px 16px;
+      font-size: 14px; line-height: 1.58; color: #1e293b;
+      box-shadow: 0 2px 6px -3px rgba(15,23,42,0.08);
+    }
     .photo-slot-badge {
-      display: inline-flex; align-items: center; justify-content: center;
-      width: 44px; min-width: 44px; border-radius: 6px;
-      padding: 4px 6px; white-space: normal; text-align: center; line-height: 1.3;
-      background: #0f766e; color: #fff; font-size: 12px; font-weight: 700;
-      flex-shrink: 0;
+      display: inline-block; align-self: flex-start;
+      border-radius: 6px; padding: 4px 11px;
+      background: #0f766e; color: #fff; font-size: 12.5px; font-weight: 700;
+      line-height: 1.35;
     }
-    .photo-slot-panels.wide .photo-slot-badge {
-      width: 185px; min-width: 185px; padding: 6px 10px; font-size: 12px;
+    .photo-slot-panel-text {
+      text-align: justify;
+      line-height: 1.6;
     }
-    @media (max-width: 600px) {
-      .photo-slot-panels li { flex-direction: column; gap: 6px; }
-      .photo-slot-panels.wide .photo-slot-badge { width: 100%; min-width: 0; }
+    .photo-slot-panel-text p { margin: 0 0 7px; }
+    .photo-slot-panel-text p:last-child { margin-bottom: 0; }
+    .arrow-hi {
+      color: #0f766e;
+      font-weight: 700;
+      font-style: italic;
     }
     .photo-slot-src {
       font-size: 12px; color: #475569; padding-top: 6px; border-top: 1px dashed #cbd5e1;
@@ -1254,9 +1261,19 @@
               if (!slot || !slot.file) return "";
               photoIdx++;
               const w = slot.width ? `style="max-width:${Number(slot.width)}%;"` : "";
-              const hasWideLbl = (slot.panels || []).some(p => String(p.label || "").length > 5);
+              const fmtPanelBody = (raw) => {
+                // Split multi-sentence text into clean readable paragraphs and highlight -> arrow chains in green bold italic
+                const s = String(raw || "").trim();
+                const parts = s.split(/(?<=[.!;·])\s+(?=[Α-ΩA-Z0-9])/);
+                return parts.map(pt => {
+                  const styled = pt.includes("→")
+                    ? pt.replace(/([^.!;]*→[^.!;]*)/g, '<span class="arrow-hi">$1</span>')
+                    : pt;
+                  return `<p>${styled}</p>`;
+                }).join("");
+              };
               const panelsHtml = (slot.panels && slot.panels.length)
-                ? `<ul class="photo-slot-panels${hasWideLbl ? ' wide' : ''}">${slot.panels.map(p => `<li><span class="photo-slot-badge">${escapeHtml(p.label)}</span><span>${p.html || escapeHtml(p.text || "")}</span></li>`).join("")}</ul>`
+                ? `<ul class="photo-slot-panels">${slot.panels.map(p => `<li><span class="photo-slot-badge">${escapeHtml(p.label)}</span><div class="photo-slot-panel-text">${fmtPanelBody(p.html || escapeHtml(p.text || ""))}</div></li>`).join("")}</ul>`
                 : "";
               const srcHtml = slot.sourceHint
                 ? `<div class="photo-slot-src"><strong>Πηγή:</strong> ${escapeHtml(slot.sourceHint)} — <span style="color:#b91c1c;">© του εκδότη — μόνο για προσωπική μελέτη</span></div>`
