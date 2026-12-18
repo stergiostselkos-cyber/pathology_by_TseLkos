@@ -6757,23 +6757,24 @@ const stomachosPhotoSlots = {
  "AP03_IMG_04": {
   "code": "AP03_IMG_04",
   "section": "AP03",
-  "title": "Αιμορραγούν έλκος δωδεκαδακτύλου στην ενδοσκόπηση.",
-  "analysis": "Άφθονο, ζωηρό ερυθρό αίμα ρέει στο δεξιό-κάτω τεταρτημόριο του αυλού. Στο κέντρο–δεξιά φαίνεται βαθύς, ακανόνιστος κρατήρας έλκους με οιδηματώδη χείλη και ορατό αγγείο/θρόμβο στη βάση του — εύρημα που προσθέτει <b>+2 βαθμούς</b> στα στίγματα του Rockall. Στο άνω μισό διακρίνεται μεταλλικό ενδοσκοπικό εργαλείο που πλησιάζει για αιμόσταση.",
+  "title": "Γαστρική αγγειοδυσπλασία (αγγειεκτασία) στην ενδοσκόπηση.",
+  "analysis": "Πολλαπλές ερυθρές, επίπεδες ή ελαφρώς επηρμένες αγγειακές βλάβες στον γαστρικό βλεννογόνο (διάταση τριχοειδών/φλεβιδίων), συχνή αιτία χρόνιας ή οξείας αιμορραγίας ανώτερου πεπτικού σε ηλικιωμένους ή ασθενείς με νεφρική νόσο (αξιολογείται στην κλίμακα Rockall ως μη κιρσική πηγή αιμορραγίας).",
   "panels": [],
   "find": "Εικόνα Βιβλίου 4: Cameron JL, Cameron AM. Current Surgical Therapy, 14th Edition (2023), Part 1 — FIG. 6 («Bleeding duodenal ulcer», Courtesy Dr. Gregory Ginsberg).",
   "keywords": [
    "bleeding duodenal ulcer",
    "Ginsberg"
   ],
-  "sourceHint": "Cameron Current Surgical Therapy 14th, FIG. 6",
+  "sourceHint": "Gastroenterological Endoscopy (2010), Part 2 — Fig. 43.54 (σελ. 531)",
   "file": "images/AP03_IMG_04.jpg",
-  "width": 60
+  "width": 60,
+  "sourceUrl": ""
  },
  "AP03_IMG_05": {
   "code": "AP03_IMG_05",
   "section": "AP03",
-  "title": "Διαστρωμάτωση κινδύνου στην αιμορραγία ανώτερου πεπτικού (πλαίσιο).",
-  "analysis": "Συνοψίζει πρακτικά τις κατηγορίες βαθμολόγησης του Glasgow-Blatchford και του Rockall και τα ποσοστά θνητότητας αναφοράς του Rockall: <b>0–1 βαθμοί = 0%</b>, <b>5 βαθμοί = 10%</b>, <b>8+ βαθμοί = 40%</b>.",
+  "title": "Εκτεταμένο οισοφαγικό έλκος καλυμμένο με αιματικό θρόμβο (ενδοσκόπηση).",
+  "analysis": "Βαθιά εξέλκωση του κατώτερου οισοφάγου με προσκολλημένο σκούρο θρόμβο αίματος και βλεννογονική φλεγμονή (τραυματισμός από ρινογαστρικό σωλήνα ή βαριά οισοφαγίτιδα) — παράδειγμα μη ελκωτικής/οισοφαγικής εστίας UGIB υψηλού κινδύνου επαναιμορραγίας κατά Rockall.",
   "panels": [],
   "find": "Εικόνα Βιβλίου 4 (συνέχεια): Cameron JL, Cameron AM. Current Surgical Therapy, 14th Edition (2023), Part 1 — BOX 2 («Risk Stratification for Upper Gastrointestinal Bleeding»), καθώς και TABLE 4 (σελ. 84).",
   "keywords": [
@@ -6781,9 +6782,10 @@ const stomachosPhotoSlots = {
    "upper gastrointestinal bleeding",
    "Glasgow-Blatchford"
   ],
-  "sourceHint": "Cameron Current Surgical Therapy 14th, BOX 2",
+  "sourceHint": "Gastroenterological Endoscopy (2010), Part 2 — Fig. 42.11 (σελ. 495)",
   "file": "images/AP03_IMG_05.jpg",
-  "width": 60
+  "width": 60,
+  "sourceUrl": ""
  },
  "AP03_IMG_06": {
   "code": "AP03_IMG_06",
@@ -6813,12 +6815,16 @@ const stomachosPhotoSlots = {
  "AP04_IMG_01": {
   "code": "AP04_IMG_01",
   "section": "AP04",
-  "title": "Αιμορραγούν έλκος δωδεκαδακτύλου στην ενδοσκόπηση.",
-  "analysis": "Το τελικό ενδοσκοπικό εύρημα ενός ασθενούς υψηλού κινδύνου στη διαλογή με τον GBS (δείκτης Glasgow-Blatchford, Glasgow-Blatchford score).",
+  "title": "Μαζική αιμορραγία ανώτερου πεπτικού από έλκος βολβού δωδεκαδακτύλου (ενδοσκόπηση).",
+  "analysis": "Ενδοσκοπική τεκμηρίωση της σοβαρής αιμορραγίας (ενδείξεις επείγουσας ενδοσκόπησης σε υψηλό σκορ Glasgow-Blatchford): άφθονο πηγμένο αίμα στον γαστρικό θόλο και ενεργός/πρόσφατη εστία στον βολβό.",
   "panels": [
    {
-    "label": "Ενδοσκοπική εικόνα",
-    "html": "Δεξιά και κάτω άφθονη ροή ζωηρού, νωπού κόκκινου αίματος πάνω στον βλεννογόνο του δωδεκαδακτύλου. Στο κέντρο-δεξιά βαθύς, ακανόνιστος κρατήρας έλκους στο εγγύς δωδεκαδάκτυλο, με επηρμένα, οιδηματώδη χείλη και ορατό αγγείο/θρόμβο στη βάση. Εγκάρσια στο πάνω μισό του αυλού περνούν τα δύο λεπτά μεταλλικά σύρματα ενδοσκοπικού εργαλείου που πλησιάζει για αιμόσταση."
+    "label": "Εικόνα A — Θόλος στομάχου",
+    "html": "Μεγάλη ποσότητα σκοτεινού πηγμένου αίματος (λευκό βέλος) στον θόλο του στομάχου κατά την επείγουσα γαστροσκόπηση."
+   },
+   {
+    "label": "Εικόνα B — Βολβός δωδεκαδακτύλου",
+    "html": "Εκτεταμένη εξέρυθρη, οιδηματώδης βλάβη με πρόσφατη αιμορραγική διήθηση (λευκό βέλος) στον βολβό του δωδεκαδακτύλου."
    }
   ],
   "find": "Εικόνα Βιβλίου 1: Cameron JL, Cameron AM. Current Surgical Therapy, 14th Edition (2023), Part 1 — FIG. 6 («Bleeding duodenal ulcer», Courtesy Dr. Gregory Ginsberg) & BOX 2 («Risk Stratification for Upper Gastrointestinal Bleeding»).",
@@ -6826,19 +6832,24 @@ const stomachosPhotoSlots = {
    "bleeding duodenal ulcer",
    "Ginsberg"
   ],
-  "sourceHint": "Cameron Current Surgical Therapy 14th, FIG. 6",
+  "sourceHint": "PubMed Central · PMC11570892 (Fig. 1)",
   "file": "images/AP04_IMG_01.jpg",
-  "width": 46
+  "width": 46,
+  "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11570892/"
  },
  "AP04_IMG_02": {
   "code": "AP04_IMG_02",
   "section": "AP04",
-  "title": "Διαστρωμάτωση κινδύνου στην αιμορραγία ανώτερου πεπτικού (πλαίσιο).",
-  "analysis": "Κλινικός οδηγός τσέπης με τα 8 κριτήρια του GBS (δείκτης Glasgow-Blatchford, Glasgow-Blatchford score) και τα εύρη βαθμών τους: αυξημένη ουρία 2–6, χαμηλή Hb (αιμοσφαιρίνη) 1–6, χαμηλή ΑΠ (αρτηριακή πίεση) 1–3, αυξημένες σφύξεις 1, μέλαινα 1, συγκοπή 2, ηπατική νόσος 2, καρδιακή ανεπάρκεια 2.",
+  "title": "Ψηφιακή αφαιρετική αγγειογραφία (DSA) γαστροδωδεκαδακτυλικής αρτηρίας και εμβολισμός.",
+  "analysis": "Όταν η ενδοσκοπική αιμόσταση αποτυγχάνει σε υψηλού κινδύνου αιμορραγία (GBS ≥ 6–12, αιμοδυναμική αστάθεια), η επεμβατική ακτινολογία εντοπίζει την εστία στη γαστροδωδεκαδακτυλική αρτηρία (GDA) και διενεργεί εκλεκτικό αρτηριακό εμβολισμό (TAE).",
   "panels": [
    {
-    "label": "Υποσημείωση-κλειδί",
-    "html": "«0 βαθμοί = εξωνοσοκομειακή διαχείριση· ≥ 6 βαθμοί = 50% ανάγκη ενδοσκοπικής αιμοστατικής θεραπείας»."
+    "label": "Εικόνα A (αριστερά) — Προ εμβολισμού",
+    "html": "Εκλεκτική αγγειογραφία της γαστροδωδεκαδακτυλικής αρτηρίας που αναδεικνύει παθολογική αγγειακή βλάβη / εξαγγείωση (λευκό βέλος)."
+   },
+   {
+    "label": "Εικόνα A (δεξιά) — Μετά τον εμβολισμό",
+    "html": "Ανάπτυξη μικροσπειραμάτων (coils, λευκό βέλος) με πλήρη διακοπή της αιμορραγικής ροής."
    }
   ],
   "find": "Εικόνα Βιβλίου 1: Cameron JL, Cameron AM. Current Surgical Therapy, 14th Edition (2023), Part 1 — FIG. 6 («Bleeding duodenal ulcer», Courtesy Dr. Gregory Ginsberg) & BOX 2 («Risk Stratification for Upper Gastrointestinal Bleeding»).",
@@ -6846,9 +6857,10 @@ const stomachosPhotoSlots = {
    "Risk Stratification for Upper Gastrointestinal Bleeding",
    "Glasgow-Blatchford"
   ],
-  "sourceHint": "Cameron Current Surgical Therapy 14th, BOX 2",
+  "sourceHint": "PubMed Central · PMC11570892 (Fig. 3)",
   "file": "images/AP04_IMG_02.jpg",
-  "width": 46
+  "width": 46,
+  "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11570892/"
  },
  "AP04_IMG_03": {
   "code": "AP04_IMG_03",
@@ -6968,20 +6980,20 @@ const stomachosPhotoSlots = {
  "AP05_IMG_01": {
   "code": "AP05_IMG_01",
   "section": "AP05",
-  "title": "Κλίμακες κινδύνου στο αιμορραγούν πεπτικό έλκος: Rockall και AIMS65 (δείκτης AIMS65, Albumin, INR, Mental status, Systolic BP, age ≥ 65).",
-  "analysis": "Ενιαίος διμερής πίνακας (με γαλαζοπράσινη κεφαλίδα) με δύο από τα βασικά συστήματα διαστρωμάτωσης.",
+  "title": "Οισοφαγικοί και γαστρικοί κιρσοί και ενδοσκοπική απολίνωση με ελαστικούς δακτυλίους (EVL).",
+  "analysis": "Κλινικές ενδοσκοπικές όψεις κιρσορραγίας σε πυλαία υπέρταση (βασική αιτία υψηλής θνητότητας στο σκορ AIMS65 λόγω υπολευκωματιναιμίας, ↑ INR και ηπατικής εγκεφαλοπάθειας).",
   "panels": [
    {
-    "label": "Άνω τμήμα — Rockall",
-    "html": "Οι 5 μεταβλητές (ηλικία, καταπληξία, συννοσηρότητα, διάγνωση, μείζονα στίγματα πρόσφατης αιμορραγίας) σε στήλες 0, 1, 2, 3· στη βάση: χαμηλός κίνδυνος ≤ 3, μέτριος 4–7, υψηλός ≥ 8."
+    "label": "Εικόνα A — Οισοφαγικοί κιρσοί",
+    "html": "Διατεταμένες, ελικοειδείς υποβλεννογόνιες φλεβικές στήλες (βέλη) στον κατώτερο οισοφάγο."
    },
    {
-    "label": "Κάτω τμήμα — AIMS65",
-    "html": "Οι 5 μεταβλητές σε 2 στήλες (0 και 1): λευκωματίνη ορού (1η γραμμή) · INR (διεθνής κανονικοποιημένη σχέση, international normalized ratio) &lt; 1,5 (0) έναντι &gt; 1,5 (1) · επίπεδο συνείδησης φυσιολογικό (0) έναντι διαταραγμένου (1) · συστολική ΑΠ (αρτηριακή πίεση) &gt; 90 (0) έναντι ≤ 90 (1) · ηλικία ≤ 65 (0) έναντι &gt; 65 (1). Στη βάση: «Low risk &lt; 2, High risk ≥ 2»."
+    "label": "Εικόνα B — Γαστρικοί κιρσοί",
+    "html": "Μεγάλοι οζώδεις κιρσοί (βέλη) στον θόλο/καρδία του στομάχου κατά την ανάστροφη ενδοσκόπηση."
    },
    {
-    "label": "Παρατήρηση (σφάλμα του βιβλίου)",
-    "html": "Στη γραμμή της λευκωματίνης έχουν τυπωθεί κατά λάθος οι τιμές &lt; 60 και 60–79, αντιγραμμένες από τη γραμμή «Age» του Rockall από πάνω. Το σωστό κριτήριο είναι λευκωματίνη &lt; 3,0 g/dL."
+    "label": "Εικόνα C — Απολίνωση (EVL)",
+    "html": "Περίσφιξη οισοφαγικού κιρσού με ελαστικό δακτύλιο (band ligation, βέλος) μέσω διαφανούς καλύπτρας."
    }
   ],
   "find": "Εικόνα Βιβλίου 1: 2016_Textbook of surgical gastroenterology — PART 1 of 4, Table 4 («Risk scores used for classification of patients with bleeding peptic ulcer»).",
@@ -6991,34 +7003,27 @@ const stomachosPhotoSlots = {
    "AIMS65",
    "Rockall"
   ],
-  "sourceHint": "Textbook of Surgical Gastroenterology 2016, Table 4",
+  "sourceHint": "Davidson’s Principles and Practice of Medicine (22nd ed.), Part 3 — Fig. 23.17 (σελ. 942)",
   "file": "images/AP05_IMG_01.jpg",
-  "width": 80
+  "width": 80,
+  "sourceUrl": ""
  },
  "AP05_IMG_02": {
   "code": "AP05_IMG_02",
   "section": "AP05",
-  "title": "Αίτια της οξείας αιμορραγίας ανώτερου πεπτικού.",
-  "analysis": "Έγχρωμο ανατομικό διάγραμμα (οισοφάγος, στόμαχος, δωδεκαδάκτυλο έως τη νήστιδα και οπίσθιο ενδαγγειακό αορτικό μόσχευμα) με 8 κίτρινα πλαίσια συχνότητας.",
-  "panels": [
-   {
-    "label": "Αριστερή στήλη (από πάνω προς τα κάτω)",
-    "html": "Οισοφαγίτιδα (10%, συνήθως με διαφραγματοκήλη· η γραμμή δείχνει τον άπω οισοφάγο) · πεπτικό έλκος (35%–50%, από ΜΣΑΦ [μη στεροειδή αντιφλεγμονώδη φάρμακα] και H. pylori [ελικοβακτηρίδιο του πυλωρού, Helicobacter pylori]· δύο στρογγυλοί κρατήρες στο δωδεκαδάκτυλο) · αγγειακές δυσπλασίες (5%, μικροί κυανοί αστερίσκοι στον στόμαχο και στη 2η–3η μοίρα του δωδεκαδακτύλου) · αορτοδωδεκαδακτυλικό συρίγγιο (0,2%, από αορτικό μόσχευμα πίσω από την οριζόντια μοίρα)."
-   },
-   {
-    "label": "Δεξιά στήλη (από πάνω προς τα κάτω)",
-    "html": "Κιρσοί (2%–9%, από ηπατική νόσο ή θρόμβωση της πυλαίας· διατεταμένες φλεβικές σπείρες στον κατώτερο οισοφάγο) — η κατεξοχήν αιτία που ενεργοποιεί τα κριτήρια λευκωματίνη, INR (διεθνής κανονικοποιημένη σχέση, international normalized ratio) και επίπεδο συνείδησης του AIMS65 (δείκτης AIMS65, Albumin, INR, Mental status, Systolic BP, age ≥ 65) · ρήξη Mallory–Weiss (5%, από έντονο έμετο· γραμμοειδής ρήξη στη GEJ [γαστροοισοφαγική συμβολή, gastroesophageal junction]) · καρκίνος στομάχου ή οισοφάγου (2%, εξελκωμένη μάζα στο σώμα) · γαστρικές διαβρώσεις (10%–20%, από ΜΣΑΦ και αλκοόλ)."
-   }
-  ],
+  "title": "Διασφαγιτιδική ενδοηπατική πυλαιοσυστηματική αναστόμωση (TIPSS) — ακτινοσκόπηση.",
+  "analysis": "Επεμβατική ακτινολογική διάσωση σε ανθεκτική κιρσορραγία (αποτυχία φαρμακευτικής + ενδοσκοπικής αγωγής): τοποθέτηση μεταλλικής ενδοπρόθεσης (stent) μεταξύ πυλαίας φλέβας (PV) και ηπατικής φλέβας (HV) προς την κάτω κοίλη φλέβα (IVC) για άμεση αποσυμφόρηση της πυλαίας πίεσης.",
+  "panels": [],
   "find": "Εικόνα Βιβλίου 2: Davidson’s Principles and Practice of Medicine (2014), PART 2A — Κεφάλαιο 22, Figure 22.18 («Causes of acute upper gastrointestinal haemorrhage»).",
   "keywords": [
    "Causes of acute upper gastrointestinal haemorrhage",
    "varices",
    "peptic ulcer"
   ],
-  "sourceHint": "Davidson’s Principles and Practice of Medicine 2014, Figure 22.18",
+  "sourceHint": "Davidson’s Principles and Practice of Medicine (22nd ed.), Part 3 — Fig. 23.22 (σελ. 948)",
   "file": "images/AP05_IMG_02.jpg",
-  "width": 80
+  "width": 80,
+  "sourceUrl": ""
  },
  "AP05_IMG_03": {
   "code": "AP05_IMG_03",
@@ -7053,27 +7058,19 @@ const stomachosPhotoSlots = {
  "AP05_IMG_04": {
   "code": "AP05_IMG_04",
   "section": "AP05",
-  "title": "Αρχική εκτίμηση της οξείας γαστρεντερικής αιμορραγίας (διάγραμμα ροής).",
-  "analysis": "Ξεκινά από τα πλαίσια «Acute GI (γαστρεντερικός, gastrointestinal) hemorrhage → NGT with lavage» (ρινογαστρικός σωλήνας με έκπλυση).",
-  "panels": [
-   {
-    "label": "Αριστερός βραχίονας — υποψία UGIB",
-    "html": "Καθαρό ή αιματηρό υγρό → «αιμοδυναμικά ασταθής παρά την αναζωογόνηση;» (στον AIMS65 [δείκτης AIMS65, Albumin, INR, Mental status, Systolic BP, age ≥ 65] αντιστοιχεί η ΣΑΠ [συστολική αρτηριακή πίεση] ≤ 90 mmHg). <b>Όχι:</b> EGD (οισοφαγογαστροδωδεκαδακτυλοσκόπηση, esophagogastroduodenoscopy) εντός 24 ωρών (εντός 12 ωρών σε υψηλό κίνδυνο). <b>Ναι:</b> «στίγματα ή ιστορικό κίρρωσης/κιρσών;» (εδώ βοηθούν η λευκωματίνη, το INR [διεθνής κανονικοποιημένη σχέση, international normalized ratio] και το επίπεδο συνείδησης) → ναι: μπαλόνι ως γέφυρα και επείγουσα TIPS (διασφαγιτιδική ενδοηπατική πυλαιοσυστηματική αναστόμωση, transjugular intrahepatic portosystemic shunt) · όχι: χειρουργείο με διεγχειρητική αγγειογραφία."
-   },
-   {
-    "label": "Δεξιός βραχίονας — υποψία κατώτερης αιμορραγίας",
-    "html": "Χολώδες υγρό → σταθερός: προετοιμασία εντέρου και κολονοσκόπηση · ασταθής: αξονική αγγειογραφία και, αν δεν είναι διαγνωστική, ενδοσκόπηση με κάψουλα, εντεροσκόπηση, σπινθηρογράφημα ή χειρουργείο."
-   }
-  ],
+  "title": "Επιπωματισμός με σωλήνα Sengstaken–Blakemore σε μαζική κιρσορραγία.",
+  "analysis": "Προσωρινό μέτρο διάσωσης («γέφυρα» έως το TIPSS) σε καταπληξία από ανεξέλεγκτη κιρσορραγία: φούσκωμα του γαστρικού μπαλονιού με 200–250 mL αέρα, ήπια έλξη προς τη γαστροοισοφαγική συμβολή και χωριστοί αυλοί αναρρόφησης γαστρικού και οισοφαγικού περιεχομένου.",
+  "panels": [],
   "find": "Εικόνα Βιβλίου 4: Sabiston Textbook of Surgery, 21st Edition (2022), PART 3 — Κεφάλαιο 47 («Acute Gastrointestinal Hemorrhage»), Fig. 47.2 («Acute GI hemorrhage → NGT with lavage»).",
   "keywords": [
    "Acute GI hemorrhage",
    "NGT with lavage",
    "emergent TIPS"
   ],
-  "sourceHint": "Sabiston Textbook of Surgery 21st, Fig. 47.2",
+  "sourceHint": "Davidson’s Principles and Practice of Medicine (22nd ed.), Part 3 — Fig. 23.21 (σελ. 947)",
   "file": "images/AP05_IMG_04.jpg",
-  "width": 80
+  "width": 80,
+  "sourceUrl": ""
  },
  "AP05_IMG_05": {
   "code": "AP05_IMG_05",
@@ -7151,31 +7148,19 @@ const stomachosPhotoSlots = {
  "AP06_IMG_04": {
   "code": "AP06_IMG_04",
   "section": "AP06",
-  "title": "Αλγόριθμος αντιμετώπισης της διάτρησης δωδεκαδακτυλικού έλκους.",
-  "analysis": "Η κλινική διακλάδωση αμέσως μετά την εκτίμηση του ασθενούς με διάτρηση.",
-  "panels": [
-   {
-    "label": "Κορυφή",
-    "html": "PERFORATED DUODENAL ULCER."
-   },
-   {
-    "label": "Αριστερός βραχίονας — χειρουργική οδός",
-    "html": "Περιτονίτιδα ή/και συστηματική σήψη (αντιστοιχούν σε Boey ≥ 1 λόγω καταπληξίας ή καθυστέρησης), ή γενικευμένη περιτονίτιδα με καρδιαγγειακή σταθερότητα → ανοικτός ή λαπαροσκοπικός έλεγχος → εμβάλωμα επιπλόου (Graham). Στη βάση οι ενδείξεις για προσθήκη εκλεκτικής τοιχωματικής βαγοτομής (PCV [βαγοτομή τοιχωματικών κυττάρων, parietal cell vagotomy]) ή άλλης οριστικής επέμβασης (χρόνιο έλκος, αποτυχία θεραπείας H. pylori [ελικοβακτηρίδιο του πυλωρού, Helicobacter pylori], μη συμμόρφωση, ηλικία &lt; 40 ετών) — μόνο σε ασθενείς χαμηλού κινδύνου (Boey 0)."
-   },
-   {
-    "label": "Δεξιός βραχίονας — επιλεκτική συντηρητική οδός (Taylor/Wangensteen)",
-    "html": "Μόνο εντοπισμένος πόνος χωρίς γενικευμένη περιτονίτιδα → ακτινογραφία με υδατοδιαλυτό σκιαγραφικό από τον ρινογαστρικό σωλήνα. Μη περιχαρακωμένη διάτρηση ή ηλικία &gt; 70 ετών → χειρουργική σύγκλειση. Περιχαρακωμένη/αυτοσφραγισμένη διάτρηση και ηλικία &lt; 70 (ουσιαστικά σταθερός Boey 0) → συντηρητικά: IV υγρά, IV αντιβιοτικά, ρινογαστρικός σωλήνας, PPI (αναστολείς της αντλίας πρωτονίων, proton pump inhibitors), εκρίζωση H. pylori."
-   }
-  ],
+  "title": "Σημείο Rigler (διπλού τοιχώματος) σε ύπτια ακτινογραφία κοιλίας από διάτρηση έλκους.",
+  "analysis": "Όταν υπάρχει μεγάλο πνευμοπεριτόναιο σε ύπτιο ασθενή, ο ελεύθερος ενδοπεριτοναϊκός αέρας περιβάλλει την εξωτερική επιφάνεια της εντερικής έλικας ενώ ο ενδοαυλικός αέρας σκιαγραφεί την εσωτερική, καθιστώντας ευκρινές το τοίχωμα του εντέρου και από τις δύο πλευρές (λευκά βέλη).",
+  "panels": [],
   "find": "Εικόνα Βιβλίου 2: Fischer’s Mastery of Surgery, 6th Edition (2012), Part 3 — Fig. 1 («Algorithm for management of perforated duodenal ulcer»).",
   "keywords": [
    "Algorithm for management of perforated duodenal ulcer",
    "omental patch",
    "contained perforation"
   ],
-  "sourceHint": "Fischer’s Mastery of Surgery 6th, Fig. 1",
+  "sourceHint": "Learning Radiology (5th ed.) — Fig. 15.7 (σελ. 164)",
   "file": "images/AP06_IMG_04.jpg",
-  "width": 80
+  "width": 80,
+  "sourceUrl": ""
  },
  "AP06_IMG_05": {
   "code": "AP06_IMG_05",
@@ -7218,7 +7203,7 @@ const stomachosPhotoSlots = {
   ],
   "sourceHint": "Fischer’s Mastery of Surgery 7th, TABLE 87.1",
   "file": "images/AP06_IMG_06.jpg",
-    "extraHtml": "<div class=\"tbl-block\" style=\"margin:10px 0 4px;\"><div class=\"tbl-caption\" style=\"margin:4px 0 6px;\">Μετάφραση Πίνακα 87.1 (Ελληνική ορολογία) <span class=\"zoom-hint\" onclick=\"openTableZoom(this.parentElement.nextElementSibling)\"><i class=\"fa-solid fa-magnifying-glass-plus\"></i> Ζουμ πίνακα</span></div><div class=\"tbl-wrap\"><table class=\"med-zoomable\" data-title=\"Πίνακας 87.1 — Μετάφραση από Fischer’s Mastery of Surgery 7th\"><thead><tr><th style=\"width:36%;\">Κλινική κατάσταση</th><th>Ενδεικνυόμενη χειρουργική αντιμετώπιση</th></tr></thead><tbody><tr><td>1. Μεγάλη διάτρηση (&gt; 2,0 cm)</td><td>Εμβάλωμα Thal (Εικ. 87.8) ή, σπανιότερα, βαγοτομή, αντρεκτομή και ανακατασκευή κατά Billroth II.</td></tr><tr><td>2. Ταυτόχρονη αιμορραγία &amp; διάτρηση</td><td>Βαγοτομή, εκτομή της διάτρησης, πυλωροπλαστική και αιμόσταση οπίσθιας αιμορραγίας με ραφή σχήματος U (U-stitch).</td></tr><tr><td>3. Χρόνια συμπτώματα έλκους, αρνητικό <i>H. pylori</i></td><td>Σύγκλειση με εμβάλωμα, υπερεκλεκτική βαγοτομή (τοιχωματικών κυττάρων), ή βαγοτομή και πυλωροπλαστική με εκτομή του έλκους.</td></tr><tr><td>4. Εξάρτηση από ΜΣΑΦ (ή μη συμμορφούμενος ασθενής)</td><td>Σύγκλειση με εμβάλωμα, υπερεκλεκτική βαγοτομή (τοιχωματικών κυττάρων), ή βαγοτομή, πυλωροπλαστική και εκτομή του έλκους.</td></tr><tr><td>5. Αποτυχία εκρίζωσης <i>H. pylori</i> ή γνωστός <i>H. pylori</i>-αρνητικός ασθενής</td><td>Σύγκλειση με εμβάλωμα, υπερεκλεκτική βαγοτομή (τοιχωματικών κυττάρων), ή βαγοτομή, πυλωροπλαστική και εκτομή του έλκους.</td></tr><tr><td>6. Προηγούμενες επιπλοκές έλκους</td><td>Σύγκλειση με εμβάλωμα, υπερεκλεκτική βαγοτομή (τοιχωματικών κυττάρων), ή βαγοτομή, πυλωροπλαστική και εκτομή του έλκους.</td></tr></tbody></table></div><div class=\"tbl-abbr\" style=\"font-style:italic;color:#0f766e;\"><strong>Μετάφραση από το βιβλίο:</strong> Fischer’s Mastery of Surgery, 7th Edition — Table 87.1 (Perforated Ulcer Patients Who May Require Procedures Other Than Graham Patch Closure).</div></div>",
+  "extraHtml": "<div class=\"tbl-block\" style=\"margin:10px 0 4px;\"><div class=\"tbl-caption\" style=\"margin:4px 0 6px;\">Μετάφραση Πίνακα 87.1 (Ελληνική ορολογία) <span class=\"zoom-hint\" onclick=\"openTableZoom(this.parentElement.nextElementSibling)\"><i class=\"fa-solid fa-magnifying-glass-plus\"></i> Ζουμ πίνακα</span></div><div class=\"tbl-wrap\"><table class=\"med-zoomable\" data-title=\"Πίνακας 87.1 — Μετάφραση από Fischer’s Mastery of Surgery 7th\"><thead><tr><th style=\"width:36%;\">Κλινική κατάσταση</th><th>Ενδεικνυόμενη χειρουργική αντιμετώπιση</th></tr></thead><tbody><tr><td>1. Μεγάλη διάτρηση (&gt; 2,0 cm)</td><td>Εμβάλωμα Thal (Εικ. 87.8) ή, σπανιότερα, βαγοτομή, αντρεκτομή και ανακατασκευή κατά Billroth II.</td></tr><tr><td>2. Ταυτόχρονη αιμορραγία &amp; διάτρηση</td><td>Βαγοτομή, εκτομή της διάτρησης, πυλωροπλαστική και αιμόσταση οπίσθιας αιμορραγίας με ραφή σχήματος U (U-stitch).</td></tr><tr><td>3. Χρόνια συμπτώματα έλκους, αρνητικό <i>H. pylori</i></td><td>Σύγκλειση με εμβάλωμα, υπερεκλεκτική βαγοτομή (τοιχωματικών κυττάρων), ή βαγοτομή και πυλωροπλαστική με εκτομή του έλκους.</td></tr><tr><td>4. Εξάρτηση από ΜΣΑΦ (ή μη συμμορφούμενος ασθενής)</td><td>Σύγκλειση με εμβάλωμα, υπερεκλεκτική βαγοτομή (τοιχωματικών κυττάρων), ή βαγοτομή, πυλωροπλαστική και εκτομή του έλκους.</td></tr><tr><td>5. Αποτυχία εκρίζωσης <i>H. pylori</i> ή γνωστός <i>H. pylori</i>-αρνητικός ασθενής</td><td>Σύγκλειση με εμβάλωμα, υπερεκλεκτική βαγοτομή (τοιχωματικών κυττάρων), ή βαγοτομή, πυλωροπλαστική και εκτομή του έλκους.</td></tr><tr><td>6. Προηγούμενες επιπλοκές έλκους</td><td>Σύγκλειση με εμβάλωμα, υπερεκλεκτική βαγοτομή (τοιχωματικών κυττάρων), ή βαγοτομή, πυλωροπλαστική και εκτομή του έλκους.</td></tr></tbody></table></div><div class=\"tbl-abbr\" style=\"font-style:italic;color:#0f766e;\"><strong>Μετάφραση από το βιβλίο:</strong> Fischer’s Mastery of Surgery, 7th Edition — Table 87.1 (Perforated Ulcer Patients Who May Require Procedures Other Than Graham Patch Closure).</div></div>",
   "width": 60
  },
  "AP06_IMG_07": {
@@ -7348,20 +7333,24 @@ const stomachosPhotoSlots = {
  "AP07_IMG_04": {
   "code": "AP07_IMG_04",
   "section": "AP07",
-  "title": "Χειρουργική του αδενοκαρκινώματος της γαστροοισοφαγικής συμβολής (πίνακας).",
-  "analysis": "Τέσσερις στήλες (Siewert type, Visceral resection, Lymph node clearance, Approach) με τη χειρουργική αντιστοίχιση κάθε τύπου.",
+  "title": "Αδενοκαρκίνωμα γαστροοισοφαγικής συμβολής (Siewert): αξονική τομογραφία (CT) και ιστολογία.",
+  "analysis": "Πολυεπίπεδη απεικόνιση όγκου της γαστροοισοφαγικής συμβολής (EGJ) που αναδεικνύει την ανατομική έκταση προς τον κατώτερο οισοφάγο και την καρδία (κρίσιμη για τη διάκριση Siewert I–III) σε συνδυασμό με την ιστολογική επιβεβαίωση.",
   "panels": [
    {
-    "label": "Siewert I",
-    "html": "Υφολική οισοφαγεκτομή + γαστρικός σωλήνας· καθαρισμός οπίσθιων μεσοθωρακικών, παρακαρδιακών, ελάσσονος τόξου και αριστερής γαστρικής· δεξιά οπισθοπλάγια θωρακοτομή (ή διαδιαφραγματικά)."
+    "label": "Εικόνα A — Αξονική τομογραφία (axial)",
+    "html": "Εστιακή, ανώμαλη πάχυνση του τοιχώματος στη γαστροοισοφαγική συμβολή."
    },
    {
-    "label": "Siewert II",
-    "html": "Άπω οισοφαγεκτομή + εγγύς/ολική γαστρεκτομή· καθαρισμός παρακαρδιακών, ελάσσονος τόξου, αριστερής γαστρικής, κοιλιακού άξονα, κοινής ηπατικής (τυπική D2) και οπίσθιων μεσοθωρακικών· κατά προτίμηση διαδιαφραγματικά (θωρακοτομή αν η διήθηση του οισοφάγου ξεπερνά τα 1,5–2 cm)."
+    "label": "Εικόνα B — Αξονική με σκιαγραφικό (σήμανση)",
+    "html": "Οριοθέτηση της μάζας της συμβολής (κόκκινη επισήμανση) σε επαφή με τον αριστερό ηπατικό λοβό και την αορτή."
    },
    {
-    "label": "Siewert III",
-    "html": "Άπω οισοφαγεκτομή + ολική γαστρεκτομή· D2 και οπίσθιοι μεσοθωρακικοί· ίδια διακοιλιακή/διαδιαφραγματική προσπέλαση (θωρακοτομή σε εκτεταμένη οισοφαγική διήθηση)."
+    "label": "Εικόνα C — Στεφανιαία ανασύνθεση (coronal)",
+    "html": "Ανάδειξη της επιμήκους επέκτασης του όγκου κατά μήκος του κατώτερου οισοφάγου και του γαστρικού θόλου/καρδίας — καθοριστική για το κριτήριο Siewert."
+   },
+   {
+    "label": "Εικόνα D — Ιστοπαθολογία (H&E)",
+    "html": "Διηθητικό χαμηλής διαφοροποίησης καρκίνωμα της συμβολής."
    }
   ],
   "find": "Εικόνα Βιβλίου 3: 2016_Textbook of surgical gastroenterology, Part 1 — Table 4 («Surgery for adenocarcinoma of the esophagogastric junction»).",
@@ -7370,39 +7359,68 @@ const stomachosPhotoSlots = {
    "Visceral resection",
    "Lymph node clearance"
   ],
-  "sourceHint": "Textbook of Surgical Gastroenterology 2016, Table 4",
+  "sourceHint": "PubMed Central · PMC9453771 (Fig. 1)",
   "file": "images/AP07_IMG_04.jpg",
-  "width": 80
+  "width": 80,
+  "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9453771/"
  },
  "AP07_IMG_05": {
   "code": "AP07_IMG_05",
   "section": "AP07",
-  "title": "Η ταξινόμηση Siewert (πίνακας).",
-  "analysis": "Ο κλασικός ορισμός των τριών τύπων· για τον Τύπο III σημειώνεται ρητά ότι θεωρείται γαστρικός καρκίνος και ακολουθεί τον αλγόριθμο του γαστρικού καρκίνου.",
-  "panels": [],
+  "title": "Προεγχειρητική ογκομέτρηση (GTV) όγκου γαστροοισοφαγικής συμβολής στην αξονική τομογραφία.",
+  "analysis": "Αξονική τομογραφία πυλαίας φάσης για ακριβή μέτρηση των μέγιστων διαμέτρων και του όγκου του όγκου (GTV) στη γαστροοισοφαγική συμβολή προ και μετά νεοεπικουρική θεραπεία (κρίσιμη για τον χειρουργικό σχεδιασμό Siewert II/III).",
+  "panels": [
+   {
+    "label": "Εικόνες A & B — Μέτρηση διαμέτρων",
+    "html": "Αξονική τομή με μέτρηση του μέγιστου πάχους/διαμέτρου της συμβολής (40,79 mm προ θεραπείας vs 31,39 mm μετά θεραπεία)."
+   },
+   {
+    "label": "Εικόνες C & D — Ογκομέτρηση (GTV)",
+    "html": "Τμηματοποίηση της μάζας (πράσινη σκίαση) για ποσοτική εκτίμηση της ανταπόκρισης στη νεοεπικουρική αγωγή."
+   }
+  ],
   "find": "Εικόνα Βιβλίου 4: Cameron JL, Cameron AM. Current Surgical Therapy, 14th Edition (2023), Part 1 — FIG. 1 («Staging of esophageal cancer, AJCC eighth edition», Rice et al., J Thorac Oncol 2017) & Table 1 («Siewert Classification»).",
   "keywords": [
    "Siewert Classification"
   ],
-  "sourceHint": "Cameron Current Surgical Therapy 14th, Table 1",
+  "sourceHint": "PubMed Central · PMC10835430 (Fig. 1)",
   "file": "images/AP07_IMG_05.jpg",
-  "width": 46
+  "width": 46,
+  "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10835430/"
  },
  "AP07_IMG_06": {
   "code": "AP07_IMG_06",
   "section": "AP07",
-  "title": "Σταδιοποίηση του καρκίνου του οισοφάγου, AJCC (Αμερικανική Μικτή Επιτροπή για τον Καρκίνο, American Joint Committee on Cancer) 8η έκδοση.",
-  "analysis": "Οι πίνακες pTNM (παθολογοανατομική σταδιοποίηση TNM) της 8ης έκδοσης για το αδενοκαρκίνωμα του οισοφάγου (ισχύουν για τους Τύπους I και II), με ενσωμάτωση του βαθμού διαφοροποίησης (G1, G2, G3) για την παθολογοανατομική σταδιοποίηση των αρχικών σταδίων (pT1–T2 N0).",
-  "panels": [],
+  "title": "Πολυτροπική σταδιοποίηση όγκου καρδίας / EGJ: ενδοσκόπηση, CT, FDG-PET/CT και λεμφαδένες.",
+  "analysis": "Συνδυασμός τεσσάρων διαγνωστικών μεθόδων σε προχωρημένο όγκο της καρδίας/γαστροοισοφαγικής συμβολής (Borrmann III / Siewert II–III) για πλήρη εκτίμηση T και N σταδίου.",
+  "panels": [
+   {
+    "label": "Εικόνα a — Ανάστροφη ενδοσκόπηση",
+    "html": "Εκτεταμένος ελκωτικός όγκος (Borrmann III) στην καρδιακή μοίρα και το έλασσον τόξο γύρω από το ενδοσκόπιο."
+   },
+   {
+    "label": "Εικόνα b — Αξονική τομογραφία (CT)",
+    "html": "Ανώμαλη πάχυνση του γαστρικού τοιχώματος στην καρδία και το έλασσον τόξο (λευκές κεφαλές βέλους)."
+   },
+   {
+    "label": "Εικόνα c — FDG-PET/CT",
+    "html": "Έντονη παθολογική πρόσληψη 18F-FDG (κόκκινη περιοχή υπερμεταβολισμού) από τον πρωτοπαθή όγκο και περιοχική νόσο."
+   },
+   {
+    "label": "Εικόνα d — CT λεμφαδένων",
+    "html": "Διογκωμένοι περιοχικοί περιγαστρικοί λεμφαδένες (λευκές κεφαλές βέλους) κατά μήκος του ελάσσονος τόξου."
+   }
+  ],
   "find": "Εικόνα Βιβλίου 4: Cameron JL, Cameron AM. Current Surgical Therapy, 14th Edition (2023), Part 1 — FIG. 1 («Staging of esophageal cancer, AJCC eighth edition», Rice et al., J Thorac Oncol 2017) & Table 1 («Siewert Classification»).",
   "keywords": [
    "Staging of esophageal cancer",
    "AJCC eighth edition",
    "Rice"
   ],
-  "sourceHint": "Cameron Current Surgical Therapy 14th, FIG. 1",
+  "sourceHint": "PubMed Central · PMC5789122 (Fig. 1)",
   "file": "images/AP07_IMG_06.jpg",
-  "width": 46
+  "width": 46,
+  "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5789122/"
  },
  "AP08_IMG_01": {
   "code": "AP08_IMG_01",
@@ -7437,18 +7455,9 @@ const stomachosPhotoSlots = {
  "AP08_IMG_02": {
   "code": "AP08_IMG_02",
   "section": "AP08",
-  "title": "Λεμφαδενικοί σταθμοί του στομάχου: περιγαστρικοί (D1, σταθμοί 1–6) και περιοχικοί (D2/D3, σταθμοί 7–16).",
-  "analysis": "Το TNM (όγκος – λεμφαδένες – μεταστάσεις, Tumour – Node – Metastasis) μετρά τον αριθμό των θετικών λεμφαδένων, αλλά η ανατομική χαρτογράφηση των σταθμών είναι αυτή που επιτρέπει την εξαίρεση ≥ 15–16 λεμφαδένων.",
-  "panels": [
-   {
-    "label": "A — περιγαστρικοί σταθμοί 1–6",
-    "html": "Μετωπιαία όψη: 1 δεξιοί παρακαρδιακοί · 2 αριστεροί παρακαρδιακοί · 3 ελάσσονος τόξου · 4sa/4sb/4d μείζονος τόξου · 5 υπερπυλωρικοί · 6 υποπυλωρικοί."
-   },
-   {
-    "label": "B — σταθμοί 7–16",
-    "html": "Με τον στόμαχο ανασηκωμένο: 7 αριστερή γαστρική αρτηρία · 8 κοινή ηπατική · 9 κοιλιακός άξονας · 10 πύλη του σπλήνα · 11 σπληνική αρτηρία · 12 ηπατοδωδεκαδακτυλικός σύνδεσμος · 13–16 οπισθοπαγκρεατικοί, μεσεντέριοι και παρααορτικοί."
-   }
-  ],
+  "title": "Ενδοσκοπικός υπέρηχος (EUS) σε τοπικά προχωρημένο γαστρικό καρκίνο T4 με διήθηση παγκρέατος.",
+  "analysis": "Ενδοϋπερηχογραφική τεκμηρίωση σταδίου T4b (διήθηση παρακείμενου οργάνου κατά TNM 8η έκδ.) και περιτοναϊκής διασποράς: ο υποηχογενής όγκος (Tu) διασπά όλους τους χιτώνες του στομάχου και διηθεί (I) το παρέγχυμα του παγκρέατος (P), με συνοδό ασκίτη (Asc).",
+  "panels": [],
   "find": "Εικόνα Βιβλίου 2: Fischer’s Mastery of Surgery, 7th Edition (2019), Part 7 — Figure 88.2 (A, B) («Lymph node stations including (A) the perigastric, or D1, lymph nodes (stations 1 to 6) and (B) the regional, or D2 and D3, lymph nodes (stations 7 to 16)») & Figure 88.9 (A, B) («The D2 lymphadenectomy»).",
   "keywords": [
    "Lymph node stations",
@@ -7457,37 +7466,39 @@ const stomachosPhotoSlots = {
    "D2",
    "D3"
   ],
-  "sourceHint": "Fischer’s Mastery of Surgery 7th, Figure 88.2",
+  "sourceHint": "Gastroenterological Endoscopy (2010), Part 1 — Fig. 22.34 (σελ. 234)",
   "file": "images/AP08_IMG_02.jpg",
-  "width": 80
+  "width": 80,
+  "sourceUrl": ""
  },
  "AP08_IMG_03": {
   "code": "AP08_IMG_03",
   "section": "AP08",
-  "title": "Η λεμφαδενεκτομή D2.",
-  "analysis": "Με τον στόμαχο ανυψωμένο, η εκτομή των εξωπεριγαστρικών σταθμών κατά μήκος της αριστερής γαστρικής (7), της κοινής ηπατικής (8), του κοιλιακού άξονα (9), της σπληνικής αρτηρίας (11) και του ηπατοδωδεκαδακτυλικού συνδέσμου (12), που εξασφαλίζει τη συγκομιδή ≥ 16 λεμφαδένων.",
+  "title": "Μετάσταση Krukenberg (στάδιο M1 κατά TNM): αξονική τομογραφία πυέλου.",
+  "analysis": "Αξονική τομογραφία πυέλου σε προχωρημένο γαστρικό καρκίνο που αναδεικνύει μεγάλες αμφοτερόπλευρες ωοθηκικές μεταστατικές μάζες (λευκοί αστερίσκοι *) και άφθονο περιτοναϊκό ασκίτη — τυπική διαπεριτοναϊκή («drop») διασπορά σταδίου IV (M1).",
   "panels": [],
   "find": "Εικόνα Βιβλίου 2: Fischer’s Mastery of Surgery, 7th Edition (2019), Part 7 — Figure 88.2 (A, B) («Lymph node stations including (A) the perigastric, or D1, lymph nodes (stations 1 to 6) and (B) the regional, or D2 and D3, lymph nodes (stations 7 to 16)») & Figure 88.9 (A, B) («The D2 lymphadenectomy»).",
   "keywords": [
    "The D2 lymphadenectomy"
   ],
-  "sourceHint": "Fischer’s Mastery of Surgery 7th, Figure 88.9",
+  "sourceHint": "Introduction to Diagnostic Radiology (2014) — Fig. C6.3 (σελ. 272)",
   "file": "images/AP08_IMG_03.jpg",
-  "width": 80
+  "width": 80,
+  "sourceUrl": ""
  },
  "AP08_IMG_04": {
   "code": "AP08_IMG_04",
   "section": "AP08",
-  "title": "Διεγχειρητική απεικόνιση με πράσινο της ινδοκυανίνης (ICG): περιγαστρικοί λεμφαδένες και λεμφαγγεία.",
-  "analysis": "Σύγχρονη διεγχειρητική χαρτογράφηση για καλύτερη λεμφαδενεκτομή και συγκομιδή ≥ 16 λεμφαδένων.",
+  "title": "Ηπατικές μεταστάσεις γαστρικού καρκίνου (στάδιο M1) στην αξονική τομογραφία.",
+  "analysis": "Ενισχυμένη με σκιαγραφικό αξονική τομογραφία άνω κοιλίας που αναδεικνύει πολλαπλές, ασαφώς περιγεγραμμένες υπόπυκνες ηπατικές μεταστατικές εστίες (αιματογενής διασπορά μέσω πυλαίας φλέβας — M1 κατά TNM).",
   "panels": [
    {
-    "label": "a — με γυμνό μάτι",
-    "html": "Λαπαροσκοπική όψη του περιγαστρικού ιστού· το εργαλείο παρασκευής (μαύρο βέλος) πλησιάζει τη λεμφαδενική ζώνη."
+    "label": "Εικόνα a — Αριστερός λοβός (τμήματα II/III)",
+    "html": "Ευμεγέθης, ανομοιογενής υπόπυκνη μεταστατική μάζα (~60 mm) στον αριστερό ηπατικό λοβό."
    },
    {
-    "label": "b, c — απεικόνιση ICG (συστήματα CLARA και SPECTA)",
-    "html": "Σε φθορίζον πεδίο τα λεμφαγγεία και οι περιοχικοί λεμφαδένες φαίνονται ως έντονες, σκούρες/φθορίζουσες δομές (μαύρο βέλος) → διευκολύνεται η πλήρης en bloc αφαίρεση και η ακριβής σταδιοποίηση pN."
+    "label": "Εικόνα b — Δεξιός ηπατικός λοβός",
+    "html": "Πολλαπλές συρρέουσες υπόπυκνες ηπατικές μεταστάσεις στον δεξιό λοβό."
    }
   ],
   "find": "Εικόνα Βιβλίου 3: Atlas of Laparoscopic Gastrectomy for Gastric Cancer (2019) — Fig. 1.25 (a–c) («Intraoperative ICG imaging showing gastric peripheral LNs and lymphangion»).",
@@ -7496,24 +7507,43 @@ const stomachosPhotoSlots = {
    "gastric peripheral LNs",
    "lymphangion"
   ],
-  "sourceHint": "Atlas of Laparoscopic Gastrectomy for Gastric Cancer 2019, Fig. 1.25",
+  "sourceHint": "PubMed Central · PMC7076100 (Fig. 3)",
   "file": "images/AP08_IMG_04.jpg",
-  "width": 80
+  "width": 80,
+  "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7076100/"
  },
  "AP08_IMG_05": {
   "code": "AP08_IMG_05",
   "section": "AP08",
-  "title": "Διάχυτος τύπος γαστρικού αδενοκαρκινώματος με βλεννοπαραγωγά κύτταρα «δίκην σφραγιστήρος δακτυλίου».",
-  "analysis": "Ιστολογική τομή (αιματοξυλίνη–ηωσίνη) με μεμονωμένα κύτταρα signet ring. Εξηγεί γιατί ο διάχυτος τύπος συμπεριφέρεται επιθετικότερα: συχνά χαμηλή ευαισθησία στο PET (τομογραφία εκπομπής ποζιτρονίων)/CT (αξονική τομογραφία, computed tomography), μεγάλη τάση για υποβλεννογόνια διήθηση (όρια εκτομής ≥ 5 cm και ταχεία βιοψία) και συχνότερη περιτοναϊκή διασπορά.",
-  "panels": [],
+  "title": "Σταδιοποίηση N και M στην αξονική τομογραφία & ενδοσκόπηση γαστρικού καρκίνου.",
+  "analysis": "Συσχετισμός της ενδοσκοπικής εικόνας του πρωτοπαθούς όγκου με τη χαρτογράφηση λεμφαδενικών μεταστάσεων (N1–N3 και απομακρυσμένοι M1 λεμφαδένες) στην αξονική τομογραφία.",
+  "panels": [
+   {
+    "label": "Εικόνα A — Ενδοσκόπηση",
+    "html": "Ελκωτικός, διηθητικός όγκος (Borrmann II) στο έλασσον τόξο του άντρου."
+   },
+   {
+    "label": "Εικόνα B — Πρωτοπαθής όγκος (CT)",
+    "html": "Τοιχωματική πάχυνση του γαστρικού άντρου (κίτρινος κύκλος)."
+   },
+   {
+    "label": "Εικόνες C & D — Περιγαστρικοί λεμφαδένες",
+    "html": "Διογκωμένοι περιοχικοί λεμφαδένες (κίτρινοι κύκλοι) στον ελάσσονα επίπλουν και την αριστερή γαστρική αρτηρία."
+   },
+   {
+    "label": "Εικόνες E & F — Παρααορτικοί & βουβωνικοί λεμφαδένες",
+    "html": "Απομακρυσμένη λεμφαδενική διασπορά (στάδιο M1 κατά TNM 8η έκδ.) παρααορτικά (E) και βουβωνικά (F)."
+   }
+  ],
   "find": "Εικόνα Βιβλίου 4: Mayo Clinic Gastroenterology and Hepatology Board Review, 6th Edition — Figure 6.2 («Diffuse Type of Gastric Adenocarcinoma With Mucus-Producing Signet Ring Cells»).",
   "keywords": [
    "Diffuse Type of Gastric Adenocarcinoma",
    "Signet Ring Cells"
   ],
-  "sourceHint": "Mayo Clinic Gastroenterology and Hepatology Board Review 6th, Figure 6.2",
+  "sourceHint": "PubMed Central · PMC12226139 (Fig. 1)",
   "file": "images/AP08_IMG_05.jpg",
-  "width": 60
+  "width": 60,
+  "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12226139/"
  },
  "AP09_IMG_01": {
   "code": "AP09_IMG_01",
@@ -7554,46 +7584,44 @@ const stomachosPhotoSlots = {
  "AP09_IMG_03": {
   "code": "AP09_IMG_03",
   "section": "AP09",
-  "title": "Μακροσκοπική ταξινόμηση Borrmann του γαστρικού καρκίνου.",
-  "analysis": "Σχηματική εγκάρσια διατομή του γαστρικού τοιχώματος (βλεννογόνος, υποβλεννογόνιος, γραμμωτός μυϊκός χιτώνας) με τους τέσσερις μακροσκοπικούς τύπους, που συσχετίζονται με τον τύπο Laurén.",
-  "panels": [
-   {
-    "label": "Type 1 (protruded)",
-    "html": "Εξωφυτική, πολυποειδής μάζα που προβάλλει έντονα στον αυλό — τυπική μακροσκοπική εικόνα του εντερικού τύπου."
-   },
-   {
-    "label": "Type 2 (fungating) και Type 3 (depressed/ulcerating)",
-    "html": "Εξελκωμένες βλάβες με επηρμένα ή διηθητικά χείλη που φτάνουν ως τον μυϊκό χιτώνα."
-   },
-   {
-    "label": "Type 4 (diffusely infiltrating)",
-    "html": "Διάχυτη ενδοτοιχωματική διήθηση (linitis plastica) κατά μήκος του υποβλεννογόνιου και του μυϊκού — η μακροσκοπική έκφραση του διάχυτου τύπου."
-   }
-  ],
+  "title": "Διάχυτη τοιχωματική διήθηση (linitis plastica) στον ενδοσκοπικό υπέρηχο (EUS).",
+  "analysis": "Χαρακτηριστική απεικόνιση του διάχυτου τύπου κατά Lauren: μαζική, διάχυτη πάχυνση ολόκληρου του γαστρικού τοιχώματος (Tu) με απώλεια της φυσιολογικής 5-στιβαδικής διαστρωμάτωσης, στένωση του αυλού (Lu) και παρακείμενο ήπαρ (Liv).",
+  "panels": [],
   "find": "Εικόνα Βιβλίου 2: Sabiston Textbook of Surgery, 21st Edition (2022), Part 3 — Κεφάλαιο 49, FIG. 49.20 («Borrmann pathologic classification of gastric cancer based on gross appearance»).",
   "keywords": [
    "Borrmann pathologic classification",
    "gross appearance"
   ],
-  "sourceHint": "Sabiston Textbook of Surgery 21st, FIG. 49.20",
+  "sourceHint": "Gastroenterological Endoscopy (2010), Part 1 — Fig. 22.35 (σελ. 235)",
   "file": "images/AP09_IMG_03.jpg",
-  "width": 80
+  "width": 80,
+  "sourceUrl": ""
  },
  "AP09_IMG_04": {
   "code": "AP09_IMG_04",
   "section": "AP09",
-  "title": "Γαστρικό αδενοκαρκίνωμα: πολυποειδής μάζα στην αξονική τομογραφία.",
-  "analysis": "Εγκάρσια τομή αξονικής κοιλίας με ενδοφλέβιο και από του στόματος σκιαγραφικό: σαφώς περιγεγραμμένη, στρογγυλή πολυποειδής ενδοαυλική μάζα (μαύρος αστερίσκος) μέσα στον σκιαγραφημένο αυλό — εικόνα που ταιριάζει στον εντερικό τύπο.",
-  "panels": [],
+  "title": "Μακροσκοπικό παρασκεύασμα γαστρεκτομής και ιστολογική διήθηση (κατά Lauren).",
+  "analysis": "Συσχετισμός της χειρουργικής εκτομής περιγεγραμμένου όγκου του άντρου (χαρακτηριστικό συχνότερα του εντερικού τύπου κατά Lauren) με την ιστολογική έκταση διήθησης του τοιχώματος.",
+  "panels": [
+   {
+    "label": "Αριστερά — Μακροσκοπικό παρασκεύασμα",
+    "html": "Παρασκεύασμα γαστρεκτομής με καλά αφοριζόμενο ελκωτικό όγκο 33 × 30 mm στο άντρο (κίτρινο βέλος)."
+   },
+   {
+    "label": "Δεξιά — Ιστοπαθολογία (H&E)",
+    "html": "Τομή πλήρους πάχους που αναδεικνύει το βάθος διήθησης του νεοπλάσματος έως τον υποορογόνιο/μυϊκό χιτώνα (κίτρινο βέλος)."
+   }
+  ],
   "find": "Εικόνα Βιβλίου 3: Introduction to Diagnostic Radiology (2014), Part 1 — Fig. C6.1 («Gastric adenocarcinoma», polypoid mass) & Rapid Review of Radiology, 2nd Ed. (2026), Part 9 («Linitis plastica»).",
   "keywords": [
    "Gastric adenocarcinoma",
    "polypoid mass",
    "CT"
   ],
-  "sourceHint": "Introduction to Diagnostic Radiology 2014, Fig. C6.1",
+  "sourceHint": "PubMed Central · PMC12226139 (Fig. 2)",
   "file": "images/AP09_IMG_04.jpg",
-  "width": 46
+  "width": 46,
+  "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12226139/"
  },
  "AP09_IMG_05": {
   "code": "AP09_IMG_05",
@@ -7613,29 +7641,30 @@ const stomachosPhotoSlots = {
  "AP09_IMG_06": {
   "code": "AP09_IMG_06",
   "section": "AP09",
-  "title": "Αλγόριθμος διάγνωσης, σταδιοποίησης και θεραπείας του γαστρικού καρκίνου.",
-  "analysis": "Από την ενδοσκόπηση με EUS (ενδοσκοπικός υπέρηχος, endoscopic ultrasound) και βιοψία (όπου ορίζεται ο τύπος Laurén) στη θεραπεία.",
+  "title": "Ενδοσκοπική και ιστοπαθολογική διάκριση γαστρικού αδενοκαρκινώματος (Lauren).",
+  "analysis": "Παράδειγμα ενδοσκοπικής μορφολογίας (λευκό φως και χρωμοενδοσκόπηση) σε συνδυασμό με ιστολογικά πρότυπα χαμηλής διαφοροποίησης (διάχυτο/συμπαγές πρότυπο) έναντι αδενικής διαφοροποίησης (εντερικό πρότυπο κατά Lauren).",
   "panels": [
    {
-    "label": "Μετά την αξονική (± PET)",
-    "html": "Το PET (τομογραφία εκπομπής ποζιτρονίων) έχει χαμηλή ευαισθησία στον διάχυτο τύπο."
+    "label": "Εικόνες a & c — Ενδοσκόπηση & χρωμοενδοσκόπηση",
+    "html": "Ελκωτική/επηρμένη βλάβη του ελάσσονος τόξου του σώματος σε λευκό φως (a) και με ινδικοκαρμίνη (c) για ανάδειξη των ορίων."
    },
    {
-    "label": "T1",
-    "html": "EMR (ενδοσκοπική βλεννογονεκτομή, endoscopic mucosal resection · μόνο αν είναι εντερικού τύπου) ή μερική γαστρεκτομή ± βιοψία λεμφαδένα-φρουρού."
+    "label": "Εικόνα b — Χαμηλής διαφοροποίησης πρότυπο (H&E)",
+    "html": "Αθροίσεις άτυπων, μη συνεκτικών καρκινικών κυττάρων χωρίς σχηματισμό αδένων (διάχυτος/συμπαγής φαινότυπος)."
    },
    {
-    "label": "T2–T4 ή N+",
-    "html": "Υποχρεωτική διαγνωστική λαπαροσκόπηση με περιτοναϊκή κυτταρολογία (κρίσιμη στον διάχυτο τύπο, λόγω πρώιμης περιτοναϊκής διασποράς) πριν από την προεγχειρητική ΧΘ (χημειοθεραπεία) και τη γαστρεκτομή."
+    "label": "Εικόνα d — Αδενικό/εντερικό πρότυπο (H&E)",
+    "html": "Καλά σχηματισμένοι νεοπλασματικοί αδενικοί σωληνίσκοι (εντερικός τύπος)."
    }
   ],
   "find": "Εικόνα Βιβλίου 4: Fischer’s Mastery of Surgery, 7th Edition (2019), Part 7 — Figure 88.1 («Algorithm for the diagnosis, staging, and treatment of gastric cancer»).",
   "keywords": [
    "Algorithm for the diagnosis, staging, and treatment of gastric cancer"
   ],
-  "sourceHint": "Fischer’s Mastery of Surgery 7th, Figure 88.1",
+  "sourceHint": "PubMed Central · PMC7076100 (Fig. 1)",
   "file": "images/AP09_IMG_06.jpg",
-  "width": 80
+  "width": 80,
+  "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7076100/"
  },
  "AP10_IMG_01": {
   "code": "AP10_IMG_01",
@@ -7759,17 +7788,18 @@ const stomachosPhotoSlots = {
  "AP10_IMG_07": {
   "code": "AP10_IMG_07",
   "section": "AP10",
-  "title": "Προχωρημένος γαστρικός καρκίνος: ενδοσκοπικές εικόνες τύπων I–III (άτλαντας).",
-  "analysis": "Συμπληρωματικές ενδοσκοπικές εικόνες: πολυποειδείς μάζες τύπου I (Figures 9.28 και 9.30), περιγεγραμμένο έλκος τύπου II (Figure 9.31) και ακανόνιστο διηθητικό έλκος τύπου III (Figure 9.29).",
+  "title": "Μακροσκοπικό παρασκεύασμα προχωρημένου γαστρικού καρκίνου Borrmann τύπου III.",
+  "analysis": "Χειρουργικό παρασκεύασμα ολικής γαστρεκτομής με ευμεγέθη διηθητικό και ελκωτικό όγκο (15 × 8 cm, μαύρο βέλος) χωρίς σαφή αφοριστικά όρια προς τον γύρω βλεννογόνο (λευκό βέλος) — κλασική αδρή εικόνα Borrmann III.",
   "panels": [],
   "find": "Εικόνα Βιβλίου 2: Gastroenterological Endoscopy, 2nd Edition (2010), Part 2 — Κεφάλαιο 43, Fig. 43.87 (Σχηματική ταξινόμηση Borrmann), Fig. 43.88 (Borrmann Type I), Fig. 43.89 (Borrmann Type II), Fig. 43.90 (Borrmann Type III) & Fig. 43.91a–c (Borrmann Type IV — limited & diffuse linitis plastica), και Atlas of Diagnostic Endoscopy, 3rd Ed. (2020) — Figures 9.28–9.31.",
   "keywords": [
    "advanced gastric cancer",
    "Borrmann"
   ],
-  "sourceHint": "Atlas of Diagnostic Endoscopy 3rd, Figures 9.28–9.31",
+  "sourceHint": "PubMed Central · PMC5789122 (Fig. 2)",
   "file": "images/AP10_IMG_07.jpg",
-  "width": 80
+  "width": 80,
+  "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5789122/"
  },
  "AP10_IMG_08": {
   "code": "AP10_IMG_08",
@@ -8047,18 +8077,28 @@ const stomachosPhotoSlots = {
  "AP12_IMG_05": {
   "code": "AP12_IMG_05",
   "section": "AP12",
-  "title": "Ενδοσκοπικός υπερηχογράφος: φυσιολογικός στόμαχος, πρώιμος καρκίνος T1N0 και προχωρημένος T3N1.",
-  "analysis": "Οι 5 εναλλασσόμενες υπερηχογενείς/υποηχογενείς στιβάδες του φυσιολογικού τοιχώματος (A)· πρώιμος καρκίνος T1N0 στις τρεις έσω στιβάδες (βλεννογόνος, υποβλεννογόνιος) με ακέραιη την 4η (μυϊκός χιτώνας) (B)· σε αντιδιαστολή, προχωρημένος T3N1 (C).",
-  "panels": [],
+  "title": "Πρώιμος γαστρικός καρκίνος (EGC): τύπος 0-I (εξέχων) και τύποι 0-IIa + IIb (επιφανειακοί).",
+  "analysis": "Ενδοσκοπική αναγνώριση των μορφολογικών τύπων πρώιμου γαστρικού καρκίνου κατά την Ιαπωνική Εταιρεία Γαστρεντερολογικής Ενδοσκόπησης (JGES / Paris).",
+  "panels": [
+   {
+    "label": "Εικόνα a — Τύπος 0-I (εξέχων/πολυποειδής)",
+    "html": "Πολυποειδής, εξέρυθρη βλάβη που προβάλλει σαφώς εντός του γαστρικού αυλού (ύψος > πάχος κλειστής λαβίδας βιοψίας)."
+   },
+   {
+    "label": "Εικόνα b — Τύποι 0-IIa + IIb (επιφανειακός)",
+    "html": "Ήπια επηρμένη (IIa) και επίπεδη/δυσχρωματική (IIb) βλάβη στο προπυλωρικό άντρο με στικτή ερυθρότητα."
+   }
+  ],
   "find": "Εικόνα Βιβλίου 3: Sabiston Textbook of Surgery, 21st Edition (2022), Part 3 — FIG. 49.23 (A–C) (EUS σταδιοποίηση), FIG. 49.24 («Endoscopic mucosal resection by strip biopsy») & FIG. 49.25 (Ενδοσκοπική υποβλεννογόνια διατομή — ESD).",
   "keywords": [
    "Endoscopic ultrasound",
    "T1N0",
    "T3N1"
   ],
-  "sourceHint": "Sabiston Textbook of Surgery 21st, FIG. 49.23",
+  "sourceHint": "Gastroenterological Endoscopy (2010), Part 2 — Fig. 43.81 (σελ. 542)",
   "file": "images/AP12_IMG_05.jpg",
-  "width": 80
+  "width": 80,
+  "sourceUrl": ""
  },
  "AP12_IMG_06": {
   "code": "AP12_IMG_06",

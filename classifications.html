@@ -1308,7 +1308,9 @@
                 ? `<ul class="photo-slot-panels">${slot.panels.map(p => `<li><span class="photo-slot-badge">${escapeHtml(p.label)}</span><div class="photo-slot-panel-text">${fmtPanelBody(p.html || escapeHtml(p.text || ""))}</div></li>`).join("")}</ul>`
                 : "";
               const srcHtml = slot.sourceHint
-                ? `<div class="photo-slot-src"><strong>Πηγή:</strong> ${escapeHtml(slot.sourceHint)} — <span style="color:#b91c1c;">© του εκδότη — μόνο για προσωπική μελέτη</span></div>`
+                ? (slot.sourceUrl
+                    ? `<div class="photo-slot-src"><strong>Πηγή:</strong> <a href="${escapeAttr(slot.sourceUrl)}" target="_blank" rel="noopener">${escapeHtml(slot.sourceHint)}</a> — <span style="color:#0f766e;">Ανοικτή πρόσβαση (PMC / OpenI)</span></div>`
+                    : `<div class="photo-slot-src"><strong>Πηγή:</strong> ${escapeHtml(slot.sourceHint)} — <span style="color:#b91c1c;">© του εκδότη — μόνο για προσωπική μελέτη</span></div>`)
                 : "";
               return `
                 <div class="photo-slot-card">
