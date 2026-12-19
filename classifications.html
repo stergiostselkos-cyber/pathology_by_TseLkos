@@ -975,11 +975,18 @@
   </button>
 
   <script src="SURGERY/image_zoom_viewer.js?v=2"></script>
-  <script src="stomachos_data.js?v=278"></script>
+  <script src="stomachos_data.js?v=290"></script>
+  <script src="lepto_data.js?v=1"></script>
   <script>
-    const PHOTO_SLOTS = (typeof stomachosPhotoSlots !== "undefined") ? stomachosPhotoSlots : {};
-    const DATA = (typeof stomachosData !== "undefined" && Array.isArray(stomachosData))
-      ? stomachosData.map(ap => ({
+    const PHOTO_SLOTS = Object.assign(
+      {},
+      (typeof stomachosPhotoSlots !== "undefined") ? stomachosPhotoSlots : {},
+      (typeof leptoImages !== "undefined") ? leptoImages : {}
+    );
+    const RAW_DATA = []
+      .concat((typeof stomachosData !== "undefined" && Array.isArray(stomachosData)) ? stomachosData : [])
+      .concat((typeof leptoData !== "undefined" && Array.isArray(leptoData)) ? leptoData : []);
+    const DATA = RAW_DATA.map(ap => ({
           id: ap.id,
           order: ap.order,
           specialty: "surgery",
@@ -999,11 +1006,10 @@
           sources: ap.sources || [],
           pdf: ap.pdf || "",
           richHtml: true
-        }))
-      : [];
+        }));
     const SPECS = {
       pathology: { key: "pathology", label: "Παθολογία", icon: "fa-stethoscope", desc: "Καρδιολογία, Πνευμονολογία, Ηπατολογία, Νεφρολογία, Λοιμωξιολογία, Νευρολογία, Αιματολογία." },
-      surgery:   { key: "surgery",   label: "Χειρουργική", icon: "fa-user-doctor", desc: "Στόμαχος (14), Στόμαχος & Δωδεκαδάκτυλο (7), ΓΕΣ (6) · Επόμενα: Δωδεκαδάκτυλος, Νήστιδα & Ειλεός." }
+      surgery:   { key: "surgery",   label: "Χειρουργική", icon: "fa-user-doctor", desc: "Στόμαχος (14), Στόμαχος & Δωδεκαδάκτυλο (7), ΓΕΣ (6), Δωδεκαδάκτυλος (5) · Επόμενα: Νήστιδα & Ειλεός." }
     };
 
     const state = { spec: null, kind: "classification", organ: null, disease: null, itemId: null, query: "" };
