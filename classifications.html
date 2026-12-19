@@ -985,7 +985,7 @@
           specialty: "surgery",
           organ: "Στόμαχος",
           organIcon: "fa-utensils",
-          disease: (ap.tags && ap.tags[0]) || "Παθήσεις Στομάχου",
+          disease: ap.disease || (ap.tags && ap.tags[0]) || "Παθήσεις Στομάχου",
           title: ap.title,
           subtitle: ap.subtitle || "",
           kicker: ap.kicker || "",
