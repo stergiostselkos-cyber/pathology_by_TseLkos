@@ -6972,7 +6972,7 @@ const stomachosData = [
   ],
   "pdf": "AP12_Parisi_Typos_0_EGC.pdf",
   "disease": "Γαστρικός καρκίνος (Αδενοκαρκίνωμα)",
-  "organ": "ΓΕΣ (Κοινά πεπτικού)"
+  "organ": "ΓΕΣ"
  },
  {
   "id": "AP13",
@@ -7712,7 +7712,7 @@ const stomachosData = [
    "Endoscopic Ultrasound: An Introductory Manual and Atlas, 2η έκδ. Thieme 2011."
   ],
   "disease": "Στρωματικοί όγκοι στομάχου (GIST)",
-  "organ": "ΓΕΣ (Κοινά πεπτικού)"
+  "organ": "ΓΕΣ"
  },
  {
   "id": "AP14",
@@ -8348,7 +8348,7 @@ const stomachosData = [
    "Textbook of Surgical Gastroenterology (Table 4)."
   ],
   "disease": "Γαστρικό λέμφωμα (MALT / DLBCL)",
-  "organ": "ΓΕΣ (Κοινά πεπτικού)"
+  "organ": "ΓΕΣ"
  },
  {
   "id": "AP15",
@@ -11015,7 +11015,7 @@ const stomachosData = [
    "Gastroenterological Endoscopy, 2η έκδ. Thieme 2010, κεφ. 56."
   ],
   "disease": "Καυστικές βλάβες & στενώσεις στομάχου",
-  "organ": "ΓΕΣ (Κοινά πεπτικού)"
+  "organ": "ΓΕΣ"
  },
  {
   "id": "AP20",
@@ -13624,7 +13624,7 @@ const stomachosData = [
    "Fischer’s Mastery of Surgery, 7η έκδ. 2019, κεφ. 94."
   ],
   "disease": "Στρωματικοί όγκοι στομάχου (GIST)",
-  "organ": "ΓΕΣ (Κοινά πεπτικού)"
+  "organ": "ΓΕΣ"
  },
  {
   "id": "AP25",
@@ -14320,7 +14320,7 @@ const stomachosData = [
    "Endoscopic Ultrasound: An Introductory Manual and Atlas, 2011."
   ],
   "disease": "Νευροενδοκρινείς όγκοι στομάχου (NET)",
-  "organ": "ΓΕΣ (Κοινά πεπτικού)"
+  "organ": "ΓΕΣ"
  },
  {
   "id": "AP26",
