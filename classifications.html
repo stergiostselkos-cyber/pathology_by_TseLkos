@@ -983,7 +983,7 @@
           id: ap.id,
           order: ap.order,
           specialty: "surgery",
-          organ: "Στόμαχος & Δωδεκαδάκτυλο",
+          organ: "Στόμαχος",
           organIcon: "fa-utensils",
           disease: (ap.tags && ap.tags[0]) || "Παθήσεις Στομάχου",
           title: ap.title,
@@ -1003,7 +1003,7 @@
       : [];
     const SPECS = {
       pathology: { key: "pathology", label: "Παθολογία", icon: "fa-stethoscope", desc: "Καρδιολογία, Πνευμονολογία, Ηπατολογία, Νεφρολογία, Λοιμωξιολογία, Νευρολογία, Αιματολογία." },
-      surgery:   { key: "surgery",   label: "Χειρουργική", icon: "fa-user-doctor", desc: "Στόμαχος & Δωδεκαδάκτυλο (22 + 14 τεχν.), Λεπτό έντερο (20), Ήπαρ/Χοληφόρα, Πάγκρεας, Παχύ έντερο, Αγγεία, Τραύμα, Μαστός." }
+      surgery:   { key: "surgery",   label: "Χειρουργική", icon: "fa-user-doctor", desc: "Στόμαχος (27 ενότητες), Λεπτό έντερο (επόμενη κατηγορία), Ήπαρ/Χοληφόρα, Πάγκρεας, Παχύ έντερο, Αγγεία, Τραύμα, Μαστός." }
     };
 
     const state = { spec: null, kind: "classification", organ: null, disease: null, itemId: null, query: "" };
