@@ -983,7 +983,7 @@
           id: ap.id,
           order: ap.order,
           specialty: "surgery",
-          organ: "Στόμαχος",
+          organ: ap.organ || "Στόμαχος",
           organIcon: "fa-utensils",
           disease: ap.disease || (ap.tags && ap.tags[0]) || "Παθήσεις Στομάχου",
           title: ap.title,

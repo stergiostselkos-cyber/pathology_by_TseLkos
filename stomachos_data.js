@@ -580,7 +580,8 @@ const stomachosData = [
    "Dixon MF, Genta RM, Yardley JH, Correa P. Classification and grading of gastritis: the updated Sydney System. Am J Surg Pathol 1996;20:1161–81."
   ],
   "pdf": "AP01_Johnson_Gastriko_Elkos.pdf",
-  "disease": "Καλοήθες γαστρικό έλκος"
+  "disease": "Καλοήθες γαστρικό έλκος",
+  "organ": "Στόμαχος"
  },
  {
   "id": "AP02",
@@ -1169,7 +1170,8 @@ const stomachosData = [
    "Ralston SH, et al. Davidson’s Principles and Practice of Medicine, 22η έκδ. Elsevier 2014, κεφ. 22."
   ],
   "pdf": "AP02_Forrest_Aimorragoun_Elkos.pdf",
-  "disease": "Αιμορραγία ανώτερου πεπτικού"
+  "disease": "Αιμορραγία ανώτερου πεπτικού",
+  "organ": "Στόμαχος & Δωδεκαδάκτυλο"
  },
  {
   "id": "AP03",
@@ -1789,7 +1791,8 @@ const stomachosData = [
    "Huether SE, McCance KL. Understanding Pathophysiology, 5η έκδ. Elsevier 2012, κεφ. 34."
   ],
   "pdf": "AP03_Rockall_Risk_Score.pdf",
-  "disease": "Αιμορραγία ανώτερου πεπτικού"
+  "disease": "Αιμορραγία ανώτερου πεπτικού",
+  "organ": "Στόμαχος & Δωδεκαδάκτυλο"
  },
  {
   "id": "AP04",
@@ -2476,7 +2479,8 @@ const stomachosData = [
    "Townsend CM, et al. Sabiston Textbook of Surgery, 21η έκδ. Elsevier 2022, κεφ. 47."
   ],
   "pdf": "AP04_Glasgow_Blatchford_GBS.pdf",
-  "disease": "Αιμορραγία ανώτερου πεπτικού"
+  "disease": "Αιμορραγία ανώτερου πεπτικού",
+  "organ": "Στόμαχος & Δωδεκαδάκτυλο"
  },
  {
   "id": "AP05",
@@ -2985,7 +2989,8 @@ const stomachosData = [
    "Cameron JL, Cameron AM. Current Surgical Therapy, 14η έκδ. Elsevier 2023 — Upper gastrointestinal bleeding."
   ],
   "pdf": "AP05_AIMS65.pdf",
-  "disease": "Αιμορραγία ανώτερου πεπτικού"
+  "disease": "Αιμορραγία ανώτερου πεπτικού",
+  "organ": "Στόμαχος & Δωδεκαδάκτυλο"
  },
  {
   "id": "AP06",
@@ -3460,7 +3465,8 @@ const stomachosData = [
    "An Internist’s Illustrated Guide to Gastrointestinal Surgery. Humana Press 2003."
   ],
   "pdf": "AP06_Boey_Diatrisi_Elkous.pdf",
-  "disease": "Διάτρηση πεπτικού έλκους"
+  "disease": "Διάτρηση πεπτικού έλκους",
+  "organ": "Στόμαχος & Δωδεκαδάκτυλο"
  },
  {
   "id": "AP07",
@@ -4052,7 +4058,8 @@ const stomachosData = [
    "Cameron JL, Cameron AM. Current Surgical Therapy, 14η έκδ. Elsevier 2023."
   ],
   "pdf": "AP07_Siewert_Stein_GEJ.pdf",
-  "disease": "Καρκίνος γαστροοισοφαγικής συμβολής"
+  "disease": "Καρκίνος γαστροοισοφαγικής συμβολής",
+  "organ": "Στόμαχος"
  },
  {
   "id": "AP08",
@@ -4685,7 +4692,8 @@ const stomachosData = [
    "Mayo Clinic Gastroenterology and Hepatology Board Review, 6η έκδ., κεφ. 6."
   ],
   "pdf": "AP08_TNM_Gastrikos_Karkinos.pdf",
-  "disease": "Γαστρικός καρκίνος (Αδενοκαρκίνωμα)"
+  "disease": "Γαστρικός καρκίνος (Αδενοκαρκίνωμα)",
+  "organ": "Στόμαχος"
  },
  {
   "id": "AP09",
@@ -5261,7 +5269,8 @@ const stomachosData = [
    "Fischer’s Mastery of Surgery, 7η έκδ. Wolters Kluwer 2019, κεφ. 88."
   ],
   "pdf": "AP09_Lauren_Istologiki.pdf",
-  "disease": "Γαστρικός καρκίνος (Αδενοκαρκίνωμα)"
+  "disease": "Γαστρικός καρκίνος (Αδενοκαρκίνωμα)",
+  "organ": "Στόμαχος"
  },
  {
   "id": "AP10",
@@ -5805,7 +5814,8 @@ const stomachosData = [
    "ΑΠΘ Γενική Χειρουργική, 2η έκδ. 2017, κεφ. 26."
   ],
   "pdf": "AP10_Borrmann_Makroskopiki.pdf",
-  "disease": "Γαστρικός καρκίνος (Αδενοκαρκίνωμα)"
+  "disease": "Γαστρικός καρκίνος (Αδενοκαρκίνωμα)",
+  "organ": "Στόμαχος"
  },
  {
   "id": "AP11",
@@ -6432,7 +6442,8 @@ const stomachosData = [
    "Chassin’s Operative Strategy in General Surgery, 4η έκδ. Springer 2014."
   ],
   "pdf": "AP11_JGCA_Lemfadenektomi_D.pdf",
-  "disease": "Γαστρικός καρκίνος (Αδενοκαρκίνωμα)"
+  "disease": "Γαστρικός καρκίνος (Αδενοκαρκίνωμα)",
+  "organ": "Στόμαχος"
  },
  {
   "id": "AP12",
@@ -6960,7 +6971,8 @@ const stomachosData = [
    "Ralston SH, et al. Davidson’s Principles and Practice of Medicine, 22η έκδ. Elsevier 2014, κεφ. 22."
   ],
   "pdf": "AP12_Parisi_Typos_0_EGC.pdf",
-  "disease": "Γαστρικός καρκίνος (Αδενοκαρκίνωμα)"
+  "disease": "Γαστρικός καρκίνος (Αδενοκαρκίνωμα)",
+  "organ": "ΓΕΣ (Κοινά πεπτικού)"
  },
  {
   "id": "AP13",
@@ -7699,7 +7711,8 @@ const stomachosData = [
    "Townsend CM, et al. Sabiston Textbook of Surgery, 21η έκδ. Elsevier 2022, κεφ. 32, 49, 50.",
    "Endoscopic Ultrasound: An Introductory Manual and Atlas, 2η έκδ. Thieme 2011."
   ],
-  "disease": "Στρωματικοί όγκοι στομάχου (GIST)"
+  "disease": "Στρωματικοί όγκοι στομάχου (GIST)",
+  "organ": "ΓΕΣ (Κοινά πεπτικού)"
  },
  {
   "id": "AP14",
@@ -8334,7 +8347,8 @@ const stomachosData = [
    "Mayo Clinic Gastroenterology and Hepatology Board Review, 6η έκδ.",
    "Textbook of Surgical Gastroenterology (Table 4)."
   ],
-  "disease": "Γαστρικό λέμφωμα (MALT / DLBCL)"
+  "disease": "Γαστρικό λέμφωμα (MALT / DLBCL)",
+  "organ": "ΓΕΣ (Κοινά πεπτικού)"
  },
  {
   "id": "AP15",
@@ -8912,7 +8926,8 @@ const stomachosData = [
    "Fischer’s Mastery of Surgery.",
    "An Internist’s Illustrated Guide to Gastrointestinal Surgery, 2003."
   ],
-  "disease": "Πυλαία υπέρταση (Γαστρικοί κιρσοί & PHG)"
+  "disease": "Πυλαία υπέρταση (Γαστρικοί κιρσοί & PHG)",
+  "organ": "Στόμαχος"
  },
  {
   "id": "AP16",
@@ -9514,7 +9529,8 @@ const stomachosData = [
    "Atlas of Diagnostic Endoscopy, 3η έκδ. 2020.",
    "An Internist’s Illustrated Guide to Gastrointestinal Surgery, 2003, κεφ. 5."
   ],
-  "disease": "Διαφραγματοκήλη"
+  "disease": "Διαφραγματοκήλη",
+  "organ": "Στόμαχος"
  },
  {
   "id": "AP17",
@@ -9985,7 +10001,8 @@ const stomachosData = [
    "Atlas of Diagnostic Endoscopy, 3η έκδ. 2020.",
    "Textbook of Surgical Gastroenterology, κεφ. 13."
   ],
-  "disease": "Γαστροοισοφαγική παλινδρομική νόσος (ΓΟΠΝ)"
+  "disease": "Γαστροοισοφαγική παλινδρομική νόσος (ΓΟΠΝ)",
+  "organ": "Στόμαχος"
  },
  {
   "id": "AP18",
@@ -10467,7 +10484,8 @@ const stomachosData = [
    "What Radiology Residents Need to Know: Abdominal Radiology. 2024, κεφ. 8.",
    "Textbook of Surgical Gastroenterology, κεφ. 13."
   ],
-  "disease": "Γαστρική συστροφή (Επείγουσα χειρουργική)"
+  "disease": "Γαστρική συστροφή (Επείγουσα χειρουργική)",
+  "organ": "Στόμαχος"
  },
  {
   "id": "AP19",
@@ -10996,7 +11014,8 @@ const stomachosData = [
    "Atlas of Diagnostic Endoscopy, 3η έκδ. 2020, κεφ. 11.",
    "Gastroenterological Endoscopy, 2η έκδ. Thieme 2010, κεφ. 56."
   ],
-  "disease": "Καυστικές βλάβες & στενώσεις στομάχου"
+  "disease": "Καυστικές βλάβες & στενώσεις στομάχου",
+  "organ": "ΓΕΣ (Κοινά πεπτικού)"
  },
  {
   "id": "AP20",
@@ -11390,7 +11409,8 @@ const stomachosData = [
    "An Internist’s Illustrated Guide to Gastrointestinal Surgery, 2003.",
    "Alexander’s Care of the Patient in Surgery."
   ],
-  "disease": "Καυστικές βλάβες & στενώσεις στομάχου"
+  "disease": "Καυστικές βλάβες & στενώσεις στομάχου",
+  "organ": "Στόμαχος"
  },
  {
   "id": "AP21",
@@ -11967,7 +11987,8 @@ const stomachosData = [
    "Mayo Clinic Gastroenterology and Hepatology Board Review, 6η έκδ. (Table 5.1, Figure 5.1).",
    "Harrison’s Gastroenterology and Hepatology, 2013."
   ],
-  "disease": "Γαστρίτιδα (Χρόνια & H. pylori)"
+  "disease": "Γαστρίτιδα (Χρόνια & H. pylori)",
+  "organ": "Στόμαχος"
  },
  {
   "id": "AP22",
@@ -12444,7 +12465,8 @@ const stomachosData = [
    "Textbook of Surgical Gastroenterology, 2016 (Table 4).",
    "Mayo Clinic Gastroenterology and Hepatology Board Review, 6η έκδ."
   ],
-  "disease": "Μετεγχειρητικές επιπλοκές & λειτουργικό αποτέλεσμα"
+  "disease": "Μετεγχειρητικές επιπλοκές & λειτουργικό αποτέλεσμα",
+  "organ": "Στόμαχος & Δωδεκαδάκτυλο"
  },
  {
   "id": "AP23",
@@ -12956,7 +12978,8 @@ const stomachosData = [
    "Davis Advantage for Medical-Surgical Nursing, 2020.",
    "An Internist’s Illustrated Guide to Gastrointestinal Surgery, 2003."
   ],
-  "disease": "Μετεγχειρητικές επιπλοκές & λειτουργικό αποτέλεσμα"
+  "disease": "Μετεγχειρητικές επιπλοκές & λειτουργικό αποτέλεσμα",
+  "organ": "Στόμαχος & Δωδεκαδάκτυλο"
  },
  {
   "id": "AP24",
@@ -13600,7 +13623,8 @@ const stomachosData = [
    "Endoscopic Ultrasound: An Introductory Manual and Atlas, 2011 (Tables 14.8, 14.10).",
    "Fischer’s Mastery of Surgery, 7η έκδ. 2019, κεφ. 94."
   ],
-  "disease": "Στρωματικοί όγκοι στομάχου (GIST)"
+  "disease": "Στρωματικοί όγκοι στομάχου (GIST)",
+  "organ": "ΓΕΣ (Κοινά πεπτικού)"
  },
  {
   "id": "AP25",
@@ -14295,7 +14319,8 @@ const stomachosData = [
    "Textbook of Surgical Gastroenterology, 2016 (Table 1).",
    "Endoscopic Ultrasound: An Introductory Manual and Atlas, 2011."
   ],
-  "disease": "Νευροενδοκρινείς όγκοι στομάχου (NET)"
+  "disease": "Νευροενδοκρινείς όγκοι στομάχου (NET)",
+  "organ": "ΓΕΣ (Κοινά πεπτικού)"
  },
  {
   "id": "AP26",
@@ -14888,7 +14913,8 @@ const stomachosData = [
    "Mayo Clinic Gastroenterology and Hepatology Board Review, 6η έκδ. (Figure 28.1).",
    "Cameron JL, Cameron AM. Current Surgical Therapy, 14η έκδ. Elsevier 2023 (FIG. 1, TABLE 2)."
   ],
-  "disease": "Πυλαία υπέρταση (Γαστρικοί κιρσοί & PHG)"
+  "disease": "Πυλαία υπέρταση (Γαστρικοί κιρσοί & PHG)",
+  "organ": "Στόμαχος"
  },
  {
   "id": "AP27",
@@ -15469,7 +15495,8 @@ const stomachosData = [
    "Gastroenterological Endoscopy, 2010 (Fig. 27.17).",
    "Mayo Clinic Gastroenterology and Hepatology Board Review, 6η έκδ. (Figures 5.10, 5.11, 28.1)."
   ],
-  "disease": "Αγγειακές εκτασίες άντρου (GAVE)"
+  "disease": "Αγγειακές εκτασίες άντρου (GAVE)",
+  "organ": "Στόμαχος"
  }
 ];
 const stomachosImages = {
