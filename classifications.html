@@ -978,17 +978,20 @@
   <script src="stomachos_data.js?v=291"></script>
   <script src="lepto_data.js?v=6"></script>
   <script src="ges_data.js?v=3"></script>
+  <script src="kolon_data.js?v=1"></script>
   <script>
     const PHOTO_SLOTS = Object.assign(
       {},
       (typeof stomachosPhotoSlots !== "undefined") ? stomachosPhotoSlots : {},
       (typeof leptoImages !== "undefined") ? leptoImages : {},
-      (typeof gesImages !== "undefined") ? gesImages : {}
+      (typeof gesImages !== "undefined") ? gesImages : {},
+      (typeof kolonImages !== "undefined") ? kolonImages : {}
     );
     const RAW_DATA = []
       .concat((typeof stomachosData !== "undefined" && Array.isArray(stomachosData)) ? stomachosData : [])
       .concat((typeof leptoData !== "undefined" && Array.isArray(leptoData)) ? leptoData : [])
-      .concat((typeof gesData !== "undefined" && Array.isArray(gesData)) ? gesData : []);
+      .concat((typeof gesData !== "undefined" && Array.isArray(gesData)) ? gesData : [])
+      .concat((typeof kolonData !== "undefined" && Array.isArray(kolonData)) ? kolonData : []);
     const DATA = RAW_DATA.map(ap => ({
           id: ap.id,
           order: ap.order,
@@ -1012,7 +1015,7 @@
         }));
     const SPECS = {
       pathology: { key: "pathology", label: "Παθολογία", icon: "fa-stethoscope", desc: "Καρδιολογία, Πνευμονολογία, Ηπατολογία, Νεφρολογία, Λοιμωξιολογία, Νευρολογία, Αιματολογία." },
-      surgery:   { key: "surgery",   label: "Χειρουργική", icon: "fa-user-doctor", desc: "Στόμαχος (14), Στόμαχος & Δωδεκαδάκτυλο (7), Δωδεκαδάκτυλος (9), Νήστιδα & Ειλεός (16), ΓΕΣ (24) — Σύνολο 70." }
+      surgery:   { key: "surgery",   label: "Χειρουργική", icon: "fa-user-doctor", desc: "Στόμαχος (14), Στόμαχος & Δωδεκαδάκτυλο (7), Δωδεκαδάκτυλος (9), Νήστιδα & Ειλεός (16), Παχύ Έντερο (26), ΓΕΣ (24) — Σύνολο 96." }
     };
 
     const state = { spec: null, kind: "classification", organ: null, disease: null, itemId: null, query: "" };
