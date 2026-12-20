@@ -12786,8 +12786,8 @@ const leptoData = [
       "Pennazio M, Rondonotti E, Despott EJ, et al. Small-bowel capsule endoscopy and device-assisted enteroscopy: ESGE Guideline — Update 2022. Endoscopy 2023;55:58–95.",
       "Turner D, Ricciuto A, Lewis A, et al. STRIDE-II. Gastroenterology 2021;160:1570–83."
     ],
-    "organ": "Νήστιδα & Ειλεός",
-    "disease": "Νόσος Crohn λεπτού εντέρου"
+    "organ": "ΓΕΣ",
+    "disease": "Νόσος Crohn (ΓΕΣ)"
   },
   {
     "id": "LE11",
@@ -15423,8 +15423,8 @@ const leptoData = [
       "McLeod RS, Wolff BG, Ross S, et al. Recurrence of Crohn’s disease after ileocolic resection is not affected by anastomotic type (CAST). Dis Colon Rectum 2009;52:919–27.",
       "Townsend CM, et al. Sabiston Textbook of Surgery, 21η έκδ. 2022 · Cameron 14η 2023 · CMDT 2025."
     ],
-    "organ": "Νήστιδα & Ειλεός",
-    "disease": "Νόσος Crohn λεπτού εντέρου"
+    "organ": "ΓΕΣ",
+    "disease": "Νόσος Crohn (ΓΕΣ)"
   },
   {
     "id": "LE15",
@@ -20195,7 +20195,7 @@ const leptoData = [
       "Turner D, Ricciuto A, Lewis A, et al. STRIDE-II: an update on the Selecting Therapeutic Targets in Inflammatory Bowel Disease initiative. Gastroenterology 2021;160:1570–83."
     ],
     "organ": "ΓΕΣ",
-    "disease": "Νόσος Crohn (Ειλεός & Κόλον)"
+    "disease": "Νόσος Crohn (ΓΕΣ)"
   },
   {
     "id": "LE22",
@@ -20906,8 +20906,8 @@ const leptoData = [
       "Maaser C, Sturm A, Vavricka SR, et al. ECCO-ESGAR Guideline for diagnostic assessment in IBD. J Crohns Colitis 2019;13:144–64.",
       "Townsend CM, et al. Sabiston Textbook of Surgery, 21η έκδ. 2022 · CMDT 2025."
     ],
-    "organ": "Νήστιδα & Ειλεός",
-    "disease": "Νόσος Crohn λεπτού εντέρου"
+    "organ": "ΓΕΣ",
+    "disease": "Νόσος Crohn (ΓΕΣ)"
   },
   {
     "id": "LE23",
