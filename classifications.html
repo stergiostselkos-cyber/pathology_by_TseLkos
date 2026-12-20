@@ -975,9 +975,9 @@
   </button>
 
   <script src="SURGERY/image_zoom_viewer.js?v=2"></script>
-  <script src="stomachos_data.js?v=290"></script>
-  <script src="lepto_data.js?v=4"></script>
-  <script src="ges_data.js?v=2"></script>
+  <script src="stomachos_data.js?v=291"></script>
+  <script src="lepto_data.js?v=5"></script>
+  <script src="ges_data.js?v=3"></script>
   <script>
     const PHOTO_SLOTS = Object.assign(
       {},
@@ -1043,6 +1043,7 @@
     // Build alphabetical eponym / distinctive name dropdown (independent of specialty!)
     function getEponymLabel(it) {
       const t = it.title || "";
+      if (t.includes(" — ")) return t;
       // Prefer exact Latin eponym/acronym tokens when present (e.g. Johnson, Forrest, Strasberg, Child–Pugh, NYHA, KDIGO)
       const m = t.match(/\b(AIMS65|Alvarado|Ann Arbor|ASA|Atlanta|BI-RADS|Bianchi|Bismuth[–-]Corlette|Boey|Borrmann|CDAI|CDEIS|CEAP|CHA₂DS₂-VASc|Child[–-]Pugh|Clavien[–-]Dindo|Couinaud|CURB-65|Duke|Dunbar|ESPEN|Fontaine|Forrest|GAVE|GCS|Glasgow-Blatchford|GOLD|Goligher|Harvey[–-]Bradshaw|HBI|Hill|Hinchey|ISGPS|JGCA|Johnson|KDIGO|Killip|Kim|Lauren|Lewis|Light|Los Angeles|Lugano|Montreal|Musshoff|NYHA|OLGA|Parks|PHG|qSOFA|Ranson|Rockall|Rutgeerts|Sarin|SES-CD|Siewert-Stein|Siewert|Spigelman|Stanford|STEP|Strasberg|Sydney|TNM|Todani|Tokyo|Visick|Wells|West Haven|WHO|WSES|Zargar)\b/i);
       if (m) return m[1];
