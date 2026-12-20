@@ -7275,7 +7275,8 @@ const gesImages = {
         "text": "Προχωρημένη εικόνα «λιθόστρωτου» (cobblestoning) στον άπω ειλεό/νήστιδα με εμφανή αυλική στένωση στο βάθος του αυλού."
       }
     ],
-    "sourceHint": "Gastroenterological Endoscopy (2nd Ed.), Ch. 44, Figs. 44.13–44.14"
+    "sourceHint": "Gastroenterological Endoscopy (2nd Ed.), Ch. 44, Figs. 44.13–44.14",
+    "file": "images/GI01_IMG_01.jpg"
   },
   "GI01_IMG_02": {
     "title": "CT Εντερογραφία (CTE) & MR Εντερογραφία (MRE) στη Νόσο Crohn Τελικού Ειλεού",
@@ -7290,7 +7291,8 @@ const gesImages = {
         "text": "Εγκάρσια μετασκιαγραφική T1-weighted εικόνα (c) και στεφανιαία T2 SSFSE (d): πάχυνση τοιχώματος τελικού ειλεού (βέλη), υπερενίσχυση στην T1 με γαδολίνιο και τοιχωματικό οίδημα στην T2."
       }
     ],
-    "sourceHint": "Abdominal Radiology (What Radiology Residents Need to Know, 2024), Fig. 9.19"
+    "sourceHint": "Abdominal Radiology (What Radiology Residents Need to Know, 2024), Fig. 9.19",
+    "file": "images/GI01_IMG_02.jpg"
   },
   "GI01_IMG_03": {
     "title": "Μαγνητική Τομογραφία (MRI) Πυέλου σε Περιπρωκτική Νόσο Crohn (Συρίγγια & Απόστημα)",
@@ -7305,7 +7307,8 @@ const gesImages = {
         "text": "Εγκάρσια μετασκιαγραφική T1-WI MRI: περιπρωκτικό απόστημα με χαρακτηριστική δακτυλιοειδή σκιαγραφική ενίσχυση του τοιχώματος (λευκά βέλη) και επέκταση πέριξ του σφιγκτηριακού μηχανισμού."
       }
     ],
-    "sourceHint": "Emergency Radiology: Imaging of Acute Pathologies (3rd Ed., 2024), Fig. 6.9c–d"
+    "sourceHint": "Emergency Radiology: Imaging of Acute Pathologies (3rd Ed., 2024), Fig. 6.9c–d",
+    "file": "images/GI01_IMG_03.jpg"
   },
   "GI02_IMG_01": {
     "title": "Συσχέτιση Ενεργού Φλεγμονής στη CTE με Ενδοσκοπική Εξέλκωση (CDAI / SES-CD)",
@@ -7320,7 +7323,8 @@ const gesImages = {
         "text": "Η επακόλουθη ενδοσκόπηση επιβεβαιώνει μέτριας βαρύτητας ενεργό νόσο με ελκώσεις στον νεο-τελικό ειλεό, επιβεβαιώνοντας τη συμφωνία CTE–ενδοσκόπησης."
       }
     ],
-    "sourceHint": "Abdominal Radiology (What Radiology Residents Need to Know, 2024), Fig. 9.21"
+    "sourceHint": "Abdominal Radiology (What Radiology Residents Need to Know, 2024), Fig. 9.21",
+    "file": "images/GI02_IMG_01.jpg"
   },
   "GI02_IMG_02": {
     "title": "CT Εντερογραφία σε Υψηλό CDAI: Αποκλεισμός Ενδοκοιλιακού Αποστήματος & Διατιτραίνουσας Νόσου",
@@ -7335,7 +7339,8 @@ const gesImages = {
         "text": "Επανεμφάνιση με νέο κοιλιακό άλγος: συλλογή υγρού με φυσαλίδες αέρα και περιφερικά ενισχυόμενο τοίχωμα συμβατή με απόστημα (διακεκομμένα βέλη) στο άκρο του προϋπάρχοντος πόρου (βέλος)."
       }
     ],
-    "sourceHint": "Abdominal Radiology (What Radiology Residents Need to Know, 2024), Fig. 9.25"
+    "sourceHint": "Abdominal Radiology (What Radiology Residents Need to Know, 2024), Fig. 9.25",
+    "file": "images/GI02_IMG_02.jpg"
   },
   "GI03_IMG_01": {
     "title": "CTE & MRE Προεγχειρητικός Διαχωρισμός Ινωδοστενωτικής Στένωσης & Ειλεού προ Στενωπλαστικής",
@@ -7350,7 +7355,8 @@ const gesImages = {
         "text": "Επιβεβαίωση της επιμένουσας στένωσης (βέλος) και της υποτροπιάζουσας ατελούς απόφραξης (διακεκομμένα βέλη), στοιχείο-κλειδί για την ένδειξη στενωπλαστικής διατήρησης μήκους εντέρου."
       }
     ],
-    "sourceHint": "Abdominal Radiology (What Radiology Residents Need to Know, 2024), Fig. 9.26"
+    "sourceHint": "Abdominal Radiology (What Radiology Residents Need to Know, 2024), Fig. 9.26",
+    "file": "images/GI03_IMG_01.jpg"
   },
   "GI03_IMG_02": {
     "title": "Χειρουργικές Τεχνικές Στενωπλαστικής: Heineke-Mikulicz (<5–10 cm) & Michelassi (Εκτεταμένη / Πολλαπλές)",
@@ -7365,7 +7371,8 @@ const gesImages = {
         "text": "Πλάγιο-προς-πλάγια ισοπερισταλτική στενωπλαστική (SSIS): για μακρές (>15–20 cm) ή πολλαπλές διαδοχικές στενώσεις, με διατομή στη μέση και παράλληλη ισοπερισταλτική αναστόμωση των δύο σκελών."
       }
     ],
-    "sourceHint": "Cameron's Current Surgical Therapy (14th Ed.), Ch. Small Bowel, Figs. 1 & 7"
+    "sourceHint": "Cameron's Current Surgical Therapy (14th Ed.), Ch. Small Bowel, Figs. 1 & 7",
+    "file": "images/GI03_IMG_02.jpg"
   },
   "GI03_IMG_03": {
     "title": "Στενωπλαστική Jaboulay (Τροποποίηση Finney) για Δύσκολες / Δωδεκαδακτυλικές Στενώσεις (L4)",
@@ -7380,7 +7387,8 @@ const gesImages = {
         "text": "Πλάγιο-προς-πλάγια αναστόμωση παράκαμψης (Jaboulay), εξαιρώντας τη σκληρή/ακατάλληλη για συρραφή στενωτική ζώνη και αποκαθιστώντας ευρύ αυλό."
       }
     ],
-    "sourceHint": "Cameron's Current Surgical Therapy (14th Ed.), Ch. Small Bowel, Fig. 6"
+    "sourceHint": "Cameron's Current Surgical Therapy (14th Ed.), Ch. Small Bowel, Fig. 6",
+    "file": "images/GI03_IMG_03.jpg"
   },
   "GI04_IMG_01": {
     "title": "CT Κοιλίας με IV & Per Os Σκιαγραφικό σε Εντεροδερματικό Συρίγγιο (ECF) & Ενδοκοιλιακή Σήψη",
@@ -7395,7 +7403,8 @@ const gesImages = {
         "text": "Φλεγμαίνων συριγγώδης πόρος (βέλος) που συνδέει τον τελικό ειλεό (διακεκομμένο βέλος) με την σκωληκοειδή απόφυση (κεφαλή βέλους)."
       }
     ],
-    "sourceHint": "Abdominal Radiology (What Radiology Residents Need to Know, 2024), Fig. 9.23b–c"
+    "sourceHint": "Abdominal Radiology (What Radiology Residents Need to Know, 2024), Fig. 9.23b–c",
+    "file": "images/GI04_IMG_01.jpg"
   },
   "GI04_IMG_02": {
     "title": "Σύνθετο Συρίγγιο & Αστεροειδής Διαπλοκή Ελίκων (MRE SSFSE & Μετασκιαγραφική T1 / CT)",
@@ -7410,7 +7419,8 @@ const gesImages = {
         "text": "Έντονη σκιαγραφική ενίσχυση του συριγγώδους κέντρου στην T1+C (b) και επιβεβαίωση της τυπικής αστεροειδούς διαμόρφωσης και έλξης των ελίκων στη στεφανιαία CT (c)."
       }
     ],
-    "sourceHint": "Abdominal Radiology (What Radiology Residents Need to Know, 2024), Fig. 9.24"
+    "sourceHint": "Abdominal Radiology (What Radiology Residents Need to Know, 2024), Fig. 9.24",
+    "file": "images/GI04_IMG_02.jpg"
   },
   "GI04_IMG_03": {
     "title": "Ακτινοσκοπική Μελέτη με Βαριούχο Σκιαγραφικό / Συριγγογραφία Χαρτογράφησης Πόρου",
@@ -7421,7 +7431,8 @@ const gesImages = {
         "text": "Διπλής αντίθεσης ακτινοσκοπική εξέταση που αναδεικνύει εξωαυλικό συριγγώδη/τυφλό πόρο (μαύρη κεφαλή βέλους) εκπορευόμενο από τη φλεγμαίνουσα εντερική καμπή, επιβεβαιώνοντας τη συνέχεια και τη βατότητα του άπω αυλού."
       }
     ],
-    "sourceHint": "Emergency Radiology: Imaging of Acute Pathologies (3rd Ed., 2024), Fig. 6.9a"
+    "sourceHint": "Emergency Radiology: Imaging of Acute Pathologies (3rd Ed., 2024), Fig. 6.9a",
+    "file": "images/GI04_IMG_03.jpg"
   },
   "GI05_IMG_01": {
     "title": "Ιστοπαθολογία & Ταξινόμηση ΠΟΥ Γαστρεντερικών Νευροενδοκρινικών Όγκων (NET / Καρκινοειδές)",
@@ -7440,7 +7451,8 @@ const gesImages = {
         "text": "Κυτταροπλασματικά πυκνά νευροεκκριτικά κοκκία (dense-core neurosecretory granules), παθογνωμονικά της νευροενδοκρινικής διαφοροποίησης."
       }
     ],
-    "sourceHint": "Robbins & Cotran Pathologic Basis of Disease (10th Ed.), Fig. 17.21"
+    "sourceHint": "Robbins & Cotran Pathologic Basis of Disease (10th Ed.), Fig. 17.21",
+    "file": "images/GI05_IMG_01.jpg"
   },
   "GI05_IMG_02": {
     "title": "Πολυφασική CT σε Νευροενδοκρινικό Όγκο Ειλεού (Υπεραγγειακή Βλάβη & Δεσμοπλαστική Αντίδραση)",
@@ -7455,7 +7467,8 @@ const gesImages = {
         "text": "Κλασική ασβεστωμένη, αστεροειδής/ακτινωτή (spiculated) μεσεντέριος μετάσταση (βέλη) με δεσμοπλαστική ρίκνωση του μεσεντερίου."
       }
     ],
-    "sourceHint": "Abdominal Radiology (What Radiology Residents Need to Know, 2024), Fig. 9.42"
+    "sourceHint": "Abdominal Radiology (What Radiology Residents Need to Know, 2024), Fig. 9.42",
+    "file": "images/GI05_IMG_02.jpg"
   },
   "GI06_IMG_01": {
     "title": "CT Κοιλίας με Σκιαγραφικό σε Γαστρικό GIST (Στρωματικός Όγκος Γαστρεντερικού)",
@@ -7466,7 +7479,8 @@ const gesImages = {
         "text": "Καλώς περιγεγραμμένη ενδοφυτική γαστρική μάζα κατά το οπίσθιο τοίχωμα της γαστρικής καρδίας, περίπου 2 cm άπω της γαστροοισοφαγικής συμβολής (λευκό βέλος), χωρίς εκτεταμένη λεμφαδενοπάθεια."
       }
     ],
-    "sourceHint": "Cameron's Current Surgical Therapy (14th Ed.), Ch. Management of GIST, Fig. 4"
+    "sourceHint": "Cameron's Current Surgical Therapy (14th Ed.), Ch. Management of GIST, Fig. 4",
+    "file": "images/GI06_IMG_01.jpg"
   },
   "GI07_IMG_01": {
     "title": "Ενδοσκοπικός Υπέρηχος (EUS) στη Σταδιοποίηση Πρώιμου Γαστρικού Λεμφώματος (MALT)",
@@ -7477,7 +7491,8 @@ const gesImages = {
         "text": "Πάχυνση του βλεννογόνου (Muc) και του υποκείμενου υποβλεννογονίου από το διηθητικό λέμφωμα MALT, με διατήρηση της ακεραιότητας του υποηχογενούς ιδίως μυϊκού χιτώνα (muscularis propria) — στάδιο ΙΕ1."
       }
     ],
-    "sourceHint": "Gastroenterological Endoscopy (2nd Ed.), Ch. 22, Fig. 22.37b"
+    "sourceHint": "Gastroenterological Endoscopy (2nd Ed.), Ch. 22, Fig. 22.37b",
+    "file": "images/GI07_IMG_01.jpg"
   },
   "GI07_IMG_02": {
     "title": "FDG-PET/CT Σταδιοποίησης & Αξιολόγησης Θεραπευτικής Ανταπόκρισης σε Λέμφωμα",
@@ -7492,7 +7507,8 @@ const gesImages = {
         "text": "Υποχώρηση της παθολογικής πρόσληψης FDG, με ομαλοποίηση του μεγέθους και της μεταβολικής δραστηριότητας του σπλήνα (κόκκινο βέλος), συμβατή με πλήρη ανταπόκριση."
       }
     ],
-    "sourceHint": "Abdominal Radiology (What Radiology Residents Need to Know, 2024), Fig. 5.18"
+    "sourceHint": "Abdominal Radiology (What Radiology Residents Need to Know, 2024), Fig. 5.18",
+    "file": "images/GI07_IMG_02.jpg"
   },
   "GI08_IMG_01": {
     "title": "Κολονοσκόπηση Κλασικής Οικογενούς Αδενωματώδους Πολυποδίασης (FAP)",
@@ -7503,7 +7519,8 @@ const gesImages = {
         "text": "Πυκνή συρροή πολλαπλών μισχωτών και άμισχων πολυπόδων που καλύπτουν σχεδόν εξ ολοκλήρου τον εντερικό αυλό, τυπική εικόνα κλασικής πολυποδίασης."
       }
     ],
-    "sourceHint": "Gastroenterological Endoscopy (2nd Ed.), Ch. 43, Fig. 43.72"
+    "sourceHint": "Gastroenterological Endoscopy (2nd Ed.), Ch. 43, Fig. 43.72",
+    "file": "images/GI08_IMG_01.jpg"
   },
   "GI08_IMG_02": {
     "title": "Χειρουργικό Παρασκεύασμα Ολικής Προκτοκολεκτομής σε Κλασική FAP",
@@ -7514,7 +7531,8 @@ const gesImages = {
         "text": "Εξαιρεθέν παχύ έντερο από ασθενή με κλασική FAP: εκατοντάδες έως χιλιάδες αδενωματώδεις πολύποδες διακρίνονται ευκρινώς καθ’ όλο το μήκος του τυφλού, ανιόντος, εγκαρσίου, κατιόντος, σιγμοειδούς και ορθού."
       }
     ],
-    "sourceHint": "Sabiston Textbook of Surgery (21st Ed.), Ch. 52, Fig. 52.62"
+    "sourceHint": "Sabiston Textbook of Surgery (21st Ed.), Ch. 52, Fig. 52.62",
+    "file": "images/GI08_IMG_02.jpg"
   },
   "GI09_IMG_01": {
     "title": "Αξονική Τομογραφία (CT) σε Ενδοκοιλιακή Υπέρταση / Κοιλιακό Διαμερισματικό Σύνδρομο (IAH/ACS)",
@@ -7529,7 +7547,8 @@ const gesImages = {
         "text": "Συνύπαρξη περιπαγκρεατικού υγρού (κεφαλές βελών) και συμπιεσμένης ΚΚΦ (βέλος), ευρήματα που επιβεβαιώνουν τη διαταραχή φλεβικής επανόδου."
       }
     ],
-    "sourceHint": "Emergency Radiology: Imaging of Acute Pathologies (3rd Ed., 2024), Fig. 9.19"
+    "sourceHint": "Emergency Radiology: Imaging of Acute Pathologies (3rd Ed., 2024), Fig. 9.19",
+    "file": "images/GI09_IMG_01.jpg"
   },
   "GI09_IMG_02": {
     "title": "Αποσυμπιεστική Λαπαροτομία & Προσωρινή Σύγκλειση Κοιλίας (Open Abdomen / AbThera VAC)",
@@ -7540,7 +7559,8 @@ const gesImages = {
         "text": "Ασθενής μετά από χειρουργική ελέγχου βλάβης (damage control surgery) με ανοικτή κοιλία λόγω ACS έπειτα από μαζική αναζωογόνηση με υγρά: εφαρμογή συστήματος προσωρινής κοιλιακής σύγκλεισης αρνητικής πίεσης (TAC)."
       }
     ],
-    "sourceHint": "Sabiston Textbook of Surgery (21st Ed.), Ch. 4, Fig. 4.18"
+    "sourceHint": "Sabiston Textbook of Surgery (21st Ed.), Ch. 4, Fig. 4.18",
+    "file": "images/GI09_IMG_02.jpg"
   },
   "GI10_IMG_01": {
     "title": "Ενδοσκοπική Εικόνα Ακτινικής Πρωκτίτιδας & Εντερίτιδας (Τηλεαγγειεκτασίες & Ισχαιμική Εξέλκωση)",
@@ -7555,7 +7575,8 @@ const gesImages = {
         "text": "Βαρύτερη ακτινική βλάβη με εντοπισμένη ισχαιμική εξέλκωση, ινώδες εξίδρωμα και γειτονική ουλώδη στένωση."
       }
     ],
-    "sourceHint": "Gastroenterological Endoscopy (2nd Ed.), Ch. 44, Figs. 44.20–44.21"
+    "sourceHint": "Gastroenterological Endoscopy (2nd Ed.), Ch. 44, Figs. 44.20–44.21",
+    "file": "images/GI10_IMG_01.jpg"
   },
   "GI10_IMG_02": {
     "title": "Ενδοσκοπική Αιμόσταση Χρόνιας Ακτινικής Πρωκτίτιδας με Argon Plasma Coagulation (APC)",
@@ -7570,7 +7591,8 @@ const gesImages = {
         "text": "Άμεση εφαρμογή Argon Plasma Coagulation (APC) διαμέσου καθετήρα πλάσματος αργού για επιφανειακή θερμοπηξία και εξάλειψη των αιμορραγικών εστιών."
       }
     ],
-    "sourceHint": "Cameron's Current Surgical Therapy (14th Ed.), Ch. Radiation Injury, Figs. 2–3"
+    "sourceHint": "Cameron's Current Surgical Therapy (14th Ed.), Ch. Radiation Injury, Figs. 2–3",
+    "file": "images/GI10_IMG_02.jpg"
   }
 };
 const gesPhotoSlots = {
