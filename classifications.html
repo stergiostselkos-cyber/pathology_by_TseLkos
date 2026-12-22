@@ -908,7 +908,7 @@
       <div class="search-row">
         <div class="search-wrap">
           <i class="fa-solid fa-magnifying-glass"></i>
-          <input id="searchInput" type="search" placeholder="Γρήγορη αναζήτηση (π.χ. Johnson, Forrest, Montreal, Child, NYHA)..." autocomplete="off" />
+          <input id="searchInput" type="search" placeholder="Γρήγορη αναζήτηση (π.χ. Los Angeles, Johnson, Forrest, Montreal, Hinchey, Child-Pugh, BCLC)..." autocomplete="off" />
         </div>
         <div class="dd-group">
           <label for="alphaSelect"><i class="fa-solid fa-arrow-down-a-z"></i> Αλφαβητικά (Ιατροί / Επώνυμα / Όλα)</label>
@@ -1228,10 +1228,15 @@
       syncDropdowns();
       renderCrumbs();
 
-      // Search mode
+      // Search mode (accent-insensitive across all fields & abbreviations)
       if (state.query) {
-        const q = state.query;
-        const hits = DATA.filter(it => (it.title + " " + it.subtitle + " " + it.organ + " " + it.tag + " " + it.summary + " " + SPECS[it.specialty].label).toLowerCase().includes(q));
+        const normEl = (s) => String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+        const q = normEl(state.query);
+        const hits = DATA.filter(it => {
+          const abbrStr = (it.abbreviations || []).map(a => `${a.abbr} ${a.full}`).join(" ");
+          const hay = normEl([it.id, it.title, it.subtitle, it.organ, it.disease, (it.tags || []).join(" "), it.tag, it.summary, abbrStr, SPECS[it.specialty].label].join(" "));
+          return hay.includes(q);
+        });
         if (!hits.length) { contentEl.innerHTML = `<div class="empty"><i class="fa-solid fa-circle-info"></i> Δεν βρέθηκε ταξινόμηση για «${escapeHtml(state.query)}».</div>`; return; }
         contentEl.innerHTML = `<p class="step-label">Αποτελέσματα αναζήτησης (${hits.length})</p><div class="grid">` + hits.map(it => itemCard(it, true)).join("") + `</div>`;
         return;

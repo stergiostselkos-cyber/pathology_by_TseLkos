@@ -363,11 +363,16 @@
       if (currentFilter === 'wrong' && (!ans || ans.isCorrect)) return false;
       if (currentFilter === 'starred' && !starredSet.has(q.id)) return false;
 
-      // Search term
+      // Search term (accent-insensitive across ID, chapter, stem, options & explanation)
       if (searchTerm) {
-        const matchStem = q.question && q.question.toLowerCase().includes(searchTerm);
-        const matchOpt = q.options && q.options.some(o => o.toLowerCase().includes(searchTerm));
-        if (!matchStem && !matchOpt) return false;
+        const normEl = (s) => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+        const qNorm = normEl(searchTerm);
+        const matchId = String(q.id || '') === searchTerm.trim();
+        const matchStem = q.question && normEl(q.question).includes(qNorm);
+        const matchOpt = q.options && q.options.some(o => normEl(o).includes(qNorm));
+        const matchChap = q.chapterTitle && normEl(q.chapterTitle).includes(qNorm);
+        const matchExp = q.explanation && normEl(q.explanation).includes(qNorm);
+        if (!matchId && !matchStem && !matchOpt && !matchChap && !matchExp) return false;
       }
 
       return true;
