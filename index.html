@@ -861,6 +861,7 @@
         .card.scenarios { --card-color: #9333ea; --card-rgb: 147, 51, 234; }
         .card.books { --card-color: #6d28d9; --card-rgb: 109, 40, 217; }
         .card.links { --card-color: #4338ca; --card-rgb: 67, 56, 202; }
+        .card.classifications { --card-color: #a21caf; --card-rgb: 162, 28, 175; }
 
         /* FANCY SELECTOR & CATEGORY BUTTONS FOR PHARMA */
         .fancy-select {
@@ -1506,21 +1507,15 @@
             }
         }
 
-        /* TOOLS PANEL 3-COLUMN GRID + CENTERED 4TH CARD */
+        /* TOOLS PANEL 3-COLUMN GRID */
         #panel-tools .grid {
             grid-template-columns: repeat(3, minmax(0, 1fr));
             gap: 28px;
-        }
-        #panel-tools .grid .card.links {
-            grid-column: 2;
         }
         @media (max-width: 980px) {
             #panel-tools .grid {
                 grid-template-columns: repeat(2, minmax(0, 1fr));
                 gap: 20px;
-            }
-            #panel-tools .grid .card.links {
-                grid-column: auto;
             }
             .card:hover::before {
                 transform: scale(54) rotate(45deg);
@@ -1712,7 +1707,7 @@
                     </div>
                     <div>
                         <h2 style="font-size: 1.32rem; font-weight: 900; color: #065f46; margin-bottom: 2px;">Χειρουργική Quiz By TseLkos</h2>
-                        <p style="font-size: 0.88rem; color: #475569; font-weight: 500; margin: 0;">6.583 ερωτήσεις πολλαπλής επιλογής σε 3 τράπεζες Χειρουργικής &amp; Ανατομίας.</p>
+                        <p style="font-size: 0.88rem; color: #475569; font-weight: 500; margin: 0;">6.633 ερωτήσεις πολλαπλής επιλογής σε 4 τράπεζες Χειρουργικής &amp; Ανατομίας.</p>
                     </div>
                 </div>
                 <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
@@ -1723,6 +1718,15 @@
             </div>
 
             <div class="grid">
+                <!-- 0. Θέματα Δ' Χειρουργικής 30/10/2023 (Μέντα / Mint Green) -->
+                <div class="card" style="--card-color: #10b981; --card-rgb: 16, 185, 129;">
+                    <div class="card-icon"><i class="fa-solid fa-notes-medical"></i></div>
+                    <h2>Δ' Χειρουργική (30/10/2023)</h2>
+                    <div><span class="version-tag">50 ΕΡΩΤΗΣΕΙΣ</span></div>
+                    <p>Πλήρης ανάλυση 50 θεμάτων Δ' Χειρουργικής ΑΠΘ (30/10/2023) με πίνακες, αλγορίθμους και εικόνες.</p>
+                    <a href="SURGERY/index.html?bank=bank_d2023" class="btn"><i class="fa-solid fa-play"></i> Έναρξη Θεμάτων Δ'23</a>
+                </div>
+
                 <!-- 1. Τράπεζα 4004 Θεμάτων (Ανοιχτό Λαχανί / Lime Green) -->
                 <div class="card" style="--card-color: #65a30d; --card-rgb: 101, 163, 13;">
                     <div class="card-icon"><i class="fa-solid fa-book-medical"></i></div>
@@ -1879,12 +1883,12 @@
                 </div>
 
                 <!-- 5. Συστήματα Ταξινόμησης (Παθολογία & Χειρουργική) -->
-                <div class="card links" style="border-top: 4px solid #0f766e;">
-                    <div class="card-icon" style="background: rgba(15,118,110,0.12); color: #0f766e;"><i class="fa-solid fa-sitemap"></i></div>
+                <div class="card classifications">
+                    <div class="card-icon"><i class="fa-solid fa-sitemap"></i></div>
                     <h2>Συστήματα Ταξινόμησης</h2>
                     <div><span class="version-tag">ΠΑΘΟΛΟΓΙΑ &amp; ΧΕΙΡΟΥΡΓΙΚΗ</span></div>
                     <p>Forrest, Johnson, Strasberg, Atlanta, Hinchey, Child–Pugh, NYHA, KDIGO κ.ά. ανά ειδικότητα &amp; όργανο.</p>
-                    <a href="classifications.html" class="btn" style="background: linear-gradient(135deg, #0f766e, #0284c7);"><i class="fa-solid fa-layer-group"></i> Άνοιγμα Οδηγού</a>
+                    <a href="classifications.html" class="btn"><i class="fa-solid fa-layer-group"></i> Άνοιγμα Οδηγού</a>
                 </div>
 
             </div>
