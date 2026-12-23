@@ -96,7 +96,7 @@
     // Check URL parameters for bank selection
     const urlParams = new URLSearchParams(window.location.search);
     const bankParam = urlParams.get('bank');
-    if (bankParam && (bankParam === 'bank_d2023' || bankParam === 'bank_4004' || bankParam === 'bank_doatap' || bankParam === 'bank_anatomia' || bankParam === 'anatomia')) {
+    if (bankParam && (bankParam === 'bank_1009' || bankParam === 'bank_d2023' || bankParam === 'bank_4004' || bankParam === 'bank_doatap' || bankParam === 'bank_anatomia' || bankParam === 'anatomia')) {
       currentBank = (bankParam === 'anatomia') ? 'bank_anatomia' : bankParam;
     }
     if (bankSelect) {
@@ -121,7 +121,11 @@
   }
 
   function loadBankData() {
-    if (currentBank === 'bank_d2023') {
+    if (currentBank === 'bank_1009') {
+      const source = (typeof surgery1009Questions !== 'undefined' && Array.isArray(surgery1009Questions)) ? surgery1009Questions :
+                     (typeof window !== 'undefined' && Array.isArray(window.surgery1009Questions)) ? window.surgery1009Questions : [];
+      allQuestions = source;
+    } else if (currentBank === 'bank_d2023') {
       const source = (typeof surgeryD2023Questions !== 'undefined' && Array.isArray(surgeryD2023Questions)) ? surgeryD2023Questions :
                      (typeof window !== 'undefined' && Array.isArray(window.surgeryD2023Questions)) ? window.surgeryD2023Questions : [];
       allQuestions = source;
@@ -147,7 +151,7 @@
   function populateChapters() {
     chapterSelect.innerHTML = '';
     
-    if (currentBank === 'bank_d2023') {
+    if (currentBank === 'bank_d2023' || currentBank === 'bank_1009') {
       const defaultOpt = document.createElement('option');
       defaultOpt.value = 'all';
       defaultOpt.textContent = `Όλα τα Κεφάλαια (1 - ${allQuestions.length})`;
@@ -234,7 +238,7 @@
       // Short preview of question text
       let preview = q.question.replace(/\s+/g, ' ').trim();
       if (preview.length > 70) preview = preview.substring(0, 68) + '...';
-      const prefix = (currentBank === 'bank_d2023') ? 'Δ23 #' : (currentBank === 'bank_doatap') ? 'ΔΟΑΤΑΠ #' : (currentBank === 'bank_anatomia' ? 'ΑΝΑΤΟΜΙΑ #' : '#');
+      const prefix = (currentBank === 'bank_1009') ? '1009 #' : (currentBank === 'bank_d2023') ? 'Δ23 #' : (currentBank === 'bank_doatap') ? 'ΔΟΑΤΑΠ #' : (currentBank === 'bank_anatomia' ? 'ΑΝΑΤΟΜΙΑ #' : '#');
       opt.textContent = `${prefix}${q.id}: ${preview}`;
       questionSelect.appendChild(opt);
     });
@@ -411,6 +415,7 @@
   function renderCurrentQuestion() {
     if (filteredQuestions.length === 0) {
       const bankLabels = {
+        'bank_1009': 'Θέματα 1009',
         'bank_d2023': 'Δ\' Χειρουργική 2023',
         'bank_4004': '4004 Ερωτήσεις',
         'bank_doatap': 'Χειρουργική ΔΟΑΤΑΠ',
