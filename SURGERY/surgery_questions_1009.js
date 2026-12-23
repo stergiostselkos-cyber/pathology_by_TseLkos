@@ -12710,5 +12710,3461 @@ const surgery1009Questions = [
     "correctAnswer": 2,
     "bookAnswerLetter": "Γ",
     "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Σωματοστατίνη</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Τα κύτταρα δ παράγουν σωματοστατίνη, που δρα παρακρινικά μέσα στο νησίδιο και αναστέλλει την έκκριση της ινσουλίνης και του γλουκαγόνου, καθώς και την εξωκρινή έκκριση και την κινητικότητα του γαστρεντερικού. Αυτή η ευρεία ανασταλτική δράση εξηγεί τη χρήση των αναλόγων της (οκτρεοτίδη) στα συρίγγια του παγκρέατος, στην αιμορραγία από κιρσούς και στους νευροενδοκρινικούς όγκους. Τα σωματοστατινώματα προκαλούν την τριάδα διαβήτης, χολολιθίαση και στεατόρροια. Η χολοκυστοκινίνη παράγεται από τα κύτταρα I του δωδεκαδακτύλου, όχι από το πάγκρεας.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 779</p>"
+  },
+  {
+    "id": 797,
+    "chapterId": 31,
+    "chapterTitle": "Κεφ. 35 — Πάγκρεας",
+    "question": "Το μόνο παγκρεατικό ένζυμο που παράγεται σε ενεργό μορφή είναι:",
+    "options": [
+      "Η θρυψίνη",
+      "Η χυμοθρυψίνη",
+      "Η φωσφολιπάση Α",
+      "Η αμυλάση",
+      "Η καρβοξυπεπτιδάση Α"
+    ],
+    "correctAnswer": 3,
+    "bookAnswerLetter": "Δ",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">ℹ️ Σημείωση: η «φωσφολιπάση Β» και η «ριβονουκλεάση» της κάρτας αντικαταστάθηκαν από τη φωσφολιπάση Α και την καρβοξυπεπτιδάση Α, που αναφέρει το ΑΠΘ.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η αμυλάση</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η παγκρεατική αμυλάση εκκρίνεται έτοιμη να δράσει και υδρολύει το άμυλο και το γλυκογόνο σε μαλτόζη, μαλτοτριόζη και δεξτρίνες. Αντίθετα, τα πρωτεολυτικά ένζυμα (θρυψίνη, χυμοθρυψίνη, καρβοξυπεπτιδάσες) και η φωσφολιπάση Α εκκρίνονται ως ανενεργά προένζυμα και ενεργοποιούνται στον αυλό του δωδεκαδακτύλου, όπου η εντεροκινάση μετατρέπει το θρυψινογόνο σε θρυψίνη και αυτή ενεργοποιεί τα υπόλοιπα. Ο μηχανισμός αυτός προστατεύει το ίδιο το πάγκρεας· η πρόωρη ενδοκυψελιδική ενεργοποίηση της θρυψίνης είναι το κεντρικό γεγονός της αυτοπεψίας στην οξεία παγκρεατίτιδα.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 777</p>"
+  },
+  {
+    "id": 798,
+    "chapterId": 31,
+    "chapterTitle": "Κεφ. 35 — Πάγκρεας",
+    "question": "Κοιλιακός πόνος χωρίς σύσπαση ή διάταση της κοιλίας παρατηρείται συνήθως σε:",
+    "options": [
+      "Οξεία μεσεντέριο ισχαιμία",
+      "Σύνδρομο Ogilvie",
+      "Οξεία παγκρεατίτιδα",
+      "Οξεία μεσεντέριο ισχαιμία και οξεία παγκρεατίτιδα",
+      "Όλα τα παραπάνω"
+    ],
+    "correctAnswer": 2,
+    "bookAnswerLetter": "Γ",
+    "explanation": "<div class=\"diverge\" style=\"background:#fffbeb;border:1px solid #f59e0b;border-left:5px solid #f59e0b;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#92400e;font-size:1.0rem;margin-bottom:6px;\">⚖️ ΑΠΟΚΛΙΣΗ ΑΠΟΨΕΩΝ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">η αρχική απάντηση της κάρτας (βιβλίο) είναι η Γ, ενώ άλλη πηγή προτείνει τη Δ, επειδή και στην πρώιμη μεσεντέριο ισχαιμία ο πόνος είναι δυσανάλογος προς τα ελάχιστα ευρήματα. Κρατήθηκε η Γ· ο μετεωρισμός στη μεσεντέριο ισχαιμία εμφανίζεται συνήθως αργότερα, ενώ το σύνδρομο Ogilvie χαρακτηρίζεται ακριβώς από μεγάλη διάταση.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Οξεία παγκρεατίτιδα</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Στην οξεία παγκρεατίτιδα ο έντονος επιγαστρικός πόνος που αντανακλά ζωστηροειδώς στη ράχη συνοδεύεται συχνά από ήπια ευρήματα στην ψηλάφηση, επειδή η φλεγμονή είναι οπισθοπεριτοναϊκή και δεν ερεθίζει άμεσα το τοιχωματικό περιτόναιο. Το σύνδρομο Ogilvie (ψευδοαπόφραξη του παχέος εντέρου) εκδηλώνεται εξ ορισμού με σημαντική διάταση της κοιλίας. Στην οξεία μεσεντέριο ισχαιμία ο πόνος είναι αρχικά δυσανάλογος των ευρημάτων, αλλά με την εξέλιξη σε νέκρωση εμφανίζονται διάταση και περιτοναϊκά σημεία.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 779, 782</p>"
+  },
+  {
+    "id": 799,
+    "chapterId": 31,
+    "chapterTitle": "Κεφ. 35 — Πάγκρεας",
+    "question": "Η συχνότερη αιτία οξείας παγκρεατίτιδας στην Ελλάδα είναι:",
+    "options": [
+      "Το αλκοόλ",
+      "Η χολολιθίαση",
+      "Το τραύμα",
+      "Τα νεοπλάσματα",
+      "Οι λοιμώδεις παράγοντες"
+    ],
+    "correctAnswer": 1,
+    "bookAnswerLetter": "Β",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η χολολιθίαση</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Στην Ελλάδα, όπως και σε άλλες χώρες της Νότιας Ευρώπης, η χολολιθίαση είναι το πρώτο αίτιο οξείας παγκρεατίτιδας, ενώ το αλκοόλ έρχεται δεύτερο. Ο μηχανισμός είναι η παροδική απόφραξη του φύματος του Vater από λίθο, που αυξάνει την πίεση στον παγκρεατικό πόρο, προκαλεί παλινδρόμηση και ενεργοποιεί πρόωρα τα παγκρεατικά ένζυμα με αυτοπεψία του οργάνου. Το αλκοόλ σχετίζεται κυρίως με τη χρόνια παγκρεατίτιδα, που μπορεί να εκδηλώνεται με οξέα επεισόδια.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 778</p>"
+  },
+  {
+    "id": 800,
+    "chapterId": 31,
+    "chapterTitle": "Κεφ. 35 — Πάγκρεας",
+    "question": "Ποια από τις παρακάτω καταστάσεις ΔΕΝ αποτελεί αιτία οξείας παγκρεατίτιδας;",
+    "options": [
+      "Η ιογενής λοίμωξη",
+      "Η υπασβεστιαιμία",
+      "Το πάγκρεας divisum",
+      "Η υπερτριγλυκεριδαιμία",
+      "Η τραυματική κάκωση"
+    ],
+    "correctAnswer": 1,
+    "bookAnswerLetter": "Β",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η υπασβεστιαιμία</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Αιτία οξείας παγκρεατίτιδας είναι η υπερασβεστιαιμία (π.χ. στον υπερπαραθυρεοειδισμό), επειδή το αυξημένο ασβέστιο ευνοεί την ενδοκυψελιδική ενεργοποίηση του θρυψινογόνου και τον σχηματισμό λίθων στους πόρους. Η υπασβεστιαιμία είναι επιπλοκή και δείκτης βαρύτητας της νόσου, γιατί το ασβέστιο δεσμεύεται σε σάπωνες στις περιοχές νέκρωσης του λίπους. Οι ιογενείς λοιμώξεις (π.χ. παρωτίτιδα), το πάγκρεας divisum, η υπερτριγλυκεριδαιμία και το τραύμα περιλαμβάνονται στα γνωστά αίτια.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 778</p>"
+  },
+  {
+    "id": 801,
+    "chapterId": 31,
+    "chapterTitle": "Κεφ. 35 — Πάγκρεας",
+    "question": "Η περιομφαλική εκχύμωση που εμφανίζεται σε οξεία αιμορραγική παγκρεατίτιδα ονομάζεται:",
+    "options": [
+      "Σημείο Grey-Turner",
+      "Σημείο Cullen",
+      "Σημείο Kehr",
+      "Σημείο Fox",
+      "Σημείο Blumberg"
+    ],
+    "correctAnswer": 1,
+    "bookAnswerLetter": "Β",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">ℹ️ Σημείωση: το ανύπαρκτο «σημείο Koup» αντικαταστάθηκε από το σημείο Kehr.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Σημείο Cullen</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το σημείο Cullen είναι κυανωτική χροιά γύρω από τον ομφαλό και οφείλεται σε αίμα από την οπισθοπεριτοναϊκή αιμορραγία, που φθάνει στο υποδόριο μέσω του δρεπανοειδούς και του στρογγυλού συνδέσμου του ήπατος. Το σημείο Grey-Turner αφορά την αριστερή οσφυϊκή χώρα και το σημείο Fox τους λαγόνιους βόθρους ή τη βουβωνική χώρα. Είναι σπάνια, εμφανίζονται 24–48 ώρες μετά την έναρξη και δείχνουν βαριά νόσο· το σημείο Kehr (πόνος στον αριστερό ώμο) παραπέμπει σε αιμοπεριτόναιο από ρήξη σπλήνα.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 779</p>"
+  },
+  {
+    "id": 802,
+    "chapterId": 31,
+    "chapterTitle": "Κεφ. 35 — Πάγκρεας",
+    "question": "Πώς ονομάζεται το κλινικό σημείο της οξείας νεκρωτικής παγκρεατίτιδας που οφείλεται σε εκχύμωση στην πλάγια κοιλιακή (οσφυϊκή) χώρα;",
+    "options": [
+      "Σημείο Blumberg",
+      "Σημείο Giordano",
+      "Σημείο Rovsing",
+      "Σημείο Kehr",
+      "Σημείο Grey-Turner"
+    ],
+    "correctAnswer": 4,
+    "bookAnswerLetter": "Ε",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">ℹ️ Σημείωση: το ανύπαρκτο «σημείο Koup» αντικαταστάθηκε από το σημείο Kehr.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Σημείο Grey-Turner</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το σημείο Grey-Turner είναι εκχύμωση στις λαγόνες, κυρίως αριστερά, από διήθηση του υποδορίου με αιμορραγικό υγρό που διασχίζει τον οπισθοπεριτοναϊκό χώρο κατά μήκος των περιτονιών. Υποδηλώνει αιμορραγική ή νεκρωτική παγκρεατίτιδα και κακή πρόγνωση. Τα σημεία Blumberg (αναπηδώσα ευαισθησία) και Rovsing σχετίζονται με περιτοναϊκό ερεθισμό και σκωληκοειδίτιδα, ενώ το Giordano (πόνος κατά την επίκρουση της οσφύος) με την πυελονεφρίτιδα.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 779</p>"
+  },
+  {
+    "id": 803,
+    "chapterId": 31,
+    "chapterTitle": "Κεφ. 35 — Πάγκρεας",
+    "question": "Τι ΔΕΝ περιλαμβάνεται στα κριτήρια Ranson;",
+    "options": [
+      "Η αμυλάση",
+      "Η απώλεια (αλληλουχία) υγρών",
+      "Τα λευκά αιμοσφαίρια",
+      "Η γλυκόζη",
+      "Η γαλακτική αφυδρογονάση (LDH)"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">ℹ️ Σημείωση: η κάρτα είχε 4 επιλογές· προστέθηκε η Ε.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η αμυλάση</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Τα κριτήρια Ranson εκτιμούν τη βαρύτητα κατά την εισαγωγή (ηλικία, λευκά αιμοσφαίρια, γλυκόζη, LDH, AST) και στις πρώτες 48 ώρες (πτώση αιματοκρίτη, αύξηση ουρίας, ασβέστιο, μερική πίεση οξυγόνου, έλλειμμα βάσης, αλληλουχία υγρών). Η αμυλάση και η λιπάση θέτουν τη διάγνωση, αλλά το ύψος τους δεν σχετίζεται με τη βαρύτητα, γι&#x27; αυτό δεν περιλαμβάνονται. Μια νεκρωτική παγκρεατίτιδα μπορεί μάλιστα να έχει μέτρια ή και φυσιολογική αμυλάση.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 779 (Πίν. 35.2)</p>"
+  },
+  {
+    "id": 804,
+    "chapterId": 31,
+    "chapterTitle": "Κεφ. 35 — Πάγκρεας",
+    "question": "Σύμφωνα με τον Ranson, ποιο από τα παρακάτω ΔΕΝ αποτελεί κριτήριο βαρύτητας της οξείας παγκρεατίτιδας κατά την εισαγωγή;",
+    "options": [
+      "Ηλικία >55 ετών",
+      "Λευκά αιμοσφαίρια >16.000/μL",
+      "Γλυκόζη >200 mg/dL",
+      "Γαλακτική αφυδρογονάση (LDH) >350 IU/L",
+      "Ασβέστιο ορού <8 mg/dL"
+    ],
+    "correctAnswer": 4,
+    "bookAnswerLetter": "Ε",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">ℹ️ Σημείωση: ανοιχτή κάρτα· μετατράπηκε σε ερώτηση 5 επιλογών.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Ασβέστιο ορού &lt;8 mg/dL</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το ασβέστιο &lt;8 mg/dL είναι κριτήριο Ranson, αλλά των πρώτων 48 ωρών και όχι της εισαγωγής. Η υπασβεστιαιμία αναπτύσσεται σταδιακά, καθώς το ασβέστιο δεσμεύεται σε σάπωνες στις περιοχές λιπώδους νέκρωσης, και γι&#x27; αυτό αντανακλά την έκταση της νέκρωσης. Κατά την εισαγωγή εκτιμώνται η ηλικία, τα λευκά, η γλυκόζη, η LDH και η ασπαρτική αμινοτρανσφεράση (AST &gt;250 IU/L).</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 779 (Πίν. 35.2)</p>"
+  },
+  {
+    "id": 805,
+    "chapterId": 31,
+    "chapterTitle": "Κεφ. 35 — Πάγκρεας",
+    "question": "Ποιο από τα παρακάτω είναι λάθος σχετικά με τα κριτήρια βαρύτητας της οξείας παγκρεατίτιδας κατά την έναρξη της νόσου (κριτήρια Ranson);",
+    "options": [
+      "LDH >350 IU/L",
+      "Ηλικία >55 ετών",
+      "Λευκοκυττάρωση >16.000/μL",
+      "Επίπεδα γλυκόζης >200 mg/dL",
+      "Επίπεδα αμυλάσης >1.000 μονάδες"
+    ],
+    "correctAnswer": 4,
+    "bookAnswerLetter": "Ε",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">ℹ️ Σημείωση: η κάρτα έγραφε λευκοκυττάρωση &gt;15.000/μL, τιμή που αντιστοιχεί στο σύστημα Glasgow· στα κριτήρια Ranson το όριο είναι 16.000/μL και διορθώθηκε, ώστε να μείνει μία λάθος επιλογή.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Επίπεδα αμυλάσης &gt;1.000 μονάδες</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η αμυλάση δεν είναι κριτήριο βαρύτητας σε κανένα σύστημα (Ranson, Glasgow, APACHE II), γιατί το ύψος της δεν σχετίζεται με την έκταση της νέκρωσης· χρησιμεύει μόνο για τη διάγνωση. Τα κριτήρια εισαγωγής του Ranson (ηλικία &gt;55, λευκά &gt;16.000, γλυκόζη &gt;200, LDH &gt;350, AST &gt;250) αντανακλούν τη συστηματική φλεγμονώδη αντίδραση και τη βλάβη ιστών. Τρία ή περισσότερα θετικά κριτήρια υποδηλώνουν σοβαρή παγκρεατίτιδα.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 779 (Πίν. 35.2)</p>"
+  },
+  {
+    "id": 806,
+    "chapterId": 31,
+    "chapterTitle": "Κεφ. 35 — Πάγκρεας",
+    "question": "Οξεία παγκρεατίτιδα με φυσιολογικές τιμές αμυλάσης μπορεί να παρατηρηθεί:",
+    "options": [
+      "Σε ήπιας μορφής παγκρεατίτιδα",
+      "Στην οξεία νεκρωτική παγκρεατίτιδα",
+      "Στην παγκρεατίτιδα από λοιμώδη αίτια",
+      "Στη φαρμακευτική παγκρεατίτιδα",
+      "Σε κανένα από τα παραπάνω"
+    ],
+    "correctAnswer": 1,
+    "bookAnswerLetter": "Β",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">η αρχική απάντηση της κάρτας ήταν Ε· κρατήθηκε η νεότερη (Β), που συμφωνεί με τα συγγράμματα. Φυσιολογική αμυλάση παρατηρείται επίσης στην υπερτριγλυκεριδαιμία, στην αλκοολική παγκρεατίτιδα και σε καθυστερημένη προσέλευση.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Στην οξεία νεκρωτική παγκρεατίτιδα</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Στη βαριά νεκρωτική παγκρεατίτιδα η μάζα των κυψελιδικών κυττάρων που καταστρέφεται είναι τόσο μεγάλη, ώστε το όργανο δεν μπορεί να απελευθερώσει αρκετή αμυλάση· γι&#x27; αυτό το ύψος της δεν αντανακλά τη βαρύτητα. Η αμυλάση ορού αυξάνεται λίγες ώρες μετά την έναρξη και επανέρχεται σε 3–5 ημέρες, οπότε μπορεί να είναι φυσιολογική σε ασθενή που προσέρχεται αργά. Η λιπάση ορού είναι πιο ευαίσθητος και ειδικός δείκτης και μένει αυξημένη περισσότερο· η διάγνωση επιβεβαιώνεται με αξονική τομογραφία.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 780 · Sabiston</p>"
+  },
+  {
+    "id": 807,
+    "chapterId": 31,
+    "chapterTitle": "Κεφ. 35 — Πάγκρεας",
+    "question": "Η οξεία παγκρεατίτιδα μπορεί να προκαλέσει όλα τα παρακάτω ΕΚΤΟΣ από:",
+    "options": [
+      "Υποθυρεοειδισμό",
+      "Υπασβεστιαιμία",
+      "Αναπνευστική ανεπάρκεια",
+      "Σακχαρώδη διαβήτη",
+      "Στεατόρροια"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Υποθυρεοειδισμό</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο θυρεοειδής δεν επηρεάζεται από την οξεία παγκρεατίτιδα. Η υπασβεστιαιμία προκύπτει από τη δέσμευση ασβεστίου σε σάπωνες στις εστίες λιπώδους νέκρωσης, ενώ η αναπνευστική ανεπάρκεια (σύνδρομο οξείας αναπνευστικής δυσχέρειας, πλευριτικές συλλογές) οφείλεται στη συστηματική φλεγμονώδη απάντηση και στη δράση της φωσφολιπάσης στο επιφανειοδραστικό του πνεύμονα. Η καταστροφή νησιδίων και κυψελίδων μετά από εκτεταμένη νέκρωση μπορεί να προκαλέσει υπεργλυκαιμία ή διαβήτη και παροδική εξωκρινή ανεπάρκεια με στεατόρροια.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 779–780</p>"
+  },
+  {
+    "id": 808,
+    "chapterId": 31,
+    "chapterTitle": "Κεφ. 35 — Πάγκρεας",
+    "question": "Η εξέταση εκλογής για την εκτίμηση της βαρύτητας της οξείας παγκρεατίτιδας είναι:",
+    "options": [
+      "Το υπερηχογράφημα άνω κοιλίας",
+      "Η μαγνητική τομογραφία άνω κοιλίας",
+      "Η μαγνητική χολαγγειοπαγκρεατογραφία (MRCP)",
+      "Η αξονική τομογραφία με ενδοφλέβιο σκιαγραφικό",
+      "Κανένα από τα παραπάνω"
+    ],
+    "correctAnswer": 3,
+    "bookAnswerLetter": "Δ",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η αξονική τομογραφία με ενδοφλέβιο σκιαγραφικό</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η αξονική τομογραφία με ενδοφλέβιο σκιαγραφικό δείχνει το οίδημα, τη φλεγμονή του περιπαγκρεατικού λίπους, τις συλλογές και κυρίως τις περιοχές νέκρωσης, που δεν εμπλουτίζονται επειδή δεν αιματώνονται· σε αυτά στηρίζεται ο δείκτης βαρύτητας (Balthazar). Είναι πιο χρήσιμη μετά τις πρώτες 72 ώρες, όταν η νέκρωση έχει εγκατασταθεί. Το υπερηχογράφημα δυσκολεύεται λόγω του αέρα του εντέρου, αλλά είναι η πρώτη εξέταση για την ανεύρεση χολολίθων· η μαγνητική και η MRCP δείχνουν καλά τα χοληφόρα, αλλά είναι ακριβές και χρονοβόρες.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 780</p>"
+  },
+  {
+    "id": 809,
+    "chapterId": 31,
+    "chapterTitle": "Κεφ. 35 — Πάγκρεας",
+    "question": "Ποιο από τα παρακάτω ΔΕΝ περιλαμβάνεται στη συντηρητική αντιμετώπιση της οξείας παγκρεατίτιδας;",
+    "options": [
+      "Η διακοπή της σίτισης από το στόμα",
+      "Η παρεντερική (ενδοφλέβια) χορήγηση υγρών",
+      "Η αποτελεσματική αντιμετώπιση του πόνου",
+      "Η χορήγηση κορτικοστεροειδών",
+      "Η τοποθέτηση ρινογαστρικού καθετήρα όπου απαιτείται"
+    ],
+    "correctAnswer": 3,
+    "bookAnswerLetter": "Δ",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">ℹ️ Σημείωση: η επιλογή «αναστολή της γαστρικής έκκρισης» αντικαταστάθηκε από τον ρινογαστρικό καθετήρα, που αναφέρει το ΑΠΘ.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η χορήγηση κορτικοστεροειδών</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η θεραπεία της οξείας παγκρεατίτιδας είναι υποστηρικτική: αναπλήρωση του ενδαγγειακού όγκου, αναλγησία, αποφυγή σίτισης από το στόμα για διάστημα ανάλογο της βαρύτητας, ρινογαστρικός καθετήρας σε εμέτους ή ειλεό, οξυγόνο και αντιβιοτικά όταν υπάρχει λοίμωξη. Τα κορτικοστεροειδή δεν έχουν θέση, γιατί δεν αναστέλλουν την ενζυματική αυτοπεψία και αυξάνουν τον κίνδυνο λοίμωξης της νέκρωσης· εξαίρεση είναι η αυτοάνοση παγκρεατίτιδα, που είναι χρόνια νόσος.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 780–781</p>"
+  },
+  {
+    "id": 810,
+    "chapterId": 31,
+    "chapterTitle": "Κεφ. 35 — Πάγκρεας",
+    "question": "Ένδειξη χειρουργικής επέμβασης σε ασθενή με οξεία νεκρωτική παγκρεατίτιδα αποτελεί:",
+    "options": [
+      "Ο υψηλός πυρετός (>39–40 °C) τις πρώτες ημέρες",
+      "Η επιβεβαίωση της επιμόλυνσης του παγκρεατικού νεκρώματος με παρακέντηση με λεπτή βελόνα (FNA)",
+      "Η ανάπτυξη συνδρόμου κοιλιακού διαμερίσματος",
+      "Β + Γ",
+      "Όλα τα παραπάνω"
+    ],
+    "correctAnswer": 3,
+    "bookAnswerLetter": "Δ",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Β + Γ</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η επιμολυσμένη νέκρωση και το σύνδρομο κοιλιακού διαμερίσματος που δεν απαντά σε συντηρητικά μέτρα είναι οι κλασικές ενδείξεις παρέμβασης, γιατί και οι δύο απειλούν άμεσα τη ζωή: η πρώτη μέσω σήψης και πολυοργανικής ανεπάρκειας, η δεύτερη μέσω ισχαιμίας των σπλάχνων και νεφρικής και αναπνευστικής ανεπάρκειας. Ο πυρετός των πρώτων ημερών οφείλεται συνήθως στη στείρα φλεγμονή (συστηματική φλεγμονώδης απάντηση) και όχι σε λοίμωξη, άρα δεν αποτελεί από μόνος του ένδειξη χειρουργείου. Σήμερα προτιμάται η κλιμακωτή προσέγγιση, με διαδερμική ή ενδοσκοπική παροχέτευση πρώτα.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 781 · Sabiston</p>"
+  },
+  {
+    "id": 811,
+    "chapterId": 31,
+    "chapterTitle": "Κεφ. 35 — Πάγκρεας",
+    "question": "Ποιο από τα παρακάτω ΔΕΝ αποτελεί ένδειξη χειρουργικής επέμβασης σε οξεία παγκρεατίτιδα;",
+    "options": [
+      "Η διαπίστωση νεκρωτικής παγκρεατίτιδας",
+      "Η ενδοκοιλιακή αιμορραγία",
+      "Ο ειλεός από απόφραξη",
+      "Η διάτρηση κοίλου σπλάχνου",
+      "Η διαπίστωση επιμόλυνσης της νεκρωτικής παγκρεατίτιδας"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η διαπίστωση νεκρωτικής παγκρεατίτιδας</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η στείρα νέκρωση αντιμετωπίζεται συντηρητικά, ακόμη και όταν είναι εκτεταμένη, γιατί η πρώιμη χειρουργική αφαίρεση ζωντανού και νεκρού ιστού που δεν έχει ακόμη αφοριστεί αυξάνει την αιμορραγία, τη θνητότητα και τον κίνδυνο λοίμωξης. Χειρουργική ή επεμβατική παρέμβαση απαιτούν οι επιπλοκές: η επιμολυσμένη νέκρωση, η αιμορραγία (συχνά από ψευδοανεύρυσμα), η διάτρηση κοίλου σπλάχνου και ο αποφρακτικός ειλεός. Το ΑΠΘ περιορίζει τη χειρουργική σε βαριές περιπτώσεις με επιπλοκές που δεν απαντούν στη συντηρητική θεραπεία.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 781</p>"
+  },
+  {
+    "id": 812,
+    "chapterId": 31,
+    "chapterTitle": "Κεφ. 35 — Πάγκρεας",
+    "question": "Πώς επιβεβαιώνεται η επιμόλυνση της νέκρωσης του παγκρέατος;",
+    "options": [
+      "Με την αύξηση της αμυλάσης του ορού",
+      "Με την παρακέντηση με λεπτή βελόνα (FNA) υπό αξονική τομογραφία και καλλιέργεια του υλικού",
+      "Με το υπερηχογράφημα κοιλίας",
+      "Με την παρουσία πυρετού το πρώτο 24ωρο",
+      "Με τη μαγνητική χολαγγειοπαγκρεατογραφία (MRCP)"
+    ],
+    "correctAnswer": 1,
+    "bookAnswerLetter": "Β",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">ανοιχτή κάρτα· μετατράπηκε σε ερώτηση 5 επιλογών (αντίστοιχη της 4004 Q2301). Η παρουσία φυσαλίδων αέρα στη νέκρωση στην αξονική τομογραφία είναι σχεδόν διαγνωστική· η FNA με καλλιέργεια γίνεται όταν η εικόνα δεν είναι σαφής. Σήμερα η FNA χρησιμοποιείται λιγότερο, επειδή ο κίνδυνος ψευδώς αρνητικών αποτελεσμάτων είναι υπαρκτός.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Με την παρακέντηση με λεπτή βελόνα (FNA) υπό αξονική τομογραφία και καλλιέργεια του υλικού</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η επιμόλυνση της νέκρωσης υποψιάζεται κανείς όταν, μετά την πρώτη εβδομάδα, εμφανίζονται πυρετός, λευκοκυττάρωση ή επιδείνωση της οργανικής λειτουργίας. Η αξονική τομογραφία μπορεί να δείξει αέρα μέσα στη νέκρωση από αεριογόνα μικρόβια, και η κατευθυνόμενη παρακέντηση με λεπτή βελόνα επιβεβαιώνει τη λοίμωξη με χρώση Gram και καλλιέργεια. Τα ένζυμα του ορού και ο πυρετός του πρώτου 24ώρου δεν διακρίνουν τη στείρα από τη μολυσμένη νέκρωση, και το υπερηχογράφημα δεν απεικονίζει ικανοποιητικά το πάγκρεας.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 780 · Sabiston</p><p style=\"margin:2px 0 0 0;font-size:10pt;color:#475569;\">🔁 Αντίστοιχη ερώτηση στην τράπεζα 4004: Q2301</p>"
+  },
+  {
+    "id": 813,
+    "chapterId": 31,
+    "chapterTitle": "Κεφ. 35 — Πάγκρεας",
+    "question": "Ο ιδανικός χρόνος χειρουργικής επέμβασης (νεκρωσεκτομής) σε ασθενή με νεκρωτική παγκρεατίτιδα είναι:",
+    "options": [
+      "Το πρώτο 24ωρο μετά τη διάγνωση",
+      "Το 3ο–4ο 24ωρο από τη διάγνωση",
+      "Μετά την πρώτη εβδομάδα",
+      "Τουλάχιστον 3–4 εβδομάδες μετά τη διάγνωση",
+      "Κανένα από τα παραπάνω"
+    ],
+    "correctAnswer": 3,
+    "bookAnswerLetter": "Δ",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Τουλάχιστον 3–4 εβδομάδες μετά τη διάγνωση</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η καθυστέρηση της νεκρωσεκτομής για 3–4 εβδομάδες επιτρέπει τον αφορισμό της νέκρωσης (περιχαρακωμένη νέκρωση με ινώδες τοίχωμα), ώστε ο νεκρός ιστός να διακρίνεται και να αφαιρείται πιο εύκολα, με λιγότερη αιμορραγία και χωρίς απώλεια ζωντανού παγκρέατος. Η πρώιμη επέμβαση, όταν η φλεγμονή είναι ενεργή, έχει πολύ μεγαλύτερη θνητότητα. Στο μεσοδιάστημα ο ασθενής υποστηρίζεται και, αν χρειαστεί, γίνεται διαδερμική παροχέτευση ως γέφυρα.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 781 · Sabiston</p>"
+  },
+  {
+    "id": 814,
+    "chapterId": 31,
+    "chapterTitle": "Κεφ. 35 — Πάγκρεας",
+    "question": "Ποια είναι η πλέον ενδεδειγμένη θεραπεία σε παγκρεατικό απόστημα που δημιουργήθηκε μετά από οξεία παγκρεατίτιδα;",
+    "options": [
+      "Η εσωτερική παροχέτευση",
+      "Η εξωτερική παροχέτευση",
+      "Η συστηματική χορήγηση αντιβιοτικών μόνο",
+      "Η αναστόμωση της αποστηματικής κοιλότητας με έλικα λεπτού εντέρου",
+      "Η παγκρεατεκτομή"
+    ],
+    "correctAnswer": 1,
+    "bookAnswerLetter": "Β",
+    "explanation": "<div class=\"diverge\" style=\"background:#fffbeb;border:1px solid #f59e0b;border-left:5px solid #f59e0b;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#92400e;font-size:1.0rem;margin-bottom:6px;\">⚖️ ΑΠΟΚΛΙΣΗ ΑΠΟΨΕΩΝ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">η κάρτα διστάζει ανάμεσα σε Α και Β. Επιλέχθηκε η Β, σε συμφωνία με το κλειδί της 4004 (Q2655): το απόστημα είναι μολυσμένη συλλογή πύου και παροχετεύεται προς τα έξω (διαδερμικά ή χειρουργικά), ενώ η εσωτερική παροχέτευση (κυστεογαστρο- ή κυστεονηστιδοαναστόμωση) είναι η θεραπεία της ώριμης ψευδοκύστης.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η εξωτερική παροχέτευση</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το παγκρεατικό απόστημα είναι περιγεγραμμένη συλλογή πύου που εμφανίζεται συνήθως 4 εβδομάδες ή περισσότερο μετά την έναρξη της παγκρεατίτιδας, με ελάχιστο ή καθόλου νεκρωτικό ιστό. Όπως κάθε απόστημα, χρειάζεται παροχέτευση προς τα έξω, συνήθως διαδερμικά υπό αξονική τομογραφία, μαζί με αντιβιοτικά· τα αντιβιοτικά μόνα δεν αρκούν, γιατί δεν διεισδύουν στην κοιλότητα. Η εσωτερική παροχέτευση σε στόμαχο ή νήστιδα προϋποθέτει ώριμο ινώδες τοίχωμα και στείρο περιεχόμενο, όπως στην ψευδοκύστη· σε μολυσμένη συλλογή θα μετέφερε τη λοίμωξη στο έντερο χωρίς ασφαλή έλεγχο.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 778–779 · 4004 Q2655</p><p style=\"margin:2px 0 0 0;font-size:10pt;color:#475569;\">🔁 Αντίστοιχη ερώτηση στην τράπεζα 4004: Q2655</p>"
+  },
+  {
+    "id": 815,
+    "chapterId": 31,
+    "chapterTitle": "Κεφ. 35 — Πάγκρεας",
+    "question": "Ποιο από τα παρακάτω ΔΕΝ αποτελεί αιτία χρόνιας παγκρεατίτιδας;",
+    "options": [
+      "Η απόφραξη του παγκρεατικού πόρου (π.χ. πάγκρεας divisum, ουλώδης στένωση)",
+      "Η κατάχρηση οινοπνεύματος",
+      "Ο υπερπαραθυρεοειδισμός",
+      "Η κυστική ίνωση",
+      "Το σύνδρομο υπερχυλομικροναιμίας (κυκλοφορίας χυλομικρών)"
+    ],
+    "correctAnswer": 4,
+    "bookAnswerLetter": "Ε",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">η επιλογή Α της κάρτας («η χολολιθίαση») αντικαταστάθηκε, επειδή είναι επίσης αμφίβολη αιτία χρόνιας παγκρεατίτιδας και θα έδινε δεύτερη σωστή απάντηση. Η κάρτα ακολουθεί την ερμηνεία ότι το σύνδρομο χυλομικρών προκαλεί υποτροπιάζουσα οξεία και όχι χρόνια παγκρεατίτιδα· άλλες πηγές το κατατάσσουν και στα αίτια υποτροπιάζουσας-χρόνιας νόσου.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Το σύνδρομο υπερχυλομικροναιμίας (κυκλοφορίας χυλομικρών)</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το σύνδρομο υπερχυλομικροναιμίας προκαλεί σοβαρή υπερτριγλυκεριδαιμία και επεισόδια οξείας, συχνά νεκρωτικής, παγκρεατίτιδας, χωρίς να οδηγεί τυπικά σε προοδευτική ίνωση του οργάνου. Το αλκοόλ (70–80% των περιπτώσεων) δρα με άμεση τοξικότητα στα κυψελιδικά κύτταρα και με απόφραξη των μικρών πόρων από πρωτεϊνικά βύσματα. Η υπερασβεστιαιμία του υπερπαραθυρεοειδισμού ευνοεί την καθίζηση ασβεστίου και τον σχηματισμό λίθων, η κυστική ίνωση αποφράσσει τους πόρους με παχύρρευστες εκκρίσεις, και η χρόνια απόφραξη του πόρου προκαλεί αποφρακτική χρόνια παγκρεατίτιδα.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 781</p>"
+  },
+  {
+    "id": 816,
+    "chapterId": 31,
+    "chapterTitle": "Κεφ. 35 — Πάγκρεας",
+    "question": "Τι ισχύει για την αλκοολική παγκρεατίτιδα;",
+    "options": [
+      "Είναι η πιο συχνή αιτία χρόνιας παγκρεατίτιδας στον δυτικό κόσμο",
+      "Πιθανολογείται άμεση τοξική δράση της αιθανόλης στα κυψελιδικά κύτταρα",
+      "Σχεδόν πάντα συνυπάρχει με κίρρωση",
+      "Α + Β",
+      "Β + Γ"
+    ],
+    "correctAnswer": 3,
+    "bookAnswerLetter": "Δ",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Α + Β</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η αλκοολική παγκρεατίτιδα αντιστοιχεί στο 70–80% των περιπτώσεων χρόνιας παγκρεατίτιδας στον δυτικό κόσμο και ο κίνδυνος αυξάνεται με τη διάρκεια και την ποσότητα της κατανάλωσης. Ενοχοποιούνται η άμεση τοξική δράση στα κυψελιδικά κύτταρα και η απόφραξη των μικρών πόρων από πρωτεϊνικά βύσματα, που αργότερα ασβεστοποιούνται. Η συνύπαρξη με κίρρωση είναι ασυνήθης· οι περισσότεροι αλκοολικοί αναπτύσσουν βλάβη είτε στο ήπαρ είτε στο πάγκρεας, σπάνια και στα δύο.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 781</p>"
+  },
+  {
+    "id": 817,
+    "chapterId": 31,
+    "chapterTitle": "Κεφ. 35 — Πάγκρεας",
+    "question": "Τυπικό σημείο ανεπάρκειας της εξωκρινούς μοίρας του παγκρέατος είναι:",
+    "options": [
+      "Το χρόνιο άλγος επιγαστρίου",
+      "Η εμφάνιση σακχαρώδη διαβήτη",
+      "Η απώλεια βάρους",
+      "Η εμφάνιση αποφρακτικού ειλεού",
+      "Η στεατόρροια"
+    ],
+    "correctAnswer": 4,
+    "bookAnswerLetter": "Ε",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η στεατόρροια</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η έλλειψη παγκρεατικής λιπάσης εμποδίζει την υδρόλυση των τριγλυκεριδίων, με αποτέλεσμα μαλακά, δύσοσμα, λιπαρά κόπρανα (στεατόρροια), μετεωρισμό και κολικοειδή άλγη. Η δυσαπορρόφηση εμφανίζεται μόνο όταν χαθεί πάνω από το 90% της λειτουργικής μάζας του παρεγχύματος. Ο σακχαρώδης διαβήτης αντανακλά την ενδοκρινή ανεπάρκεια, ο πόνος είναι το κύριο σύμπτωμα της ίδιας της νόσου, και η απώλεια βάρους οφείλεται κυρίως στον φόβο λήψης τροφής και λιγότερο στη δυσαπορρόφηση.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 782</p>"
+  },
+  {
+    "id": 818,
+    "chapterId": 31,
+    "chapterTitle": "Κεφ. 35 — Πάγκρεας",
+    "question": "Η χρόνια παγκρεατίτιδα χαρακτηρίζεται από:",
+    "options": [
+      "Δυσκοιλιότητα, απώλεια βάρους, ίκτερο",
+      "Στεατόρροια, υπεργλυκαιμία, κοιλιακό πόνο",
+      "Στεατόρροια, υπογλυκαιμία, ίκτερο",
+      "Δυσκοιλιότητα, υπογλυκαιμία, κοιλιακό πόνο",
+      "Διάρροια, υπογλυκαιμία, πυρετό"
+    ],
+    "correctAnswer": 1,
+    "bookAnswerLetter": "Β",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">ℹ️ Σημείωση: η κάρτα είχε 4 επιλογές· προστέθηκε η Ε.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Στεατόρροια, υπεργλυκαιμία, κοιλιακό πόνο</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η κλασική τριάδα της χρόνιας παγκρεατίτιδας είναι ο κοιλιακός πόνος (στο 95% των ασθενών, επιγαστρικός με αντανάκλαση στην οσφύ), η στεατόρροια από την εξωκρινή ανεπάρκεια και ο σακχαρώδης διαβήτης από την καταστροφή των νησιδίων. Ο διαβήτης αυτός ρυθμίζεται δύσκολα και έχει συχνά υπογλυκαιμικά επεισόδια, επειδή χάνονται και τα κύτταρα Α που παράγουν γλουκαγόνο· η νόσος όμως προκαλεί υπεργλυκαιμία, όχι υπογλυκαιμία. Η επασβέστωση του οργάνου στην ακτινογραφία συμπληρώνει την κλασική εικόνα.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 781–782</p>"
+  },
+  {
+    "id": 819,
+    "chapterId": 31,
+    "chapterTitle": "Κεφ. 35 — Πάγκρεας",
+    "question": "Στη χρόνια παγκρεατίτιδα παρατηρούνται:",
+    "options": [
+      "Στεατόρροια",
+      "Δυσκοιλιότητα",
+      "Υπογλυκαιμία ως κύρια μεταβολική διαταραχή",
+      "Κοιλιακός πόνος",
+      "Α + Δ"
+    ],
+    "correctAnswer": 4,
+    "bookAnswerLetter": "Ε",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Α + Δ</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο πόνος και η στεατόρροια είναι οι βασικές εκδηλώσεις: ο πόνος οφείλεται στην αυξημένη πίεση μέσα στους πόρους και στο παρέγχυμα και στη φλεγμονώδη διήθηση των νεύρων, ενώ η στεατόρροια στην έλλειψη λιπάσης. Η μεταβολική διαταραχή είναι ο σακχαρώδης διαβήτης· η υπογλυκαιμία εμφανίζεται μόνο ως επεισόδια κατά τη θεραπεία με ινσουλίνη. Η εξωκρινής ανεπάρκεια προκαλεί διάρροια και όχι δυσκοιλιότητα.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 781–782</p>"
+  },
+  {
+    "id": 820,
+    "chapterId": 31,
+    "chapterTitle": "Κεφ. 35 — Πάγκρεας",
+    "question": "Ποια ΔΕΝ είναι επιπλοκή της χρόνιας παγκρεατίτιδας;",
+    "options": [
+      "Ψευδοανεύρυσμα της έσω καρωτίδας",
+      "Ψευδοκύστη",
+      "Πλευριτική συλλογή",
+      "Παγκρεατικός ασκίτης",
+      "Θρόμβωση της σπληνικής φλέβας"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">ℹ️ Σημείωση: η επιλογή Α της κάρτας («ψευδοανεύρυσμα αλλειρίου») ήταν αλλοιωμένη· αντικαταστάθηκε από σαφώς άσχετο αγγείο, ώστε να διατηρηθεί η απάντηση Α.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Ψευδοανεύρυσμα της έσω καρωτίδας</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Τα ψευδοανευρύσματα της χρόνιας παγκρεατίτιδας αφορούν αρτηρίες κοντά στο πάγκρεας (σπληνική, γαστροδωδεκαδακτυλική, παγκρεατοδωδεκαδακτυλικές), γιατί τα ένζυμα και η φλεγμονή διαβρώνουν το τοίχωμά τους· ένα αγγείο του τραχήλου δεν επηρεάζεται. Ψευδοκύστεις (περίπου 10%), παγκρεατικός ασκίτης και πλευριτικές συλλογές προκύπτουν από διάσπαση του παγκρεατικού πόρου με διαφυγή υγρού που έχει πολύ υψηλή αμυλάση. Η θρόμβωση της σπληνικής φλέβας οφείλεται σε επέκταση της φλεγμονής στο τοίχωμά της και μπορεί να προκαλέσει γαστρικούς κιρσούς (αριστερόπλευρη πυλαία υπέρταση).</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 783</p>"
+  },
+  {
+    "id": 821,
+    "chapterId": 31,
+    "chapterTitle": "Κεφ. 35 — Πάγκρεας",
+    "question": "Ποιο από τα παρακάτω ΔΕΝ ανήκει στις επιπλοκές της χρόνιας παγκρεατίτιδας;",
+    "options": [
+      "Ο παγκρεατικός φλέγμονας",
+      "Ο παγκρεατικός ασκίτης και οι πλευριτικές συλλογές",
+      "Η θρόμβωση της σπληνικής φλέβας",
+      "Το ψευδοανεύρυσμα της γαστροδωδεκαδακτυλικής ή της σπληνικής αρτηρίας",
+      "Η απόφραξη του δωδεκαδακτύλου και ο αποφρακτικός ίκτερος"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Ο παγκρεατικός φλέγμονας</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο φλέγμονας (φλεγμονώδης διήθηση του παγκρέατος και του περιπαγκρεατικού ιστού) είναι εκδήλωση της οξείας παγκρεατίτιδας και όχι της χρόνιας ινωτικής νόσου. Οι επιπλοκές της χρόνιας παγκρεατίτιδας κατά το ΑΠΘ είναι οι ψευδοκύστεις, ο ασκίτης και οι πλευριτικές συλλογές, η θρόμβωση της σπληνικής φλέβας, η απόφραξη του δωδεκαδακτύλου και του χοληδόχου (από ίνωση ή πίεση ψευδοκύστης) και τα ψευδοανευρύσματα. Η ρήξη ψευδοανευρύσματος έχει εξαιρετικά υψηλή θνητότητα και αντιμετωπίζεται πρώτα με εμβολισμό.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 778, 783</p>"
+  },
+  {
+    "id": 822,
+    "chapterId": 31,
+    "chapterTitle": "Κεφ. 35 — Πάγκρεας",
+    "question": "Ποιο από τα παρακάτω ΔΕΝ αναφέρεται στις επιπλοκές της χρόνιας παγκρεατίτιδας;",
+    "options": [
+      "Η απόφραξη του δωδεκαδακτύλου",
+      "Ο ασκίτης",
+      "Το οπισθοπεριτοναϊκό αιμάτωμα",
+      "Η θρόμβωση της σπληνικής φλέβας",
+      "Ο αποφρακτικός ίκτερος"
+    ],
+    "correctAnswer": 2,
+    "bookAnswerLetter": "Γ",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">ℹ️ Σημείωση: το οπισθοπεριτοναϊκό αιμάτωμα δεν αναφέρεται στις επιπλοκές του ΑΠΘ, αν και μπορεί να προκύψει δευτερογενώς από ρήξη ψευδοανευρύσματος.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Το οπισθοπεριτοναϊκό αιμάτωμα</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το ΑΠΘ απαριθμεί ως επιπλοκές τις ψευδοκύστεις, τον παγκρεατικό ασκίτη και τις πλευριτικές συλλογές, τη θρόμβωση της σπληνικής φλέβας, την απόφραξη του δωδεκαδακτύλου και του χοληδόχου και τα ψευδοανευρύσματα. Το οπισθοπεριτοναϊκό αιμάτωμα δεν είναι αυτοτελής επιπλοκή· εμφανίζεται κυρίως στην αιμορραγική οξεία παγκρεατίτιδα ή ως συνέπεια ρήξης ψευδοανευρύσματος. Ο ίκτερος και η απόφραξη του δωδεκαδακτύλου οφείλονται σε ίνωση της κεφαλής ή σε πίεση από ψευδοκύστη.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 783</p>"
+  },
+  {
+    "id": 823,
+    "chapterId": 31,
+    "chapterTitle": "Κεφ. 35 — Πάγκρεας",
+    "question": "Ποιο από τα παρακάτω ΔΕΝ αναφέρεται στις επιπλοκές της χρόνιας παγκρεατίτιδας;",
+    "options": [
+      "Οι ψευδοκύστεις",
+      "Η θρόμβωση της σπληνικής φλέβας",
+      "Ο αποφρακτικός ίκτερος",
+      "Το ψευδοανεύρυσμα της κοιλιακής αρτηρίας (τρίποδα του Haller)",
+      "Ο παγκρεατικός ασκίτης"
+    ],
+    "correctAnswer": 3,
+    "bookAnswerLetter": "Δ",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">ℹ️ Σημείωση: η κάρτα είχε 4 επιλογές· προστέθηκε η Ε. Τα ψευδοανευρύσματα αφορούν κλάδους της κοιλιακής (σπληνική, γαστροδωδεκαδακτυλική, παγκρεατοδωδεκαδακτυλικές) και όχι τον ίδιο τον κορμό.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Το ψευδοανεύρυσμα της κοιλιακής αρτηρίας (τρίποδα του Haller)</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Τα ψευδοανευρύσματα της χρόνιας παγκρεατίτιδας σχηματίζονται σε αρτηρίες που διατρέχουν κοντά ή μέσα στο φλεγμαίνον πάγκρεας ή δίπλα σε ψευδοκύστη, συνήθως τη σπληνική, τη γαστροδωδεκαδακτυλική και τις παγκρεατοδωδεκαδακτυλικές. Ο κορμός της κοιλιακής αρτηρίας (τρίποδας του Haller) βρίσκεται πάνω από το πάγκρεας και δεν αναφέρεται ως εντόπιση. Οι ψευδοκύστεις, η θρόμβωση της σπληνικής φλέβας, ο αποφρακτικός ίκτερος και ο ασκίτης είναι τυπικές επιπλοκές.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 783</p>"
+  },
+  {
+    "id": 824,
+    "chapterId": 31,
+    "chapterTitle": "Κεφ. 35 — Πάγκρεας",
+    "question": "Για τις παγκρεατικές ψευδοκύστεις στη χρόνια παγκρεατίτιδα ισχύει ότι:",
+    "options": [
+      "Αναπτύσσονται στο 10% περίπου των ασθενών",
+      "Οφείλονται συνήθως σε διάσπαση της συνέχειας του παγκρεατικού πόρου",
+      "Δεν επαλείφονται από επιθήλιο",
+      "Α + Β",
+      "Α + Β + Γ"
+    ],
+    "correctAnswer": 4,
+    "bookAnswerLetter": "Ε",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Α + Β + Γ</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Οι ψευδοκύστεις της χρόνιας παγκρεατίτιδας εμφανίζονται στο 10% περίπου των ασθενών και, σε αντίθεση με εκείνες της οξείας παγκρεατίτιδας (οργάνωση περιπαγκρεατικών συλλογών), προέρχονται συνήθως από ρήξη του πόρου πίσω από στένωση ή λίθο. Ονομάζονται «ψευδο-» επειδή το τοίχωμά τους είναι ινώδης και κοκκιώδης ιστός χωρίς επιθήλιο, γεγονός που τις διακρίνει από τα κυστικά νεοπλάσματα. Επειδή επικοινωνούν συχνά με τον πόρο, μπορούν να αντιμετωπιστούν με ενδοσκοπική παροχέτευση.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 783 · 4004 Q2637</p><p style=\"margin:2px 0 0 0;font-size:10pt;color:#475569;\">🔁 Αντίστοιχη ερώτηση στην τράπεζα 4004: Q2637</p>"
+  },
+  {
+    "id": 825,
+    "chapterId": 31,
+    "chapterTitle": "Κεφ. 35 — Πάγκρεας",
+    "question": "Οι ψευδοκύστεις του παγκρέατος:",
+    "options": [
+      "Έχουν τοίχωμα που καλύπτεται από επιθήλιο",
+      "Είναι συνηθέστερες στην περιοχή της κεφαλής του οργάνου",
+      "Συχνά εμφανίζουν κακοήθη εξαλλαγή",
+      "Όλα τα παραπάνω",
+      "Κανένα από τα παραπάνω"
+    ],
+    "correctAnswer": 4,
+    "bookAnswerLetter": "Ε",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Κανένα από τα παραπάνω</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η ψευδοκύστη είναι συλλογή παγκρεατικού υγρού που περιβάλλεται από ινώδες τοίχωμα χωρίς επιθήλιο και δεν εξαλλάσσεται κακοήθως· μια κυστική βλάβη με επιθήλιο ή συμπαγή στοιχεία πρέπει να εγείρει υποψία κυστικού νεοπλάσματος. Εντοπίζεται συνηθέστερα στον ελάσσονα ορογόνο σάκο, πίσω από τον στόμαχο, σε σχέση με το σώμα και την ουρά, και όχι στην κεφαλή. Η απάντηση συμφωνεί με το κλειδί της 4004 (Q2671).</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 783 · 4004 Q2671</p><p style=\"margin:2px 0 0 0;font-size:10pt;color:#475569;\">🔁 Αντίστοιχη ερώτηση στην τράπεζα 4004: Q2671</p>"
+  },
+  {
+    "id": 826,
+    "chapterId": 31,
+    "chapterTitle": "Κεφ. 35 — Πάγκρεας",
+    "question": "Όλα τα παρακάτω ισχύουν για την ψευδοκύστη του παγκρέατος ΕΚΤΟΣ από:",
+    "options": [
+      "Δεν επαλείφεται από επιθήλιο",
+      "Η χειρουργική επέμβαση εκλογής για την αντιμετώπισή της είναι η εσωτερική παροχέτευση",
+      "Εμφανίζεται μόνο μετά από νεκρωτική παγκρεατίτιδα",
+      "Μπορεί να εμφανιστεί και στη χρόνια παγκρεατίτιδα, από διάσπαση του παγκρεατικού πόρου",
+      "Περιβάλλεται από τοίχωμα ινώδους και κοκκιώδους ιστού"
+    ],
+    "correctAnswer": 2,
+    "bookAnswerLetter": "Γ",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">ℹ️ Σημείωση: η κάρτα είχε 3 επιλογές· προστέθηκαν οι Δ και Ε (αληθείς προτάσεις).</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Εμφανίζεται μόνο μετά από νεκρωτική παγκρεατίτιδα</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Οι ψευδοκύστεις εμφανίζονται μετά από οποιαδήποτε μορφή οξείας παγκρεατίτιδας, ακόμη και ήπια οιδηματώδη, στη χρόνια παγκρεατίτιδα και μετά από τραύμα του παγκρέατος, άρα όχι μόνο μετά από νεκρωτική νόσο. Η ώριμη, συμπτωματική ψευδοκύστη αντιμετωπίζεται με εσωτερική παροχέτευση προς τον στόμαχο, το δωδεκαδάκτυλο ή έλικα νήστιδας κατά Roux-en-Y, χειρουργικά ή ενδοσκοπικά, ώστε το υγρό να παροχετεύεται μόνιμα στο έντερο. Το τοίχωμά της είναι ινώδες χωρίς επιθήλιο.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 778, 783 · Sabiston</p>"
+  },
+  {
+    "id": 827,
+    "chapterId": 31,
+    "chapterTitle": "Κεφ. 35 — Πάγκρεας",
+    "question": "Ποιο από τα παρακάτω ΔΕΝ αποτελεί επιπλοκή της ψευδοκύστης του παγκρέατος;",
+    "options": [
+      "Πρωτοπαθής σκληρυντική χολαγγειίτιδα",
+      "Αποφρακτικός ίκτερος από πίεση του χοληδόχου πόρου",
+      "Απόφραξη του δωδεκαδακτύλου ή της εξόδου του στομάχου",
+      "Ρήξη με παγκρεατικό ασκίτη",
+      "Αιμορραγία από ψευδοανεύρυσμα γειτονικής αρτηρίας"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">η εκφώνηση και οι επιλογές της κάρτας ήταν ασαφείς και το ΑΠΘ δεν απαντά άμεσα· η ερώτηση αναδιατυπώθηκε στις επιπλοκές της ψευδοκύστης, κρατώντας τη νεότερη απάντηση της κάρτας (Α: η σκληρυντική χολαγγειίτιδα δεν σχετίζεται).</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Πρωτοπαθής σκληρυντική χολαγγειίτιδα</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η ψευδοκύστη προκαλεί επιπλοκές με τρεις μηχανισμούς: πίεση γειτονικών οργάνων (χοληδόχος με ίκτερο, δωδεκαδάκτυλο και έξοδος στομάχου με εμέτους), ρήξη (ασκίτης, περιτονίτιδα) και διάβρωση αρτηριών με σχηματισμό ψευδοανευρύσματος και αιμορραγία, καθώς και επιμόλυνση. Η πρωτοπαθής σκληρυντική χολαγγειίτιδα είναι αυτοάνοση νόσος των χοληφόρων, συχνά με ελκώδη κολίτιδα, και δεν προκαλείται από πίεση. Μια εξωτερική πίεση του χοληδόχου προκαλεί εστιακή στένωση και όχι τις πολλαπλές στενώσεις της πρωτοπαθούς σκληρυντικής χολαγγειίτιδας.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 783 · Sabiston</p>"
+  },
+  {
+    "id": 828,
+    "chapterId": 31,
+    "chapterTitle": "Κεφ. 35 — Πάγκρεας",
+    "question": "Πόσος χρόνος χρειάζεται από την έναρξη της οξείας παγκρεατίτιδας για να διαπιστωθεί (ωριμάσει) ψευδοκύστη του παγκρέατος;",
+    "options": [
+      "Δύο ημέρες",
+      "Τέσσερις ημέρες",
+      "Μία εβδομάδα",
+      "Δύο εβδομάδες",
+      "Τέσσερις έως έξι εβδομάδες"
+    ],
+    "correctAnswer": 4,
+    "bookAnswerLetter": "Ε",
+    "explanation": "<div class=\"diverge\" style=\"background:#fffbeb;border:1px solid #f59e0b;border-left:5px solid #f59e0b;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#92400e;font-size:1.0rem;margin-bottom:6px;\">⚖️ ΑΠΟΚΛΙΣΗ ΑΠΟΨΕΩΝ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">το κλειδί της 4004 (Q2638) δίνει Δ, πιθανόν λόγω διαφορετικής σειράς επιλογών. Κρατήθηκε η απάντηση της κάρτας (Ε), σύμφωνα με την ταξινόμηση της Ατλάντας: συλλογή με τοίχωμα ονομάζεται ψευδοκύστη μετά τις 4 εβδομάδες, ενώ η ωρίμανση για χειρουργική παροχέτευση απαιτεί συνήθως 6 εβδομάδες. Η επιλογή Ε διατυπώθηκε ως «4–6 εβδομάδες».</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Τέσσερις έως έξι εβδομάδες</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Τις πρώτες εβδομάδες σχηματίζονται οξείες περιπαγκρεατικές συλλογές χωρίς τοίχωμα, οι περισσότερες από τις οποίες απορροφώνται αυτόματα. Όσες επιμένουν περιβάλλονται σταδιακά από ινώδη και κοκκιώδη ιστό και, μετά τις 4 εβδομάδες, χαρακτηρίζονται ψευδοκύστεις. Η αναμονή περίπου 6 εβδομάδων πριν από την εσωτερική παροχέτευση εξασφαλίζει τοίχωμα αρκετά ανθεκτικό για να συγκρατήσει ράμματα αναστόμωσης.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 778 · Sabiston · 4004 Q2638</p><p style=\"margin:2px 0 0 0;font-size:10pt;color:#475569;\">🔁 Αντίστοιχη ερώτηση στην τράπεζα 4004: Q2638</p>"
+  },
+  {
+    "id": 829,
+    "chapterId": 31,
+    "chapterTitle": "Κεφ. 35 — Πάγκρεας",
+    "question": "Η χειρουργική επέμβαση σε περιπτώσεις χρόνιας παγκρεατίτιδας έχει ως κύριο σκοπό:",
+    "options": [
+      "Την αντιμετώπιση του πόνου",
+      "Την αποκατάσταση της ανεπάρκειας της εξωκρινούς μοίρας του παγκρέατος, με αποκατάσταση της ροής του παγκρεατικού υγρού",
+      "Την αποκατάσταση του σακχαρώδη διαβήτη",
+      "Την πρόληψη της ανάπτυξης αδενοκαρκινώματος του παγκρέατος",
+      "Όλα τα παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div class=\"diverge\" style=\"background:#fffbeb;border:1px solid #f59e0b;border-left:5px solid #f59e0b;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#92400e;font-size:1.0rem;margin-bottom:6px;\">⚖️ ΑΠΟΚΛΙΣΗ ΑΠΟΨΕΩΝ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">η αρχική απάντηση της κάρτας ήταν Δ και η προσωπική άποψη του συντάκτη Ε. Επιλέχθηκε η Α, γιατί ο ανθεκτικός πόνος είναι η κύρια ένδειξη χειρουργείου στο ΑΠΘ και στα συγγράμματα· η καταστροφή του παρεγχύματος (διαβήτης, εξωκρινής ανεπάρκεια) δεν αναστρέφεται με χειρουργείο, και η εκτομή γίνεται όταν υπάρχει υποψία καρκίνου, όχι για πρόληψη.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Την αντιμετώπιση του πόνου</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο χρόνιος, ανθεκτικός στα αναλγητικά πόνος είναι η συχνότερη ένδειξη χειρουργείου στη χρόνια παγκρεατίτιδα, μαζί με τις επιπλοκές που δεν αντιμετωπίζονται ενδοσκοπικά και την υποψία κακοήθειας. Οι επεμβάσεις παροχέτευσης (Puestow) μειώνουν την ενδοπορική πίεση, ενώ οι εκτομές (Whipple, Beger, Frey) αφαιρούν την ινωμένη κεφαλή που συμπιέζει πόρους και νεύρα. Ο διαβήτης και η εξωκρινής ανεπάρκεια οφείλονται σε μη αναστρέψιμη απώλεια ιστού και δεν διορθώνονται με την επέμβαση.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 783–784</p>"
+  },
+  {
+    "id": 830,
+    "chapterId": 31,
+    "chapterTitle": "Κεφ. 35 — Πάγκρεας",
+    "question": "Η παγκρεατονηστιδική αναστόμωση κατά Puestow έχει ένδειξη σε περιπτώσεις χρόνιας παγκρεατίτιδας όταν:",
+    "options": [
+      "Υπάρχει υποψία νεοπλάσματος",
+      "Υπάρχει μεγάλη διάταση του παγκρεατικού πόρου",
+      "Συνυπάρχει χολολιθίαση",
+      "Α + Β",
+      "Κανένα από τα παραπάνω"
+    ],
+    "correctAnswer": 1,
+    "bookAnswerLetter": "Β",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Υπάρχει μεγάλη διάταση του παγκρεατικού πόρου</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η επέμβαση Puestow ανοίγει επιμήκως τον διατεταμένο (&gt;7 mm, «αλυσίδα λιμνών») παγκρεατικό πόρο και τον αναστομώνει πλάγιο-πλάγια με έλικα νήστιδας, ώστε να μειωθεί η ενδοπορική πίεση που προκαλεί τον πόνο. Χρειάζεται διατεταμένο πόρο, γιατί σε στενό πόρο η αναστόμωση δεν είναι τεχνικά εφικτή ούτε αποτελεσματική. Όταν υπάρχει υποψία καρκίνου, απαιτείται εκτομή (π.χ. Whipple) για ιστολογική διάγνωση και θεραπεία και όχι παροχετευτική επέμβαση.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 784</p>"
+  },
+  {
+    "id": 831,
+    "chapterId": 31,
+    "chapterTitle": "Κεφ. 35 — Πάγκρεας",
+    "question": "Η επέμβαση Puestow είναι:",
+    "options": [
+      "Η επιμήκης διάνοιξη του παγκρεατικού πόρου και η πλάγιο-πλάγια αναστόμωσή του με έλικα νήστιδας κατά Roux-en-Y σε χρόνια παγκρεατίτιδα",
+      "Τροποποίηση της παγκρεατοδωδεκαδακτυλεκτομής κατά Whipple, κατά την οποία διατηρείται ο πυλωρός",
+      "Η λαπαροσκοπική νεκρωσεκτομή σε οξεία παγκρεατίτιδα",
+      "Επέμβαση εκτροπής μέρους της πυλαίας προς τη συστηματική κυκλοφορία σε ασθενείς με βαριά πυλαία υπέρταση",
+      "Είδος υπερεκλεκτικής βαγοτομής που δεν χρειάζεται να συνοδεύεται από παροχετευτική επέμβαση στον πυλωρό"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η επιμήκης διάνοιξη του παγκρεατικού πόρου και η πλάγιο-πλάγια αναστόμωσή του με έλικα νήστιδας κατά Roux-en-Y σε χρόνια παγκρεατίτιδα</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η Puestow (στην τροποποίηση Partington-Rochelle) είναι πλάγια παγκρεατονηστιδοαναστόμωση με έλικα Roux-en-Y, ώστε το παγκρεατικό υγρό να παροχετεύεται σε όλο το μήκος του διατεταμένου πόρου. Η Whipple με διατήρηση του πυλωρού είναι η επέμβαση Longmire-Traverso. Η εκτροπή μέρους της πυλαίας κυκλοφορίας είναι η πυλαιοσυστηματική αναστόμωση (π.χ. Warren) και η υπερεκλεκτική βαγοτομή αφορά το πεπτικό έλκος.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 784</p>"
+  },
+  {
+    "id": 832,
+    "chapterId": 31,
+    "chapterTitle": "Κεφ. 35 — Πάγκρεας",
+    "question": "Στην παγκρεατοδωδεκαδακτυλεκτομή κατά Longmire-Traverso απολινώνεται η:",
+    "options": [
+      "Γαστροδωδεκαδακτυλική αρτηρία",
+      "Κοινή ηπατική αρτηρία",
+      "Κάτω μεσεντέρια αρτηρία",
+      "Άνω μεσεντέρια αρτηρία",
+      "Καμία από τις παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Γαστροδωδεκαδακτυλική αρτηρία</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η επέμβαση Longmire-Traverso είναι η παγκρεατοδωδεκαδακτυλεκτομή με διατήρηση του πυλωρού. Όπως και στην κλασική Whipple, η γαστροδωδεκαδακτυλική αρτηρία απολινώνεται στην έκφυσή της από την κοινή ηπατική, γιατί αιματώνει την κεφαλή του παγκρέατος και το δωδεκαδάκτυλο που αφαιρούνται. Η κοινή ηπατική και η άνω μεσεντέρια αρτηρία πρέπει να διατηρηθούν, γιατί αιματώνουν το ήπαρ και το λεπτό έντερο· πριν από την απολίνωση η γαστροδωδεκαδακτυλική αποκλείεται προσωρινά, ώστε να επιβεβαιωθεί ότι ο ηπατικός σφυγμός παραμένει.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 784, 797 · Sabiston</p>"
+  },
+  {
+    "id": 833,
+    "chapterId": 31,
+    "chapterTitle": "Κεφ. 35 — Πάγκρεας",
+    "question": "Τα κυστικά νεοπλάσματα του παγκρέατος αποτελούν μια ομάδα όγκων:",
+    "options": [
+      "Διαφορετικής ιστολογικής προέλευσης και συμπεριφοράς, αλλά ίδιου κακοήθους δυναμικού",
+      "Διαφορετικής ιστολογικής προέλευσης, συμπεριφοράς και κακοήθους δυναμικού",
+      "Διαφορετικής ιστολογικής προέλευσης, αλλά ίδιας συμπεριφοράς και κακοήθους δυναμικού",
+      "Ίδιας ιστολογικής προέλευσης, συμπεριφοράς και κακοήθους δυναμικού",
+      "Κανένα από τα προηγούμενα"
+    ],
+    "correctAnswer": 1,
+    "bookAnswerLetter": "Β",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Διαφορετικής ιστολογικής προέλευσης, συμπεριφοράς και κακοήθους δυναμικού</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Τα κυστικά νεοπλάσματα περιλαμβάνουν όγκους με εντελώς διαφορετική βιολογία: το ορώδες κυστικό νεόπλασμα είναι σχεδόν πάντα καλόηθες, ενώ το βλεννώδες κυστικό και το ενδοπορικό θηλώδες-βλεννώδες νεόπλασμα είναι προκαρκινικές βλάβες και το συμπαγές ψευδοθηλώδες έχει χαμηλό κακόηθες δυναμικό. Γι&#x27; αυτό η διαφορική διάγνωση με αξονική ή μαγνητική τομογραφία, ενδοσκοπικό υπερηχογράφημα και ανάλυση του υγρού (καρκινοεμβρυικό αντιγόνο, αμυλάση) καθορίζει αν θα γίνει εκτομή ή παρακολούθηση. Η απάντηση είναι αυτή της ερώτησης αυτοαξιολόγησης 5 του ΑΠΘ.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 785, 800 (ερ. 5)</p>"
+  },
+  {
+    "id": 834,
+    "chapterId": 31,
+    "chapterTitle": "Κεφ. 35 — Πάγκρεας",
+    "question": "Η πιθανότητα εξαλλαγής του ορώδους κυσταδενώματος σε ορώδες κυσταδενοκαρκίνωμα είναι:",
+    "options": [
+      "<1%",
+      "10–20%",
+      "20–30%",
+      "50–60%",
+      "80–90%"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">&lt;1%</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το ορώδες κυστικό νεόπλασμα (ορώδες κυσταδένωμα) αποτελείται από πολλές μικρές κύστεις με γλυκογονούχο επιθήλιο, συχνά με εικόνα κηρήθρας και κεντρική αστεροειδή ουλή. Η κακοήθης εξαλλαγή του είναι εξαιρετικά σπάνια (&lt;1%), γι&#x27; αυτό οι ασυμπτωματικές, βέβαιες διαγνωστικά βλάβες παρακολουθούνται και η εκτομή γίνεται μόνο αν προκαλούν συμπτώματα ή αν η διάγνωση είναι αβέβαιη. Αντίθετα, τα βλεννώδη κυστικά νεοπλάσματα έχουν υψηλό κίνδυνο καρκίνου και αφαιρούνται.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 785–786</p>"
+  },
+  {
+    "id": 835,
+    "chapterId": 31,
+    "chapterTitle": "Κεφ. 35 — Πάγκρεας",
+    "question": "Τι ισχύει για το βλεννώδες κυστικό νεόπλασμα του παγκρέατος;",
+    "options": [
+      "Αναπτύσσεται σχεδόν αποκλειστικά σε μεσήλικες γυναίκες",
+      "Επικοινωνεί πάντα με τον κύριο παγκρεατικό πόρο",
+      "Εντοπίζεται κυρίως στην κεφαλή του παγκρέατος",
+      "Δεν έχει κακοήθες δυναμικό και απλώς παρακολουθείται",
+      "Έχει χαρακτηριστικά εικόνα κηρήθρας με κεντρική αστεροειδή ουλή"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">ℹ️ Σημείωση: ανοιχτή κάρτα· μετατράπηκε σε ερώτηση 5 επιλογών.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Αναπτύσσεται σχεδόν αποκλειστικά σε μεσήλικες γυναίκες</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το βλεννώδες κυστικό νεόπλασμα αποτελεί το 20–40% των κυστικών νεοπλασμάτων, εμφανίζεται σχεδόν αποκλειστικά σε μεσήλικες γυναίκες και εντοπίζεται κυρίως στο σώμα και την ουρά. Δεν επικοινωνεί με τον παγκρεατικό πόρο και επαλείφεται από υψηλό κυλινδρικό βλεννοπαραγωγό επιθήλιο με ωοθηκικού τύπου στρώμα. Λόγω της αργής εξέλιξης από ατυπία σε κυσταδενοκαρκίνωμα, επιβάλλεται θεραπευτική εκτομή· η εικόνα κηρήθρας με κεντρική ουλή χαρακτηρίζει το ορώδες κυσταδένωμα.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 786</p>"
+  },
+  {
+    "id": 836,
+    "chapterId": 31,
+    "chapterTitle": "Κεφ. 35 — Πάγκρεας",
+    "question": "Τι ισχύει για το ενδοπορικό θηλώδες-βλεννώδες νεόπλασμα του παγκρέατος;",
+    "options": [
+      "Στην ενδοσκόπηση η βλέννη εκρέει από διατεταμένο, «δίκην στόματος ψαριού» στόμιο του μείζονος παγκρεατικού πόρου",
+      "Εμφανίζεται κυρίως σε νέες γυναίκες",
+      "Δεν επικοινωνεί με το σύστημα των παγκρεατικών πόρων",
+      "Περιέχει χαρακτηριστικά στρώμα ωοθηκικού τύπου",
+      "Δεν εξελίσσεται ποτέ σε διηθητικό καρκίνο"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">ℹ️ Σημείωση: ανοιχτή κάρτα· μετατράπηκε σε ερώτηση 5 επιλογών.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Στην ενδοσκόπηση η βλέννη εκρέει από διατεταμένο, «δίκην στόματος ψαριού» στόμιο του μείζονος παγκρεατικού πόρου</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το ενδοπορικό θηλώδες-βλεννώδες νεόπλασμα αναπτύσσεται μέσα στον κύριο πόρο ή στους κλάδους του και παράγει άφθονη βλέννη, που διατείνει τον πόρο και εκρέει από τη θηλή του Vater. Η ενδοσκοπική εικόνα του διατεταμένου στομίου «δίκην στόματος ψαριού» θέτει με ασφάλεια τη διάγνωση. Εμφανίζεται συνήθως σε ηλικιωμένους άνδρες, επικοινωνεί εξ ορισμού με τους πόρους, δεν έχει ωοθηκικό στρώμα (που χαρακτηρίζει το βλεννώδες κυστικό νεόπλασμα) και, ιδίως ο τύπος κυρίως πόρου, έχει υψηλό κίνδυνο εξέλιξης σε καρκίνο.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 787</p>"
+  },
+  {
+    "id": 837,
+    "chapterId": 31,
+    "chapterTitle": "Κεφ. 35 — Πάγκρεας",
+    "question": "Για τα ενδοπορικά θηλώδη-βλεννώδη νεοπλάσματα του παγκρέατος ισχύει ότι:",
+    "options": [
+      "Είναι συχνότερα στις γυναίκες",
+      "Η διάταση του παγκρεατικού πόρου >1 cm, ο αποφρακτικός ίκτερος και το μέγεθος >3 cm υποδηλώνουν κακοήθεια",
+      "Εντοπίζονται συνήθως στην ουρά του παγκρέατος",
+      "Το θετικό καρκινοεμβρυικό αντιγόνο (CEA) στο περιεχόμενο αποτελεί απόδειξη κακοήθειας",
+      "Το διατεταμένο στόμιο του παγκρεατικού πόρου «δίκην στόματος ψαριού» είναι ενδεικτικό καλοήθειας"
+    ],
+    "correctAnswer": 1,
+    "bookAnswerLetter": "Β",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η διάταση του παγκρεατικού πόρου &gt;1 cm, ο αποφρακτικός ίκτερος και το μέγεθος &gt;3 cm υποδηλώνουν κακοήθεια</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η διάταση του κυρίως πόρου &gt;1 cm, το μέγεθος της βλάβης ή του κλάδου &gt;3 cm, ο ίκτερος από συμπίεση των χοληφόρων και τα ενδοαυλικά οζίδια είναι παράγοντες κινδύνου για καρκίνο, γιατί αντανακλούν την παραγωγή βλέννης και την ανάπτυξη του όγκου. Τα νεοπλάσματα αυτά είναι συχνότερα σε άνδρες και εντοπίζονται κυρίως στην κεφαλή. Το αυξημένο καρκινοεμβρυικό αντιγόνο του υγρού δείχνει βλεννώδη βλάβη, όχι απαραίτητα κακοήθεια, και το διατεταμένο στόμιο με εκροή βλέννης συγκαταλέγεται στους δείκτες κινδύνου.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 787</p>"
+  },
+  {
+    "id": 838,
+    "chapterId": 31,
+    "chapterTitle": "Κεφ. 35 — Πάγκρεας",
+    "question": "Στο ενδοπορικό θηλώδες-βλεννώδες νεόπλασμα, παράγοντες κινδύνου για την παρουσία καρκίνου αποτελούν:",
+    "options": [
+      "Η αυξημένη δράση της τελομεράσης στο παγκρεατικό υγρό και τα επίπεδα CA 19-9 στον ορό",
+      "Στα νεοπλάσματα τύπου κυρίως πόρου η διάταση του πόρου >1 cm και τα ενδοαυλικά οζίδια >1 cm· στα νεοπλάσματα τύπου κλάδου η παρουσία συμπτωμάτων, τα οζίδια >2 mm, το μέγεθος του όγκου ή του πόρου >3 cm, ο ίκτερος από συμπίεση των χοληφόρων και η συνύπαρξη διάτασης του κυρίως πόρου",
+      "Τα ενδοαυλικά οζίδια οπουδήποτε",
+      "Κανένα από τα προηγούμενα",
+      "Όλα τα προηγούμενα"
+    ],
+    "correctAnswer": 4,
+    "bookAnswerLetter": "Ε",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Όλα τα προηγούμενα</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το ΑΠΘ απαριθμεί όλους αυτούς τους παράγοντες, μαζί με την ηλικία &gt;70 ετών και το διατεταμένο στόμιο με εκροή βλέννης. Η λογική είναι ότι τα συμπαγή στοιχεία (οζίδια), η μεγάλη διάταση και η πίεση γειτονικών δομών δείχνουν προχωρημένη νεοπλασματική ανάπτυξη, ενώ η τελομεράση και ο CA 19-9 αντανακλούν βιολογική δραστηριότητα του όγκου. Η παρουσία τους οδηγεί σε εκτομή αντί για παρακολούθηση. Η απάντηση είναι αυτή της ερώτησης αυτοαξιολόγησης 6 του ΑΠΘ.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 787, 800 (ερ. 6)</p>"
+  },
+  {
+    "id": 839,
+    "chapterId": 31,
+    "chapterTitle": "Κεφ. 35 — Πάγκρεας",
+    "question": "Ο καρκίνος της εξωκρινούς μοίρας του παγκρέατος είναι:",
+    "options": [
+      "Είτε συμπαγής επιθηλιακός όγκος είτε κυστικός επιθηλιακός όγκος",
+      "Συμπαγής επιθηλιακός όγκος",
+      "Κυστικός επιθηλιακός όγκος",
+      "Μεσεγχυματογενής όγκος",
+      "Κανένα από τα προηγούμενα"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Είτε συμπαγής επιθηλιακός όγκος είτε κυστικός επιθηλιακός όγκος</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο καρκίνος της εξωκρινούς μοίρας προέρχεται από το επιθήλιο των πόρων ή των κυψελίδων και εμφανίζεται είτε ως συμπαγής όγκος (το πορογενές αδενοκαρκίνωμα, που είναι ο συχνότερος) είτε ως κυστικός όγκος (κυσταδενοκαρκίνωμα, διηθητικό ενδοπορικό θηλώδες-βλεννώδες νεόπλασμα). Οι μεσεγχυματογενείς όγκοι, όπως τα σαρκώματα, είναι εξαιρετικά σπάνιοι και δεν ανήκουν στον καρκίνο της εξωκρινούς μοίρας. Η απάντηση είναι αυτή της ερώτησης αυτοαξιολόγησης 7 του ΑΠΘ.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 788, 800 (ερ. 7)</p>"
+  },
+  {
+    "id": 840,
+    "chapterId": 31,
+    "chapterTitle": "Κεφ. 35 — Πάγκρεας",
+    "question": "Ποια είναι τα ποσοστά πενταετούς επιβίωσης στον καρκίνο του παγκρέατος;",
+    "options": [
+      "Συνολική πενταετής επιβίωση περίπου 5%",
+      "Πενταετής επιβίωση μετά από εκτομή περίπου 20%",
+      "Α + Β",
+      "Μέση επιβίωση 3–6 μήνες σε όλους τους ασθενείς",
+      "Πενταετής επιβίωση μετά από εκτομή περίπου 60%"
+    ],
+    "correctAnswer": 2,
+    "bookAnswerLetter": "Γ",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">ℹ️ Σημείωση: η κάρτα είχε 4 επιλογές· προστέθηκε η Ε.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Α + Β</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η συνολική πενταετής επιβίωση είναι πολύ φτωχή (περίπου 5%), επειδή οι περισσότεροι ασθενείς διαγιγνώσκονται με τοπικά προχωρημένη ή μεταστατική νόσο και μόνο το 15–20% έχει εξαιρέσιμο όγκο. Μετά από εκτομή η πενταετής επιβίωση φθάνει το 20%, και σε μικρούς όγκους με ελεύθερα όρια και χωρίς λεμφαδενικές μεταστάσεις μπορεί να αγγίξει το 40%. Σε μη εξαιρέσιμη νόσο η μέση επιβίωση είναι 9–12 μήνες και με ηπατικές μεταστάσεις περίπου 3–6 μήνες.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 788, 798</p>"
+  },
+  {
+    "id": 841,
+    "chapterId": 31,
+    "chapterTitle": "Κεφ. 35 — Πάγκρεας",
+    "question": "Το συχνότερα εντοπιζόμενο (90%) μεταλλαγμένο ογκογονίδιο στον καρκίνο του παγκρέατος είναι το:",
+    "options": [
+      "P53",
+      "BRAF",
+      "K-ras",
+      "HER2/neu",
+      "BRCA2"
+    ],
+    "correctAnswer": 2,
+    "bookAnswerLetter": "Γ",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">K-ras</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η ενεργοποιητική μετάλλαξη του K-ras βρίσκεται στο 90% περίπου των πορογενών αδενοκαρκινωμάτων και είναι από τα πρώτα γεγονότα της καρκινογένεσης, ήδη στις πρώιμες ενδοεπιθηλιακές νεοπλασίες των πόρων. Η μεταλλαγμένη πρωτεΐνη Ras μένει μόνιμα ενεργή και διεγείρει συνεχώς τα σήματα πολλαπλασιασμού. Το p53 και το p16 (CDKN2A) είναι ογκοκατασταλτικά γονίδια που απενεργοποιούνται αργότερα, ενώ το BRCA2 σχετίζεται με την κληρονομική προδιάθεση σε μικρό ποσοστό ασθενών.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 789</p>"
+  },
+  {
+    "id": 842,
+    "chapterId": 31,
+    "chapterTitle": "Κεφ. 35 — Πάγκρεας",
+    "question": "Κληρονομική προδιάθεση έχει περίπου το ____ των περιπτώσεων παγκρεατικού καρκίνου:",
+    "options": [
+      "10%",
+      "5%",
+      "20%",
+      "15%",
+      "1%"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">10%</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Περίπου 10% των καρκίνων του παγκρέατος έχουν κληρονομική προδιάθεση, ενώ η νόσος σε συγγενή πρώτου βαθμού διπλασιάζει τον κίνδυνο. Σχετίζονται τα σύνδρομα BRCA2, το οικογενές σύνδρομο άτυπων σπίλων-μελανώματος (μετάλλαξη p16), η κληρονομική παγκρεατίτιδα, το σύνδρομο Lynch (κληρονομικός μη πολυποδιασικός ορθοκολικός καρκίνος), η οικογενής αδενωματώδης πολυποδίαση και το σύνδρομο Peutz-Jeghers. Η απάντηση είναι αυτή της ερώτησης αυτοαξιολόγησης 8 του ΑΠΘ.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 789, 800 (ερ. 8)</p>"
+  },
+  {
+    "id": 843,
+    "chapterId": 31,
+    "chapterTitle": "Κεφ. 35 — Πάγκρεας",
+    "question": "Η συχνότερη τριάδα συμπτωμάτων του καρκίνου της κεφαλής του παγκρέατος είναι:",
+    "options": [
+      "Σοβαρού βαθμού απώλεια βάρους, ανώδυνος αποφρακτικός ίκτερος και ναυτία",
+      "Σοβαρού βαθμού απώλεια βάρους, ναυτία και βύθιο ακαθόριστο κοιλιακό άλγος",
+      "Σοβαρού βαθμού απώλεια βάρους, ανώδυνος αποφρακτικός ίκτερος και βύθιο ακαθόριστο κοιλιακό άλγος",
+      "Σοβαρού βαθμού απώλεια βάρους, πόνος στην οσφύ και σακχαρώδης διαβήτης",
+      "Ανώδυνος αποφρακτικός ίκτερος, πόνος στην οσφύ και σακχαρώδης διαβήτης"
+    ],
+    "correctAnswer": 2,
+    "bookAnswerLetter": "Γ",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Σοβαρού βαθμού απώλεια βάρους, ανώδυνος αποφρακτικός ίκτερος και βύθιο ακαθόριστο κοιλιακό άλγος</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το 75% των ασθενών παρουσιάζει την τριάδα σοβαρής απώλειας βάρους, ανώδυνου αποφρακτικού ικτέρου και βύθιου ακαθόριστου κοιλιακού άλγους. Ο ίκτερος είναι πρώιμος στους όγκους της κεφαλής, γιατί ο ενδοπαγκρεατικός χοληδόχος συμπιέζεται νωρίς, και συχνά συνοδεύεται από ψηλαφητή, ανώδυνη χοληδόχο κύστη (σημείο Courvoisier). Ο πόνος στην οσφύ (25%) και ο διαβήτης (15%) είναι λιγότερο συχνοί και ο πρώτος δείχνει προχωρημένη νόσο.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 789</p>"
+  },
+  {
+    "id": 844,
+    "chapterId": 31,
+    "chapterTitle": "Κεφ. 35 — Πάγκρεας",
+    "question": "Στον καρκίνο της κεφαλής του παγκρέατος, ο πόνος στην οσφύ συνδυάζεται με κακή πρόγνωση. Σε τι ποσοστό των ασθενών παρατηρείται;",
+    "options": [
+      "78%",
+      "25%",
+      "50%",
+      "80%",
+      "100%"
+    ],
+    "correctAnswer": 1,
+    "bookAnswerLetter": "Β",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">ℹ️ Σημείωση: η κάρτα απέδιδε τον πόνο σε διήθηση νευρικών πλεγμάτων· το ΑΠΘ σε μία θέση αναφέρει περιτοναϊκή διασπορά και σε άλλη διήθηση των οπισθοπεριτοναϊκών νεύρων. Η αιτιολογία αφαιρέθηκε από την εκφώνηση και δίνεται στην επεξήγηση.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">25%</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο πόνος στην οσφύ παρατηρείται στο 25% περίπου των ασθενών και συνδυάζεται με κακή πρόγνωση. Ο σταθερός πόνος στη ράχη, που δεν αλλάζει με τη θέση του σώματος, σημαίνει κατά κανόνα διήθηση των οπισθοπεριτοναϊκών νεύρων (κοιλιακό πλέγμα), δηλαδή τοπικά προχωρημένο και συνήθως μη εξαιρέσιμο όγκο. Σε τέτοιους ασθενείς ο πόνος ανακουφίζεται με νευρόλυση του κοιλιακού πλέγματος.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 789–790</p>"
+  },
+  {
+    "id": 845,
+    "chapterId": 31,
+    "chapterTitle": "Κεφ. 35 — Πάγκρεας",
+    "question": "Για τον καρκίνο της κεφαλής του παγκρέατος ΔΕΝ ισχύει ότι:",
+    "options": [
+      "Κύριο κλινικό του σύμπτωμα είναι ο ανώδυνος αποφρακτικός ίκτερος",
+      "Ο όγκος που προσκολλάται, χωρίς να τα διηθεί, στα άνω μεσεντέρια αγγεία σε έκταση μικρότερη από τις 180° της περιμέτρου τους θεωρείται δυνητικά εξαιρέσιμος",
+      "Στη διάγνωση και στην εκτίμηση της τοπικής επέκτασης χρησιμοποιείται το ενδοσκοπικό υπερηχογράφημα, με υψηλή (>95%) ευαισθησία και ειδικότητα",
+      "Η προεγχειρητική βιοψία είναι απαραίτητη, διότι το αρνητικό της αποτέλεσμα αποκλείει την ύπαρξη κακοήθειας και έτσι αποφεύγεται η άσκοπη μείζων επέμβαση",
+      "Η παγκρεατοδωδεκαδακτυλεκτομή κατά Whipple αποτελεί την επέμβαση εκλογής στα εξαιρέσιμα αδενοκαρκινώματα της κεφαλής"
+    ],
+    "correctAnswer": 3,
+    "bookAnswerLetter": "Δ",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η προεγχειρητική βιοψία είναι απαραίτητη, διότι το αρνητικό της αποτέλεσμα αποκλείει την ύπαρξη κακοήθειας και έτσι αποφεύγεται η άσκοπη μείζων επέμβαση</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Μια αρνητική βιοψία δεν αποκλείει καρκίνο, γιατί η βελόνα μπορεί να χάσει τον όγκο μέσα στη γύρω δεσμοπλαστική αντίδραση και φλεγμονή. Γι&#x27; αυτό, σε ασθενή με εξαιρέσιμη βλάβη και κλινικοακτινολογική εικόνα καρκίνου, γίνεται εκτομή χωρίς ιστολογική επιβεβαίωση· η βιοψία χρειάζεται πριν από νεοεπικουρική ή παρηγορική χημειοθεραπεία. Οι υπόλοιπες προτάσεις είναι σωστές: ο ίκτερος είναι το κύριο σύμπτωμα, η προσκόλληση &lt;180° στην άνω μεσεντέριο θεωρείται δυνητικά εξαιρέσιμη, το ενδοσκοπικό υπερηχογράφημα είναι πολύ ακριβές και η Whipple είναι η επέμβαση εκλογής.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 789–793</p>"
+  },
+  {
+    "id": 846,
+    "chapterId": 31,
+    "chapterTitle": "Κεφ. 35 — Πάγκρεας",
+    "question": "Η μέθοδος εκλογής για τη διερεύνηση καρκινώματος του παγκρέατος είναι:",
+    "options": [
+      "Το υπερηχογράφημα",
+      "Η αξονική τομογραφία τριπλής αντίθεσης",
+      "Η μαγνητική τομογραφία",
+      "Ο συνδυασμός μαγνητικής και αξονικής τομογραφίας τριπλής αντίθεσης",
+      "Η μαγνητική χολαγγειοπαγκρεατογραφία (MRCP)"
+    ],
+    "correctAnswer": 1,
+    "bookAnswerLetter": "Β",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η αξονική τομογραφία τριπλής αντίθεσης</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η αξονική τομογραφία τριπλής αντίθεσης (με πρωτόκολλο παγκρέατος: αρτηριακή και πυλαία φάση με ενδοφλέβιο σκιαγραφικό και σκιαγραφικό από το στόμα) είναι η μέθοδος εκλογής, γιατί δείχνει τον όγκο ως υπόπυκνη μάζα και ταυτόχρονα εκτιμά τη σχέση του με την άνω μεσεντέριο, την πυλαία και την κοιλιακή αρτηρία και τις ηπατικές μεταστάσεις. Έτσι κρίνεται σε μία εξέταση η εξαιρεσιμότητα. Το υπερηχογράφημα επηρεάζεται από τον αέρα του εντέρου και η μαγνητική είναι συμπληρωματική σε αμφίβολες περιπτώσεις.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 791</p>"
+  },
+  {
+    "id": 847,
+    "chapterId": 31,
+    "chapterTitle": "Κεφ. 35 — Πάγκρεας",
+    "question": "Κριτήρια μη εξαιρεσιμότητας του καρκίνου του παγκρέατος αποτελούν:",
+    "options": [
+      "Η κυκλοτερής παγίδευση της άνω μεσεντερίου αρτηρίας",
+      "Η παρουσία ηπατικών μεταστάσεων",
+      "Η διήθηση του ηπατοδωδεκαδακτυλικού συνδέσμου",
+      "Η θρόμβωση της πυλαίας φλέβας",
+      "Όλα τα παραπάνω"
+    ],
+    "correctAnswer": 4,
+    "bookAnswerLetter": "Ε",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Όλα τα παραπάνω</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο όγκος θεωρείται μη εξαιρέσιμος όταν υπάρχουν απομακρυσμένες μεταστάσεις (ήπαρ, περιτόναιο) ή όταν διηθεί δομές που δεν μπορούν να αφαιρεθούν ή να ανακατασκευαστούν με ασφάλεια: κυκλοτερής παγίδευση (&gt;180°) της άνω μεσεντερίου ή της κοιλιακής αρτηρίας, απόφραξη ή θρόμβωση της πυλαίας ή της άνω μεσεντερίου φλέβας χωρίς δυνατότητα ανακατασκευής και επέκταση κατά μήκος του ηπατοδωδεκαδακτυλικού συνδέσμου. Σε αυτές τις περιπτώσεις η εκτομή δεν θα ήταν ριζική (θετικά όρια R1–R2) και δεν βελτιώνει την επιβίωση. Η προσκόλληση στην άνω μεσεντέριο σε λιγότερο από 180° θεωρείται οριακά εξαιρέσιμη νόσος.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 791</p>"
+  },
+  {
+    "id": 848,
+    "chapterId": 31,
+    "chapterTitle": "Κεφ. 35 — Πάγκρεας",
+    "question": "Κριτήρια μη εξαιρεσιμότητας του παγκρεατικού καρκινώματος κατά τη χειρουργική διερεύνηση είναι:",
+    "options": [
+      "Η διήθηση από τον όγκο της περιοχής έκφυσης της γαστροδωδεκαδακτυλικής αρτηρίας από την ηπατική αρτηρία και της άνω μεσεντερίου αρτηρίας",
+      "Η παρουσία απομακρυσμένων αιματογενών ή λεμφαδενικών μεταστάσεων πέρα από το επίπεδο των περιπαγκρεατικών λεμφαδένων",
+      "Η διήθηση της ρίζας του μεσεντερίου",
+      "Α + Β",
+      "Όλα τα προηγούμενα"
+    ],
+    "correctAnswer": 4,
+    "bookAnswerLetter": "Ε",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Όλα τα προηγούμενα</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Όλα αποτελούν ενδείξεις ότι ο όγκος δεν μπορεί να αφαιρεθεί ριζικά. Η διήθηση της ηπατικής αρτηρίας στο σημείο έκφυσης της γαστροδωδεκαδακτυλικής και της άνω μεσεντερίου απειλεί την αιμάτωση του ήπατος και του εντέρου· οι μεταστάσεις σε απομακρυσμένους λεμφαδένες (π.χ. παραορτικούς) δηλώνουν συστηματική νόσο· και η διήθηση της ρίζας του μεσεντερίου εμπλέκει τα αγγεία του λεπτού εντέρου. Σε αυτούς τους ασθενείς προτιμώνται οι παρηγορικές παρεμβάσεις (παροχέτευση χοληφόρων, γαστρονηστιδοαναστόμωση, νευρόλυση του κοιλιακού πλέγματος).</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 791</p>"
+  },
+  {
+    "id": 849,
+    "chapterId": 31,
+    "chapterTitle": "Κεφ. 35 — Πάγκρεας",
+    "question": "Πότε αντενδείκνυται η χειρουργική εξαίρεση καρκινώματος του παγκρέατος;",
+    "options": [
+      "Όταν υπάρχουν απομακρυσμένες μεταστάσεις (ήπαρ, περιτόναιο)",
+      "Όταν ο όγκος διηθεί νεύρα ή λεμφαδένες στη ρίζα της κοιλιακής ή της άνω μεσεντερίου αρτηρίας",
+      "Όταν υπάρχει θρόμβωση της άνω μεσεντερίου ή της πυλαίας φλέβας",
+      "Όταν υπάρχει παγίδευση της κοιλιακής, της άνω μεσεντερίου ή της ηπατικής αρτηρίας",
+      "Σε όλες τις παραπάνω περιπτώσεις"
+    ],
+    "correctAnswer": 4,
+    "bookAnswerLetter": "Ε",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">ℹ️ Σημείωση: ανοιχτή κάρτα· μετατράπηκε σε ερώτηση 5 επιλογών με βάση τα κριτήρια μη εξαιρεσιμότητας του ΑΠΘ.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Σε όλες τις παραπάνω περιπτώσεις</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Τα κριτήρια μη εξαιρεσιμότητας του ΑΠΘ περιλαμβάνουν τις απομακρυσμένες μεταστάσεις, τη διήθηση γειτονικών οργάνων, τη διήθηση νεύρων και λεμφαδένων στη ρίζα της κοιλιακής ή της άνω μεσεντερίου, την επέκταση κατά μήκος του ηπατοδωδεκαδακτυλικού συνδέσμου, τη θρόμβωση της άνω μεσεντερίου ή της πυλαίας φλέβας και την παγίδευση των μεγάλων αρτηριών. Η κοινή λογική τους είναι ότι η εκτομή θα άφηνε υπολειπόμενο όγκο ή θα απαιτούσε θυσία αγγείων ζωτικών για το ήπαρ και το έντερο. Αυτά εκτιμώνται προεγχειρητικά με αξονική τομογραφία τριπλής αντίθεσης και, αν χρειαστεί, με διερευνητική λαπαροσκόπηση.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 791</p>"
+  },
+  {
+    "id": 850,
+    "chapterId": 31,
+    "chapterTitle": "Κεφ. 35 — Πάγκρεας",
+    "question": "Για την προεγχειρητική βιοψία στον καρκίνο του παγκρέατος ισχύει ότι:",
+    "options": [
+      "Είναι απαραίτητη για να γίνει παγκρεατεκτομή",
+      "Έχει τόσο ψευδώς θετικά όσο και ψευδώς αρνητικά αποτελέσματα",
+      "Γίνεται υπό αξονική τομογραφία ή με ενδοσκοπικό υπερηχογράφημα μέσω του δωδεκαδακτύλου",
+      "Σε εξαιρέσιμους όγκους δεν θεωρείται αναγκαία",
+      "Γ + Δ"
+    ],
+    "correctAnswer": 4,
+    "bookAnswerLetter": "Ε",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Γ + Δ</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η βιοψία γίνεται διαδερμικά υπό αξονική τομογραφία ή, προτιμότερα, με ενδοσκοπικό υπερηχογράφημα μέσω του δωδεκαδακτύλου, που έχει μικρότερο κίνδυνο διασποράς του όγκου στο περιτόναιο. Σε εξαιρέσιμο όγκο δεν είναι απαραίτητη, γιατί ένα αρνητικό αποτέλεσμα δεν αποκλείει καρκίνο (ψευδώς αρνητικά από δειγματοληψία της γύρω ίνωσης) και δεν θα άλλαζε την απόφαση για εκτομή. Ένα θετικό αποτέλεσμα, αντίθετα, δεν αμφισβητείται, δηλαδή η μέθοδος πρακτικά δεν δίνει ψευδώς θετικά· γι&#x27; αυτό η Β είναι λάθος.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 793</p>"
+  },
+  {
+    "id": 851,
+    "chapterId": 31,
+    "chapterTitle": "Κεφ. 35 — Πάγκρεας",
+    "question": "Τι ΔΕΝ ισχύει για τον παγκρεατικό καρκίνο;",
+    "options": [
+      "Ο καρκίνος του σώματος και της ουράς έχει καλύτερη πρόγνωση από τον καρκίνο της κεφαλής",
+      "Μπορεί να συνοδεύεται από μεταναστευτική θρομβοφλεβίτιδα (σημείο Trousseau)",
+      "Μπορεί να προκαλεί άλγος στην οσφύ",
+      "Μπορεί να προκαλεί αποφρακτικό ίκτερο",
+      "Α + Δ"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Ο καρκίνος του σώματος και της ουράς έχει καλύτερη πρόγνωση από τον καρκίνο της κεφαλής</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο καρκίνος του σώματος και της ουράς έχει χειρότερη πρόγνωση, γιατί δεν προκαλεί πρώιμο ίκτερο και διαγιγνώσκεται αργά, όταν έχει ήδη διηθήσει το κοιλιακό πλέγμα ή έχει δώσει μεταστάσεις· γι&#x27; αυτό σπάνια είναι εξαιρέσιμος. Ο αποφρακτικός ίκτερος είναι το κύριο σύμπτωμα του καρκίνου της κεφαλής, που συμπιέζει νωρίς τον ενδοπαγκρεατικό χοληδόχο, άρα η Δ ισχύει. Ο καρκίνος του παγκρέατος συνδέεται με υπερπηκτικότητα και μεταναστευτική θρομβοφλεβίτιδα, ενώ ο πόνος στην οσφύ (25%) δηλώνει οπισθοπεριτοναϊκή διήθηση.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 788–790, 798</p>"
+  },
+  {
+    "id": 852,
+    "chapterId": 31,
+    "chapterTitle": "Κεφ. 35 — Πάγκρεας",
+    "question": "Η κεφαλική παγκρεατοδωδεκαδακτυλεκτομή (Whipple) ΔΕΝ περιλαμβάνει την εξαίρεση;",
+    "options": [
+      "Του δωδεκαδακτύλου",
+      "Του πυλωρικού άντρου",
+      "Της χοληδόχου κύστης",
+      "Της κεφαλής του παγκρέατος",
+      "Του σπλήνα"
+    ],
+    "correctAnswer": 4,
+    "bookAnswerLetter": "Ε",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">ℹ️ Σημείωση: ανοιχτή κάρτα με ενσωματωμένες επιλογές· μετατράπηκε σε ερώτηση 5 επιλογών.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Του σπλήνα</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η κλασική Whipple αφαιρεί σε ένα παρασκεύασμα την κεφαλή του παγκρέατος, το δωδεκαδάκτυλο, το πρώτο τμήμα της νήστιδας, το περιφερικό τμήμα του χοληδόχου με τη χοληδόχο κύστη και το άντρο του στομάχου (με τον πυλωρό), επειδή όλα αυτά μοιράζονται την ίδια αιμάτωση από τη γαστροδωδεκαδακτυλική και τις παγκρεατοδωδεκαδακτυλικές αρτηρίες. Η ανακατασκευή γίνεται με παγκρεατονηστιδική, χοληδοχονηστιδική και γαστρονηστιδική αναστόμωση. Ο σπλήνας αφαιρείται στην περιφερική (ουραία) παγκρεατεκτομή για όγκους του σώματος και της ουράς, όχι στη Whipple.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 795–796</p>"
+  },
+  {
+    "id": 853,
+    "chapterId": 31,
+    "chapterTitle": "Κεφ. 35 — Πάγκρεας",
+    "question": "Ποια ΔΕΝ είναι επιπλοκή της επέμβασης Whipple;",
+    "options": [
+      "Η αιμορραγία",
+      "Η λοίμωξη του τραύματος",
+      "Η καθυστερημένη γαστρική κένωση",
+      "Το παγκρεατικό συρίγγιο",
+      "Η πυλαία υπέρταση"
+    ],
+    "correctAnswer": 4,
+    "bookAnswerLetter": "Ε",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η πυλαία υπέρταση</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η νοσηρότητα της Whipple ξεπερνά το 20%: η καθυστερημένη γαστρική κένωση (15–40%) είναι η συχνότερη, ενώ η διαφυγή από την παγκρεατονηστιδική αναστόμωση (παγκρεατικό συρίγγιο) είναι η πιο επικίνδυνη, γιατί τα ενεργοποιημένα ένζυμα διαβρώνουν γειτονικά αγγεία και προκαλούν όψιμη αιμορραγία. Ακολουθούν οι λοιμώξεις του τραύματος και τα ενδοκοιλιακά αποστήματα. Η πυλαία υπέρταση δεν είναι επιπλοκή της επέμβασης· η πυλαία φλέβα μπορεί να τραυματιστεί ή να θρομβωθεί, αλλά αυτό δεν είναι τυπική επιπλοκή.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 797</p>"
+  },
+  {
+    "id": 854,
+    "chapterId": 31,
+    "chapterTitle": "Κεφ. 35 — Πάγκρεας",
+    "question": "Για τις τραυματικές κακώσεις του παγκρέατος ισχύει ότι:",
+    "options": [
+      "Είναι σπάνιες, δεν έχουν ιδιαίτερες κλινικές εκδηλώσεις και συχνά διαφεύγουν της προσοχής",
+      "Αν δεν συμμετέχει ο παγκρεατικός πόρος, αντιμετωπίζονται συντηρητικά",
+      "Α + Β",
+      "Όλες οι κακώσεις της κεφαλής αντιμετωπίζονται με Whipple",
+      "Όλες οι κακώσεις της ουράς αντιμετωπίζονται με ουραία παγκρεατεκτομή"
+    ],
+    "correctAnswer": 2,
+    "bookAnswerLetter": "Γ",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">η αρχική απάντηση της κάρτας ήταν Ε. Επιλέχθηκε η Γ (βιβλίο και νεότερη απάντηση της κάρτας)· οι Δ και Ε διατυπώθηκαν ως γενικεύσεις («όλες»), γιατί η Whipple σπάνια απαιτείται και η ουραία παγκρεατεκτομή αφορά μόνο κακώσεις του πόρου αριστερά της άνω μεσεντερίου φλέβας.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Α + Β</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Οι κακώσεις του παγκρέατος είναι σχετικά σπάνιες λόγω της οπισθοπεριτοναϊκής θέσης του οργάνου, και τα πρώιμα συμπτώματα είναι ήπια, οπότε συχνά διαφεύγουν (η αμυλάση και η αξονική μπορεί αρχικά να είναι φυσιολογικές). Η πρόγνωση και η θεραπεία καθορίζονται από την ακεραιότητα του μείζονος παγκρεατικού πόρου: οι μικρές κακώσεις χωρίς συμμετοχή του πόρου αντιμετωπίζονται συντηρητικά ή με απλή παροχέτευση, ενώ οι κακώσεις του πόρου χρειάζονται ερευνητική λαπαροτομία, εκτομή του τραυματισμένου τμήματος και παροχέτευση. Η Whipple επιφυλάσσεται για βαριές κακώσεις κεφαλής και δωδεκαδακτύλου.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 283</p>"
+  },
+  {
+    "id": 855,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Τι χαρακτηρίζει τον πρωτοπαθή υποθυρεοειδισμό;",
+    "options": [
+      "Αυξημένες Τ3 και Τ4",
+      "Ελαττωμένο ασβέστιο",
+      "Αύξηση της θυρεοειδοτρόπου ορμόνης (TSH)",
+      "Αυξημένα αντισώματα έναντι του υποδοχέα της TSH (TRAb)",
+      "Κανένα από τα παραπάνω"
+    ],
+    "correctAnswer": 2,
+    "bookAnswerLetter": "Γ",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">ℹ️ Σημείωση: η επιλογή «αυξημένα αντισώματα» εξειδικεύτηκε στα TRAb (χαρακτηριστικά της νόσου Graves), γιατί τα anti-TPO αυξάνονται στη θυρεοειδίτιδα Hashimoto, τη συχνότερη αιτία υποθυρεοειδισμού.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Αύξηση της θυρεοειδοτρόπου ορμόνης (TSH)</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Στον πρωτοπαθή υποθυρεοειδισμό ο θυρεοειδής δεν παράγει αρκετή Τ4 και Τ3, οπότε χάνεται η αρνητική παλίνδρομη ρύθμιση και η υπόφυση αυξάνει την έκκριση TSH· η TSH είναι ο πιο ευαίσθητος δείκτης και αυξάνεται πριν πέσει η ελεύθερη Τ4 (υποκλινικός υποθυρεοειδισμός). Οι Τ3 και Τ4 είναι χαμηλές. Τα TRAb χαρακτηρίζουν τη νόσο Graves, ενώ η υπασβεστιαιμία αφορά τον υποπαραθυρεοειδισμό.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 810–811</p>"
+  },
+  {
+    "id": 856,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Ποιο από τα παρακάτω ΔΕΝ είναι αίτιο υπερθυρεοειδισμού;",
+    "options": [
+      "Η νόσος Graves",
+      "Η νόσος Plummer (τοξική πολυοζώδης βρογχοκήλη)",
+      "Το τοξικό αδένωμα",
+      "Η θυρεοειδίτιδα Hashimoto",
+      "Κανένα από τα παραπάνω"
+    ],
+    "correctAnswer": 3,
+    "bookAnswerLetter": "Δ",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η θυρεοειδίτιδα Hashimoto</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η θυρεοειδίτιδα Hashimoto είναι χρόνια αυτοάνοση καταστροφή του θυρεοειδούς με λεμφοκυτταρική διήθηση και οδηγεί σε υποθυρεοειδισμό· μόνο σπάνια, στην αρχή, μπορεί να εμφανίσει παροδική θυρεοτοξίκωση από απελευθέρωση αποθηκευμένης ορμόνης. Η νόσος Graves οφείλεται σε αντισώματα που διεγείρουν τον υποδοχέα της TSH. Η νόσος Plummer και το τοξικό αδένωμα οφείλονται σε όζους που λειτουργούν αυτόνομα, ανεξάρτητα από την TSH, και απεικονίζονται ως «θερμοί» στο σπινθηρογράφημα.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 811–812, 814</p>"
+  },
+  {
+    "id": 857,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Για τη νόσο Graves ισχύει ότι:",
+    "options": [
+      "Εμφανίζεται συνήθως σε ηλικία μεγαλύτερη των 60 ετών",
+      "Είναι συχνότερη στις γυναίκες",
+      "Προκαλεί υπερθυρεοειδισμό",
+      "Α + Γ",
+      "Β + Γ"
+    ],
+    "correctAnswer": 4,
+    "bookAnswerLetter": "Ε",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Β + Γ</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η νόσος Graves είναι η συχνότερη αιτία υπερθυρεοειδισμού, προσβάλλει κυρίως γυναίκες (περίπου 5–10 φορές συχνότερα) ηλικίας 20–40 ετών και έχει κληρονομική επιβάρυνση. Τα αντισώματα έναντι του υποδοχέα της TSH (TRAb) μιμούνται τη δράση της TSH και διεγείρουν συνεχώς τη σύνθεση και την έκκριση ορμονών και την ανάπτυξη του αδένα. Στους ηλικιωμένους ο υπερθυρεοειδισμός οφείλεται συχνότερα σε τοξική πολυοζώδη βρογχοκήλη (νόσο Plummer).</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 811</p>"
+  },
+  {
+    "id": 858,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Για τη νόσο Plummer (τοξική πολυοζώδη βρογχοκήλη) ισχύει ότι:",
+    "options": [
+      "Η διόγκωση του θυρεοειδούς δεν είναι ομοιογενής",
+      "Οι εξωθυρεοειδικές εκδηλώσεις (οφθαλμοπάθεια, προκνημιαίο μυξοίδημα) δεν είναι συχνές",
+      "Είναι συχνότερη στις γυναίκες",
+      "Όλα τα παραπάνω",
+      "Κανένα από τα παραπάνω"
+    ],
+    "correctAnswer": 3,
+    "bookAnswerLetter": "Δ",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Όλα τα παραπάνω</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Στη νόσο Plummer, σε έδαφος μακροχρόνιας πολυοζώδους βρογχοκήλης, ορισμένοι όζοι αποκτούν αυτόνομη λειτουργία, οπότε ο αδένας είναι ανομοιογενής, με «θερμούς» όζους και κατεσταλμένο το υπόλοιπο παρέγχυμα στο σπινθηρογράφημα. Εμφανίζεται κυρίως σε ηλικιωμένες γυναίκες και ο υπερθυρεοειδισμός είναι συνήθως ηπιότερος, με κυρίαρχες τις καρδιαγγειακές εκδηλώσεις (κολπική μαρμαρυγή). Επειδή δεν υπάρχουν αντισώματα έναντι του υποδοχέα της TSH, λείπουν η διηθητική οφθαλμοπάθεια και το προκνημιαίο μυξοίδημα, που χαρακτηρίζουν τη νόσο Graves.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 811–812</p>"
+  },
+  {
+    "id": 859,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Ο υπερθυρεοειδισμός ΔΕΝ χαρακτηρίζεται από:",
+    "options": [
+      "Ταχυκαρδία",
+      "Απώλεια βάρους",
+      "Απάθεια",
+      "Εξόφθαλμο",
+      "Διάρροιες"
+    ],
+    "correctAnswer": 2,
+    "bookAnswerLetter": "Γ",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">ℹ️ Σημείωση: εξαίρεση αποτελεί ο «απαθής υπερθυρεοειδισμός» των ηλικιωμένων, όπου κυριαρχούν η κόπωση και η κατάθλιψη· η κλασική εικόνα όμως είναι νευρικότητα και ευερεθιστότητα.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Απάθεια</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Οι θυρεοειδικές ορμόνες αυξάνουν τον βασικό μεταβολισμό και την ευαισθησία των ιστών στις κατεχολαμίνες (αύξηση των β-αδρενεργικών υποδοχέων). Αυτό εξηγεί την ταχυκαρδία, τον τρόμο, την εφίδρωση, τη δυσανεξία στη ζέστη, την απώλεια βάρους παρά την αυξημένη όρεξη και την αυξημένη κινητικότητα του εντέρου με διάρροιες. Ο ασθενής είναι συνήθως ανήσυχος και ευερέθιστος, όχι απαθής· η απάθεια και η βραδυψυχισμός χαρακτηρίζουν τον υποθυρεοειδισμό. Ο εξόφθαλμος είναι ειδική εκδήλωση της νόσου Graves.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 812</p>"
+  },
+  {
+    "id": 860,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Κλινικά, η νόσος Graves χαρακτηρίζεται από:",
+    "options": [
+      "Υπερμεταβολικό σύνδρομο",
+      "Διάχυτη βρογχοκήλη",
+      "Εξόφθαλμο",
+      "Όλα τα παραπάνω",
+      "Κανένα από τα παραπάνω"
+    ],
+    "correctAnswer": 3,
+    "bookAnswerLetter": "Δ",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Όλα τα παραπάνω</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η κλασική τριάδα της νόσου Graves είναι ο υπερθυρεοειδισμός (υπερμεταβολικό σύνδρομο), η διάχυτη, ομοιογενής, συχνά με φύσημα, βρογχοκήλη και η οφθαλμοπάθεια με εξόφθαλμο, στην οποία μπορεί να προστεθεί το προκνημιαίο μυξοίδημα. Και οι τρεις εκδηλώσεις οφείλονται σε αντισώματα: τα TRAb διεγείρουν τα θυρεοειδικά κύτταρα, ενώ οι ινοβλάστες του οπισθοβολβικού λίπους, που εκφράζουν τον ίδιο υποδοχέα, παράγουν γλυκοζαμινογλυκάνες και προκαλούν οίδημα και διόγκωση των εξωφθάλμιων μυών.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 811–812</p>"
+  },
+  {
+    "id": 861,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Η χαρακτηριστικότερη εκδήλωση της νόσου Graves είναι:",
+    "options": [
+      "Ο εξόφθαλμος",
+      "Η ελάττωση της Τ4",
+      "Η διόγκωση του θυρεοειδούς",
+      "Η δύσπνοια",
+      "Ο πυρετός"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div class=\"diverge\" style=\"background:#fffbeb;border:1px solid #f59e0b;border-left:5px solid #f59e0b;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#92400e;font-size:1.0rem;margin-bottom:6px;\">⚖️ ΑΠΟΚΛΙΣΗ ΑΠΟΨΕΩΝ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">η αρχική απάντηση της κάρτας ήταν Γ (η βρογχοκήλη είναι η συχνότερη εκδήλωση). Κρατήθηκε η νεότερη απάντηση (Α), διαβάζοντας «σημαντικότερη» ως «χαρακτηριστικότερη»: η διόγκωση του θυρεοειδούς απαντά σε πολλές θυρεοειδοπάθειες, ενώ η οφθαλμοπάθεια είναι ειδική της νόσου Graves.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Ο εξόφθαλμος</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η οφθαλμοπάθεια (εξόφθαλμος, ανάσπαση του βλεφάρου, διπλωπία) είναι η πιο ειδική εκδήλωση της νόσου Graves, γιατί οφείλεται στην αυτοάνοση προσβολή των οπισθοβολβικών ιστών από τα ίδια αντισώματα και δεν εμφανίζεται σε άλλες αιτίες υπερθυρεοειδισμού. Η διάχυτη βρογχοκήλη είναι πολύ συχνή, αλλά όχι ειδική. Στη νόσο η Τ4 είναι αυξημένη, όχι ελαττωμένη.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 812</p>"
+  },
+  {
+    "id": 862,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Το τοξικό αδένωμα του θυρεοειδούς ΔΕΝ χαρακτηρίζεται από:",
+    "options": [
+      "Απώλεια βάρους",
+      "Διηθητική οφθαλμοπάθεια",
+      "Καρδιαγγειακές εκδηλώσεις",
+      "Μυοπάθεια",
+      "Όλα τα παραπάνω"
+    ],
+    "correctAnswer": 1,
+    "bookAnswerLetter": "Β",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Διηθητική οφθαλμοπάθεια</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το τοξικό αδένωμα είναι μονήρης, συνήθως &gt;3 cm, όζος που υπερλειτουργεί αυτόνομα και απεικονίζεται ως «θερμός» όζος με κατεσταλμένο το υπόλοιπο παρέγχυμα. Προκαλεί όλες τις εκδηλώσεις της θυρεοτοξίκωσης (απώλεια βάρους, ταχυκαρδία ή κολπική μαρμαρυγή, μυϊκή αδυναμία), επειδή αυτές οφείλονται στην περίσσεια ορμονών. Η διηθητική οφθαλμοπάθεια όμως απαιτεί τα αυτοαντισώματα της νόσου Graves και δεν εμφανίζεται στο τοξικό αδένωμα.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 812</p>"
+  },
+  {
+    "id": 863,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Για την υποξεία κοκκιωματώδη θυρεοειδίτιδα De Quervain ισχύει ότι:",
+    "options": [
+      "Είναι συχνότερη στους άνδρες",
+      "Συνήθως υποχωρεί από μόνη της",
+      "Α + Β",
+      "Ούτε η Α ούτε η Β",
+      "Οφείλεται σε μικροβιακή λοίμωξη και αντιμετωπίζεται με αντιβιοτικά"
+    ],
+    "correctAnswer": 1,
+    "bookAnswerLetter": "Β",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">ℹ️ Σημείωση: η κάρτα είχε 4 επιλογές· προστέθηκε η Ε.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Συνήθως υποχωρεί από μόνη της</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η θυρεοειδίτιδα De Quervain είναι πιθανότατα ιογενής φλεγμονή που ακολουθεί λοίμωξη του ανώτερου αναπνευστικού, προσβάλλει κυρίως γυναίκες και προκαλεί επώδυνο, ευαίσθητο θυρεοειδή με πυρετό και αυξημένη ταχύτητα καθίζησης. Η καταστροφή των θυλακίων απελευθερώνει αποθηκευμένη ορμόνη και προκαλεί παροδική θυρεοτοξίκωση με χαμηλή πρόσληψη ιωδίου, που μπορεί να ακολουθηθεί από παροδικό υποθυρεοειδισμό. Η νόσος αυτοπεριορίζεται σε εβδομάδες ή μήνες και αντιμετωπίζεται συμπτωματικά με μη στεροειδή αντιφλεγμονώδη ή κορτικοστεροειδή· τα αντιβιοτικά αφορούν την οξεία πυογόνο θυρεοειδίτιδα.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 814</p>"
+  },
+  {
+    "id": 864,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Για τις θυρεοειδίτιδες ισχύει ότι:",
+    "options": [
+      "Η συχνότερη μορφή θυρεοειδίτιδας είναι η θυρεοειδίτιδα Riedel",
+      "Η θυρεοειδίτιδα De Quervain είναι μικροβιακής αιτιολογίας",
+      "Η οξεία πυογόνος θυρεοειδίτιδα συνήθως αντιμετωπίζεται με λοβεκτομή",
+      "Η θυρεοειδίτιδα Hashimoto είναι αυτοάνοση πάθηση",
+      "Όλα τα παραπάνω"
+    ],
+    "correctAnswer": 3,
+    "bookAnswerLetter": "Δ",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η θυρεοειδίτιδα Hashimoto είναι αυτοάνοση πάθηση</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η θυρεοειδίτιδα Hashimoto είναι η συχνότερη μορφή θυρεοειδίτιδας και είναι αυτοάνοση πάθηση με αντισώματα έναντι της θυρεοειδικής υπεροξειδάσης και της θυρεοσφαιρίνης. Η θυρεοειδίτιδα Riedel είναι σπάνια ινωτική νόσος που κάνει τον αδένα «ξυλώδη» και μιμείται το αναπλαστικό καρκίνωμα. Η De Quervain θεωρείται ιογενής, ενώ η οξεία πυογόνος θυρεοειδίτιδα είναι μικροβιακή (στρεπτόκοκκος, σταφυλόκοκκος) και αντιμετωπίζεται με αντιβιοτικά και παροχέτευση τυχόν αποστήματος, όχι με λοβεκτομή.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 814</p>"
+  },
+  {
+    "id": 865,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Η νόσος Hashimoto είναι:",
+    "options": [
+      "Αυτοάνοση θυρεοειδίτιδα",
+      "Κοκκιωματώδης θυρεοειδίτιδα",
+      "Εστιακή θυρεοειδίτιδα",
+      "Ίνωση του θυρεοειδούς",
+      "Όγκος των παραθυρεοειδών"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Αυτοάνοση θυρεοειδίτιδα</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η χρόνια λεμφοκυτταρική θυρεοειδίτιδα Hashimoto είναι αυτοάνοση πάθηση: τα Τ λεμφοκύτταρα και τα αντισώματα έναντι της θυρεοειδικής υπεροξειδάσης και της θυρεοσφαιρίνης καταστρέφουν προοδευτικά τα θυλάκια, με λεμφοκυτταρική διήθηση και σχηματισμό βλαστικών κέντρων. Ο αδένας διογκώνεται αρχικά (βρογχοκήλη) και καταλήγει σε υποθυρεοειδισμό. Η κοκκιωματώδης είναι η θυρεοειδίτιδα De Quervain και η ινωτική η Riedel· η Hashimoto αυξάνει τον κίνδυνο πρωτοπαθούς λεμφώματος του θυρεοειδούς.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 814</p>"
+  },
+  {
+    "id": 866,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Για τη θυρεοειδίτιδα Hashimoto ισχύει ότι:",
+    "options": [
+      "Προκαλεί διόγκωση του θυρεοειδούς",
+      "Οι ασθενείς είναι συνηθέστερα υποθυρεοειδικοί",
+      "Είναι αυτοάνοση πάθηση",
+      "Αντιμετωπίζεται με αντιθυρεοειδικά φάρμακα",
+      "Α + Β + Γ"
+    ],
+    "correctAnswer": 4,
+    "bookAnswerLetter": "Ε",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Α + Β + Γ</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η νόσος εκδηλώνεται συνήθως με ανώδυνη, ελαστική, διάχυτη διόγκωση του θυρεοειδούς σε μεσήλικη γυναίκα, ενώ οι περισσότεροι ασθενείς είναι ή γίνονται υποθυρεοειδικοί. Επειδή η βλάβη είναι η καταστροφή του αδένα και όχι η υπερπαραγωγή ορμονών, θεραπεία είναι η υποκατάσταση με θυροξίνη, που καταστέλλει την TSH και μικραίνει τη βρογχοκήλη. Τα αντιθυρεοειδικά φάρμακα θα επιδείνωναν τον υποθυρεοειδισμό.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 814–815</p>"
+  },
+  {
+    "id": 867,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Ποια είναι η θεραπεία εκλογής στη θυρεοειδίτιδα Hashimoto;",
+    "options": [
+      "Η υφολική θυρεοειδεκτομή",
+      "Η εξωτερική ακτινοβολία",
+      "Η χορήγηση θυρεοειδικής ορμόνης (θυροξίνης)",
+      "Το ραδιενεργό ιώδιο",
+      "Καμία από τις παραπάνω"
+    ],
+    "correctAnswer": 2,
+    "bookAnswerLetter": "Γ",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">ℹ️ Σημείωση: ανοιχτή κάρτα με ενσωματωμένες επιλογές· μετατράπηκε σε ερώτηση 5 επιλογών.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η χορήγηση θυρεοειδικής ορμόνης (θυροξίνης)</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η θυροξίνη αναπληρώνει την ανεπαρκή ορμονική παραγωγή και, καταστέλλοντας την TSH, αφαιρεί το ερέθισμα για υπερπλασία του αδένα, οπότε η βρογχοκήλη συχνά μικραίνει. Η χειρουργική επέμβαση επιφυλάσσεται για πιεστικά φαινόμενα, για μεγάλη βρογχοκήλη με αισθητικό πρόβλημα ή για υποψία κακοήθειας (καρκίνωμα ή λέμφωμα) σε όζο. Το ραδιενεργό ιώδιο και η ακτινοβολία δεν έχουν θέση, γιατί θα κατέστρεφαν περισσότερο έναν ήδη ανεπαρκή αδένα.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 815</p>"
+  },
+  {
+    "id": 868,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Ποιο από τα παρακάτω ΔΕΝ αποτελεί παράγοντα αυξημένου κινδύνου κακοήθειας σε θυρεοειδικό όζο;",
+    "options": [
+      "Το ιστορικό ακτινοβόλησης κεφαλής-τραχήλου",
+      "Η διόγκωση τραχηλικών λεμφαδένων",
+      "Η σκληρή σύσταση του όζου",
+      "Το θήλυ φύλο",
+      "Το οικογενειακό ιστορικό καρκίνου του θυρεοειδούς"
+    ],
+    "correctAnswer": 3,
+    "bookAnswerLetter": "Δ",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Το θήλυ φύλο</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Οι όζοι του θυρεοειδούς είναι πολύ συχνότεροι στις γυναίκες, αλλά στους άνδρες ένας όζος έχει μεγαλύτερη πιθανότητα να είναι κακοήθης, οπότε το ανδρικό φύλο, και όχι το θήλυ, αποτελεί παράγοντα κινδύνου. Η ακτινοβολία στην παιδική ηλικία προκαλεί βλάβη του DNA των θυλακιωδών κυττάρων και αυξάνει τον κίνδυνο θηλώδους καρκινώματος. Η σκληρή, καθηλωμένη σύσταση, η ταχεία ανάπτυξη, οι διογκωμένοι λεμφαδένες, η βράγχος φωνής και το οικογενειακό ιστορικό (π.χ. μυελοειδές καρκίνωμα σε σύνδρομο πολλαπλής ενδοκρινικής νεοπλασίας) είναι επίσης ύποπτα χαρακτηριστικά.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 816–817</p>"
+  },
+  {
+    "id": 869,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Ποιο από τα παρακάτω ΔΕΝ είναι απαραίτητο στην αρχική αξιολόγηση και παρακολούθηση των ασθενών με μονήρη όζο θυρεοειδούς;",
+    "options": [
+      "Η κλινική εξέταση",
+      "Το υπερηχογράφημα",
+      "Το σπινθηρογράφημα",
+      "Η βιοψία με λεπτή βελόνα (FNA)",
+      "Κανένα από τα παραπάνω"
+    ],
+    "correctAnswer": 2,
+    "bookAnswerLetter": "Γ",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Το σπινθηρογράφημα</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η αρχική εκτίμηση περιλαμβάνει ιστορικό, κλινική εξέταση, μέτρηση της TSH, υπερηχογράφημα και, για ύποπτους όζους, βιοψία με λεπτή βελόνα, που είναι η κύρια διαγνωστική εξέταση. Το σπινθηρογράφημα γίνεται μόνο όταν η TSH είναι χαμηλή, ώστε να διαπιστωθεί αν ο όζος είναι «θερμός» (αυτόνομος και σχεδόν πάντα καλοήθης), οπότε δεν χρειάζεται βιοψία. Σε φυσιολογική TSH δεν προσφέρει πληροφορίες, γιατί οι περισσότεροι όζοι, καλοήθεις και κακοήθεις, είναι «ψυχροί».</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 817–818</p>"
+  },
+  {
+    "id": 870,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Σε ποιο νεόπλασμα του θυρεοειδούς η βιοψία με λεπτή βελόνα (FNA) ΔΕΝ μπορεί να θέσει τη διάγνωση της κακοήθειας;",
+    "options": [
+      "Στο θηλώδες καρκίνωμα",
+      "Στο θυλακιώδες καρκίνωμα",
+      "Στο μυελοειδές καρκίνωμα",
+      "Στο αναπλαστικό καρκίνωμα",
+      "Στο θηλώδες και στο θυλακιώδες καρκίνωμα"
+    ],
+    "correctAnswer": 1,
+    "bookAnswerLetter": "Β",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">ℹ️ Σημείωση: ανοιχτή κάρτα με ενσωματωμένες επιλογές· μετατράπηκε σε ερώτηση 5 επιλογών και η εκφώνηση έγινε πιο ακριβής, αφού η FNA γίνεται και στους θυλακιώδεις όζους, αλλά δεν διακρίνει το αδένωμα από το καρκίνωμα.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Στο θυλακιώδες καρκίνωμα</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η διάκριση του θυλακιώδους αδενώματος από το θυλακιώδες καρκίνωμα βασίζεται στη διήθηση της κάψας ή των αγγείων, δηλαδή στην αρχιτεκτονική του όγκου, που φαίνεται μόνο στην ιστολογική εξέταση του χειρουργικού παρασκευάσματος και όχι στα μεμονωμένα κύτταρα της κυτταρολογικής. Γι&#x27; αυτό η FNA δίνει «θυλακιώδες νεόπλασμα» (κατηγορία IV κατά Bethesda) και απαιτείται διαγνωστική λοβεκτομή. Αντίθετα, το θηλώδες διαγιγνώσκεται από τα χαρακτηριστικά των πυρήνων, το μυελοειδές από την ανοσοϊστοχημεία για καλσιτονίνη και το αναπλαστικό από τα εμφανώς κακοήθη κύτταρα.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 817–819</p>"
+  },
+  {
+    "id": 871,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Ποιο από τα παρακάτω έχει την καλύτερη πρόγνωση;",
+    "options": [
+      "Το αναπλαστικό καρκίνωμα του θυρεοειδούς",
+      "Το θηλώδες καρκίνωμα του θυρεοειδούς",
+      "Το θυλακιώδες καρκίνωμα του θυρεοειδούς",
+      "Το καρκίνωμα των παραθυρεοειδών",
+      "Το καρκίνωμα των επινεφριδίων"
+    ],
+    "correctAnswer": 1,
+    "bookAnswerLetter": "Β",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Το θηλώδες καρκίνωμα του θυρεοειδούς</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το θηλώδες καρκίνωμα είναι ο συχνότερος (80%) και ο πιο αργά εξελισσόμενος καρκίνος του θυρεοειδούς, με δεκαετή επιβίωση πάνω από 90%, παρά τις συχνές λεμφαδενικές μεταστάσεις. Η καλή πρόγνωση οφείλεται στη διατήρηση της διαφοροποίησης: τα κύτταρα προσλαμβάνουν ιώδιο και εξαρτώνται από την TSH, οπότε απαντούν στο ραδιενεργό ιώδιο και στην καταστολή με θυροξίνη. Το αναπλαστικό καρκίνωμα και το καρκίνωμα των επινεφριδίων έχουν πολύ φτωχή πρόγνωση.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 818–819</p>"
+  },
+  {
+    "id": 872,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Σε τι ποσοστό των ασθενών με θηλώδες καρκίνωμα του θυρεοειδούς υπάρχουν λεμφαδενικές μικρομεταστάσεις κατά τη διάγνωση;",
+    "options": [
+      "30%",
+      "50%",
+      "60%",
+      "70%",
+      "Έως 90%"
+    ],
+    "correctAnswer": 4,
+    "bookAnswerLetter": "Ε",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">η αρχική απάντηση της κάρτας ήταν Α. Κρατήθηκε η Ε σύμφωνα με το ΑΠΘ, που αναφέρει μικρομεταστάσεις (&lt;2 mm και όχι &lt;0,5 cm όπως έγραφε η κάρτα) με συχνότητα που προσεγγίζει το 90%, ανάλογα με την ευαισθησία της μεθόδου ανίχνευσης· κλινικά εμφανείς μεταστάσεις έχει το 20–50%.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Έως 90%</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το θηλώδες καρκίνωμα μεθίσταται κυρίως λεμφογενώς στους τραχηλικούς λεμφαδένες, ακόμη και όταν ο πρωτοπαθής όγκος είναι μικρός και ενδοθυρεοειδικός. Οι κλινικά εμφανείς μεταστάσεις υπάρχουν στο 20–50% των ασθενών, ενώ οι μικρομεταστάσεις (&lt;2 mm) φθάνουν το 90% με ευαίσθητες μεθόδους. Οι μικρομεταστάσεις έχουν μικρή κλινική σημασία σε σύγκριση με τις μακρομεταστάσεις, γι&#x27; αυτό ο προφυλακτικός λεμφαδενικός καθαρισμός παραμένει αμφιλεγόμενος.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 819</p>"
+  },
+  {
+    "id": 873,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Το θυλακιώδες καρκίνωμα του θυρεοειδούς:",
+    "options": [
+      "Εμφανίζεται εξίσου συχνά σε άνδρες και γυναίκες",
+      "Εμφανίζεται κυρίως σε νεαρή ηλικία",
+      "Μεθίσταται συχνά στους τοπικούς λεμφαδένες",
+      "Δίνει αιματογενείς μεταστάσεις σε πνεύμονες, οστά και ήπαρ",
+      "Δεν προσλαμβάνει ραδιενεργό ιώδιο"
+    ],
+    "correctAnswer": 3,
+    "bookAnswerLetter": "Δ",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Δίνει αιματογενείς μεταστάσεις σε πνεύμονες, οστά και ήπαρ</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το θυλακιώδες καρκίνωμα μεθίσταται κυρίως αιματογενώς (πνεύμονες, οστά, ήπαρ), επειδή η κακοήθειά του εκφράζεται με διήθηση της κάψας και των αγγείων, ενώ οι λεμφαδενικές μεταστάσεις είναι σπάνιες. Εμφανίζεται σε μεγαλύτερη ηλικία από το θηλώδες (5η–6η δεκαετία) και είναι συχνότερο στις γυναίκες. Επειδή διατηρεί τη διαφοροποίηση, προσλαμβάνει ιώδιο, γι&#x27; αυτό μετά την ολική θυρεοειδεκτομή οι μεταστάσεις αντιμετωπίζονται με ραδιενεργό ιώδιο.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 819</p>"
+  },
+  {
+    "id": 874,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Ποιο από τα παρακάτω καρκινώματα του θυρεοειδούς έχει την καλύτερη πρόγνωση;",
+    "options": [
+      "Το αναπλαστικό",
+      "Το θυλακιώδες",
+      "Το λέμφωμα",
+      "Το θηλώδες",
+      "Το μυελοειδές"
+    ],
+    "correctAnswer": 3,
+    "bookAnswerLetter": "Δ",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Το θηλώδες</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το θηλώδες καρκίνωμα έχει τη μεγαλύτερη επιβίωση από όλους τους καρκίνους του θυρεοειδούς, με θνητότητα που επηρεάζεται κυρίως από την ηλικία (χειρότερη πρόγνωση πάνω από τα 45–55 έτη), το μέγεθος και την εξωθυρεοειδική επέκταση. Ακολουθούν κατά σειρά το θυλακιώδες, το μυελοειδές και το λέμφωμα, ενώ το αναπλαστικό καρκίνωμα είναι από τους πιο θανατηφόρους καρκίνους του ανθρώπου, με επιβίωση λίγων μηνών. Η διαφορά εξηγείται από τον βαθμό διαφοροποίησης και την απάντηση στο ραδιενεργό ιώδιο.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 818–819</p>"
+  },
+  {
+    "id": 875,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Ποιος ιστολογικός τύπος καρκίνου του θυρεοειδούς θεωρείται καλύτερης πρόγνωσης;",
+    "options": [
+      "Ο θυλακιώδης",
+      "Ο αναπλαστικός",
+      "Ο μυελοειδής",
+      "Ο θηλώδης",
+      "Κανένας"
+    ],
+    "correctAnswer": 3,
+    "bookAnswerLetter": "Δ",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Ο θηλώδης</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο θηλώδης τύπος είναι ο πιο καλοήθης στη συμπεριφορά του: αναπτύσσεται αργά, μεθίσταται κυρίως λεμφογενώς και σπάνια σε απομακρυσμένα όργανα, και απαντά στην ολική θυρεοειδεκτομή, στο ραδιενεργό ιώδιο και στην καταστολή της TSH. Ο θυλακιώδης δίνει αιματογενείς μεταστάσεις, ο μυελοειδής δεν προσλαμβάνει ιώδιο και ο αναπλαστικός είναι αδιαφοροποίητος και ταχέως θανατηφόρος. Ακόμη και με λεμφαδενικές μεταστάσεις, η επιβίωση στο θηλώδες καρκίνωμα παραμένει πολύ υψηλή.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 818–819</p>"
+  },
+  {
+    "id": 876,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Η καλσιτονίνη αποτελεί δείκτη για τη διάγνωση:",
+    "options": [
+      "Του θηλώδους καρκινώματος",
+      "Του αναπλαστικού καρκινώματος",
+      "Του μυελοειδούς καρκινώματος",
+      "Οποιουδήποτε καρκίνου του θυρεοειδούς",
+      "Του λεμφώματος του θυρεοειδούς"
+    ],
+    "correctAnswer": 2,
+    "bookAnswerLetter": "Γ",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Του μυελοειδούς καρκινώματος</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το μυελοειδές καρκίνωμα προέρχεται από τα παραθυλακιώδη κύτταρα C, που φυσιολογικά παράγουν καλσιτονίνη, γι&#x27; αυτό η καλσιτονίνη του ορού (μαζί με το καρκινοεμβρυικό αντιγόνο) είναι ο δείκτης διάγνωσης και παρακολούθησης· υψηλά επίπεδα μετά τη θυρεοειδεκτομή δείχνουν υπολειπόμενη νόσο. Τα καρκινώματα από θυλακιώδη κύτταρα (θηλώδες, θυλακιώδες) παρακολουθούνται με τη θυρεοσφαιρίνη. Όλοι οι ασθενείς με μυελοειδές καρκίνωμα ελέγχονται για μετάλλαξη του γονιδίου RET, λόγω της σχέσης με το σύνδρομο πολλαπλής ενδοκρινικής νεοπλασίας τύπου 2.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 819–821</p>"
+  },
+  {
+    "id": 877,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Τι ισχύει για το αναπλαστικό (αδιαφοροποίητο) καρκίνωμα του θυρεοειδούς;",
+    "options": [
+      "Διηθεί την τραχεία, τον οισοφάγο και τα μεγάλα αγγεία",
+      "Προκαλεί πιεστικά ή αποφρακτικά φαινόμενα",
+      "Η χειρουργική παρέμβαση είναι συνήθως παρηγορική (βιοψία, τραχειοστομία)",
+      "Κατά τη διάγνωση συχνά υπάρχουν λεμφαδενικές και πνευμονικές μεταστάσεις",
+      "Όλα τα παραπάνω"
+    ],
+    "correctAnswer": 4,
+    "bookAnswerLetter": "Ε",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">ℹ️ Σημείωση: η επιλογή Δ της κάρτας («συνήθως δεν επεκτείνεται στο πλάγιο λεμφαδενικό διαμέρισμα») ήταν λάθος και θα ακύρωνε την απάντηση Ε· αντικαταστάθηκε από τη διατύπωση του ΑΠΘ. Ομοίως η Γ προσαρμόστηκε στο ΑΠΘ.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Όλα τα παραπάνω</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το αναπλαστικό καρκίνωμα (1% των καρκίνων του θυρεοειδούς) εμφανίζεται μετά τη μέση ηλικία, συνήθως από προϋπάρχον διαφοροποιημένο καρκίνωμα που χάνει τη διαφοροποίησή του, και αναπτύσσεται εκρηκτικά ως σκληρή, καθηλωμένη μάζα που διηθεί την τραχεία, τον οισοφάγο, τους μυς και τα αγγεία. Συχνά υπάρχουν ήδη λεμφαδενικές και πνευμονικές μεταστάσεις. Επειδή ο όγκος σχεδόν πάντα υποτροπιάζει, η θυρεοειδεκτομή δεν έχει νόημα και η χειρουργική περιορίζεται σε βιοψία και τραχειοστομία, με συνδυασμό ακτινοβολίας και χημειοθεραπείας για ανακούφιση.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 820</p>"
+  },
+  {
+    "id": 878,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Σε όζο θυρεοειδούς με κυτταρολογική εικόνα θηλώδους καρκινώματος (κατηγορία VI κατά Bethesda) και διάμετρο >1 cm:",
+    "options": [
+      "Κάνουμε ολική θυρεοειδεκτομή και προφυλακτικό λεμφαδενικό καθαρισμό του κεντρικού διαμερίσματος σε όλους",
+      "Κάνουμε ολική θυρεοειδεκτομή",
+      "Χορηγούμε ραδιενεργό ιώδιο και μετά κάνουμε ολική θυρεοειδεκτομή",
+      "Ελέγχουμε πρώτα με υπερηχογράφημα τις λεμφαδενικές ομάδες του τραχήλου",
+      "Β + Δ"
+    ],
+    "correctAnswer": 4,
+    "bookAnswerLetter": "Ε",
+    "explanation": "<div class=\"diverge\" style=\"background:#fffbeb;border:1px solid #f59e0b;border-left:5px solid #f59e0b;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#92400e;font-size:1.0rem;margin-bottom:6px;\">⚖️ ΑΠΟΚΛΙΣΗ ΑΠΟΨΕΩΝ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">η κάρτα διστάζει ανάμεσα σε Α, Δ και «Α + Δ». Σύμφωνα με το ΑΠΘ, ο καθαρισμός του κεντρικού διαμερίσματος γίνεται όταν βρεθούν παθολογικοί λεμφαδένες (όχι προφυλακτικά σε όλους), ενώ για μονήρες θηλώδες &gt;1 cm ενδείκνυται ολική ή σχεδόν ολική θυρεοειδεκτομή. Γι&#x27; αυτό η Ε διατυπώθηκε ως «Β + Δ»· προστέθηκε στην εκφώνηση η διάμετρος &gt;1 cm, επειδή κάτω από 1 cm το ΑΠΘ θεωρεί επαρκή την ολική λοβεκτομή.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Β + Δ</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Πριν από το χειρουργείο γίνεται υπερηχογράφημα των κεντρικών και των πλάγιων λεμφαδενικών ομάδων, γιατί η ανεύρεση μεταστάσεων αλλάζει την έκταση της επέμβασης: παθολογικοί λεμφαδένες στο κεντρικό διαμέρισμα επιβάλλουν καθαρισμό του, ενώ ύποπτοι λεμφαδένες στο πλάγιο απαιτούν τροποποιημένη ριζική κάθαρση. Η ολική θυρεοειδεκτομή προτιμάται, επειδή ο όγκος είναι συχνά πολυεστιακός, διευκολύνει τη χορήγηση ραδιενεργού ιωδίου και την παρακολούθηση με θυρεοσφαιρίνη. Το ραδιενεργό ιώδιο δίνεται μετά την επέμβαση, όχι πριν, γιατί ο υπολειπόμενος φυσιολογικός ιστός θα το δέσμευε.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 817, 820–821</p>"
+  },
+  {
+    "id": 879,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Η θεραπεία του μυελοειδούς καρκινώματος του θυρεοειδούς είναι:",
+    "options": [
+      "Εκτομή της έσω σφαγίτιδας φλέβας σε κάθε περίπτωση",
+      "Ολική θυρεοειδεκτομή μόνο",
+      "Ολική θυρεοειδεκτομή και καθαρισμός του κεντρικού λεμφαδενικού διαμερίσματος",
+      "Καθαρισμός μόνο του πλάγιου διαμερίσματος",
+      "Ραδιενεργό ιώδιο"
+    ],
+    "correctAnswer": 2,
+    "bookAnswerLetter": "Γ",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">ℹ️ Σημείωση: η κάρτα είχε 4 επιλογές· προστέθηκε η Ε.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Ολική θυρεοειδεκτομή και καθαρισμός του κεντρικού λεμφαδενικού διαμερίσματος</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το μυελοειδές καρκίνωμα είναι συχνά πολυεστιακό (ιδίως στις κληρονομικές μορφές) και δίνει νωρίς λεμφαδενικές μεταστάσεις, γι&#x27; αυτό το ΑΠΘ συνιστά σε όλους τους ασθενείς ολική θυρεοειδεκτομή μαζί με καθαρισμό του κεντρικού διαμερίσματος. Η τροποποιημένη ριζική κάθαρση των πλάγιων διαμερισμάτων προστίθεται σε επιλεγμένους ασθενείς, π.χ. με όγκο &gt;1,5 cm ή διήθηση του κεντρικού διαμερίσματος, με διατήρηση της έσω σφαγίτιδας. Επειδή τα κύτταρα C δεν προσλαμβάνουν ιώδιο, το ραδιενεργό ιώδιο δεν έχει θέση, και η χειρουργική είναι η μόνη δυνητικά θεραπευτική επιλογή.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 821</p>"
+  },
+  {
+    "id": 880,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Για τον καρκίνο του θυρεοειδούς, ποιο είναι λάθος;",
+    "options": [
+      "Το θηλώδες εμφανίζει λεμφογενείς μεταστάσεις",
+      "Το μυελοειδές αντιμετωπίζεται με ραδιενεργό ιώδιο",
+      "Το θυλακιώδες μεθίσταται αιματογενώς",
+      "Α + Β",
+      "Β + Γ"
+    ],
+    "correctAnswer": 1,
+    "bookAnswerLetter": "Β",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Το μυελοειδές αντιμετωπίζεται με ραδιενεργό ιώδιο</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το μυελοειδές καρκίνωμα προέρχεται από τα κύτταρα C, που δεν διαθέτουν τον μεταφορέα νατρίου-ιωδίου και δεν συνθέτουν θυρεοειδικές ορμόνες· επομένως δεν προσλαμβάνουν ραδιενεργό ιώδιο, και η θεραπεία είναι χειρουργική. Αντίθετα, τα διαφοροποιημένα καρκινώματα από θυλακιώδη κύτταρα προσλαμβάνουν ιώδιο. Το θηλώδες μεθίσταται τυπικά λεμφογενώς στους τραχηλικούς λεμφαδένες και το θυλακιώδες αιματογενώς σε πνεύμονες και οστά.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 819–821</p>"
+  },
+  {
+    "id": 881,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Μείζονες επιπλοκές της θυρεοειδεκτομής αποτελούν:",
+    "options": [
+      "Η κάκωση του άνω λαρυγγικού νεύρου",
+      "Η λοίμωξη",
+      "Ο υποπαραθυρεοειδισμός",
+      "Η θυρεοτοξική κρίση",
+      "Όλα τα παραπάνω"
+    ],
+    "correctAnswer": 4,
+    "bookAnswerLetter": "Ε",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Όλα τα παραπάνω</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το ΑΠΘ κατατάσσει στις μείζονες επιπλοκές την αιμορραγία, την κάκωση του παλίνδρομου λαρυγγικού νεύρου, τον υποπαραθυρεοειδισμό, τη θυρεοτοξική κρίση, την κάκωση του άνω λαρυγγικού νεύρου και τη λοίμωξη. Όλες μπορούν να έχουν σοβαρές ή μόνιμες συνέπειες: ο κλάδος του άνω λαρυγγικού νεύρου νευρώνει τον κρικοθυρεοειδή μυ και η κάκωσή του αλλοιώνει την ένταση της φωνής, ενώ η θυρεοτοξική κρίση εκδηλώνεται σε ασθενή με υπερθυρεοειδισμό που δεν προετοιμάστηκε σωστά. Ελάσσονες επιπλοκές θεωρούνται το σύνδρομο Horner, η κάκωση του οισοφάγου και ο χυλοθώρακας.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 823</p>"
+  },
+  {
+    "id": 882,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Ποια από τις παρακάτω είναι μείζων επιπλοκή της θυρεοειδεκτομής;",
+    "options": [
+      "Η αιμορραγία",
+      "Ο πνευμοθώρακας",
+      "Το σύνδρομο Horner",
+      "Η κάκωση του οισοφάγου",
+      "Ο χυλοθώρακας"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η αιμορραγία</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η μετεγχειρητική αιμορραγία είναι σπάνια (0,3–1%), αλλά επικίνδυνη, γιατί ένα ταχέως αναπτυσσόμενο αιμάτωμα στον κλειστό χώρο κάτω από τους προθυρεοειδικούς μυς πιέζει την τραχεία και προκαλεί φλεβική στάση και οίδημα του λάρυγγα, με απόφραξη του αεραγωγού. Εμφανίζεται συνήθως τις πρώτες ώρες μετά την επέμβαση. Το σύνδρομο Horner (κάκωση του συμπαθητικού), η κάκωση του οισοφάγου και ο χυλοθώρακας (διατομή του θωρακικού πόρου) αναφέρονται στις ελάσσονες επιπλοκές.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 823</p>"
+  },
+  {
+    "id": 883,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Για τη μετεγχειρητική υπασβεστιαιμία μετά από παραθυρεοειδεκτομή ισχύουν όλα τα παρακάτω ΕΚΤΟΣ από:",
+    "options": [
+      "Είναι συνήθως παροδική",
+      "Η συνήθης πρακτική περιλαμβάνει την προληπτική χορήγηση ασβεστίου από το στόμα σε όλους τους ασθενείς",
+      "Μπορεί να προκαλέσει τετανία",
+      "Συχνά συνυπάρχει υπομαγνησιαιμία",
+      "Κανένα από τα προηγούμενα"
+    ],
+    "correctAnswer": 1,
+    "bookAnswerLetter": "Β",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">ℹ️ Σημείωση: πολλά κέντρα χορηγούν προληπτικά ασβέστιο σε ασθενείς υψηλού κινδύνου (π.χ. με «σύνδρομο πεινασμένων οστών»)· η επιλογή Β διατυπώθηκε για όλους τους ασθενείς, όπως στην κάρτα.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η συνήθης πρακτική περιλαμβάνει την προληπτική χορήγηση ασβεστίου από το στόμα σε όλους τους ασθενείς</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Μετά την αφαίρεση του αδενώματος οι υπόλοιποι παραθυρεοειδείς είναι κατεσταλμένοι από τη μακροχρόνια υπερασβεστιαιμία, οπότε το ασβέστιο πέφτει παροδικά για λίγες ημέρες· η υπασβεστιαιμία αντιμετωπίζεται όταν εμφανιστεί, με παρακολούθηση των επιπέδων και όχι με προληπτική αγωγή σε όλους. Σε σοβαρή οστική νόσο τα «πεινασμένα οστά» δεσμεύουν απότομα ασβέστιο, φώσφορο και μαγνήσιο. Η υπομαγνησιαιμία πρέπει να διορθωθεί, γιατί εμποδίζει την έκκριση και τη δράση της παραθορμόνης, ενώ η σοβαρή υπασβεστιαιμία προκαλεί τετανία.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 831–832</p>"
+  },
+  {
+    "id": 884,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Ποια κλινικά σημεία εμφανίζονται στον υποπαραθυρεοειδισμό;",
+    "options": [
+      "Το σημείο Chvostek",
+      "Το σημείο Trousseau",
+      "Οι αιμωδίες",
+      "Όλα τα παραπάνω",
+      "Κανένα από τα παραπάνω"
+    ],
+    "correctAnswer": 3,
+    "bookAnswerLetter": "Δ",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Όλα τα παραπάνω</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η έλλειψη παραθορμόνης προκαλεί υπασβεστιαιμία, που μειώνει τον ουδό διέγερσης των νευρικών και μυϊκών κυττάρων, επειδή το εξωκυττάριο ασβέστιο σταθεροποιεί τους διαύλους νατρίου. Το αποτέλεσμα είναι νευρομυϊκή υπερδιεγερσιμότητα: αιμωδίες γύρω από το στόμα και στα δάχτυλα, σημείο Chvostek (σύσπαση των μυών του προσώπου με επίκρουση του προσωπικού νεύρου) και σημείο Trousseau (καρπόσπασμος με φουσκωμένη περιχειρίδα). Σε σοβαρή υπασβεστιαιμία μπορεί να εμφανιστούν τετανία, λαρυγγόσπασμος, σπασμοί και επιμήκυνση του διαστήματος QT.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 824–825</p>"
+  },
+  {
+    "id": 885,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Η ακριβέστερη μέθοδος για την αξιολόγηση των διεγχειρητικών κακώσεων των παραθυρεοειδών αδένων κατά την ολική θυρεοειδεκτομή είναι η μετεγχειρητική μέτρηση στο αίμα:",
+    "options": [
+      "Του ολικού ασβεστίου",
+      "Του ιονισμένου ασβεστίου",
+      "Του λόγου ιονισμένου προς ολικό ασβέστιο",
+      "Της παραθορμόνης",
+      "Της καλσιτονίνης"
+    ],
+    "correctAnswer": 3,
+    "bookAnswerLetter": "Δ",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Της παραθορμόνης</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η παραθορμόνη έχει χρόνο ημίσειας ζωής λίγων λεπτών, οπότε η μέτρησή της λίγες ώρες μετά την επέμβαση δείχνει αμέσως αν οι παραθυρεοειδείς λειτουργούν· μια πολύ χαμηλή τιμή προβλέπει υπασβεστιαιμία πριν αυτή εκδηλωθεί. Το ασβέστιο, ολικό ή ιονισμένο, πέφτει με καθυστέρηση 24–48 ωρών, επηρεάζεται από την αλβουμίνη και την αραίωση και δεν διακρίνει εγκαίρως τον ασθενή υψηλού κινδύνου. Η καλσιτονίνη δεν σχετίζεται με τη λειτουργία των παραθυρεοειδών.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 824–825</p>"
+  },
+  {
+    "id": 886,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Ασθενής μετά από ολική θυρεοειδεκτομή παρουσιάζει τη δεύτερη μετεγχειρητική ημέρα αιμωδίες γύρω από το στόμα και θετικά σημεία Chvostek και Trousseau. Θεραπευτικά θα χορηγήσουμε;",
+    "options": [
+      "Θεραπεία καταστολής με θυρεοειδικές ορμόνες",
+      "Γλυκονικό ασβέστιο ενδοφλεβίως",
+      "Βιταμίνη D μόνο",
+      "Κορτικοστεροειδή",
+      "Αντιθυρεοειδικά φάρμακα"
+    ],
+    "correctAnswer": 1,
+    "bookAnswerLetter": "Β",
+    "explanation": "<div class=\"diverge\" style=\"background:#fffbeb;border:1px solid #f59e0b;border-left:5px solid #f59e0b;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#92400e;font-size:1.0rem;margin-bottom:6px;\">⚖️ ΑΠΟΚΛΙΣΗ ΑΠΟΨΕΩΝ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">η κάρτα δίνει Γ (βιταμίνη D) και σημειώνει ότι στο αρχικό θέμα η Β ήταν ενδοφλέβια χορήγηση. Σύμφωνα με το ΑΠΘ, ο συμπτωματικός ασθενής απαιτεί άμεσα γλυκονικό ασβέστιο ενδοφλεβίως· γι&#x27; αυτό η Β διατυπώθηκε ως ενδοφλέβια χορήγηση και επιλέχθηκε. Η βιταμίνη D (καλσιτριόλη) προστίθεται στη συνέχεια, μαζί με ασβέστιο από το στόμα.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Γλυκονικό ασβέστιο ενδοφλεβίως</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο ασθενής έχει συμπτωματική υπασβεστιαιμία από παροδικό ή μόνιμο υποπαραθυρεοειδισμό μετά από ισχαιμία ή αφαίρεση των παραθυρεοειδών. Το ΑΠΘ συστήνει άμεση χορήγηση γλυκονικού ασβεστίου ενδοφλεβίως (10 ml διαλύματος 10% σε 10 λεπτά), που αποκαθιστά γρήγορα το ιονισμένο ασβέστιο και αναστρέφει την υπερδιεγερσιμότητα, ενώ μπορεί να ακολουθήσει συνεχής έγχυση. Η βιταμίνη D χρειάζεται ημέρες για να δράσει και δίνεται για τη συντήρηση, μαζί με ασβέστιο από το στόμα, γιατί χωρίς παραθορμόνη δεν παράγεται αρκετή ενεργός καλσιτριόλη.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 825</p>"
+  },
+  {
+    "id": 887,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Δύο ώρες μετά από υφολική θυρεοειδεκτομή, γυναίκα 30 ετών είναι πολύ ανήσυχη και παρουσιάζει δυσχέρεια στην αναπνοή. Στην κλινική εξέταση διαπιστώνονται ταχυκαρδία και οίδημα στον τράχηλο, ενώ το χειρουργικό επίθεμα είναι στεγνό. Η καταλληλότερη άμεση αντιμετώπιση είναι:",
+    "options": [
+      "Η εισαγωγή ενδοτραχειακού σωλήνα",
+      "Η διάνοιξη του τραύματος του τραχήλου",
+      "Η μέτρηση του ασβεστίου του ορού",
+      "Η χορήγηση μορφίνης",
+      "Η χορήγηση οξυγόνου με ρινικό καθετήρα"
+    ],
+    "correctAnswer": 1,
+    "bookAnswerLetter": "Β",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η διάνοιξη του τραύματος του τραχήλου</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η εικόνα αντιστοιχεί σε μετεγχειρητικό αιμάτωμα: το αίμα συσσωρεύεται κάτω από τους προθυρεοειδικούς μυς, συχνά χωρίς να διαβρέχει το επίθεμα, και πιέζει την τραχεία και τις φλέβες, προκαλώντας οίδημα του λάρυγγα. Η άμεση διάνοιξη του τραύματος και η εκκένωση του αιματώματος, ακόμη και στο κρεβάτι, αποσυμπιέζει τον αεραγωγό· στη συνέχεια ο ασθενής μεταφέρεται στο χειρουργείο για αιμόσταση. Η διασωλήνωση μπορεί να είναι πολύ δύσκολη λόγω της παρεκτόπισης και του οιδήματος, και η μέτρηση του ασβεστίου αφορά άλλη επιπλοκή, με διαφορετική εικόνα και χρονική εμφάνιση.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 823</p>"
+  },
+  {
+    "id": 888,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Για την εμβρυολογία των παραθυρεοειδών αδένων ισχύει ότι:",
+    "options": [
+      "Οι άνω παραθυρεοειδείς αδένες (δεξιά και αριστερά) προέρχονται από τη ραχιαία επιφάνεια του 3ου φαρυγγικού θυλακίου",
+      "Οι κάτω παραθυρεοειδείς αδένες (δεξιά και αριστερά) προέρχονται από τη ραχιαία επιφάνεια του 3ου φαρυγγικού θυλακίου",
+      "Οι δεξιοί παραθυρεοειδείς αδένες (άνω και κάτω) προέρχονται από τη ραχιαία επιφάνεια του 3ου φαρυγγικού θυλακίου",
+      "Οι αριστεροί παραθυρεοειδείς αδένες (άνω και κάτω) προέρχονται από τη ραχιαία επιφάνεια του 3ου φαρυγγικού θυλακίου",
+      "Όλοι οι παραθυρεοειδείς αδένες προέρχονται από τη ραχιαία επιφάνεια του 3ου φαρυγγικού θυλακίου"
+    ],
+    "correctAnswer": 1,
+    "bookAnswerLetter": "Β",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Οι κάτω παραθυρεοειδείς αδένες (δεξιά και αριστερά) προέρχονται από τη ραχιαία επιφάνεια του 3ου φαρυγγικού θυλακίου</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Οι κάτω παραθυρεοειδείς προέρχονται από τη ραχιαία μοίρα του 3ου φαρυγγικού θυλακίου, μαζί με τον θύμο αδένα, που προέρχεται από την κοιλιακή μοίρα του ίδιου θυλακίου. Επειδή μεταναστεύουν προς τα κάτω μαζί με τον θύμο, διανύουν μεγαλύτερη απόσταση από τους άνω, και γι&#x27; αυτό η θέση τους ποικίλλει περισσότερο και μπορεί να βρεθούν έκτοπα στο πρόσθιο μεσοθωράκιο. Οι άνω παραθυρεοειδείς προέρχονται από το 4ο φαρυγγικό θυλάκιο και έχουν πιο σταθερή θέση, στο ύψος της κρικοθυρεοειδούς άρθρωσης.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 827</p>"
+  },
+  {
+    "id": 889,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Στην εμβρυολογία των παραθυρεοειδών αδένων ισχύει ότι:",
+    "options": [
+      "Οι άνω παραθυρεοειδείς προέρχονται από το 4ο φαρυγγικό θυλάκιο",
+      "Οι κάτω παραθυρεοειδείς προέρχονται από το 3ο φαρυγγικό θυλάκιο",
+      "Οι έκτοπες εντοπίσεις αφορούν συνήθως τους άνω αδένες",
+      "Α + Β",
+      "Όλα τα παραπάνω"
+    ],
+    "correctAnswer": 3,
+    "bookAnswerLetter": "Δ",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">ℹ️ Σημείωση: η κάρτα είχε 4 επιλογές· προστέθηκε η Ε.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Α + Β</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Οι άνω παραθυρεοειδείς προέρχονται από το 4ο και οι κάτω από το 3ο φαρυγγικό θυλάκιο, μαζί με τον θύμο αδένα. Η μεγαλύτερη μετανάστευση των κάτω παραθυρεοειδών μαζί με τον θύμο εξηγεί γιατί οι έκτοπες εντοπίσεις αφορούν κυρίως αυτούς: μπορεί να βρίσκονται μέσα στον θύμο, στο πρόσθιο μεσοθωράκιο ή ψηλά στον τράχηλο, αν η κάθοδος σταματήσει νωρίς. Γι&#x27; αυτό, όταν ένα αδένωμα δεν βρίσκεται στη συνήθη θέση, ελέγχεται ο θύμος.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 827</p>"
+  },
+  {
+    "id": 890,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Στη ρύθμιση της ομοιόστασης του ασβεστίου ισχύει ότι:",
+    "options": [
+      "Η βιταμίνη D προάγει την απορρόφηση ασβεστίου από το έντερο",
+      "Η παραθορμόνη αυξάνει τα επίπεδα ασβεστίου στο αίμα",
+      "Η καλσιτονίνη είναι φυσιολογικός ανταγωνιστής της βιταμίνης D",
+      "Β + Γ",
+      "Α + Β"
+    ],
+    "correctAnswer": 4,
+    "bookAnswerLetter": "Ε",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Α + Β</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η παραθορμόνη αυξάνει το ασβέστιο του αίματος με τρεις μηχανισμούς: κινητοποιεί ασβέστιο από τα οστά (μέσω των οστεοκλαστών), αυξάνει την επαναρρόφησή του στα νεφρικά σωληνάρια και διεγείρει τη 1α-υδροξυλάση των νεφρών, που παράγει την ενεργό 1,25-διυδροξυβιταμίνη D. Η βιταμίνη D με τη σειρά της αυξάνει την απορρόφηση ασβεστίου και φωσφόρου από το έντερο. Η καλσιτονίνη, από τα κύτταρα C του θυρεοειδούς, είναι φυσιολογικός ανταγωνιστής της παραθορμόνης και όχι της βιταμίνης D, αναστέλλοντας την απορρόφηση του ασβεστίου από τα οστά.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 828</p>"
+  },
+  {
+    "id": 891,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Η συχνότερη αιτία πρωτοπαθούς υπερπαραθυρεοειδισμού είναι:",
+    "options": [
+      "Το μονήρες αδένωμα",
+      "Η διάχυτη υπερπλασία όλων των αδένων",
+      "Τα πολλαπλά αδενώματα",
+      "Το καρκίνωμα",
+      "Κανένα από τα παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Το μονήρες αδένωμα</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το 85–90% των ασθενών έχει μονήρες αδένωμα, το 7–10% υπερπλασία όλων των αδένων (συχνότερα στις κληρονομικές μορφές, όπως τα σύνδρομα πολλαπλής ενδοκρινικής νεοπλασίας), ενώ τα πολλαπλά αδενώματα και το καρκίνωμα (&lt;1%) είναι σπάνια. Η διάκριση έχει πρακτική σημασία: στο μονήρες αδένωμα αρκεί η εκλεκτική αφαίρεση του ενός αδένα μετά από προεγχειρητικό εντοπισμό, ενώ στην υπερπλασία απαιτείται υφολική (3,5 αδένων) ή ολική παραθυρεοειδεκτομή με αυτομεταμόσχευση.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 828</p>"
+  },
+  {
+    "id": 892,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Για τον πρωτοπαθή υπερπαραθυρεοειδισμό ισχύουν όλα τα παρακάτω ΕΚΤΟΣ από:",
+    "options": [
+      "Η κληρονομούμενη μορφή είναι η συχνότερη",
+      "Είναι συχνός στις μετεμμηνοπαυσιακές γυναίκες",
+      "Μπορεί να αποτελεί μέρος των οικογενών συνδρόμων πολλαπλής ενδοκρινικής νεοπλασίας τύπου 1 και 2Α",
+      "Κανένα από τα προηγούμενα",
+      "Όλα τα προηγούμενα"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η κληρονομούμενη μορφή είναι η συχνότερη</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η μεγάλη πλειονότητα των περιπτώσεων είναι σποραδικές· η κληρονομική μορφή, αμιγής ή στο πλαίσιο των συνδρόμων πολλαπλής ενδοκρινικής νεοπλασίας τύπου 1 και 2Α, αποτελεί μικρό ποσοστό. Η νόσος είναι ιδιαίτερα συχνή στις μετεμμηνοπαυσιακές γυναίκες και ανακαλύπτεται συνήθως τυχαία με τη μέτρηση του ασβεστίου σε έλεγχο ρουτίνας. Στις κληρονομικές μορφές συνήθως προσβάλλονται όλοι οι αδένες (υπερπλασία).</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 828</p>"
+  },
+  {
+    "id": 893,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Η κλινική εικόνα του υπερπαραθυρεοειδισμού περιλαμβάνει:",
+    "options": [
+      "Αφυδάτωση",
+      "Νεφρολιθίαση",
+      "Μυϊκή αδυναμία",
+      "Παθολογικά κατάγματα",
+      "Όλα τα παραπάνω"
+    ],
+    "correctAnswer": 4,
+    "bookAnswerLetter": "Ε",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Όλα τα παραπάνω</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η κλασική εικόνα συνοψίζεται στο «πέτρες, οστά, κοιλιακά άλγη και ψυχικές διαταραχές». Η υπερασβεστιουρία προκαλεί νεφρολιθίαση και νεφρογενή άποιο διαβήτη με πολυουρία, που οδηγεί σε αφυδάτωση· η αυξημένη οστική απορρόφηση προκαλεί οστεοπόρωση και παθολογικά κατάγματα (ινώδης κυστική οστεΐτιδα στις βαριές μορφές). Το αυξημένο ασβέστιο μειώνει τη διεγερσιμότητα νεύρων και μυών, προκαλώντας μυϊκή αδυναμία, κόπωση, δυσκοιλιότητα και κατάθλιψη· το σημείο Chvostek ανήκει στην υπασβεστιαιμία.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 828–829</p>"
+  },
+  {
+    "id": 894,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Στον πρωτοπαθή υπερπαραθυρεοειδισμό διαπιστώνεται:",
+    "options": [
+      "Χαμηλό ασβέστιο και υψηλή παραθορμόνη",
+      "Υψηλό ασβέστιο και υψηλή παραθορμόνη",
+      "Υψηλό ασβέστιο και χαμηλή παραθορμόνη",
+      "Χαμηλό ασβέστιο και χαμηλή παραθορμόνη",
+      "Φυσιολογικό ασβέστιο και χαμηλή παραθορμόνη"
+    ],
+    "correctAnswer": 1,
+    "bookAnswerLetter": "Β",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">ℹ️ Σημείωση: η κάρτα είχε 3 επιλογές· προστέθηκαν οι Δ και Ε.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Υψηλό ασβέστιο και υψηλή παραθορμόνη</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Στον πρωτοπαθή υπερπαραθυρεοειδισμό ο αδένας εκκρίνει αυτόνομα παραθορμόνη και δεν αναστέλλεται από το αυξημένο ασβέστιο, οπότε συνυπάρχουν υψηλό ασβέστιο και υψηλή (ή απρόσφορα φυσιολογική) παραθορμόνη. Ο συνδυασμός χαμηλού ασβεστίου με υψηλή παραθορμόνη χαρακτηρίζει τον δευτεροπαθή υπερπαραθυρεοειδισμό (π.χ. χρόνια νεφρική νόσο, έλλειψη βιταμίνης D). Υψηλό ασβέστιο με κατεσταλμένη παραθορμόνη δείχνει αιτία εκτός παραθυρεοειδών, όπως η υπερασβεστιαιμία της κακοήθειας.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 828–829</p>"
+  },
+  {
+    "id": 895,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Στον πρωτοπαθή υπερπαραθυρεοειδισμό διαπιστώνονται:",
+    "options": [
+      "Χαμηλός φώσφορος ορού",
+      "Αυξημένη παραθορμόνη ορού",
+      "Αυξημένο ασβέστιο ούρων",
+      "Αυξημένο ασβέστιο ορού",
+      "Όλα τα παραπάνω"
+    ],
+    "correctAnswer": 4,
+    "bookAnswerLetter": "Ε",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Όλα τα παραπάνω</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η περίσσεια παραθορμόνης αυξάνει το ασβέστιο του ορού και μειώνει την επαναρρόφηση φωσφόρου στο εγγύς σωληνάριο, προκαλώντας φωσφατουρία και υποφωσφαταιμία. Παρότι η παραθορμόνη αυξάνει την επαναρρόφηση ασβεστίου στο άπω σωληνάριο, το φορτίο ασβεστίου που διηθείται είναι τόσο μεγάλο, ώστε το ασβέστιο των ούρων αυξάνεται και ευνοεί τη νεφρολιθίαση. Το φυσιολογικό ή χαμηλό ασβέστιο ούρων με υπερασβεστιαιμία παραπέμπει στην οικογενή υποασβεστιουρική υπερασβεστιαιμία.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 828–829</p>"
+  },
+  {
+    "id": 896,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Ο πρωτοπαθής υπερπαραθυρεοειδισμός χαρακτηρίζεται από:",
+    "options": [
+      "Αύξηση της παραθορμόνης",
+      "Αύξηση του ασβεστίου",
+      "Αύξηση της βιταμίνης D",
+      "Α + Β",
+      "Α + Β + Γ"
+    ],
+    "correctAnswer": 3,
+    "bookAnswerLetter": "Δ",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">η παραθορμόνη διεγείρει τη 1α-υδροξυλάση, οπότε η 1,25-διυδροξυβιταμίνη D μπορεί να είναι αυξημένη ή φυσιολογική, ενώ η 25-υδροξυβιταμίνη D είναι συχνά χαμηλή. Επειδή η αύξηση δεν είναι σταθερό εύρημα, κρατήθηκε η Δ της κάρτας.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Α + Β</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Τα σταθερά χαρακτηριστικά του πρωτοπαθούς υπερπαραθυρεοειδισμού είναι η υπερασβεστιαιμία μαζί με αυξημένη ή απρόσφορα φυσιολογική παραθορμόνη· σε αυτόν τον συνδυασμό στηρίζεται η διάγνωση. Η βιταμίνη D δεν αποτελεί διαγνωστικό κριτήριο: η ενεργός μορφή της μπορεί να αυξηθεί λόγω της διέγερσης της νεφρικής υδροξυλίωσης από την παραθορμόνη, αλλά συχνά είναι φυσιολογική, ενώ η ανεπάρκεια της 25-υδροξυβιταμίνης D είναι συχνή και πρέπει να διορθώνεται. Η παραθυρεοειδεκτομή είναι η μόνη οριστική θεραπεία.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 828–829</p>"
+  },
+  {
+    "id": 897,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Τα πρώιμα συμπτώματα του υπερπαραθυρεοειδισμού περιλαμβάνουν:",
+    "options": [
+      "Διάρροια",
+      "Πολυδιψία και πολυουρία",
+      "Ανεξήγητη αύξηση βάρους",
+      "Μυϊκούς σπασμούς (τετανία)",
+      "Όλα τα παραπάνω"
+    ],
+    "correctAnswer": 1,
+    "bookAnswerLetter": "Β",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Πολυδιψία και πολυουρία</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η υπερασβεστιαιμία μειώνει την ικανότητα των νεφρών να συμπυκνώνουν τα ούρα, επειδή το ασβέστιο αναστέλλει τη δράση της αντιδιουρητικής ορμόνης στα αθροιστικά σωληνάρια (νεφρογενής άποιος διαβήτης)· το αποτέλεσμα είναι πολυουρία και αντιρροπιστική πολυδιψία, που συχνά προηγούνται των άλλων εκδηλώσεων. Το αυξημένο ασβέστιο μειώνει τη διεγερσιμότητα νεύρων και μυών, προκαλώντας δυσκοιλιότητα και μυϊκή αδυναμία και όχι διάρροια ή σπασμούς, που χαρακτηρίζουν την υπασβεστιαιμία. Η ανορεξία και οι έμετοι οδηγούν μάλλον σε απώλεια βάρους.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 828–829</p>"
+  },
+  {
+    "id": 898,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Ποιες εξετάσεις απεικόνισης θεωρούνται βασικότερες στη διερεύνηση του πρωτοπαθούς υπερπαραθυρεοειδισμού;",
+    "options": [
+      "Το σπινθηρογράφημα τεχνητίου-99m sestamibi",
+      "Το υπερηχογράφημα των παραθυρεοειδών",
+      "Η αξονική τομογραφία",
+      "Α + Β",
+      "Α + Γ"
+    ],
+    "correctAnswer": 3,
+    "bookAnswerLetter": "Δ",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">ℹ️ Σημείωση: η διάγνωση του πρωτοπαθούς υπερπαραθυρεοειδισμού είναι βιοχημική (υπερασβεστιαιμία με αυξημένη παραθορμόνη)· οι απεικονιστικές εξετάσεις χρησιμεύουν για τον εντοπισμό του αδενώματος. Η εκφώνηση προσαρμόστηκε ανάλογα.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Α + Β</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το σπινθηρογράφημα sestamibi (ακρίβεια περίπου 80%) και το υπερηχογράφημα (ευαισθησία 70–80%) είναι οι βασικές εξετάσεις εντοπισμού, και η σύμπτωσή τους επιτρέπει ελάχιστα επεμβατική, στοχευμένη παραθυρεοειδεκτομή. Το sestamibi κατακρατείται περισσότερο στα πλούσια σε μιτοχόνδρια κύτταρα του αδενώματος από ό,τι στον θυρεοειδή, ενώ το υπερηχογράφημα δείχνει τη σχέση με τον θυρεοειδή. Η μαγνητική, και λιγότερο η αξονική τομογραφία, χρησιμοποιούνται κυρίως στις επανεγχειρήσεις και στα έκτοπα αδενώματα.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 829</p>"
+  },
+  {
+    "id": 899,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Για τον προεγχειρητικό εντοπισμό του αδενώματος σε πρωτοπαθή υπερπαραθυρεοειδισμό, εξετάσεις εκλογής είναι:",
+    "options": [
+      "Το σπινθηρογράφημα sestamibi",
+      "Το υπερηχογράφημα των παραθυρεοειδών",
+      "Η αξονική τομογραφία τραχήλου",
+      "Α + Β",
+      "Α + Γ"
+    ],
+    "correctAnswer": 3,
+    "bookAnswerLetter": "Δ",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Α + Β</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο συνδυασμός σπινθηρογραφήματος sestamibi και υπερηχογραφήματος είναι η πρώτη επιλογή για τον εντοπισμό του αδενώματος, γιατί οι δύο μέθοδοι συμπληρώνουν η μία την άλλη: η πρώτη αναδεικνύει τη λειτουργική κατακράτηση του ραδιοφαρμάκου (και έκτοπες θέσεις στο μεσοθωράκιο), ενώ η δεύτερη δίνει την ακριβή ανατομική θέση. Όταν συμφωνούν, ο χειρουργός μπορεί να κάνει στοχευμένη επέμβαση με μικρή τομή και διεγχειρητική μέτρηση της παραθορμόνης. Η αξονική ή η μαγνητική τομογραφία έχουν θέση μόνο όταν οι αρχικές εξετάσεις αποτύχουν ή σε επανεγχείρηση.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 829</p>"
+  },
+  {
+    "id": 900,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Ο δευτεροπαθής υπερπαραθυρεοειδισμός της χρόνιας νεφρικής νόσου χαρακτηρίζεται από:",
+    "options": [
+      "Ελαττωμένη κατακράτηση φωσφόρου στους νεφρούς",
+      "Ελαττωμένη παραγωγή ενεργού βιταμίνης D στους νεφρούς",
+      "Ελαττωμένη αντίσταση των οστών στην παραθορμόνη",
+      "Αύξηση του ασβεστίου στο αίμα",
+      "Ελαττωμένη αλκαλική φωσφατάση"
+    ],
+    "correctAnswer": 1,
+    "bookAnswerLetter": "Β",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Ελαττωμένη παραγωγή ενεργού βιταμίνης D στους νεφρούς</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Στη χρόνια νεφρική νόσο μειώνεται η δραστηριότητα της 1α-υδροξυλάσης, οπότε παράγεται λιγότερη ενεργός 1,25-διυδροξυβιταμίνη D και μειώνεται η απορρόφηση ασβεστίου από το έντερο. Ταυτόχρονα ο φώσφορος κατακρατείται, δεσμεύει ασβέστιο και διεγείρει άμεσα τους παραθυρεοειδείς, και τα οστά γίνονται ανθεκτικά στη δράση της παραθορμόνης. Το χαμηλό ή φυσιολογικό ασβέστιο διεγείρει χρόνια τους αδένες, που υπερπλάσσονται· η αλκαλική φωσφατάση αυξάνεται λόγω του αυξημένου οστικού μεταβολισμού.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 831 · Sabiston</p>"
+  },
+  {
+    "id": 901,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Υψηλά επίπεδα παραθορμόνης και χαμηλά επίπεδα ασβεστίου στον ορό είναι συμβατά με τη διάγνωση;",
+    "options": [
+      "Πρωτοπαθούς υπερπαραθυρεοειδισμού",
+      "Δευτεροπαθούς υπερπαραθυρεοειδισμού",
+      "Τριτοπαθούς υπερπαραθυρεοειδισμού",
+      "Υποπαραθυρεοειδισμού",
+      "Κανενός από τα παραπάνω"
+    ],
+    "correctAnswer": 1,
+    "bookAnswerLetter": "Β",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">ℹ️ Σημείωση: ανοιχτή κάρτα με ενσωματωμένες επιλογές· μετατράπηκε σε ερώτηση 5 επιλογών.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Δευτεροπαθούς υπερπαραθυρεοειδισμού</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Στον δευτεροπαθή υπερπαραθυρεοειδισμό οι παραθυρεοειδείς λειτουργούν φυσιολογικά και απαντούν σε ένα χρόνιο ερέθισμα υπασβεστιαιμίας (χρόνια νεφρική νόσος, έλλειψη βιταμίνης D, δυσαπορρόφηση), οπότε η παραθορμόνη είναι υψηλή και το ασβέστιο χαμηλό ή φυσιολογικό. Στον πρωτοπαθή και στον τριτοπαθή υπερπαραθυρεοειδισμό η έκκριση είναι αυτόνομη, οπότε το ασβέστιο είναι υψηλό· ο τριτοπαθής εμφανίζεται συνήθως μετά από μεταμόσχευση νεφρού, όταν οι υπερπλαστικοί αδένες συνεχίζουν να εκκρίνουν ανεξάρτητα. Στον υποπαραθυρεοειδισμό τόσο η παραθορμόνη όσο και το ασβέστιο είναι χαμηλά.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 828, 831</p>"
+  },
+  {
+    "id": 902,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Σε επανεγχείρηση για εμμένοντα ή υποτροπιάζοντα πρωτοπαθή υπερπαραθυρεοειδισμό είναι σημαντικά αυξημένη η πιθανότητα:",
+    "options": [
+      "Μόνιμης υπασβεστιαιμίας",
+      "Κάκωσης του παλίνδρομου λαρυγγικού νεύρου",
+      "Σοβαρής μετεγχειρητικής αιμορραγίας",
+      "Α + Β",
+      "Όλων των προηγουμένων"
+    ],
+    "correctAnswer": 3,
+    "bookAnswerLetter": "Δ",
+    "explanation": "<div class=\"diverge\" style=\"background:#fffbeb;border:1px solid #f59e0b;border-left:5px solid #f59e0b;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#92400e;font-size:1.0rem;margin-bottom:6px;\">⚖️ ΑΠΟΚΛΙΣΗ ΑΠΟΨΕΩΝ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">η νεότερη απάντηση της κάρτας είναι Ε, η αρχική Δ. Επιλέχθηκε η Δ, γιατί το ΑΠΘ αναφέρει ρητά την κάκωση του παλίνδρομου λαρυγγικού νεύρου και τη μόνιμη υπασβεστιαιμία ως τις επιπλοκές που αυξάνονται στην επανεγχείρηση (νοσηρότητα έως 20%), χωρίς να αναφέρει την αιμορραγία.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Α + Β</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Μετά την πρώτη επέμβαση η ουλοποίηση αλλοιώνει τα ανατομικά επίπεδα, οπότε το παλίνδρομο λαρυγγικό νεύρο και οι υγιείς παραθυρεοειδείς αναγνωρίζονται δύσκολα και τραυματίζονται ή αφαιρούνται πιο εύκολα· έτσι η νοσηρότητα φθάνει το 20%. Γι&#x27; αυτό πριν από την επανεγχείρηση απαιτείται επιβεβαίωση της διάγνωσης και ακριβής εντοπισμός του αδενώματος (sestamibi, υπερηχογράφημα, μαγνητική τομογραφία, ακόμη και εκλεκτική φλεβική δειγματοληψία). Σε έμπειρα χέρια η επιτυχία φθάνει το 95%.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 830</p>"
+  },
+  {
+    "id": 903,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Για τις ενδείξεις παραθυρεοειδεκτομής σε ασθενείς με πρωτοπαθή υπερπαραθυρεοειδισμό ισχύουν όλα τα παρακάτω ΕΚΤΟΣ από:",
+    "options": [
+      "Ηλικία <50 ετών",
+      "Νεφρολιθίαση",
+      "Οστεοπόρωση",
+      "Ψυχική διαταραχή",
+      "Κανένα από τα προηγούμενα"
+    ],
+    "correctAnswer": 4,
+    "bookAnswerLetter": "Ε",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Κανένα από τα προηγούμενα</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η παραθυρεοειδεκτομή ενδείκνυται σε όλους τους συμπτωματικούς ασθενείς, ενώ στους ασυμπτωματικούς οι κατευθυντήριες οδηγίες που παραθέτει το ΑΠΘ περιλαμβάνουν την ηλικία &lt;50 ετών, τη νεφρολιθίαση ή τη μειωμένη νεφρική λειτουργία, την οστεοπόρωση ή τα κατάγματα, το ασβέστιο ορού &gt;1 mg/dL πάνω από το ανώτερο φυσιολογικό και τις νευροψυχιατρικές εκδηλώσεις. Η νεαρή ηλικία είναι ένδειξη, γιατί οι ασθενείς αυτοί θα εκτεθούν για δεκαετίες στις επιπτώσεις της υπερασβεστιαιμίας στα οστά και στους νεφρούς. Η επέμβαση είναι η μόνη οριστική θεραπεία και έχει επιτυχία πάνω από 95%.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 830, 860 (ερ. 9)</p>"
+  },
+  {
+    "id": 904,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Για την υπερπαραθυρεοειδική (υπερασβεστιαιμική) κρίση ισχύει ότι:",
+    "options": [
+      "Κεφαλαιώδους σημασίας στην αρχική αντιμετώπιση είναι η αποκατάσταση του ενδαγγειακού όγκου",
+      "Πρέπει να χορηγούνται 40–80 mg φουροσεμίδης αμέσως μετά τη διάγνωση",
+      "Είναι δυνητικά θανατηφόρος κατάσταση",
+      "Α + Β",
+      "Α + Γ"
+    ],
+    "correctAnswer": 4,
+    "bookAnswerLetter": "Ε",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Α + Γ</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η υπερασβεστιαιμική κρίση (ασβέστιο συνήθως &gt;14 mg/dL) προκαλεί σοβαρή αφυδάτωση, νεφρική ανεπάρκεια, αρρυθμίες και διαταραχή της συνείδησης και είναι δυνητικά θανατηφόρα. Ο ασθενής είναι υπογκαιμικός λόγω της πολυουρίας και των εμέτων, γι&#x27; αυτό η θεραπεία ξεκινά με 5–10 L φυσιολογικού ορού την ημέρα, που αυξάνει τη σπειραματική διήθηση και την αποβολή ασβεστίου. Η φουροσεμίδη δίνεται μόνο αφού αποκατασταθεί ο όγκος και η διούρηση ξεπεράσει τα 100 ml/ώρα, γιατί νωρίτερα θα επιδείνωνε την αφυδάτωση· ακολουθούν διφωσφονικά, καλσιτονίνη και, οριστικά, παραθυρεοειδεκτομή.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 831</p>"
+  },
+  {
+    "id": 905,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Ποιος από τους παρακάτω είναι ο συχνότερος λειτουργικός νευροενδοκρινικός όγκος του παγκρέατος;",
+    "options": [
+      "Το ινσουλίνωμα",
+      "Το γαστρίνωμα",
+      "Το VIPωμα",
+      "Το σωματοστατίνωμα",
+      "Το γλουκαγόνωμα"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Το ινσουλίνωμα</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το ινσουλίνωμα είναι ο συχνότερος λειτουργικός νευροενδοκρινικός όγκος του παγκρέατος, ακολουθούμενο από το γαστρίνωμα. Προέρχεται από τα κύτταρα β των νησιδίων, είναι συνήθως μονήρες, μικρό (&lt;2 cm) και καλόηθες (περίπου 90%) και κατανέμεται ομοιόμορφα σε όλο το πάγκρεας. Το VIPωμα, το γλουκαγόνωμα και το σωματοστατίνωμα είναι σπάνιοι όγκοι με υψηλότερη συχνότητα κακοήθειας.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 832–833</p>"
+  },
+  {
+    "id": 906,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Ποιο από τα παρακάτω ΔΕΝ ανήκει στα κλινικά ευρήματα του ινσουλινώματος (τριάδα του Whipple);",
+    "options": [
+      "Η εκδήλωση συμπτωμάτων υπογλυκαιμίας κατά τη νηστεία",
+      "Τα κορτικοστεροειδή αποτρέπουν τις υπογλυκαιμικές κρίσεις",
+      "Τα επίπεδα σακχάρου στη διάρκεια των συμπτωμάτων είναι κάτω από 50 mg/dL",
+      "Τα συμπτώματα υποχωρούν μετά τη χορήγηση γλυκόζης",
+      "Όλα τα παραπάνω"
+    ],
+    "correctAnswer": 1,
+    "bookAnswerLetter": "Β",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Τα κορτικοστεροειδή αποτρέπουν τις υπογλυκαιμικές κρίσεις</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η τριάδα του Whipple περιλαμβάνει συμπτώματα υπογλυκαιμίας κατά τη νηστεία ή την άσκηση, γλυκόζη αίματος &lt;50 mg/dL τη στιγμή των συμπτωμάτων και άμεση ανακούφιση με τη χορήγηση γλυκόζης. Ο όγκος εκκρίνει ινσουλίνη χωρίς να αναστέλλεται από την πτώση της γλυκόζης, γι&#x27; αυτό τα συμπτώματα εμφανίζονται όταν λείπει η τροφή. Η διάγνωση επιβεβαιώνεται με δοκιμασία νηστείας 72 ωρών, όπου η ινσουλίνη και το C-πεπτίδιο παραμένουν απρόσφορα υψηλά παρά την υπογλυκαιμία· τα κορτικοστεροειδή δεν περιλαμβάνονται στην τριάδα.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 833</p>"
+  },
+  {
+    "id": 907,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Η τριάδα του Whipple περιλαμβάνει:",
+    "options": [
+      "Συμπτώματα υπογλυκαιμίας, ιδίως κατά τη νηστεία",
+      "Γλυκόζη αίματος <50 mg/dL",
+      "Ανακούφιση των συμπτωμάτων με τη χορήγηση γλυκόζης",
+      "Όλα τα παραπάνω",
+      "Κανένα από τα παραπάνω"
+    ],
+    "correctAnswer": 3,
+    "bookAnswerLetter": "Δ",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Όλα τα παραπάνω</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Τα τρία στοιχεία της τριάδας αποδεικνύουν ότι τα συμπτώματα οφείλονται πράγματι σε υπογλυκαιμία: εμφανίζονται στη νηστεία, συμπίπτουν με μετρημένη χαμηλή γλυκόζη και υποχωρούν όταν η γλυκόζη αποκατασταθεί. Τα συμπτώματα είναι αδρενεργικά (εφίδρωση, τρόμος, ταχυπαλμία) και νευρογλυκοπενικά (σύγχυση, διαταραχές συμπεριφοράς, σπασμοί, κώμα), επειδή ο εγκέφαλος εξαρτάται από τη γλυκόζη. Σε ασθενή με διαταραγμένη συνείδηση η γλυκόζη δίνεται ενδοφλεβίως.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 833</p>"
+  },
+  {
+    "id": 908,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Ποια συμπτώματα εμφανίζονται στο ινσουλίνωμα;",
+    "options": [
+      "Υπογλυκαιμία",
+      "Εφίδρωση και τρόμος",
+      "Αίσθημα παλμών",
+      "Διανοητική σύγχυση",
+      "Όλα τα παραπάνω"
+    ],
+    "correctAnswer": 4,
+    "bookAnswerLetter": "Ε",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Όλα τα παραπάνω</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η υπογλυκαιμία προκαλεί δύο ομάδες συμπτωμάτων. Η πτώση της γλυκόζης ενεργοποιεί το συμπαθητικό και την έκκριση αδρεναλίνης, με αποτέλεσμα εφίδρωση, τρόμο, ταχυκαρδία και αίσθημα πείνας· η ανεπαρκής παροχή γλυκόζης στον εγκέφαλο προκαλεί σύγχυση, αλλαγές προσωπικότητας, διπλωπία, σπασμούς ή κώμα. Επειδή τα νευρογλυκοπενικά συμπτώματα συχνά κυριαρχούν, οι ασθενείς μπορεί να διαγνωστούν λανθασμένα με ψυχιατρική νόσο ή επιληψία· πολλοί παίρνουν βάρος, επειδή τρώνε συχνά για να αποφύγουν τις κρίσεις.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 833</p>"
+  },
+  {
+    "id": 909,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Για την αντιμετώπιση του ινσουλινώματος ισχύει ότι:",
+    "options": [
+      "Τυπικά απαιτείται επείγουσα χειρουργική παρέμβαση",
+      "Δεν περιλαμβάνεται προεγχειρητική απεικόνιση",
+      "Συνήθως απαιτείται χειρουργική εκτομή του πρωτοπαθούς όγκου",
+      "Συχνά απαιτείται στη θεραπεία της χρόνιας παγκρεατίτιδας",
+      "Αποτελεί παρηγορική προσέγγιση μιας ανίατης πάθησης για τους περισσότερους ασθενείς"
+    ],
+    "correctAnswer": 2,
+    "bookAnswerLetter": "Γ",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Συνήθως απαιτείται χειρουργική εκτομή του πρωτοπαθούς όγκου</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Επειδή περίπου το 90% των ινσουλινωμάτων είναι μονήρεις, καλοήθεις όγκοι, η χειρουργική εκτομή (εκπυρήνιση ή περιορισμένη παγκρεατεκτομή, συχνά λαπαροσκοπικά) είναι συνήθως θεραπευτική. Προηγείται εντοπισμός του όγκου με αξονική ή μαγνητική τομογραφία, ενδοσκοπικό υπερηχογράφημα και διεγχειρητικό υπερηχογράφημα, γιατί οι όγκοι είναι μικροί. Η επέμβαση είναι προγραμματισμένη, αφού οι υπογλυκαιμίες ελέγχονται προσωρινά με συχνά γεύματα και διαζοξείδη.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 833</p>"
+  },
+  {
+    "id": 910,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Ποιος από τους παρακάτω νευροενδοκρινικούς όγκους του παγκρέατος παρουσιάζει τα υψηλότερα ποσοστά κακοήθειας;",
+    "options": [
+      "Το ινσουλίνωμα",
+      "Το γαστρίνωμα",
+      "Το VIPωμα",
+      "Το γλουκαγόνωμα",
+      "Το σωματοστατίνωμα"
+    ],
+    "correctAnswer": 1,
+    "bookAnswerLetter": "Β",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">κρατήθηκε η απάντηση της κάρτας (ερώτηση αυτοαξιολόγησης 2 του ΑΠΘ). Το ίδιο το ΑΠΘ αναφέρει ότι το 75% των γλουκαγονωμάτων έχει ήδη μεταστάσεις κατά τη διάγνωση, οπότε και η Δ υποστηρίζεται από το κείμενο· τα ποσοστά για το γαστρίνωμα στη βιβλιογραφία κυμαίνονται στο 60–90%.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Το γαστρίνωμα</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Σε αντίθεση με το ινσουλίνωμα, που είναι καλόηθες στο 90% των περιπτώσεων, το γαστρίνωμα είναι κακόηθες στην πλειονότητα των περιπτώσεων (60–90%) και συχνά έχει ήδη λεμφαδενικές ή ηπατικές μεταστάσεις κατά τη διάγνωση. Η κακοήθεια στους νευροενδοκρινικούς όγκους δεν κρίνεται από την ιστολογική εικόνα, αλλά από την παρουσία μεταστάσεων ή τη διήθηση. Τα σπανιότερα γλουκαγονώματα, σωματοστατινώματα και VIPωματα είναι επίσης συχνά κακοήθη και μεγάλα κατά τη διάγνωση.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 834, 860 (ερ. 2)</p>"
+  },
+  {
+    "id": 911,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Η συνηθέστερη εντόπιση του γαστρινώματος είναι:",
+    "options": [
+      "Ο στόμαχος",
+      "Η ουρά του παγκρέατος",
+      "Το δωδεκαδάκτυλο",
+      "Η κεφαλή του παγκρέατος",
+      "Το φύμα του Vater"
+    ],
+    "correctAnswer": 2,
+    "bookAnswerLetter": "Γ",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">η αρχική απάντηση της κάρτας και παλαιότερες πηγές δίνουν το πάγκρεας. Το ΑΠΘ αναφέρει ότι τα γαστρινώματα εντοπίζονται συνήθως στον υποβλεννογόνιο χιτώνα του δωδεκαδακτύλου, που είναι και η σύγχρονη άποψη.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Το δωδεκαδάκτυλο</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το 80–90% των γαστρινωμάτων βρίσκεται στο «τρίγωνο του γαστρινώματος», που ορίζεται από τη συμβολή του κυστικού με τον χοληδόχο πόρο, το όριο του δεύτερου με το τρίτο τμήμα του δωδεκαδακτύλου και το όριο αυχένα-σώματος του παγκρέατος. Η συχνότερη θέση είναι το τοίχωμα του δωδεκαδακτύλου (ιδίως στο σύνδρομο πολλαπλής ενδοκρινικής νεοπλασίας τύπου 1), όπου οι όγκοι είναι μικροί και συχνά πολλαπλοί, γι&#x27; αυτό διαφεύγουν από την αξονική τομογραφία. Διεγχειρητικά χρησιμοποιούνται η ψηλάφηση, η διαφανοσκόπηση και η δωδεκαδακτυλοτομή.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 834</p>"
+  },
+  {
+    "id": 912,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Το γαστρίνωμα εκδηλώνεται με:",
+    "options": [
+      "Πεπτικό έλκος ανθεκτικό στη θεραπεία",
+      "Ανεξήγητη εκκριτική διάρροια",
+      "Α + Β",
+      "Υπογλυκαιμικές κρίσεις",
+      "Μεταναστευτική νεκρολυτική δερματίτιδα"
+    ],
+    "correctAnswer": 2,
+    "bookAnswerLetter": "Γ",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">ℹ️ Σημείωση: η κάρτα είχε 3 επιλογές· προστέθηκαν οι Δ και Ε.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Α + Β</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η γαστρίνη διεγείρει συνεχώς τα τοιχωματικά κύτταρα, προκαλώντας μαζική υπερέκκριση οξέος. Το οξύ προκαλεί πολλαπλά ή άτυπα (π.χ. πέρα από τον βολβό) έλκη ανθεκτικά στη θεραπεία, ενώ ο μεγάλος όγκος οξέος που φθάνει στο λεπτό έντερο απενεργοποιεί τη λιπάση, καταστρέφει τον βλεννογόνο και προκαλεί διάρροια. Οι υπογλυκαιμικές κρίσεις χαρακτηρίζουν το ινσουλίνωμα και η νεκρολυτική δερματίτιδα το γλουκαγόνωμα.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 834</p>"
+  },
+  {
+    "id": 913,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Για το γαστρίνωμα (σύνδρομο Zollinger-Ellison) ισχύει ότι:",
+    "options": [
+      "Είναι συνήθως καλόηθες νεόπλασμα",
+      "Εντοπίζεται σε όλη την έκταση του παγκρέατος με την ίδια συχνότητα",
+      "Η διάγνωση τίθεται με αυξημένα επίπεδα γαστρίνης στο αίμα",
+      "Η αξονική και η μαγνητική τομογραφία δεν μπορούν να εντοπίσουν το νεόπλασμα",
+      "Η θεραπεία είναι συντηρητική, με ενδοσκόπηση και έλεγχο της αιμορραγίας με αναστολείς της αντλίας πρωτονίων"
+    ],
+    "correctAnswer": 2,
+    "bookAnswerLetter": "Γ",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η διάγνωση τίθεται με αυξημένα επίπεδα γαστρίνης στο αίμα</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η διάγνωση στηρίζεται στη γαστρίνη νηστείας &gt;1000 pg/mL με γαστρικό pH &lt;2, ή σε μέτρια αυξημένη γαστρίνη με παράδοξη αύξηση μετά από διέγερση με σεκρετίνη (στα φυσιολογικά κύτταρα G η σεκρετίνη αναστέλλει την έκκριση). Οι αναστολείς της αντλίας πρωτονίων πρέπει να διακοπούν πριν από τη μέτρηση, γιατί αυξάνουν δευτερογενώς τη γαστρίνη. Ο όγκος είναι συχνά κακοήθης και εντοπίζεται κυρίως στο τρίγωνο του γαστρινώματος· η χειρουργική εκτομή είναι η θεραπεία εκλογής, ενώ οι αναστολείς της αντλίας ελέγχουν τα συμπτώματα.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 834–835</p>"
+  },
+  {
+    "id": 914,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Το γλουκαγόνωμα εκδηλώνεται με:",
+    "options": [
+      "Σακχαρώδη διαβήτη",
+      "Μεταναστευτική νεκρολυτική δερματίτιδα",
+      "Παχυσαρκία",
+      "Α + Β",
+      "Α + Β + Γ"
+    ],
+    "correctAnswer": 3,
+    "bookAnswerLetter": "Δ",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Α + Β</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το γλουκαγόνωμα προέρχεται από τα κύτταρα α2 των νησιδίων. Η περίσσεια γλουκαγόνου διεγείρει τη γλυκονεογένεση και τη γλυκογονόλυση (σακχαρώδης διαβήτης) και τον καταβολισμό των αμινοξέων· η υποαμινοξυαιμία συνδέεται με τη χαρακτηριστική μεταναστευτική νεκρολυτική δερματίτιδα, κυρίως στο περίνεο και στα κάτω άκρα. Προκαλεί απώλεια βάρους και όχι παχυσαρκία, καθώς και στοματίτιδα, αναιμία και αυξημένο κίνδυνο εν τω βάθει φλεβικής θρόμβωσης.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 836</p>"
+  },
+  {
+    "id": 915,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Ποιο από τα παρακάτω ισχύει για το γλουκαγόνωμα;",
+    "options": [
+      "Είναι καλόηθες και πολυεστιακό στο 90% των περιπτώσεων",
+      "Είναι συνήθως μονήρες και κακόηθες σε ποσοστό περίπου 70–75%",
+      "Λόγω του μικρού μεγέθους είναι πάντοτε δύσκολο να εντοπιστεί με τις συνήθεις απεικονιστικές εξετάσεις",
+      "Χαρακτηρίζεται από υπογλυκαιμία, μεταναστευτική νεκρολυτική δερματίτιδα και αναιμία",
+      "Κανένα από τα παραπάνω"
+    ],
+    "correctAnswer": 1,
+    "bookAnswerLetter": "Β",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Είναι συνήθως μονήρες και κακόηθες σε ποσοστό περίπου 70–75%</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Σύμφωνα με το ΑΠΘ, μόνο το 25% των γλουκαγονωμάτων είναι καλόηθες, ενώ το 75% έχει ήδη μεταστάσεις κατά τη διάγνωση· οι όγκοι είναι συνήθως μονήρεις και μεγάλοι, οπότε εντοπίζονται εύκολα με αξονική τομογραφία. Προκαλούν υπεργλυκαιμία (όχι υπογλυκαιμία), δερματίτιδα, απώλεια βάρους, στοματίτιδα και αναιμία. Η χειρουργική εκτομή είναι η προτιμότερη θεραπεία, με ηπαρίνη χαμηλού μοριακού βάρους λόγω του κινδύνου θρόμβωσης, ενώ τα ανάλογα της σωματοστατίνης βελτιώνουν το εξάνθημα.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 836</p>"
+  },
+  {
+    "id": 916,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Το σωματοστατίνωμα του παγκρέατος χαρακτηρίζεται από:",
+    "options": [
+      "Υπογλυκαιμία, δυσκοιλιότητα, χολολιθίαση",
+      "Υπεργλυκαιμία, στεατόρροια, χολολιθίαση",
+      "Υπογλυκαιμία, στεατόρροια, υποχλωρυδρία στομάχου",
+      "Υπογλυκαιμία, δυσκοιλιότητα, υπερχλωρυδρία στομάχου",
+      "Υπεργλυκαιμία, στεατόρροια, υπερχλωρυδρία στομάχου"
+    ],
+    "correctAnswer": 1,
+    "bookAnswerLetter": "Β",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Υπεργλυκαιμία, στεατόρροια, χολολιθίαση</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η σωματοστατίνη αναστέλλει γενικευμένα τις εκκρίσεις του πεπτικού και των νησιδίων. Η αναστολή της ινσουλίνης προκαλεί σακχαρώδη διαβήτη, η αναστολή της παγκρεατικής έκκρισης στεατόρροια και δυσαπορρόφηση, και η αναστολή της χολοκυστοκινίνης χολόσταση στη χοληδόχο κύστη με διάταση και χολολιθίαση· η αναστολή της γαστρίνης προκαλεί υποχλωρυδρία. Το ΑΠΘ περιγράφει διαβήτη, διάρροια, δυσαπορρόφηση και διάταση της χοληδόχου, γεγονός που αντιστοιχεί στη Β.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 836</p>"
+  },
+  {
+    "id": 917,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Στον πρωτοπαθή αλδοστερονισμό διαπιστώνεται:",
+    "options": [
+      "Υποκαλιαιμία",
+      "Υπερκαλιαιμία",
+      "Υπασβεστιαιμία",
+      "Υπερασβεστιαιμία",
+      "Υπονατριαιμία"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">ℹ️ Σημείωση: η κάρτα είχε 4 επιλογές· προστέθηκε η Ε. Η υποκαλιαιμία δεν είναι σταθερό εύρημα: πολλοί ασθενείς, ιδίως στα αρχικά στάδια, έχουν φυσιολογικό κάλιο.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Υποκαλιαιμία</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η αλδοστερόνη δρα στα άπω σωληνάρια και στα αθροιστικά σωληνάρια, όπου αυξάνει την επαναρρόφηση νατρίου μέσω των διαύλων ENaC και την απέκκριση καλίου και ιόντων υδρογόνου. Η περίσσειά της προκαλεί υπέρταση από κατακράτηση νατρίου και όγκου, υποκαλιαιμία και μεταβολική αλκάλωση. Το νάτριο μένει συνήθως φυσιολογικό λόγω του «φαινομένου διαφυγής» (escape), που περιορίζει την κατακράτηση· η υποκαλιαιμία προκαλεί μυϊκή αδυναμία και πολυουρία.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 839–840</p>"
+  },
+  {
+    "id": 918,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Ο πρωτοπαθής υπεραλδοστερονισμός χαρακτηρίζεται από:",
+    "options": [
+      "Αύξηση της αλδοστερόνης",
+      "Αύξηση της ρενίνης",
+      "Ελάττωση της ρενίνης",
+      "Α + Β",
+      "Α + Γ"
+    ],
+    "correctAnswer": 4,
+    "bookAnswerLetter": "Ε",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Α + Γ</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Στον πρωτοπαθή υπεραλδοστερονισμό η αλδοστερόνη παράγεται αυτόνομα από το επινεφρίδιο. Η κατακράτηση νατρίου και η αύξηση του όγκου αυξάνουν την πίεση διάτασης στο προσαγωγό αρτηρίδιο και καταστέλλουν την έκκριση ρενίνης· έτσι ο λόγος αλδοστερόνης προς ρενίνη αυξάνεται (&gt;30 θεωρείται παθολογικός). Αντίθετα, στον δευτεροπαθή υπεραλδοστερονισμό (π.χ. στένωση νεφρικής αρτηρίας, καρδιακή ανεπάρκεια) αυξάνονται και οι δύο, επειδή η αλδοστερόνη απαντά σε αυξημένη ρενίνη.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 840</p>"
+  },
+  {
+    "id": 919,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Για την αντιμετώπιση του πρωτοπαθούς υπεραλδοστερονισμού ισχύει ότι:",
+    "options": [
+      "Η αμφοτερόπλευρη (οζώδης) υπερπλασία αντιμετωπίζεται συντηρητικά",
+      "Το ετερόπλευρο (μονόπλευρο) αδένωμα αντιμετωπίζεται με εκτομή",
+      "Α + Β",
+      "Όλες οι μορφές αντιμετωπίζονται με αμφοτερόπλευρη επινεφριδεκτομή",
+      "Κανένα από τα παραπάνω"
+    ],
+    "correctAnswer": 2,
+    "bookAnswerLetter": "Γ",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">ℹ️ Σημείωση: η κάρτα είχε 3 επιλογές· προστέθηκαν οι Δ και Ε.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Α + Β</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το μονόπλευρο αδένωμα που παράγει αλδοστερόνη (σύνδρομο Conn) αντιμετωπίζεται με λαπαροσκοπική επινεφριδεκτομή, που διορθώνει την υποκαλιαιμία σχεδόν πάντα και βελτιώνει ή θεραπεύει την υπέρταση. Η αμφοτερόπλευρη υπερπλασία αντιμετωπίζεται φαρμακευτικά με ανταγωνιστές των υποδοχέων αλδοστερόνης (σπιρονολακτόνη, επλερενόνη), γιατί η αμφοτερόπλευρη επινεφριδεκτομή θα προκαλούσε ισόβια επινεφριδιακή ανεπάρκεια και συνήθως δεν διορθώνει την υπέρταση. Η διάκριση γίνεται με αξονική τομογραφία και, κυρίως, με εκλεκτικό καθετηριασμό των επινεφριδιακών φλεβών.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 840–841</p>"
+  },
+  {
+    "id": 920,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Ο όρος «σύνδρομο Cushing» αναφέρεται:",
+    "options": [
+      "Στην υπερκορτιζολαιμία οποιασδήποτε αιτιολογίας",
+      "Μόνο στην υπερπαραγωγή ACTH από αδένωμα της υπόφυσης",
+      "Στη μειωμένη παραγωγή κορτικοστεροειδών",
+      "Στην υποφυσιακή ανεπάρκεια",
+      "Στην υπερπαραγωγή κατεχολαμινών"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">ℹ️ Σημείωση: η επιλογή Α αναφερόταν μόνο στην ενδογενή παραγωγή κορτιζόλης· διευρύνθηκε, γιατί η συχνότερη αιτία συνδρόμου Cushing είναι η εξωγενής χορήγηση κορτικοστεροειδών, και η Β εξειδικεύτηκε («μόνο»), για να διακρίνεται η νόσος από το σύνδρομο.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Στην υπερκορτιζολαιμία οποιασδήποτε αιτιολογίας</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το σύνδρομο Cushing είναι η κλινική εικόνα της χρόνιας περίσσειας γλυκοκορτικοειδών, ανεξάρτητα από την αιτία: εξωγενή (ιατρογενή, η συχνότερη) ή ενδογενή, εξαρτώμενη από την ACTH (αδένωμα υπόφυσης ή έκτοπη ACTH) ή ανεξάρτητη από αυτήν (αδένωμα ή καρκίνωμα επινεφριδίου). Η «νόσος Cushing» είναι η ειδική περίπτωση του αδενώματος της υπόφυσης που εκκρίνει ACTH και αποτελεί περίπου το 70% του ενδογενούς συνδρόμου. Η διάκριση έχει σημασία, γιατί η θεραπεία κατευθύνεται στην αιτία.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 841–842</p>"
+  },
+  {
+    "id": 921,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Για το ενδογενές σύνδρομο Cushing ποιο είναι σωστό;",
+    "options": [
+      "Εμφανίζει συμπτώματα από το καρδιαγγειακό",
+      "Οφείλεται κυρίως σε νόσο Cushing",
+      "Το αδένωμα των επινεφριδίων δεν εξαρτάται από την ACTH",
+      "Παρατηρούνται ραβδώσεις ερυθροϊώδους χροιάς στην κοιλιά",
+      "Όλα τα παραπάνω"
+    ],
+    "correctAnswer": 4,
+    "bookAnswerLetter": "Ε",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Όλα τα παραπάνω</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η περίσσεια κορτιζόλης προκαλεί υπέρταση (κατακράτηση νατρίου, αυξημένη ευαισθησία στις κατεχολαμίνες), διαταραχή του μεταβολισμού της γλυκόζης και των λιπιδίων και αυξημένο καρδιαγγειακό κίνδυνο. Από τις ενδογενείς αιτίες η συχνότερη είναι η νόσος Cushing (αδένωμα της υπόφυσης), ενώ το αδένωμα του επινεφριδίου παράγει κορτιζόλη αυτόνομα και καταστέλλει την ACTH. Ο καταβολισμός του κολλαγόνου λεπταίνει το δέρμα, οπότε στις περιοχές διάτασης εμφανίζονται πλατιές, ερυθροϊώδεις ραβδώσεις.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 841–842</p>"
+  },
+  {
+    "id": 922,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Το σύνδρομο Cushing χαρακτηρίζεται από:",
+    "options": [
+      "Αύξηση των γλυκοκορτικοειδών στο πλάσμα",
+      "Αύξηση της αλδοστερόνης στο πλάσμα",
+      "Ανθεκτική υπέρταση σε όλους τους ασθενείς",
+      "Υπερπλασία πάντοτε και των δύο επινεφριδίων",
+      "Α + Δ"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Αύξηση των γλυκοκορτικοειδών στο πλάσμα</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το κοινό χαρακτηριστικό κάθε μορφής του συνδρόμου είναι η αύξηση της κορτιζόλης. Η υπέρταση είναι συχνή, αλλά όχι πάντοτε ανθεκτική ή παρούσα, και η αμφοτερόπλευρη υπερπλασία υπάρχει μόνο στις μορφές που εξαρτώνται από την ACTH· στο αδένωμα του επινεφριδίου ο άλλος αδένας ατροφεί. Η αύξηση της αλδοστερόνης χαρακτηρίζει τον υπεραλδοστερονισμό, αν και πολύ υψηλή κορτιζόλη (π.χ. στην έκτοπη ACTH) μπορεί να έχει αλατοκορτικοειδή δράση με υποκαλιαιμία.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 841–842</p>"
+  },
+  {
+    "id": 923,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Στην κλινική εικόνα του συνδρόμου Cushing ΔΕΝ ανήκει:",
+    "options": [
+      "Η απώλεια βάρους",
+      "Το πανσεληνοειδές προσωπείο",
+      "Η αρτηριακή υπέρταση",
+      "Ο σακχαρώδης διαβήτης",
+      "Η κατάθλιψη και η συναισθηματική αστάθεια"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η απώλεια βάρους</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η κορτιζόλη αυξάνει την όρεξη και την εναπόθεση λίπους στον κορμό, στο πρόσωπο (πανσεληνοειδές προσωπείο) και στη ράχη (λοφίο του βουβαλιού), οπότε οι ασθενείς παίρνουν βάρος· ταυτόχρονα ο καταβολισμός των πρωτεϊνών λεπταίνει τα άκρα. Η διέγερση της γλυκονεογένεσης και η αντίσταση στην ινσουλίνη προκαλούν διαβήτη, η κατακράτηση νατρίου υπέρταση, και η δράση στο κεντρικό νευρικό σύστημα κατάθλιψη ή ψύχωση. Η απώλεια βάρους θα έστρεφε τη σκέψη σε άλλη διάγνωση, π.χ. κακοήθεια με έκτοπη ACTH σε προχωρημένο στάδιο.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 842</p>"
+  },
+  {
+    "id": 924,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Ποιο ΔΕΝ αποτελεί σημείο του συνδρόμου Cushing;",
+    "options": [
+      "Η ακμή",
+      "Η υπέρταση",
+      "Η πάχυνση του δέρματος",
+      "Η οστεοπόρωση",
+      "Το πανσεληνοειδές προσωπείο"
+    ],
+    "correctAnswer": 2,
+    "bookAnswerLetter": "Γ",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η πάχυνση του δέρματος</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Τα γλυκοκορτικοειδή αναστέλλουν τους ινοβλάστες και τη σύνθεση κολλαγόνου, οπότε το δέρμα γίνεται λεπτό και εύθραυστο, με εύκολες εκχυμώσεις, ραβδώσεις και καθυστερημένη επούλωση· η πάχυνση του δέρματος χαρακτηρίζει άλλες καταστάσεις, όπως η μεγαλακρία. Η ακμή και ο δασυτριχισμός οφείλονται στη συνοδό υπερπαραγωγή ανδρογόνων. Η οστεοπόρωση προκύπτει από την αναστολή των οστεοβλαστών και τη μειωμένη απορρόφηση ασβεστίου από το έντερο.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 842</p>"
+  },
+  {
+    "id": 925,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Τι από τα παρακάτω ΔΕΝ ισχύει για το σύνδρομο Cushing;",
+    "options": [
+      "Παρατηρούνται λευκές ραβδώσεις στην κοιλιά",
+      "Παρατηρείται μειωμένη libido",
+      "Παρατηρείται παχυσαρκία κεντρικού τύπου",
+      "Μετά την εκτομή αδενώματος του επινεφριδίου απαιτείται μακροχρόνια υποκατάσταση με υδροκορτιζόνη",
+      "Παρατηρείται αδυναμία των κεντρικών μυών των άκρων"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">ℹ️ Σημείωση: η κάρτα είχε 4 επιλογές· προστέθηκε η Ε.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Παρατηρούνται λευκές ραβδώσεις στην κοιλιά</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Οι ραβδώσεις του συνδρόμου Cushing είναι χαρακτηριστικά πλατιές (&gt;1 cm) και ερυθροϊώδεις, γιατί το λεπτό δέρμα αφήνει να φαίνονται τα υποκείμενα αγγεία· οι λευκές, παλιές ραβδώσεις εμφανίζονται στην απλή παχυσαρκία ή μετά από εγκυμοσύνη. Μετά την αφαίρεση ενός αδενώματος που εκκρίνει κορτιζόλη, ο άλλος αδένας παραμένει ατροφικός λόγω της χρόνιας καταστολής της ACTH, οπότε χρειάζεται υποκατάσταση με υδροκορτιζόνη για μήνες έως και πάνω από έναν χρόνο. Η μειωμένη libido, η κεντρική παχυσαρκία και η μυοπάθεια των κεντρικών μυών είναι τυπικές εκδηλώσεις.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 842–843</p>"
+  },
+  {
+    "id": 926,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Ποια είναι η συχνότερη εκδήλωση του συνδρόμου Cushing στους ενήλικες;",
+    "options": [
+      "Η γενικευμένη παχυσαρκία",
+      "Η κεντρική κατανομή του λίπους (κεντρική παχυσαρκία)",
+      "Η υπέρταση",
+      "Η μυϊκή ατροφία",
+      "Η ακμή"
+    ],
+    "correctAnswer": 1,
+    "bookAnswerLetter": "Β",
+    "explanation": "<div class=\"diverge\" style=\"background:#fffbeb;border:1px solid #f59e0b;border-left:5px solid #f59e0b;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#92400e;font-size:1.0rem;margin-bottom:6px;\">⚖️ ΑΠΟΚΛΙΣΗ ΑΠΟΨΕΩΝ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">η αρχική απάντηση της κάρτας ήταν Γ (υπέρταση). Κρατήθηκε η νεότερη (Β): η αύξηση βάρους με κεντρική κατανομή του λίπους εμφανίζεται στο 90–95% των ασθενών και είναι η συχνότερη εκδήλωση, ενώ η υπέρταση εμφανίζεται στο 75–85%. Η Α διατυπώθηκε ως «γενικευμένη», ώστε να διακρίνεται από τη Β.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η κεντρική κατανομή του λίπους (κεντρική παχυσαρκία)</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η κορτιζόλη αναδιανέμει το λίπος προς τον κορμό, το μεσεντέριο, το πρόσωπο και την υπερκλείδια και τη ραχιαία χώρα, επειδή ο σπλαχνικός λιπώδης ιστός έχει περισσότερους υποδοχείς γλυκοκορτικοειδών, ενώ ο καταβολισμός των μυών λεπταίνει τα άκρα. Αυτή η κεντρική παχυσαρκία, με λεπτά άκρα, εμφανίζεται σχεδόν σε όλους τους ασθενείς και αποτελεί το χαρακτηριστικότερο εύρημα. Η υπέρταση, η ατροφία των κεντρικών μυών και η ακμή είναι συχνές, αλλά λιγότερο σταθερές.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 842 (Πίν. 36.8)</p>"
+  },
+  {
+    "id": 927,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Ποιες είναι οι βασικότερες εργαστηριακές εξετάσεις για τη διάγνωση του συνδρόμου Cushing;",
+    "options": [
+      "Η δοκιμασία καταστολής με δεξαμεθαζόνη",
+      "Η μέτρηση της κορτιζόλης στα ούρα του 24ωρου",
+      "Η μέτρηση της ACTH",
+      "Α + Β",
+      "Α + Γ"
+    ],
+    "correctAnswer": 3,
+    "bookAnswerLetter": "Δ",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Α + Β</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η διάγνωση της υπερκορτιζολαιμίας στηρίζεται σε εξετάσεις που δείχνουν απώλεια της φυσιολογικής ρύθμισης: η ολονύκτια δοκιμασία καταστολής με 1 mg δεξαμεθαζόνης (σε φυσιολογικό άτομο η κορτιζόλη το πρωί πέφτει), η ελεύθερη κορτιζόλη στα ούρα του 24ωρου και η κορτιζόλη σιέλου τα μεσάνυχτα. Η μέτρηση της ACTH δεν θέτει τη διάγνωση, αλλά, αφού αυτή επιβεβαιωθεί, διακρίνει τις μορφές που εξαρτώνται από την ACTH από τις ανεξάρτητες· χαμηλή ACTH παραπέμπει σε όγκο του επινεφριδίου.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 843–844</p>"
+  },
+  {
+    "id": 928,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Αίτια πρωτοπαθούς φλοιοεπινεφριδιακής ανεπάρκειας αποτελούν:",
+    "options": [
+      "Η αυτοάνοση βλάβη",
+      "Τα φάρμακα (μετυραπόνη, κετοκοναζόλη)",
+      "Η μετάσταση καρκίνου του πνεύμονα",
+      "Η αιμορραγία (διαταραχές πήξης)",
+      "Όλα τα παραπάνω"
+    ],
+    "correctAnswer": 4,
+    "bookAnswerLetter": "Ε",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Όλα τα παραπάνω</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η πρωτοπαθής ανεπάρκεια (νόσος Addison) οφείλεται σε καταστροφή ή αναστολή του ίδιου του φλοιού, οπότε λείπουν τόσο η κορτιζόλη όσο και η αλδοστερόνη και η ACTH αυξάνεται. Στις αναπτυγμένες χώρες η συχνότερη αιτία είναι η αυτοάνοση επινεφριδίτιδα, ενώ άλλες αιτίες είναι οι λοιμώξεις (φυματίωση), οι αμφοτερόπλευρες μεταστάσεις (π.χ. πνεύμονας), η αιμορραγία στα επινεφρίδια (αντιπηκτικά, σήψη από μηνιγγιτιδόκοκκο) και φάρμακα που αναστέλλουν τη στεροειδογένεση. Τα συμπτώματα εμφανίζονται όταν καταστραφεί πάνω από το 90% του φλοιού.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 846</p>"
+  },
+  {
+    "id": 929,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Για το φαιοχρωμοκύτωμα ισχύει ότι είναι:",
+    "options": [
+      "Σπάνιο",
+      "Συνήθως καλόηθες",
+      "Συνήθως ετερόπλευρο (μονόπλευρο)",
+      "Όλα τα παραπάνω",
+      "Κανένα από τα παραπάνω"
+    ],
+    "correctAnswer": 3,
+    "bookAnswerLetter": "Δ",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Όλα τα παραπάνω</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το φαιοχρωμοκύτωμα είναι σπάνιος όγκος των χρωμαφινικών κυττάρων του μυελού των επινεφριδίων, που ευθύνεται για λιγότερο από 1% των περιπτώσεων υπέρτασης. Ο κλασικός «κανόνας του 10» περιγράφει ότι περίπου 10% είναι κακοήθη, 10% αμφοτερόπλευρα και 10% εξωεπινεφριδιακά (παραγαγγλιώματα), οπότε οι περισσότεροι όγκοι είναι μονόπλευροι και καλοήθεις. Σήμερα γνωρίζουμε ότι το ποσοστό των κληρονομικών μορφών είναι μεγαλύτερο (περίπου 30–40%), και σε αυτές οι όγκοι είναι συχνότερα αμφοτερόπλευροι.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 848</p>"
+  },
+  {
+    "id": 930,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Ποιο από τα παρακάτω ισχύει για το φαιοχρωμοκύτωμα;",
+    "options": [
+      "Αποτελεί νεοπλασία του μυελού των επινεφριδίων",
+      "Είναι συνήθως κακόηθες",
+      "Προκαλεί υπέρταση",
+      "Όλα τα παραπάνω",
+      "Α + Γ"
+    ],
+    "correctAnswer": 4,
+    "bookAnswerLetter": "Ε",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Α + Γ</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το φαιοχρωμοκύτωμα προέρχεται από τα χρωμαφινικά κύτταρα του μυελού και εκκρίνει κατεχολαμίνες, κυρίως νοραδρεναλίνη και αδρεναλίνη. Η διέγερση των α-αδρενεργικών υποδοχέων προκαλεί αγγειοσύσπαση και υπέρταση, μόνιμη ή σε παροξυσμούς, ενώ η διέγερση των β υποδοχέων προκαλεί ταχυκαρδία. Μόνο περίπου 10% των όγκων είναι κακοήθη, και η κακοήθεια τεκμηριώνεται μόνο από την παρουσία μεταστάσεων σε θέσεις χωρίς χρωμαφινικό ιστό.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 848</p>"
+  },
+  {
+    "id": 931,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Τι ισχύει για το φαιοχρωμοκύτωμα;",
+    "options": [
+      "Είναι κακόηθες",
+      "Εντοπίζεται πάντα στα επινεφρίδια",
+      "Εμφανίζεται κυρίως στο σύνδρομο πολλαπλής ενδοκρινικής νεοπλασίας τύπου 1",
+      "Ονομάζεται και «μεγάλος μίμος»",
+      "Όλα είναι λάθος"
+    ],
+    "correctAnswer": 3,
+    "bookAnswerLetter": "Δ",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Ονομάζεται και «μεγάλος μίμος»</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το φαιοχρωμοκύτωμα ονομάζεται «μεγάλος μίμος», γιατί οι παροξυσμοί κατεχολαμινών (κεφαλαλγία, εφίδρωση, αίσθημα παλμών, υπέρταση) μιμούνται κρίσεις πανικού, υπερθυρεοειδισμό, ημικρανία ή καρδιοπάθεια. Συνήθως είναι καλόηθες, ενώ περίπου 10% εντοπίζεται εκτός επινεφριδίων κατά μήκος της συμπαθητικής αλυσίδας (παραγαγγλιώματα, π.χ. όργανο του Zuckerkandl). Σχετίζεται με το σύνδρομο πολλαπλής ενδοκρινικής νεοπλασίας τύπου 2 (και 3), τη νόσο von Hippel-Lindau και τη νευροϊνωμάτωση, όχι με τον τύπο 1· η διάγνωση είναι πρώτα βιοχημική (μετανεφρίνες) και ακολουθεί η απεικόνιση.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 848–849, 857</p>"
+  },
+  {
+    "id": 932,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Στο φαιοχρωμοκύτωμα το κύριο σύμπτωμα είναι:",
+    "options": [
+      "Η υπέρταση",
+      "Η κεφαλαλγία",
+      "Η ταχυκαρδία",
+      "Το πνευμονικό οίδημα",
+      "Η διαβητική κετοξέωση"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η υπέρταση</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η υπέρταση, μόνιμη ή παροξυσμική, είναι η κύρια εκδήλωση, επειδή η νοραδρεναλίνη προκαλεί έντονη αγγειοσύσπαση μέσω των α1 υποδοχέων. Η κλασική τριάδα των παροξυσμών είναι η κεφαλαλγία, η εφίδρωση και η ταχυκαρδία, που σε συνδυασμό με υπέρταση έχουν υψηλή ειδικότητα για τη διάγνωση. Γι&#x27; αυτό η προεγχειρητική προετοιμασία ξεκινά με α-αποκλεισμό (φαινοξυβενζαμίνη) και ακολουθεί β-αποκλεισμός, ποτέ αντίστροφα, για να μην προκληθεί υπερτασική κρίση από ανεμπόδιστη α-δράση.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 848</p>"
+  },
+  {
+    "id": 933,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Ενδείξεις επινεφριδεκτομής σε τυχαία ευρισκόμενους όγκους των επινεφριδίων (τυχαιώματα) αποτελούν:",
+    "options": [
+      "Η υπόνοια κακοήθειας",
+      "Τα ορμονικά ενεργά (εκκριτικά) αδενώματα",
+      "Οι όγκοι με διάμετρο >4 cm",
+      "Όλα τα παραπάνω",
+      "Κανένα από τα παραπάνω"
+    ],
+    "correctAnswer": 3,
+    "bookAnswerLetter": "Δ",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Όλα τα παραπάνω</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Κάθε τυχαίωμα ελέγχεται για δύο ερωτήματα: αν είναι ορμονικά ενεργό (μετανεφρίνες, δοκιμασία καταστολής με δεξαμεθαζόνη, λόγος αλδοστερόνης προς ρενίνη) και αν μπορεί να είναι κακόηθες. Επινεφριδεκτομή απαιτούν οι λειτουργικοί όγκοι, οι βλάβες με απεικονιστικά χαρακτηριστικά κακοήθειας (ανομοιογένεια, ασαφή όρια, υψηλή πυκνότητα, αργή απόπλυση του σκιαγραφικού) και οι όγκοι &gt;4 cm. Η πιθανότητα φλοιοεπινεφριδιακού καρκινώματος αυξάνεται σημαντικά με το μέγεθος· οι μικροί, ανενεργοί, ομοιογενείς όγκοι παρακολουθούνται.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 850–851</p>"
+  },
+  {
+    "id": 934,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Στα τυχαιώματα των επινεφριδίων γίνεται εκτομή όταν:",
+    "options": [
+      "Είναι ορμονικά ενεργά",
+      "Έχουν διάμετρο >4 cm",
+      "Α + Β",
+      "Δεν εκκρίνουν ορμόνες, ανεξαρτήτως μεγέθους",
+      "Όλα τα παραπάνω"
+    ],
+    "correctAnswer": 2,
+    "bookAnswerLetter": "Γ",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Α + Β</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η εκτομή ενδείκνυται στα ορμονικά ενεργά τυχαιώματα, γιατί η υπερέκκριση (κορτιζόλη, αλδοστερόνη, κατεχολαμίνες) έχει σοβαρές καρδιαγγειακές και μεταβολικές συνέπειες, και στα τυχαιώματα &gt;4 cm, λόγω της αυξημένης πιθανότητας κακοήθειας. Τα μικρά, ανενεργά και απεικονιστικά καλοήθη τυχαιώματα δεν αφαιρούνται, αλλά παρακολουθούνται με απεικόνιση και ορμονικό έλεγχο, γιατί είναι στη συντριπτική πλειονότητα καλοήθη αδενώματα.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 851</p>"
+  },
+  {
+    "id": 935,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Ένδειξη εκτομής σε μη εκκριτικό τυχαίο όγκο του επινεφριδίου αποτελεί:",
+    "options": [
+      "Η συνύπαρξη σακχαρώδη διαβήτη",
+      "Το άρρεν φύλο",
+      "Η ηλικία >50 ετών",
+      "Το μέγεθος >4 cm",
+      "Η συνύπαρξη αρτηριακής υπέρτασης"
+    ],
+    "correctAnswer": 3,
+    "bookAnswerLetter": "Δ",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Το μέγεθος &gt;4 cm</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Σε όγκο που δεν εκκρίνει ορμόνες το βασικό κριτήριο για εκτομή είναι ο κίνδυνος κακοήθειας, που σχετίζεται κυρίως με το μέγεθος: τα αδενώματα είναι συνήθως &lt;4 cm, ενώ τα καρκινώματα συνήθως &gt;4 cm, με ασαφή όρια, ανομοιογένεια και επασβεστώσεις. Ο διαβήτης και η υπέρταση έχουν σημασία μόνο όταν οφείλονται σε ορμονική υπερέκκριση (π.χ. υποκλινικό σύνδρομο Cushing ή πρωτοπαθή αλδοστερονισμό), που εδώ έχει αποκλειστεί. Το φύλο και η ηλικία δεν αποτελούν από μόνα τους ένδειξη.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 851</p>"
+  },
+  {
+    "id": 936,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Ποιες απεικονιστικές μέθοδοι χρησιμοποιούνται για τους νευροενδοκρινικούς όγκους;",
+    "options": [
+      "Η αξονική τομογραφία",
+      "Το σπινθηρογράφημα με ραδιοσημασμένη οκτρεοτίδη",
+      "Η τομογραφία εκπομπής ποζιτρονίων (PET)",
+      "Η μαγνητική τομογραφία",
+      "Όλα τα παραπάνω"
+    ],
+    "correctAnswer": 4,
+    "bookAnswerLetter": "Ε",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">ℹ️ Σημείωση: η κάρτα είχε 4 επιλογές και την απάντηση «όλα» μόνο στο σχόλιο· προστέθηκε η Ε και η εκφώνηση προσαρμόστηκε, αφού καμία μέθοδος μόνη της δεν είναι «εκλογής» για όλους τους νευροενδοκρινικούς όγκους.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Όλα τα παραπάνω</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Οι νευροενδοκρινικοί όγκοι εντοπίζονται με συνδυασμό μεθόδων: η αξονική και η μαγνητική τομογραφία δίνουν την ανατομία του πρωτοπαθούς και των ηπατικών μεταστάσεων, ενώ η λειτουργική απεικόνιση στηρίζεται στο ότι τα κύτταρά τους εκφράζουν υποδοχείς σωματοστατίνης. Γι&#x27; αυτό χρησιμοποιούνται το σπινθηρογράφημα με ραδιοσημασμένη οκτρεοτίδη και, πιο ευαίσθητα, η PET με ανάλογα σωματοστατίνης σημασμένα με γάλλιο-68, που ανιχνεύουν και μικρές ή απομακρυσμένες εστίες. Η πρόσληψη στους υποδοχείς προβλέπει επίσης την απάντηση στα ανάλογα της σωματοστατίνης.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 854–855</p>"
+  },
+  {
+    "id": 937,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Ασθενής έχει όγκους στους παραθυρεοειδείς, στην υπόφυση και στο πάγκρεας. Για ποιο σύνδρομο πρόκειται;",
+    "options": [
+      "Πολλαπλή ενδοκρινική νεοπλασία τύπου 1 (MEN-1)",
+      "Πολλαπλή ενδοκρινική νεοπλασία τύπου 2 (MEN-2)",
+      "Πολλαπλή ενδοκρινική νεοπλασία τύπου 3 (MEN-3)",
+      "Νόσος von Hippel-Lindau",
+      "Σύνδρομο Peutz-Jeghers"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">ℹ️ Σημείωση: η κάρτα είχε 3 επιλογές· προστέθηκαν οι Δ και Ε.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Πολλαπλή ενδοκρινική νεοπλασία τύπου 1 (MEN-1)</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το σύνδρομο MEN-1 (σύνδρομο Wermer) χαρακτηρίζεται από τα «3 Π»: παραθυρεοειδείς (95%), πάγκρεας (νευροενδοκρινικοί όγκοι, περίπου 40%) και πρόσθια υπόφυση. Οφείλεται σε μετάλλαξη του γονιδίου της μενίνης στο χρωμόσωμα 11q13, που φυσιολογικά λειτουργεί ως ογκοκατασταλτικό, και κληρονομείται με τον αυτοσωματικό επικρατούντα χαρακτήρα. Τα MEN-2 και MEN-3 οφείλονται σε μεταλλάξεις του ογκογονιδίου RET και περιλαμβάνουν μυελοειδές καρκίνωμα και φαιοχρωμοκύτωμα.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 856</p>"
+  },
+  {
+    "id": 938,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Το σύνδρομο πολλαπλής ενδοκρινικής νεοπλασίας τύπου 1 (MEN-1) περιλαμβάνει όγκους:",
+    "options": [
+      "Της υπόφυσης, των παραθυρεοειδών και του παγκρέατος",
+      "Μυελοειδές καρκίνωμα του θυρεοειδούς, φαιοχρωμοκύτωμα και όγκους των παραθυρεοειδών",
+      "Μυελοειδές καρκίνωμα του θυρεοειδούς, φαιοχρωμοκύτωμα και βλεννογονικά νευρινώματα",
+      "Του θυρεοειδούς και των επινεφριδίων μόνο",
+      "Του θύμου και των νεφρών"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">ℹ️ Σημείωση: η κάρτα είχε 3 επιλογές· προστέθηκαν οι Δ και Ε, και η Γ συμπληρώθηκε με τα νευρινώματα του MEN-3.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Της υπόφυσης, των παραθυρεοειδών και του παγκρέατος</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το MEN-1 περιλαμβάνει υπερπλασία ή αδενώματα και των τεσσάρων παραθυρεοειδών, νευροενδοκρινικούς όγκους του παγκρέατος και του δωδεκαδακτύλου (κυρίως γαστρινώματα και ινσουλινώματα) και αδενώματα της υπόφυσης (συχνότερα προλακτινώματα). Η Β περιγράφει το MEN-2 (2Α), ενώ η Γ το MEN-3 (παλαιότερα MEN-2Β), που έχει επιπλέον μαρφανοειδή σωματότυπο και νευρινώματα στους βλεννογόνους αλλά όχι όγκους των παραθυρεοειδών. Η διάκριση καθορίζει τον έλεγχο που πρέπει να γίνει στον ασθενή και στους συγγενείς του.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 856–857</p>"
+  },
+  {
+    "id": 939,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Ποια είναι η προέχουσα (συνήθως πρώτη) εκδήλωση του συνδρόμου πολλαπλής ενδοκρινικής νεοπλασίας τύπου 1 (MEN-1, σύνδρομο Wermer);",
+    "options": [
+      "Υδαρείς διάρροιες",
+      "Νεκρολυτικό μεταναστευτικό ερύθημα",
+      "Υπογλυκαιμικές κρίσεις",
+      "Υπερασβεστιαιμία από υπερπαραθυρεοειδισμό",
+      "Αιμορραγία από υποτροπιάζον πεπτικό έλκος"
+    ],
+    "correctAnswer": 3,
+    "bookAnswerLetter": "Δ",
+    "explanation": "<div class=\"diverge\" style=\"background:#fffbeb;border:1px solid #f59e0b;border-left:5px solid #f59e0b;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#92400e;font-size:1.0rem;margin-bottom:6px;\">⚖️ ΑΠΟΚΛΙΣΗ ΑΠΟΨΕΩΝ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">η κάρτα δεν καταλήγει (πιθανόν Ε) και σημειώνει ότι η 2050 δίνει το αυξημένο ασβέστιο του ορού, που δεν υπήρχε στις επιλογές. Η επιλογή Δ («υπεργλυκαιμία») αντικαταστάθηκε από την υπερασβεστιαιμία, που σύμφωνα με το ΑΠΘ αποτελεί την πρώτη εκδήλωση στη συντριπτική πλειονότητα των ασθενών.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Υπερασβεστιαιμία από υπερπαραθυρεοειδισμό</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Οι όγκοι των παραθυρεοειδών εμφανίζονται στο 95% των ασθενών με MEN-1, ήδη από την ηλικία των 20 ετών, και η ασυμπτωματική υπερασβεστιαιμία είναι η πρώτη εκδήλωση στους περισσότερους. Το πεπτικό έλκος από γαστρίνωμα είναι συχνό και αποτελεί, μαζί με τους άλλους παγκρεατικούς όγκους, την κύρια αιτία νοσηρότητας και θνητότητας, αλλά εμφανίζεται αργότερα και συχνότερα· επιπλέον η υπερασβεστιαιμία επιδεινώνει την έκκριση γαστρίνης. Γι&#x27; αυτό σε ασθενή με MEN-1 και γαστρίνωμα διορθώνεται πρώτα ο υπερπαραθυρεοειδισμός.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 856</p>"
+  },
+  {
+    "id": 940,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Το σύνδρομο πολλαπλής ενδοκρινικής νεοπλασίας τύπου 2 χαρακτηρίζεται από την εμφάνιση νεοπλασμάτων:",
+    "options": [
+      "Στον θυρεοειδή και στα επινεφρίδια μόνο",
+      "Στους παραθυρεοειδείς και στα παραθυλακιώδη κύτταρα του θυρεοειδούς",
+      "Στην υπόφυση και στον θυρεοειδή",
+      "Στην υπόφυση, στα παραθυλακιώδη κύτταρα του θυρεοειδούς και στο πάγκρεας",
+      "Στους παραθυρεοειδείς, στα παραθυλακιώδη κύτταρα του θυρεοειδούς και στον μυελό των επινεφριδίων"
+    ],
+    "correctAnswer": 4,
+    "bookAnswerLetter": "Ε",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Στους παραθυρεοειδείς, στα παραθυλακιώδη κύτταρα του θυρεοειδούς και στον μυελό των επινεφριδίων</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το MEN-2 (2Α, σύνδρομο Sipple) περιλαμβάνει μυελοειδές καρκίνωμα από τα παραθυλακιώδη κύτταρα C (σχεδόν σε όλους τους ασθενείς), φαιοχρωμοκύτωμα του μυελού των επινεφριδίων (στους μισούς) και υπερπλασία των παραθυρεοειδών (στο 1/4). Οφείλεται σε ενεργοποιητικές μεταλλάξεις του ογκογονιδίου RET στο χρωμόσωμα 10, που κωδικοποιεί υποδοχέα τυροσινικής κινάσης σε κύτταρα που προέρχονται από τη νευρική ακρολοφία. Η υπόφυση και το πάγκρεας προσβάλλονται στο MEN-1.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 856–857</p>"
+  },
+  {
+    "id": 941,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Για το σύνδρομο πολλαπλής ενδοκρινικής νεοπλασίας τύπου 2 ισχύει ότι:",
+    "options": [
+      "Έχει πέντε υποτύπους",
+      "Περιλαμβάνει αναπλαστικό καρκίνωμα του θυρεοειδούς, φαιοχρωμοκύτωμα και πρωτοπαθή υπερπαραθυρεοειδισμό",
+      "Περιλαμβάνει αναπλαστικό καρκίνωμα του θυρεοειδούς, φαιοχρωμοκύτωμα, νευρινώματα και γαγγλιονευρώματα",
+      "Περιλαμβάνει και την οικογενή μορφή του μυελοειδούς καρκινώματος του θυρεοειδούς",
+      "Όλα τα παραπάνω"
+    ],
+    "correctAnswer": 3,
+    "bookAnswerLetter": "Δ",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">ℹ️ Σημείωση: η επιλογή Α της κάρτας («έχει 3 υποτύπους») θα μπορούσε να θεωρηθεί σωστή, αφού παλαιότερα το MEN-2 διακρινόταν σε 2Α, 2Β και οικογενές μυελοειδές καρκίνωμα· αντικαταστάθηκε από σαφώς λάθος αριθμό, ώστε να διατηρηθεί η απάντηση Δ.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Περιλαμβάνει και την οικογενή μορφή του μυελοειδούς καρκινώματος του θυρεοειδούς</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το καρκίνωμα του θυρεοειδούς στο MEN-2 είναι πάντα μυελοειδές, όχι αναπλαστικό, γιατί η μετάλλαξη RET αφορά τα κύτταρα C. Στο 1/3 των οικογενειών εμφανίζεται μόνο το οικογενές μυελοειδές καρκίνωμα, χωρίς φαιοχρωμοκύτωμα ή υπερπαραθυρεοειδισμό, και θεωρείται παραλλαγή του MEN-2. Τα νευρινώματα και τα γαγγλιονευρώματα χαρακτηρίζουν τον τύπο 2Β, που σήμερα ονομάζεται MEN-3.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 856–857</p>"
+  },
+  {
+    "id": 942,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 36 — Ενδοκρινείς αδένες",
+    "question": "Σε ασθενή με σύνδρομο MEN-2 που έχει ταυτόχρονα μυελοειδές καρκίνωμα και φαιοχρωμοκύτωμα, ποια είναι η σειρά της χειρουργικής θεραπείας;",
+    "options": [
+      "Πρώτα εκτελείται η επινεφριδεκτομή",
+      "Δεν έχει σημασία ποια επέμβαση θα εκτελεστεί πρώτη",
+      "Όλες οι παθήσεις αντιμετωπίζονται πάντα ταυτόχρονα",
+      "Πρώτα γίνεται η ολική θυρεοειδεκτομή",
+      "Πρώτα γίνεται η παραθυρεοειδεκτομή"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">η αρχική απάντηση της κάρτας ήταν Δ· κρατήθηκε η νεότερη (Α), σύμφωνα με το ΑΠΘ, που απαιτεί έλεγχο για φαιοχρωμοκύτωμα πριν από τη θυρεοειδεκτομή, και τα συγγράμματα. Η εκφώνηση συμπληρώθηκε και προστέθηκε η Ε.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Πρώτα εκτελείται η επινεφριδεκτομή</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ένα φαιοχρωμοκύτωμα που δεν έχει διαγνωστεί ή αντιμετωπιστεί μπορεί να προκαλέσει θανατηφόρο υπερτασική κρίση ή αρρυθμία κατά την αναισθησία και τους χειρισμούς οποιασδήποτε άλλης επέμβασης. Γι&#x27; αυτό πριν από κάθε επέμβαση σε ασθενή με MEN-2 γίνεται έλεγχος με μετανεφρίνες και, αν υπάρχει φαιοχρωμοκύτωμα, αφαιρείται πρώτο, μετά από προετοιμασία με α-αποκλεισμό. Ακολουθεί η ολική θυρεοειδεκτομή με λεμφαδενικό καθαρισμό, κατά την οποία αντιμετωπίζονται και οι παραθυρεοειδείς.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 857 · Sabiston</p>"
+  },
+  {
+    "id": 943,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 37–40 — Αγγειοχειρουργική",
+    "question": "Με την ψηλάφηση σε αγγειακό ασθενή ο ιατρός εξετάζει:",
+    "options": [
+      "Τη θερμοκρασία του δέρματος",
+      "Τον χρόνο επαναπλήρωσης των τριχοειδών",
+      "Την παρουσία ροίζου (thrill)",
+      "Α + Β",
+      "Όλα τα προηγούμενα"
+    ],
+    "correctAnswer": 4,
+    "bookAnswerLetter": "Ε",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Όλα τα προηγούμενα</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η ψηλάφηση στον αγγειακό ασθενή δεν περιορίζεται στους σφυγμούς. Η θερμοκρασία του δέρματος αντανακλά την αιμάτωση (ψυχρό άκρο στην ισχαιμία), ο χρόνος επαναπλήρωσης των τριχοειδών μετά από πίεση του δέρματος ή του νυχιού εκτιμά τη μικροκυκλοφορία, και ο ψηλαφητός ρόιζος δείχνει στροβιλώδη ροή από στένωση ή αρτηριοφλεβική επικοινωνία. Ψηλαφώνται επίσης οι σφυγμοί σε συμμετρικά σημεία και η κοιλιακή αορτή για τυχόν ανεύρυσμα.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 864</p>"
+  },
+  {
+    "id": 944,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 37–40 — Αγγειοχειρουργική",
+    "question": "Για τον σφυροβραχιόνιο δείκτη ισχύει ότι:",
+    "options": [
+      "Υπολογίζεται με συσκευή Doppler και περιχειρίδα πιεσόμετρου",
+      "Αποτελεί δείκτη αιμάτωσης των κάτω άκρων",
+      "Τιμές >0,9 είναι παθολογικές και ενδεικτικές περιφερικής αρτηριακής νόσου",
+      "Α + Β + Γ",
+      "Α + Β"
+    ],
+    "correctAnswer": 4,
+    "bookAnswerLetter": "Ε",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Α + Β</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο σφυροβραχιόνιος δείκτης είναι ο λόγος της συστολικής πίεσης στο σφυρό (οπίσθια κνημιαία ή ραχιαία του ποδός, με Doppler) προς τη συστολική πίεση του βραχίονα. Φυσιολογικά είναι 1,0–1,3, γιατί η πίεση στα κάτω άκρα είναι ίση ή λίγο μεγαλύτερη, ενώ τιμές &lt;0,9 δείχνουν αιμοδυναμικά σημαντική στένωση και &lt;0,4 κρίσιμη ισχαιμία. Τιμές &gt;1,3 υποδηλώνουν ασυμπίεστες, επασβεστωμένες αρτηρίες (διαβήτης, χρόνια νεφρική νόσος) και κάνουν τη μέτρηση αναξιόπιστη.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 864</p>"
+  },
+  {
+    "id": 945,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 37–40 — Αγγειοχειρουργική",
+    "question": "Ποια τιμή του σφυροβραχιόνιου δείκτη θεωρείται ενδεικτική κλινικά σημαντικής αποφρακτικής αρτηριακής νόσου των κάτω άκρων;",
+    "options": [
+      "<1,2",
+      "<1,0",
+      "<0,9",
+      "<0,7",
+      ">1,5"
+    ],
+    "correctAnswer": 2,
+    "bookAnswerLetter": "Γ",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">&lt;0,9</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Τιμή κάτω από 0,9 έχει υψηλή ευαισθησία και ειδικότητα για στένωση άνω του 50% σε κάποιο σημείο της αρτηριακής κυκλοφορίας των κάτω άκρων. Η διαλείπουσα χωλότητα αντιστοιχεί συνήθως σε τιμές 0,5–0,9, ενώ τιμές &lt;0,4 συνδέονται με άλγος ηρεμίας και ισχαιμικά έλκη ή γάγγραινα. Ο δείκτης είναι επίσης δείκτης γενικευμένης αθηροσκλήρωσης και αυξημένου καρδιαγγειακού κινδύνου.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 864</p>"
+  },
+  {
+    "id": 946,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 37–40 — Αγγειοχειρουργική",
+    "question": "Τα ισχαιμικά αγγειακά εγκεφαλικά επεισόδια μπορεί να οφείλονται σε:",
+    "options": [
+      "Εγκεφαλικό ανεύρυσμα",
+      "Υπόταση",
+      "Αθηροσκλήρωση των καρωτίδων",
+      "Κολπική μαρμαρυγή",
+      "Γ + Δ"
+    ],
+    "correctAnswer": 4,
+    "bookAnswerLetter": "Ε",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Γ + Δ</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Οι συχνότερες αιτίες ισχαιμικού εγκεφαλικού επεισοδίου είναι η εμβολή: από αθηρωματική πλάκα στον διχασμό της καρωτίδας (αρτηρία προς αρτηρία) ή από θρόμβο του αριστερού κόλπου στην κολπική μαρμαρυγή (καρδιοεμβολικό). Το εγκεφαλικό ανεύρυσμα προκαλεί κυρίως αιμορραγικό επεισόδιο (υπαραχνοειδή αιμορραγία) με τη ρήξη του. Η υπόταση μπορεί να προκαλέσει ισχαιμία μόνο στις οριακές ζώνες αιμάτωσης, σε συνδυασμό με σοβαρές στενώσεις, και δεν είναι κύρια αιτία.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 867</p>"
+  },
+  {
+    "id": 947,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 37–40 — Αγγειοχειρουργική",
+    "question": "Από τις παρακάτω θέσεις, ποια αποτελεί τη συχνότερη εξωκαρδιακή πηγή αρτηριακών εμβόλων;",
+    "options": [
+      "Η αορτή (αθηρωματικές πλάκες, ανευρύσματα)",
+      "Οι σπλαχνικές αρτηρίες",
+      "Οι περιφερικές φλέβες",
+      "Η υποκλείδια αρτηρία",
+      "Η έσω σφαγίτιδα φλέβα"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">ανοιχτή κάρτα με ενσωματωμένες επιλογές· μετατράπηκε σε ερώτηση 5 επιλογών. Η εκφώνηση εξειδικεύτηκε στις εξωκαρδιακές πηγές, γιατί η καρδιά (κολπική μαρμαρυγή, έμφραγμα) είναι η συχνότερη πηγή αρτηριακών εμβόλων (περίπου 80%) και δεν περιλαμβανόταν στις επιλογές.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η αορτή (αθηρωματικές πλάκες, ανευρύσματα)</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Τα περισσότερα αρτηριακά έμβολα προέρχονται από την καρδιά: θρόμβοι στο ωτίο του αριστερού κόλπου στην κολπική μαρμαρυγή ή στο τοίχωμα της αριστερής κοιλίας μετά από έμφραγμα. Από τις εξωκαρδιακές πηγές, η συχνότερη είναι η αορτή, όπου εξελκωμένες αθηρωματικές πλάκες ή τοιχωματικοί θρόμβοι ανευρυσμάτων απελευθερώνουν θρόμβους ή κρυστάλλους χοληστερόλης (αθηροεμβολή, «μπλε δάχτυλο»). Τα έμβολα από τις φλέβες καταλήγουν στους πνεύμονες και μπορούν να φθάσουν στη συστηματική κυκλοφορία μόνο ως παράδοξη εμβολή, μέσω ανοικτού ωοειδούς τρήματος.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 869 · Sabiston</p>"
+  },
+  {
+    "id": 948,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 37–40 — Αγγειοχειρουργική",
+    "question": "Ποια είναι η καλύτερη αρχική εξέταση για τη διάγνωση της στένωσης της καρωτίδας;",
+    "options": [
+      "Το έγχρωμο υπερηχογράφημα Doppler (triplex)",
+      "Η ψηφιακή αφαιρετική αγγειογραφία",
+      "Η μαγνητική αγγειογραφία",
+      "Η αξονική αγγειογραφία",
+      "Η προσεκτική ακρόαση του τραχήλου για φυσήματα"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Το έγχρωμο υπερηχογράφημα Doppler (triplex)</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το triplex συνδυάζει απεικόνιση της πλάκας (μορφολογία, εξέλκωση) με μέτρηση των ταχυτήτων ροής, από τις οποίες υπολογίζεται ο βαθμός στένωσης· είναι μη επεμβατικό, φθηνό και επαναλήψιμο, γι&#x27; αυτό αποτελεί την εξέταση πρώτης γραμμής. Η αξονική ή η μαγνητική αγγειογραφία συμπληρώνουν την εκτίμηση πριν από την επέμβαση ή όταν το υπερηχογράφημα δεν είναι σαφές, ενώ η ψηφιακή αγγειογραφία είναι επεμβατική, με κίνδυνο εγκεφαλικού επεισοδίου. Το φύσημα δεν έχει αξιόπιστη συσχέτιση με τον βαθμό στένωσης· σε πολύ σφικτή στένωση μπορεί να εξαφανιστεί.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 868</p>"
+  },
+  {
+    "id": 949,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 37–40 — Αγγειοχειρουργική",
+    "question": "Ποια είναι η ισχυρότερη ένδειξη επεμβατικής αντιμετώπισης μιας στένωσης >75% της έσω καρωτίδας;",
+    "options": [
+      "Το ιστορικό ινσουλινοεξαρτώμενου σακχαρώδη διαβήτη",
+      "Το ιστορικό ισχαιμικού αγγειακού εγκεφαλικού επεισοδίου ή παροδικού ισχαιμικού επεισοδίου σύστοιχα με τη βλάβη",
+      "Το ιστορικό περιφερικής αγγειοπάθειας",
+      "Η ηλικία >70 ετών",
+      "Η ηλικία <70 ετών"
+    ],
+    "correctAnswer": 1,
+    "bookAnswerLetter": "Β",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Το ιστορικό ισχαιμικού αγγειακού εγκεφαλικού επεισοδίου ή παροδικού ισχαιμικού επεισοδίου σύστοιχα με τη βλάβη</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Οι συμπτωματικές στενώσεις, δηλαδή εκείνες που έχουν ήδη προκαλέσει εγκεφαλικό ή παροδικό ισχαιμικό επεισόδιο ή αμαύρωση στο σύστοιχο ημισφαίριο, έχουν τον μεγαλύτερο κίνδυνο νέου επεισοδίου, ιδίως τις πρώτες εβδομάδες. Οι μελέτες NASCET και ECST έδειξαν μεγάλο όφελος από την ενδαρτηρεκτομή σε συμπτωματικές στενώσεις 70–99%, ενώ στους ασυμπτωματικούς το όφελος είναι μικρότερο και εξαρτάται από τον χειρουργικό κίνδυνο και το προσδόκιμο επιβίωσης. Ο διαβήτης, η περιφερική αγγειοπάθεια και η ηλικία επηρεάζουν τον κίνδυνο, αλλά δεν είναι από μόνοι τους ενδείξεις.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 868 · Sabiston</p>"
+  },
+  {
+    "id": 950,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 37–40 — Αγγειοχειρουργική",
+    "question": "Η θεραπεία εκλογής της χρόνιας πλήρους απόφραξης της έσω καρωτίδας είναι:",
+    "options": [
+      "Η συντηρητική (φαρμακευτική) αγωγή",
+      "Η ενδαρτηρεκτομή με εμβάλωμα",
+      "Η ανάστροφη ενδαρτηρεκτομή",
+      "Η αγγειοπλαστική",
+      "Η καρωτιδοκαρωτιδική παράκαμψη"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">η αρχική απάντηση της κάρτας ήταν Β· κρατήθηκε η νεότερη (Α). Το ΑΠΘ δεν αναφέρει ρητά την πλήρη απόφραξη· σύμφωνα με τα συγγράμματα, η χρόνια ολική απόφραξη δεν αντιμετωπίζεται επεμβατικά, επειδή ο θρόμβος εκτείνεται μέχρι τον σιφωνισμό και η ενδαρτηρεκτομή δεν αποκαθιστά ροή.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η συντηρητική (φαρμακευτική) αγωγή</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Σε χρόνια πλήρη απόφραξη η έσω καρωτίδα έχει θρομβωθεί σε όλο το μήκος της μέχρι την πρώτη ενδοκρανιακή παράπλευρη κυκλοφορία, οπότε δεν υπάρχει περιφερικό αγγείο για ενδαρτηρεκτομή ή αγγειοπλαστική και η απόπειρα θα μπορούσε να αποσπάσει θρόμβο προς τον εγκέφαλο. Ο εγκέφαλος έχει ήδη προσαρμοστεί μέσω του κύκλου του Willis και της οφθαλμικής αρτηρίας, και ο κίνδυνος εμβολής από το αποφραγμένο αγγείο είναι μικρός. Η αντιμετώπιση είναι φαρμακευτική, με αντιαιμοπεταλιακά, στατίνες και έλεγχο των παραγόντων κινδύνου, ενώ θεραπεύεται τυχόν στένωση της ετερόπλευρης καρωτίδας.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: Sabiston · ΑΠΘ σ. 868</p>"
+  },
+  {
+    "id": 951,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 37–40 — Αγγειοχειρουργική",
+    "question": "Ποιο από τα παρακάτω ΔΕΝ αποτελεί αίτιο οξείας αρτηριακής απόφραξης των άκρων;",
+    "options": [
+      "Η εμβολή από την καρδιά ή από ανεύρυσμα",
+      "Η θρόμβωση σε έδαφος αθηρωματικής πλάκας",
+      "Το σύνδρομο παγίδευσης της ιγνυακής αρτηρίας",
+      "Οι αιματολογικές διαταραχές με θρομβοφιλία",
+      "Οι πρωτοπαθείς κιρσοί των κάτω άκρων"
+    ],
+    "correctAnswer": 4,
+    "bookAnswerLetter": "Ε",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">ℹ️ Σημείωση: ανοιχτή κάρτα (απαρίθμηση αιτίων)· μετατράπηκε σε ερώτηση 5 επιλογών «ποιο δεν αποτελεί αίτιο».</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Οι πρωτοπαθείς κιρσοί των κάτω άκρων</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η οξεία αρτηριακή απόφραξη οφείλεται κυρίως σε εμβολή (από την καρδιά, από ανεύρυσμα ή από αθηρωματική πλάκα) ή σε επιτόπια θρόμβωση μιας ήδη στενωμένης αθηρωματικής αρτηρίας ή ανευρύσματος, π.χ. της ιγνυακής. Σπανιότερα αίτια είναι το σύνδρομο παγίδευσης της ιγνυακής, το σύνδρομο θωρακικής εξόδου, τα παρανεοπλασματικά σύνδρομα και οι θρομβοφιλίες, καθώς και ο διαχωρισμός της αορτής και το τραύμα. Οι πρωτοπαθείς κιρσοί είναι νόσος των επιπολής φλεβών και προκαλούν φλεβική, όχι αρτηριακή, παθολογία.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 868–869</p>"
+  },
+  {
+    "id": 952,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 37–40 — Αγγειοχειρουργική",
+    "question": "Στην οξεία αρτηριακή απόφραξη άκρου τι ΔΕΝ ισχύει;",
+    "options": [
+      "Το άκρο είναι ψυχρό",
+      "Υπάρχουν διαταραχές της αισθητικότητας",
+      "Υπάρχουν διαταραχές της κινητικότητας",
+      "Οι σφύξεις περιφερικά της απόφραξης εξαλείφονται",
+      "Το άκρο είναι θερμό και οιδηματώδες"
+    ],
+    "correctAnswer": 4,
+    "bookAnswerLetter": "Ε",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Το άκρο είναι θερμό και οιδηματώδες</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η αιφνίδια διακοπή της αρτηριακής ροής προκαλεί ωχρό, ψυχρό άκρο χωρίς σφύξεις περιφερικά της απόφραξης· τα νεύρα είναι οι πιο ευαίσθητοι στην ισχαιμία ιστοί, οπότε πρώτα εμφανίζονται παραισθησίες και υπαισθησία και ακολουθεί η κινητική αδυναμία, δείγμα προχωρημένης ισχαιμίας. Το θερμό, οιδηματώδες άκρο αντιστοιχεί σε φλεβική θρόμβωση ή σε λοίμωξη, όπου η αρτηριακή εισροή διατηρείται. Το οίδημα σε αρτηριακή ισχαιμία εμφανίζεται μόνο μετά την επαναιμάτωση.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 869</p>"
+  },
+  {
+    "id": 953,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 37–40 — Αγγειοχειρουργική",
+    "question": "Άνδρας με κολπική μαρμαρυγή εμφανίζει αιφνίδια άλγος και υπαισθησία στο δεξί κάτω άκρο. Ψηλαφώνται οι μηριαίες σφύξεις αμφοτερόπλευρα και η ιγνυακή αριστερά, όχι όμως η δεξιά ιγνυακή. Ποια είναι η πιθανότερη διάγνωση;",
+    "options": [
+      "Οξεία εμβολική απόφραξη της δεξιάς επιπολής μηριαίας ή ιγνυακής αρτηρίας",
+      "Σύνδρομο Leriche",
+      "Εν τω βάθει φλεβοθρόμβωση του δεξιού κάτω άκρου",
+      "Οσφυϊκή δισκοκήλη με πίεση νευρικής ρίζας",
+      "Οξύς διαχωρισμός της κοιλιακής αορτής"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">ℹ️ Σημείωση: ανοιχτή κάρτα· μετατράπηκε σε ερώτηση 5 επιλογών και η εκφώνηση συμπληρώθηκε, ώστε να περιγράφεται οξεία έναρξη.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Οξεία εμβολική απόφραξη της δεξιάς επιπολής μηριαίας ή ιγνυακής αρτηρίας</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η κολπική μαρμαρυγή είναι η συχνότερη πηγή αρτηριακών εμβόλων, που ενσφηνώνονται συνήθως σε διχασμούς, όπως της κοινής μηριαίας ή της ιγνυακής. Η ψηλαφητή μηριαία και η απουσία ιγνυακής σφύξης στο ίδιο άκρο εντοπίζουν την απόφραξη ανάμεσά τους, ενώ οι φυσιολογικοί σφυγμοί του αριστερού άκρου δείχνουν ότι δεν πρόκειται για γενικευμένη χρόνια νόσο. Το σύνδρομο Leriche και ο διαχωρισμός της αορτής θα επηρέαζαν τις μηριαίες σφύξεις, και η φλεβική θρόμβωση δεν καταργεί τους σφυγμούς.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 869</p>"
+  },
+  {
+    "id": 954,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 37–40 — Αγγειοχειρουργική",
+    "question": "Ποιο από τα παρακάτω ΔΕΝ εντάσσεται στα «6 P» της οξείας αρτηριακής απόφραξης των κάτω άκρων;",
+    "options": [
+      "Ο πόνος (pain)",
+      "Η ωχρότητα (pallor)",
+      "Η παράλυση (paralysis)",
+      "Η ασφυγμία (pulselessness)",
+      "Η ποικιλοχρωμία"
+    ],
+    "correctAnswer": 4,
+    "bookAnswerLetter": "Ε",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η ποικιλοχρωμία</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Τα «6 P» είναι ο πόνος, η ωχρότητα, η ασφυγμία, οι παραισθησίες, η παράλυση και η ψυχρότητα (poikilothermia, δηλαδή το άκρο παίρνει τη θερμοκρασία του περιβάλλοντος). Ακολουθούν συνήθως αυτή τη χρονική σειρά, και η εμφάνιση παράλυσης και απώλειας αισθητικότητας δείχνει ότι το άκρο απειλείται άμεσα και χρειάζεται επείγουσα επαναιμάτωση. Η «ποικιλοχρωμία» δεν ανήκει στα κριτήρια· η μαρμαροειδής, μη λευκαζόμενη με την πίεση χροιά δείχνει μη αναστρέψιμη ισχαιμία.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 869</p>"
+  },
+  {
+    "id": 955,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 37–40 — Αγγειοχειρουργική",
+    "question": "Τι ΔΕΝ παρατηρείται στα αρχικά στάδια μιας οξείας αρτηριακής απόφραξης;",
+    "options": [
+      "Η ωχρότητα",
+      "Η ψυχρότητα",
+      "Το άλγος",
+      "Το οίδημα",
+      "Οι παραισθησίες"
+    ],
+    "correctAnswer": 3,
+    "bookAnswerLetter": "Δ",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">ℹ️ Σημείωση: η επιλογή Ε της κάρτας («έλκος») αντικαταστάθηκε από τις παραισθησίες, γιατί το έλκος επίσης δεν εμφανίζεται στα αρχικά στάδια (χαρακτηρίζει τη χρόνια ισχαιμία) και θα έδινε δεύτερη σωστή απάντηση.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Το οίδημα</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Στην αρχή της οξείας ισχαιμίας το άκρο είναι ωχρό, ψυχρό και επώδυνο, με παραισθησίες, γιατί η εισροή αίματος διακόπτεται απότομα. Το οίδημα δεν εμφανίζεται, επειδή δεν υπάρχει αρτηριακή πίεση που να ωθεί υγρό στο διάμεσο· αναπτύσσεται μετά την επαναιμάτωση, όταν η αυξημένη διαπερατότητα των τριχοειδών που έχουν υποστεί ισχαιμία οδηγεί σε διαφυγή υγρού και μπορεί να προκαλέσει σύνδρομο διαμερίσματος. Τα ισχαιμικά έλκη χαρακτηρίζουν τη χρόνια κρίσιμη ισχαιμία.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 869–870</p>"
+  },
+  {
+    "id": 956,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 37–40 — Αγγειοχειρουργική",
+    "question": "Σε εμβολή της επιπολής μηριαίας αρτηρίας τι ΔΕΝ ισχύει;",
+    "options": [
+      "Η διαταραχή της αισθητικότητας εμφανίζεται άμεσα, ενώ της κινητικότητας αργότερα (έως 6 ώρες)",
+      "Δεν ακούγονται ούτε ψηλαφώνται σφύξεις στην ιγνυακή αρτηρία",
+      "Το άκρο είναι ψυχρό και ωχρό",
+      "Η ενδεδειγμένη αποκατάσταση είναι η εμβολεκτομή",
+      "Είναι απαραίτητη η ενδαγγειακή αντιμετώπιση"
+    ],
+    "correctAnswer": 4,
+    "bookAnswerLetter": "Ε",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Είναι απαραίτητη η ενδαγγειακή αντιμετώπιση</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το έμβολο σε μια κατά τα άλλα υγιή αρτηρία αφαιρείται κατά κανόνα με εμβολεκτομή με καθετήρα Fogarty, συνήθως από τομή στη βουβωνική χώρα, γρήγορα και με τοπική αναισθησία. Η ενδαγγειακή θεραπεία (θρομβόλυση, μηχανική θρομβεκτομή) είναι μια εναλλακτική, κυρίως όταν η απόφραξη οφείλεται σε θρόμβωση πάνω σε αθηροσκληρυντική νόσο ή όταν το άκρο δεν απειλείται άμεσα, αλλά δεν είναι απαραίτητη. Οι νευρικές ίνες της αισθητικότητας είναι πιο ευαίσθητες στην ισχαιμία από τις κινητικές και τους μυς, γι&#x27; αυτό οι αισθητικές διαταραχές προηγούνται.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 869–870</p>"
+  },
+  {
+    "id": 957,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 37–40 — Αγγειοχειρουργική",
+    "question": "Επιπλοκές του συνδρόμου ισχαιμίας-επαναιμάτωσης αποτελούν:",
+    "options": [
+      "Η οξεία νεφρική ανεπάρκεια",
+      "Η υπερκαλιαιμία",
+      "Η αιμοσφαιρινουρία",
+      "Α + Β",
+      "Όλα τα παραπάνω"
+    ],
+    "correctAnswer": 3,
+    "bookAnswerLetter": "Δ",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">ℹ️ Σημείωση: κρατήθηκε η απάντηση της κάρτας με αυστηρή ανάγνωση του βιβλίου. Η επιπλοκή είναι η μυοσφαιρινουρία από ραβδομυόλυση και όχι η αιμοσφαιρινουρία, γι&#x27; αυτό η Γ δεν είναι σωστή.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Α + Β</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Με την επαναιμάτωση ενός άκρου που ήταν ισχαιμικό για ώρες, το περιεχόμενο των κατεστραμμένων μυϊκών κυττάρων (κάλιο, γαλακτικό οξύ, μυοσφαιρίνη) και οι ελεύθερες ρίζες οξυγόνου εισέρχονται απότομα στην κυκλοφορία. Η υπερκαλιαιμία και η οξέωση μπορεί να προκαλέσουν αρρυθμίες και ανακοπή, ενώ η μυοσφαιρίνη καθιζάνει στα νεφρικά σωληνάρια, ιδίως σε όξινα ούρα, και προκαλεί οξεία νεφρική ανεπάρκεια. Η πρόληψη περιλαμβάνει επαρκή ενυδάτωση, αλκαλοποίηση των ούρων και παρακολούθηση του καλίου, καθώς και φασιοτομές για το σύνδρομο διαμερίσματος.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 870</p>"
+  },
+  {
+    "id": 958,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 37–40 — Αγγειοχειρουργική",
+    "question": "Μετά την αποκατάσταση της αιμάτωσης σε οξεία ισχαιμία των κάτω άκρων συχνά εμφανίζεται σύνδρομο μυϊκού διαμερίσματος. Για αυτό ισχύουν όλα τα παρακάτω ΕΚΤΟΣ από:",
+    "options": [
+      "Το κύριο χαρακτηριστικό του είναι ο ισχυρός πόνος, που επιτείνεται με την πίεση της γαστροκνημίας ή/και την παθητική κάμψη-έκταση του άκρου ποδός",
+      "Οφείλεται σε οίδημα μέσα στο μυϊκό διαμέρισμα, λόγω της φλεγμονής των μυών όσο διήρκεσε η ισχαιμία",
+      "Το οίδημα αυξάνει την πίεση μέσα στο διαμέρισμα και μειώνει την αιμάτωση των τριχοειδών",
+      "Η παρουσία ψηλαφητών περιφερικών σφύξεων αποκλείει το σύνδρομο μυϊκού διαμερίσματος",
+      "Η θεραπεία εκλογής είναι η επείγουσα διενέργεια φασιοτομών"
+    ],
+    "correctAnswer": 3,
+    "bookAnswerLetter": "Δ",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η παρουσία ψηλαφητών περιφερικών σφύξεων αποκλείει το σύνδρομο μυϊκού διαμερίσματος</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η πίεση μέσα στο διαμέρισμα, συνήθως 30–40 mmHg, αρκεί για να συμπιέσει τα τριχοειδή και τα φλεβίδια και να διακόψει την αιμάτωση των μυών και των νεύρων, αλλά είναι πολύ μικρότερη από τη συστολική πίεση των αρτηριών. Γι&#x27; αυτό οι περιφερικές σφύξεις συνήθως ψηλαφώνται, και η εξαφάνισή τους είναι πολύ όψιμο σημείο. Η διάγνωση στηρίζεται στον πόνο δυσανάλογο προς τα ευρήματα, που επιδεινώνεται με την παθητική διάταση των μυών, και στη μέτρηση της πίεσης· η θεραπεία είναι οι επείγουσες φασιοτομίες όλων των διαμερισμάτων της κνήμης.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 870</p>"
+  },
+  {
+    "id": 959,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 37–40 — Αγγειοχειρουργική",
+    "question": "Η συνηθέστερη αιτία της χρόνιας αποφρακτικής αρτηριοπάθειας είναι:",
+    "options": [
+      "Η αθηροσκλήρωση",
+      "Η ινομυϊκή δυσπλασία",
+      "Η παγίδευση των αρτηριών",
+      "Οι αρτηριίτιδες",
+      "Η αποφρακτική θρομβαγγειίτιδα (νόσος Buerger)"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η αθηροσκλήρωση</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η αθηροσκλήρωση ευθύνεται για τη συντριπτική πλειονότητα των περιπτώσεων χρόνιας αποφρακτικής αρτηριοπάθειας των κάτω άκρων. Η χρόνια φλεγμονή του έσω χιτώνα, με εναπόθεση λιπιδίων και πολλαπλασιασμό λείων μυϊκών κυττάρων, στενεύει προοδευτικά τον αυλό, κυρίως σε διχασμούς και σημεία στροβιλώδους ροής. Το κάπνισμα, ο διαβήτης, η δυσλιπιδαιμία και η υπέρταση είναι οι κύριοι παράγοντες κινδύνου. Η παγίδευση της ιγνυακής, η ινομυϊκή δυσπλασία και οι αρτηριίτιδες, όπως η νόσος Buerger στους νέους καπνιστές, είναι σπάνια αίτια.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 870–871</p>"
+  },
+  {
+    "id": 960,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 37–40 — Αγγειοχειρουργική",
+    "question": "Ποιο από τα παρακάτω αποτελεί ισχυρότερη ένδειξη χρόνιας αποφρακτικής αρτηριακής νόσου των κάτω άκρων;",
+    "options": [
+      "Η διαλείπουσα χωλότητα των κάτω άκρων μετά από βάδιση 200 μέτρων",
+      "Το αμφοτερόπλευρο οίδημα των κάτω άκρων",
+      "Ο σφυροβραχιόνιος δείκτης <1,0 με αναφερόμενο άλγος στην παρατεταμένη ορθοστασία",
+      "Οι ψηλαφητές σφύξεις στις κοινές μηριαίες",
+      "Ο σφυροβραχιόνιος δείκτης >1,0"
+    ],
+    "correctAnswer": 2,
+    "bookAnswerLetter": "Γ",
+    "explanation": "<div class=\"diverge\" style=\"background:#fffbeb;border:1px solid #f59e0b;border-left:5px solid #f59e0b;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#92400e;font-size:1.0rem;margin-bottom:6px;\">⚖️ ΑΠΟΚΛΙΣΗ ΑΠΟΨΕΩΝ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">η αρχική απάντηση της κάρτας ήταν Α. Κρατήθηκε η απάντηση του βιβλίου (Γ), επειδή ο σφυροβραχιόνιος δείκτης είναι αντικειμενικό εύρημα, ενώ η χωλότητα μπορεί να οφείλεται και σε νευρογενή αιτία (στένωση σπονδυλικού σωλήνα). Σημειώνεται ότι το διαγνωστικό όριο είναι συνήθως &lt;0,9 και ότι ο πόνος στην ορθοστασία χαρακτηρίζει περισσότερο τη νευρογενή χωλότητα.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Ο σφυροβραχιόνιος δείκτης &lt;1,0 με αναφερόμενο άλγος στην παρατεταμένη ορθοστασία</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η διάγνωση της αποφρακτικής αρτηριοπάθειας βασίζεται, εκτός από το ιστορικό και την κλινική εξέταση, στη μέτρηση του σφυροβραχιόνιου δείκτη, που αποδεικνύει αντικειμενικά τη μειωμένη πίεση περιφερικά. Το συμπτωματικό ιστορικό είναι λιγότερο ειδικό, γιατί ο πόνος στα κάτω άκρα κατά τη βάδιση μπορεί να οφείλεται και σε νευρογενή χωλότητα ή σε αρθρίτιδα. Το αμφοτερόπλευρο οίδημα παραπέμπει σε φλεβική, καρδιακή ή νεφρική αιτία, και ο δείκτης &gt;1,0 είναι φυσιολογικός.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 871</p>"
+  },
+  {
+    "id": 961,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 37–40 — Αγγειοχειρουργική",
+    "question": "Η συνηθέστερη κλινική εκδήλωση της εντοπισμένης απόφραξης του αορτικού διχασμού και των κοινών λαγονίων (σύνδρομο Leriche) είναι:",
+    "options": [
+      "Το άλγος των γλουτών αμφοτερόπλευρα μετά τη βάδιση",
+      "Το άλγος των γλουτών αμφοτερόπλευρα σε ηρεμία",
+      "Το άλγος της δεξιάς γαστροκνημίας μετά τη βάδιση",
+      "Το άλγος του δεξιού μηρού μετά τη βάδιση",
+      "Το άλγος της δεξιάς λαγονοβουβωνικής περιοχής μετά τη βάδιση"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Το άλγος των γλουτών αμφοτερόπλευρα μετά τη βάδιση</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η απόφραξη στο επίπεδο του αορτικού διχασμού μειώνει την αιμάτωση και των δύο έσω λαγονίων, που αιματώνουν τους γλουτιαίους μυς, οπότε προκαλεί αμφοτερόπλευρη χωλότητα των γλουτών και των μηρών κατά τη βάδιση. Η κλασική τριάδα του συνδρόμου Leriche είναι η χωλότητα των γλουτών, η στυτική δυσλειτουργία (μειωμένη ροή στις έσω αιδοιικές) και η ελάττωση ή απουσία των μηριαίων σφύξεων αμφοτερόπλευρα. Ο πόνος σε ηρεμία δείχνει κρίσιμη ισχαιμία, και τα μονόπλευρα συμπτώματα δεν ταιριάζουν με αμφοτερόπλευρη νόσο.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 871 · Sabiston</p>"
+  },
+  {
+    "id": 962,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 37–40 — Αγγειοχειρουργική",
+    "question": "Ασθενής με περιοριστική διαλείπουσα χωλότητα σε ποιο στάδιο κατά Fontaine ανήκει;",
+    "options": [
+      "Ι",
+      "ΙΙα",
+      "ΙΙβ",
+      "ΙΙΙ",
+      "IV"
+    ],
+    "correctAnswer": 2,
+    "bookAnswerLetter": "Γ",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">ΙΙβ</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η ταξινόμηση κατά Fontaine περιλαμβάνει: στάδιο Ι ασυμπτωματική νόσο, ΙΙα ήπια χωλότητα (απόσταση βάδισης &gt;200 m), ΙΙβ περιοριστική χωλότητα (&lt;200 m), ΙΙΙ άλγος ηρεμίας και IV ισχαιμικά έλκη ή γάγγραινα. Η «περιοριστική» χωλότητα, που περιορίζει σημαντικά τη ζωή του ασθενούς, αντιστοιχεί στο ΙΙβ. Τα στάδια ΙΙΙ και IV αποτελούν κρίσιμη ισχαιμία και κατά κανόνα απαιτούν επαναιμάτωση, ενώ το στάδιο ΙΙ αντιμετωπίζεται αρχικά συντηρητικά.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 871, 885 (ερ. 4)</p>"
+  },
+  {
+    "id": 963,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 37–40 — Αγγειοχειρουργική",
+    "question": "Ασθενής 72 ετών με σακχαρώδη διαβήτη, υπερχοληστερολαιμία, κολπική μαρμαρυγή και υπέρταση διακομίζεται στο τμήμα επειγόντων με ωχρό, ψυχρό και επώδυνο δεξί κάτω άκρο και υπαισθησία στα δάχτυλα και στο άκρο πόδι, που ξεκίνησαν πριν από 12 ώρες. Ψηλαφώνται οι μηριαίες αμφοτερόπλευρα και η ραχιαία του ποδός και η οπίσθια κνημιαία αριστερά. Ποια είναι η πιθανότερη διάγνωση;",
+    "options": [
+      "Σύνδρομο Leriche",
+      "Περιφερική αρτηριακή εμβολή",
+      "Επιδείνωση χρόνιας αρτηριακής νόσου",
+      "Επιδείνωση χρόνιας διαβητικής μικροαγγειοπάθειας και νευροπάθειας",
+      "Λοίμωξη μαλακών μορίων"
+    ],
+    "correctAnswer": 1,
+    "bookAnswerLetter": "Β",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Περιφερική αρτηριακή εμβολή</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η αιφνίδια εμφάνιση ωχρού, ψυχρού, επώδυνου άκρου με νευρολογικά συμπτώματα σε ασθενή με κολπική μαρμαρυγή υποδηλώνει καρδιακή εμβολή. Οι φυσιολογικοί σφυγμοί στο άλλο σκέλος και η ψηλαφητή μηριαία στο πάσχον εντοπίζουν την απόφραξη περιφερικότερα της μηριαίας, ενώ η απουσία ιστορικού χωλότητας κάνει απίθανη τη θρόμβωση σε χρόνια νόσο. Επειδή υπάρχει ήδη αισθητική διαταραχή, το άκρο απειλείται και χρειάζεται επείγοντα ηπαρινισμό και εμβολεκτομή.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 869</p>"
+  },
+  {
+    "id": 964,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 37–40 — Αγγειοχειρουργική",
+    "question": "Στη χρόνια αποφρακτική αρτηριοπάθεια υπάρχει αυξημένη πιθανότητα για όλα τα παρακάτω ΕΚΤΟΣ από:",
+    "options": [
+      "Τη στεφανιαία νόσο",
+      "Την εμβολή της μεσεντερίου αρτηρίας",
+      "Τη στένωση της καρωτίδας",
+      "Τη χρόνια εντερική ισχαιμία",
+      "Τη στυτική δυσλειτουργία"
+    ],
+    "correctAnswer": 1,
+    "bookAnswerLetter": "Β",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Την εμβολή της μεσεντερίου αρτηρίας</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η αθηροσκλήρωση είναι συστηματική νόσος, οπότε ο ασθενής με περιφερική αρτηριοπάθεια έχει συχνά αθηρωμάτωση των στεφανιαίων, των καρωτίδων, των σπλαχνικών αρτηριών (χρόνια εντερική ισχαιμία) και των αιδοιικών αρτηριών (στυτική δυσλειτουργία)· η κύρια αιτία θανάτου αυτών των ασθενών είναι το έμφραγμα και το εγκεφαλικό. Η εμβολή της άνω μεσεντερίου προέρχεται κυρίως από την καρδιά (κολπική μαρμαρυγή, θρόμβος μετά από έμφραγμα) και δεν οφείλεται άμεσα στην περιφερική αρτηριοπάθεια· αντίθετα, η θρόμβωση της μεσεντερίου σε έδαφος αθηρωμάτωσης σχετίζεται με αυτήν.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 870–871 · Sabiston</p>"
+  },
+  {
+    "id": 965,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 37–40 — Αγγειοχειρουργική",
+    "question": "Η συντηρητική θεραπεία της χρόνιας αποφρακτικής αρτηριοπάθειας περιλαμβάνει όλα τα παρακάτω ΕΚΤΟΣ από:",
+    "options": [
+      "Τα αντιαιμοπεταλιακά",
+      "Τις στατίνες",
+      "Τις ελαστικές κάλτσες",
+      "Τον έλεγχο των προδιαθεσικών παραγόντων",
+      "Την καθημερινή άσκηση-βάδιση"
+    ],
+    "correctAnswer": 2,
+    "bookAnswerLetter": "Γ",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Τις ελαστικές κάλτσες</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Οι ελαστικές κάλτσες εφαρμόζουν εξωτερική πίεση, που βοηθά στη φλεβική ανεπάρκεια, αλλά σε ισχαιμικό άκρο μειώνουν ακόμη περισσότερο την ήδη ελαττωμένη αρτηριακή αιμάτωση του δέρματος και μπορεί να προκαλέσουν έλκη· γι&#x27; αυτό αντενδείκνυνται σε σοβαρή αρτηριακή νόσο. Η συντηρητική θεραπεία περιλαμβάνει διακοπή του καπνίσματος, αντιαιμοπεταλιακά, στατίνες, ρύθμιση του διαβήτη και της πίεσης και κυρίως επιβλεπόμενη άσκηση βάδισης, που αναπτύσσει την παράπλευρη κυκλοφορία και αυξάνει την απόσταση βάδισης. Η κιλοσταζόλη μπορεί να βελτιώσει επίσης τη χωλότητα.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 871–872</p>"
+  },
+  {
+    "id": 966,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 37–40 — Αγγειοχειρουργική",
+    "question": "Η συνηθέστερη αιτιολογία των αληθών ανευρυσμάτων της κοιλιακής αορτής είναι:",
+    "options": [
+      "Η αθηροσκληρωτική νόσος",
+      "Η οπισθοπεριτοναϊκή φλεγμονή",
+      "Η πολυπαραγοντική εκφύλιση του αγγειακού τοιχώματος",
+      "Η λοίμωξη του αγγειακού τοιχώματος",
+      "Τα νοσήματα του κολλαγόνου"
+    ],
+    "correctAnswer": 2,
+    "bookAnswerLetter": "Γ",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η πολυπαραγοντική εκφύλιση του αγγειακού τοιχώματος</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Σύμφωνα με το ΑΠΘ, τα αληθή ανευρύσματα οφείλονται κυρίως σε πολυπαραγοντική εκφύλιση του τοιχώματος: χρόνια φλεγμονή και ενεργοποίηση μεταλλοπρωτεϊνασών διασπούν την ελαστίνη και το κολλαγόνο του μέσου χιτώνα, που αποδυναμώνεται και διατείνεται. Κύριοι προδιαθεσικοί παράγοντες είναι το κάπνισμα, το ανδρικό φύλο, το οικογενειακό ιστορικό, η ηλικία, η καρδιαγγειακή νόσος και η υπέρταση. Η αθηροσκλήρωση συνυπάρχει συχνά, αλλά σήμερα θεωρείται συνοδός παράγοντας και όχι η αιτία· η λοίμωξη, η οπισθοπεριτοναϊκή φλεγμονή και τα νοσήματα του κολλαγόνου είναι σπάνια αίτια.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 873, 885 (ερ. 5)</p>"
+  },
+  {
+    "id": 967,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 37–40 — Αγγειοχειρουργική",
+    "question": "Ποιος από τους παρακάτω ΔΕΝ αποτελεί παράγοντα κινδύνου για την παρουσία ανευρύσματος κοιλιακής αορτής;",
+    "options": [
+      "Το κάπνισμα",
+      "Η υπέρταση",
+      "Η μεγάλη ηλικία",
+      "Ο σακχαρώδης διαβήτης",
+      "Το οικογενειακό ιστορικό"
+    ],
+    "correctAnswer": 3,
+    "bookAnswerLetter": "Δ",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Ο σακχαρώδης διαβήτης</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το κάπνισμα είναι ο ισχυρότερος παράγοντας κινδύνου, μαζί με την ηλικία, το ανδρικό φύλο, το οικογενειακό ιστορικό και την υπέρταση. Ο σακχαρώδης διαβήτης, αντίθετα με ό,τι συμβαίνει στην αποφρακτική αρτηριοπάθεια, σχετίζεται με μικρότερη συχνότητα και πιο αργή ανάπτυξη των ανευρυσμάτων. Μια πιθανή εξήγηση είναι ότι η υπεργλυκαιμία αυξάνει τη γλυκοζυλίωση και τις διασυνδέσεις του κολλαγόνου και της ελαστίνης, κάνοντας το τοίχωμα πιο ανθεκτικό στη διάσπαση από τις μεταλλοπρωτεϊνάσες.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 873 · Sabiston</p>"
+  },
+  {
+    "id": 968,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 37–40 — Αγγειοχειρουργική",
+    "question": "Η συνηθέστερη εντόπιση ενός αρτηριακού ανευρύσματος είναι:",
+    "options": [
+      "Η κατιούσα θωρακική αορτή",
+      "Η υπονεφρική κοιλιακή αορτή",
+      "Η ιγνυακή αρτηρία",
+      "Η θωρακοκοιλιακή αορτή",
+      "Η νεφρική αρτηρία"
+    ],
+    "correctAnswer": 1,
+    "bookAnswerLetter": "Β",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η υπονεφρική κοιλιακή αορτή</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η υπονεφρική κοιλιακή αορτή είναι η συχνότερη θέση ανευρύσματος. Το τμήμα αυτό έχει λιγότερα ελασματίδια ελαστίνης στον μέσο χιτώνα και δεν έχει vasa vasorum, οπότε η θρέψη του τοιχώματος εξαρτάται από τη διάχυση από τον αυλό. Επιπλέον, η ανάκλαση των σφυγμικών κυμάτων από τον διχασμό αυξάνει την τάση του τοιχώματος. Η ιγνυακή είναι η συχνότερη θέση περιφερικού ανευρύσματος και συχνά συνυπάρχει με ανεύρυσμα της αορτής.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 873</p>"
+  },
+  {
+    "id": 969,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 37–40 — Αγγειοχειρουργική",
+    "question": "Για το ανεύρυσμα της κοιλιακής αορτής ισχύει ότι:",
+    "options": [
+      "Εμφανίζεται με την ίδια συχνότητα σε άνδρες και γυναίκες",
+      "Η κλινική εικόνα της ρήξης είναι ανώδυνη σφύζουσα ψηλαφητή μάζα στο αριστερό υποχόνδριο",
+      "Η πιθανότητα ρήξης ανευρυσμάτων μεγέθους 5–6 cm είναι έως 15% ετησίως",
+      "Όσο αυξάνεται η ηλικία, η πιθανότητα ρήξης μικραίνει",
+      "Η περιφερική εμβολή από τοιχωματικό θρόμβο είναι συχνή επιπλοκή"
+    ],
+    "correctAnswer": 2,
+    "bookAnswerLetter": "Γ",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η πιθανότητα ρήξης ανευρυσμάτων μεγέθους 5–6 cm είναι έως 15% ετησίως</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο κίνδυνος ρήξης αυξάνεται εκθετικά με τη διάμετρο, σύμφωνα με τον νόμο του Laplace (η τάση του τοιχώματος είναι ανάλογη της ακτίνας): είναι πολύ μικρός κάτω από 4 cm και φθάνει περίπου 3–15% ετησίως για ανευρύσματα 5–6 cm. Τα ανευρύσματα είναι 4–6 φορές συχνότερα στους άνδρες, αλλά στις γυναίκες σπάνε σε μικρότερες διαμέτρους. Η ρήξη εκδηλώνεται με έντονο κοιλιακό ή οσφυϊκό πόνο, υπόταση και σφύζουσα μάζα, συνήθως στο επιγάστριο ή περιομφαλικά, ενώ η περιφερική εμβολή από τον τοιχωματικό θρόμβο είναι ασυνήθης.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 873–875</p>"
+  },
+  {
+    "id": 970,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 37–40 — Αγγειοχειρουργική",
+    "question": "Ηλικιωμένος άνδρας εμφανίζει αιφνίδιο άλγος στην κοιλιά και λιποθυμία. Ποια είναι η πιθανότερη διάγνωση;",
+    "options": [
+      "Διαχωρισμός της θωρακικής αορτής",
+      "Ρήξη ανευρύσματος της κοιλιακής αορτής",
+      "Οξεία σκωληκοειδίτιδα",
+      "Νεφρολιθίαση",
+      "Οξεία χολοκυστίτιδα"
+    ],
+    "correctAnswer": 1,
+    "bookAnswerLetter": "Β",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">ℹ️ Σημείωση: η κάρτα είχε 2 επιλογές· συμπληρώθηκε σε 5 και η Α εξειδικεύτηκε στη θωρακική αορτή, όπου εντοπίζεται συνήθως ο διαχωρισμός.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Ρήξη ανευρύσματος της κοιλιακής αορτής</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η τριάδα της ρήξης ανευρύσματος της κοιλιακής αορτής είναι ο αιφνίδιος κοιλιακός ή οσφυϊκός πόνος, η υπόταση με λιποθυμία ή καταπληξία και η σφύζουσα κοιλιακή μάζα. Ο πόνος οφείλεται στη διάταση του οπισθοπεριτοναίου από το αιμάτωμα, που μπορεί να αντανακλά στη βουβωνική και στην έξω γεννητική χώρα, και η λιποθυμία στη μαζική απώλεια αίματος. Ο διαχωρισμός της αορτής εκδηλώνεται συνήθως με διαξιφιστικό πόνο στο θώρακα που αντανακλά στη ράχη, ενώ οι υπόλοιπες παθήσεις δεν προκαλούν τόσο αιφνίδια αιμοδυναμική κατάρρευση.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 873</p>"
+  },
+  {
+    "id": 971,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 37–40 — Αγγειοχειρουργική",
+    "question": "Η συνηθέστερη θέση ρήξης του ανευρύσματος της κοιλιακής αορτής είναι:",
+    "options": [
+      "Η ελεύθερη περιτοναϊκή κοιλότητα",
+      "Η κάτω κοίλη φλέβα",
+      "Το δωδεκαδάκτυλο",
+      "Ο οπισθοπεριτοναϊκός χώρος",
+      "Ο ελάσσων επιπλοϊκός θύλακος"
+    ],
+    "correctAnswer": 3,
+    "bookAnswerLetter": "Δ",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">η αρχική απάντηση της κάρτας ήταν Α· κρατήθηκε η νεότερη (Δ), που συμφωνεί με το ΑΠΘ.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Ο οπισθοπεριτοναϊκός χώρος</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Τα περισσότερα ανευρύσματα σπάνε στο οπίσθιο-αριστερό τοίχωμα προς τον οπισθοπεριτοναϊκό χώρο, όπου οι γύρω ιστοί περιορίζουν προσωρινά την αιμορραγία· γι&#x27; αυτό ορισμένοι ασθενείς επιζούν αρκετό χρόνο ώστε να φθάσουν στο νοσοκομείο, και η ρήξη μπορεί να «επιπωματιστεί». Η ρήξη στην ελεύθερη περιτοναϊκή κοιλότητα (από το πρόσθιο τοίχωμα) οδηγεί σε άμεση εξαφάνιση και θάνατο. Σπάνια το ανεύρυσμα διαβρώνει την κάτω κοίλη φλέβα (αορτοκαβαλικό συρίγγιο με καρδιακή ανεπάρκεια) ή το δωδεκαδάκτυλο (αορτοεντερικό συρίγγιο με αιμορραγία).</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 873</p>"
+  },
+  {
+    "id": 972,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 37–40 — Αγγειοχειρουργική",
+    "question": "Ηλικιωμένος ασθενής με αίσθημα ζάλης, αδυναμία, οξύ πόνο στην οσφύ και ταχυκαρδία, αιμοδυναμικά σταθερός. Ποιο είναι το επόμενο βήμα;",
+    "options": [
+      "Επείγουσα αξονική τομογραφία για αποκλεισμό ρήξης ανευρύσματος της κοιλιακής αορτής",
+      "Ενυδάτωση και παρακολούθηση στο σπίτι",
+      "Χορήγηση αναλγητικών για κωλικό νεφρού και επανεκτίμηση σε 48 ώρες",
+      "Ενδοσκόπηση του ανώτερου πεπτικού",
+      "Μαγνητική τομογραφία της οσφυϊκής μοίρας"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">ℹ️ Σημείωση: η κάρτα είχε 2 επιλογές· συμπληρώθηκε σε 5 και η εκφώνηση διευκρινίστηκε (αιμοδυναμικά σταθερός ασθενής), γιατί ο ασταθής ασθενής με γνωστό ανεύρυσμα οδηγείται απευθείας στο χειρουργείο.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Επείγουσα αξονική τομογραφία για αποκλεισμό ρήξης ανευρύσματος της κοιλιακής αορτής</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Οσφυϊκός πόνος με ζάλη και ταχυκαρδία σε ηλικιωμένο πρέπει να θεωρείται ρήξη ανευρύσματος της κοιλιακής αορτής μέχρι αποδείξεως του αντιθέτου· η πιο συχνή λανθασμένη διάγνωση είναι ο νεφρικός κωλικός. Σε αιμοδυναμικά σταθερό ασθενή η επείγουσα αξονική αγγειογραφία επιβεβαιώνει τη διάγνωση και καθορίζει αν η ανατομία επιτρέπει ενδαγγειακή αποκατάσταση. Κατά την αναμονή επιτρέπεται «ελεγχόμενη υπόταση», δηλαδή χορήγηση υγρών μόνο όσο χρειάζεται για να διατηρείται η συνείδηση, ώστε να μη διαταραχθεί ο προσωρινός επιπωματισμός.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 873–874</p>"
+  },
+  {
+    "id": 973,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 37–40 — Αγγειοχειρουργική",
+    "question": "Πότε ενδείκνυται η προγραμματισμένη χειρουργική θεραπεία των ανευρυσμάτων της κοιλιακής αορτής;",
+    "options": [
+      "Όταν η διάμετρος είναι >5 cm",
+      "Όταν η διάμετρος αυξάνεται >0,5 cm ανά έτος",
+      "Α + Β",
+      "Σε κάθε ανεύρυσμα ανεξάρτητα από τη διάμετρο",
+      "Μόνο όταν το ανεύρυσμα είναι συμπτωματικό"
+    ],
+    "correctAnswer": 2,
+    "bookAnswerLetter": "Γ",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">ℹ️ Σημείωση: η κάρτα είχε 3 επιλογές· προστέθηκαν οι Δ και Ε.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Α + Β</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το ΑΠΘ συστήνει προγραμματισμένη επέμβαση όταν η διάμετρος ξεπερνά τα 5 cm ή όταν το ανεύρυσμα μεγαλώνει &gt;0,5 cm τον χρόνο, γιατί πάνω από αυτά τα όρια ο κίνδυνος ρήξης υπερβαίνει τον κίνδυνο της επέμβασης. Τα συμπτωματικά ανευρύσματα (πόνος, ευαισθησία) χειρουργούνται επειγόντως, ανεξάρτητα από τη διάμετρο, γιατί θεωρούνται επαπειλούμενη ρήξη. Τα μικρά ασυμπτωματικά ανευρύσματα παρακολουθούνται με υπερηχογραφήματα, και η επέμβαση γίνεται είτε ανοικτά είτε ενδαγγειακά.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 875</p>"
+  },
+  {
+    "id": 974,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 37–40 — Αγγειοχειρουργική",
+    "question": "Το ανεύρυσμα της κοιλιακής αορτής αντιμετωπίζεται με προγραμματισμένη (εκλεκτική) επέμβαση όταν:",
+    "options": [
+      "Έχει συμβεί ρήξη",
+      "Η διάμετρός του είναι μεγαλύτερη από 5–5,5 cm ή έχει ταχύ ρυθμό αύξησης",
+      "Μόνο όταν δημιουργεί συμπτώματα πίεσης στα γειτονικά όργανα",
+      "Μόνο σε περίπτωση θρόμβωσης του σάκου",
+      "Μόνο αν η διάμετρός του ξεπεράσει τα 6,5 cm"
+    ],
+    "correctAnswer": 1,
+    "bookAnswerLetter": "Β",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">ℹ️ Σημείωση: το ΑΠΘ δίνει ως όριο τα 5 cm, ενώ οι διεθνείς οδηγίες τα 5,5 cm για τους άνδρες (5 cm για τις γυναίκες)· η επιλογή Β διατυπώθηκε «5–5,5 cm». Οι Γ, Δ και Ε συμπληρώθηκαν με το «μόνο», όπως ορίζει η εκφώνηση.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η διάμετρός του είναι μεγαλύτερη από 5–5,5 cm ή έχει ταχύ ρυθμό αύξησης</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η εκλεκτική επέμβαση στοχεύει στην πρόληψη της ρήξης, που έχει θνητότητα πάνω από 80% συνολικά. Επειδή η τάση του τοιχώματος αυξάνεται με την ακτίνα, ο ετήσιος κίνδυνος ρήξης γίνεται μεγαλύτερος από τον κίνδυνο της επέμβασης όταν η διάμετρος φθάσει τα 5–5,5 cm, ή όταν το ανεύρυσμα μεγαλώνει γρήγορα (&gt;0,5 cm σε 6 μήνες ή &gt;1 cm τον χρόνο). Η ρήξη αντιμετωπίζεται με επείγουσα, όχι εκλεκτική, επέμβαση, και η αναμονή μέχρι τα 6,5 cm θα εξέθετε τον ασθενή σε μεγάλο κίνδυνο.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 875 · Sabiston</p>"
+  },
+  {
+    "id": 975,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 37–40 — Αγγειοχειρουργική",
+    "question": "Το σύνδρομο Leriche χαρακτηρίζεται από;",
+    "options": [
+      "Την παρουσία αθηρωματικών πλακών στις καρωτίδες αμφοτερόπλευρα",
+      "Τη θρόμβωση των κοινών λαγονίων φλεβών",
+      "Την αθηρωματική απόφραξη του διχασμού της αορτής (αορτολαγόνια νόσο)",
+      "Τη θρόμβωση των επιπολής φλεβών του κάτω άκρου",
+      "Κανένα από τα παραπάνω"
+    ],
+    "correctAnswer": 2,
+    "bookAnswerLetter": "Γ",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">ℹ️ Σημείωση: ανοιχτή κάρτα με ενσωματωμένες επιλογές· μετατράπηκε σε ερώτηση 5 επιλογών.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Την αθηρωματική απόφραξη του διχασμού της αορτής (αορτολαγόνια νόσο)</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το σύνδρομο Leriche είναι η αθηροσκληρυντική απόφραξη της τελικής κοιλιακής αορτής και των κοινών λαγονίων αρτηριών. Η μειωμένη αιμάτωση και των δύο σκελών και της πυέλου προκαλεί την κλασική τριάδα: χωλότητα των γλουτών και των μηρών, στυτική δυσλειτουργία και ελαττωμένους ή απόντες μηριαίους σφυγμούς αμφοτερόπλευρα. Επειδή η απόφραξη αναπτύσσεται αργά, υπάρχει άφθονη παράπλευρη κυκλοφορία και η κρίσιμη ισχαιμία είναι ασυνήθης· η θεραπεία είναι αορτοδιμηριαία παράκαμψη ή ενδαγγειακή αποκατάσταση.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 871 · Sabiston</p>"
+  },
+  {
+    "id": 976,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 37–40 — Αγγειοχειρουργική",
+    "question": "Ποιο από τα επόμενα είναι σωστό για τη διαγνωστική προσέγγιση του διαχωρισμού της αορτής;",
+    "options": [
+      "Η διάγνωση τίθεται κυρίως απεικονιστικά",
+      "Η αξονική αγγειογραφία αποτελεί μέθοδο εκλογής",
+      "Η μαγνητική αγγειογραφία μπορεί να χρησιμοποιηθεί εναλλακτικά",
+      "Όλα τα προηγούμενα",
+      "Κανένα από τα προηγούμενα"
+    ],
+    "correctAnswer": 3,
+    "bookAnswerLetter": "Δ",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Όλα τα προηγούμενα</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Τα κλινικά και εργαστηριακά ευρήματα (διαξιφιστικός πόνος, διαφορά πίεσης μεταξύ των άνω άκρων, αυξημένα D-dimers) θέτουν την υποψία, αλλά η διάγνωση και η ταξινόμηση απαιτούν απεικόνιση που δείχνει τον αληθή και τον ψευδή αυλό και την πύλη εισόδου. Η αξονική αγγειογραφία είναι η μέθοδος εκλογής, γιατί είναι γρήγορη, διαθέσιμη και απεικονίζει όλη την αορτή και τους κλάδους της. Η μαγνητική αγγειογραφία είναι εξίσου ακριβής αλλά χρονοβόρα, και χρησιμοποιείται κυρίως σε σταθερούς ασθενείς ή στην παρακολούθηση· το διοισοφάγειο υπερηχογράφημα προτιμάται σε ασταθείς ασθενείς.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 876</p>"
+  },
+  {
+    "id": 977,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 37–40 — Αγγειοχειρουργική",
+    "question": "Ποιο από τα επόμενα είναι λάθος για τον διαχωρισμό της αορτής τύπου Β κατά Stanford;",
+    "options": [
+      "Επεκτείνεται περιφερικά της αριστερής υποκλειδίου αρτηρίας",
+      "Αφορά κυρίως άνδρες ασθενείς",
+      "Χωρίς θεραπεία συνδέεται με μεγάλα ποσοστά θνητότητας και νοσηρότητας",
+      "Εμφανίζεται συχνότερα σε ασθενείς με αρτηριακή υπέρταση",
+      "Αντιμετωπίζεται κατά κανόνα χειρουργικά"
+    ],
+    "correctAnswer": 4,
+    "bookAnswerLetter": "Ε",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Αντιμετωπίζεται κατά κανόνα χειρουργικά</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο διαχωρισμός τύπου Β ξεκινά περιφερικά της αριστερής υποκλειδίου και, όταν δεν έχει επιπλοκές, αντιμετωπίζεται συντηρητικά με αυστηρό έλεγχο της αρτηριακής πίεσης και της καρδιακής συχνότητας (β-αποκλειστές), για να μειωθεί η διατμητική τάση στο τοίχωμα. Η παρέμβαση, κυρίως ενδαγγειακή με ενδοπρόθεση, επιφυλάσσεται για τις επιπλοκές: ρήξη ή επαπειλούμενη ρήξη, ισχαιμία σπλάχνων ή άκρων, ανθεκτικό πόνο ή υπέρταση και ταχεία διάταση. Αντίθετα, ο τύπος Α, που αφορά την ανιούσα αορτή, χειρουργείται επειγόντως λόγω κινδύνου επιπωματισμού, ανεπάρκειας της αορτικής βαλβίδας και εμφράγματος.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 875–877</p>"
+  },
+  {
+    "id": 978,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 37–40 — Αγγειοχειρουργική",
+    "question": "Ποιο είναι το κύριο σύμπτωμα της χρόνιας εντερικής ισχαιμίας;",
+    "options": [
+      "Ο ανώδυνος ίκτερος",
+      "Το μεταγευματικό κοιλιακό άλγος με απώλεια βάρους",
+      "Το άλγος του δεξιού υποχονδρίου",
+      "Το θετικό σημείο McBurney",
+      "Το θετικό σημείο Giordano"
+    ],
+    "correctAnswer": 1,
+    "bookAnswerLetter": "Β",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Το μεταγευματικό κοιλιακό άλγος με απώλεια βάρους</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η χρόνια εντερική ισχαιμία οφείλεται συνήθως σε αθηροσκληρυντική στένωση τουλάχιστον δύο από τις τρεις σπλαχνικές αρτηρίες (κοιλιακή, άνω και κάτω μεσεντέρια). Μετά το γεύμα το έντερο χρειάζεται πολλαπλάσια αιμάτωση, που οι στενωμένες αρτηρίες δεν μπορούν να εξασφαλίσουν, οπότε 15–60 λεπτά μετά το φαγητό εμφανίζεται κοιλιακός πόνος, μια «εντερική στηθάγχη». Οι ασθενείς αποφεύγουν να τρώνε από φόβο για τον πόνο (σιτοφοβία) και χάνουν σημαντικό βάρος.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 879</p>"
+  },
+  {
+    "id": 979,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 37–40 — Αγγειοχειρουργική",
+    "question": "Η κύρια κλινική εκδήλωση της χρόνιας ισχαιμίας των σπλάχνων είναι:",
+    "options": [
+      "Ο πόνος μετά τα γεύματα",
+      "Η δυσφαγία",
+      "Το φύσημα στο επιγάστριο",
+      "Οι διαρροϊκές κενώσεις",
+      "Το σύνδρομο ευερέθιστου εντέρου"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Ο πόνος μετά τα γεύματα</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η χρόνια ισχαιμία των σπλάχνων χαρακτηρίζεται από την τριάδα: μεταγευματικός κοιλιακός πόνος, απώλεια βάρους και φόβος λήψης τροφής. Ο πόνος είναι η κύρια εκδήλωση και εμφανίζεται όταν οι αυξημένες μεταβολικές ανάγκες του εντέρου μετά το φαγητό ξεπερνούν τη μειωμένη αρτηριακή παροχή. Φύσημα στο επιγάστριο ακούγεται σε ορισμένους ασθενείς, αλλά δεν είναι ούτε ειδικό ούτε σταθερό, και η διάρροια ή η δυσαπορρόφηση είναι λιγότερο συχνές· η διάγνωση επιβεβαιώνεται με αξονική αγγειογραφία.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 879</p>"
+  },
+  {
+    "id": 980,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 37–40 — Αγγειοχειρουργική",
+    "question": "Για το σύνδρομο θωρακικής εξόδου (άνω θωρακικού στομίου) ισχύουν όλα τα παρακάτω ΕΚΤΟΣ από:",
+    "options": [
+      "Τα συμπτώματα εμφανίζονται συνήθως μεταξύ 2ης και 4ης δεκαετίας και οφείλονται σε συμπίεση των υποκλείδιων αγγείων και του βραχιονίου πλέγματος ανάμεσα στην κλείδα και την 1η πλευρά",
+      "Η αρτηριακή συμπίεση είναι η πιο συχνή κλινική εκδήλωση του συνδρόμου",
+      "Η φλεβική συμπίεση οδηγεί σε θρόμβωση της υποκλείδιας φλέβας, γνωστή ως σύνδρομο Paget-Schrötter",
+      "Στην κλινική εξέταση παρατηρείται διαφορά στον όγκο και την πίεση του κερκιδικού σφυγμού κατά τον χειρισμό Adson",
+      "Για τη διάγνωση διενεργείται triplex των αγγείων του άνω άκρου σε ουδέτερες και λειτουργικές θέσεις και, όταν ενδείκνυται, μαγνητική αγγειογραφία"
+    ],
+    "correctAnswer": 1,
+    "bookAnswerLetter": "Β",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η αρτηριακή συμπίεση είναι η πιο συχνή κλινική εκδήλωση του συνδρόμου</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η νευρογενής μορφή, από συμπίεση του βραχιονίου πλέγματος (κυρίως του κάτω κορμού, C8–T1), αποτελεί πάνω από το 90% των περιπτώσεων και εκδηλώνεται με πόνο, παραισθησίες στο ωλένιο χείλος και αδυναμία του χεριού. Η φλεβική μορφή (περίπου 3–5%) εκδηλώνεται με οίδημα και θρόμβωση της υποκλείδιας φλέβας μετά από έντονη χρήση του χεριού (σύνδρομο Paget-Schrötter), ενώ η αρτηριακή είναι η σπανιότερη (περίπου 1%) αλλά η πιο επικίνδυνη, γιατί μπορεί να προκαλέσει ανεύρυσμα και περιφερικές εμβολές. Ο χειρισμός Adson και το triplex σε λειτουργικές θέσεις βοηθούν στη διάγνωση.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 882</p>"
+  },
+  {
+    "id": 981,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 37–40 — Αγγειοχειρουργική",
+    "question": "Η χρόνια φλεβική ανεπάρκεια οφείλεται:",
+    "options": [
+      "Στους πρωτοπαθείς κιρσούς",
+      "Στην ανεπάρκεια των εν τω βάθει φλεβών",
+      "Στην απόφραξη των εν τω βάθει φλεβών",
+      "Σε συνδυασμό ανεπάρκειας και απόφραξης των εν τω βάθει φλεβών",
+      "Σε όλα τα προηγούμενα"
+    ],
+    "correctAnswer": 4,
+    "bookAnswerLetter": "Ε",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Σε όλα τα προηγούμενα</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η χρόνια φλεβική ανεπάρκεια είναι το αποτέλεσμα της φλεβικής υπέρτασης στα κάτω άκρα κατά την όρθια στάση, που μπορεί να προκύψει από ανεπάρκεια των βαλβίδων των επιπολής φλεβών (πρωτοπαθείς κιρσοί), των διατιτραινουσών ή των εν τω βάθει φλεβών, από απόφραξη των εν τω βάθει φλεβών μετά από θρόμβωση ή από συνδυασμό τους. Η αυξημένη πίεση μεταδίδεται στα τριχοειδή του δέρματος, προκαλεί διαφυγή υγρού, ερυθρών και ινωδογόνου, ενεργοποίηση των λευκών και φλεγμονή. Το αποτέλεσμα είναι οίδημα, μελάγχρωση από αιμοσιδηρίνη, λιποδερματοσκλήρωση και τελικά έλκος.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 889, 897 (ερ. 7)</p>"
+  },
+  {
+    "id": 982,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 37–40 — Αγγειοχειρουργική",
+    "question": "Το 4ο στάδιο της χρόνιας φλεβικής ανεπάρκειας (ταξινόμηση CEAP) περιλαμβάνει:",
+    "options": [
+      "Το οίδημα",
+      "Τη μελάγχρωση",
+      "Το ενεργό φλεβικό έλκος",
+      "Το επουλωμένο φλεβικό έλκος",
+      "Τις ευρυαγγείες"
+    ],
+    "correctAnswer": 1,
+    "bookAnswerLetter": "Β",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Τη μελάγχρωση</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η κλινική ταξινόμηση CEAP περιλαμβάνει: C0 χωρίς ορατά σημεία, C1 ευρυαγγείες ή δικτυωτές φλέβες, C2 κιρσούς, C3 οίδημα, C4 δερματικές αλλοιώσεις (μελάγχρωση, φλεβικό έκζεμα, λιποδερματοσκλήρωση), C5 επουλωμένο έλκος και C6 ενεργό έλκος. Η μελάγχρωση στο C4 οφείλεται στην εναπόθεση αιμοσιδηρίνης από τα ερυθρά που διαφεύγουν από τα τριχοειδή λόγω της φλεβικής υπέρτασης. Η εμφάνιση δερματικών αλλοιώσεων δηλώνει προχωρημένη νόσο με υψηλό κίνδυνο εξέλκωσης.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 890, 897 (ερ. 6)</p>"
+  },
+  {
+    "id": 983,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 37–40 — Αγγειοχειρουργική",
+    "question": "Το 6ο κλινικό στάδιο της χρόνιας φλεβικής ανεπάρκειας είναι:",
+    "options": [
+      "Το οίδημα του σκέλους",
+      "Το επουλωμένο άτονο έλκος",
+      "Η λιποδερματοσκλήρωση",
+      "Οι ευρυαγγείες",
+      "Το ενεργό άτονο έλκος"
+    ],
+    "correctAnswer": 4,
+    "bookAnswerLetter": "Ε",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Το ενεργό άτονο έλκος</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το στάδιο C6 της ταξινόμησης CEAP είναι το ενεργό φλεβικό έλκος, που εντοπίζεται τυπικά πάνω από το έσω σφυρό, όπου η πίεση των διατιτραινουσών φλεβών είναι μεγαλύτερη. Το επουλωμένο έλκος είναι το C5, η λιποδερματοσκλήρωση ανήκει στο C4, το οίδημα στο C3 και οι ευρυαγγείες στο C1. Η θεραπεία του έλκους στηρίζεται στη συμπίεση (ελαστική επίδεση), που αντιρροπεί τη φλεβική υπέρταση, και ακολουθεί η αντιμετώπιση της υποκείμενης ανεπάρκειας για να μειωθούν οι υποτροπές.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 890</p>"
+  },
+  {
+    "id": 984,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 37–40 — Αγγειοχειρουργική",
+    "question": "Η επίπτωση των πρωτοπαθών κιρσών στον γενικό πληθυσμό είναι:",
+    "options": [
+      "10%",
+      "20%",
+      "30%",
+      "40%",
+      "50%"
+    ],
+    "correctAnswer": 1,
+    "bookAnswerLetter": "Β",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">20%</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Σύμφωνα με το ΑΠΘ, οι πρωτοπαθείς κιρσοί είναι συχνή πάθηση που αφορά το 20% του πληθυσμού, με αναλογία ανδρών προς γυναίκες 1:4, κυρίως λόγω της εγκυμοσύνης και της ορμονικής επίδρασης στο φλεβικό τοίχωμα. Οφείλονται σε συγγενή αδυναμία του τοιχώματος και των βαλβίδων των επιπολής φλεβών, που επιδεινώνεται με την ορθοστασία, την παχυσαρκία και την ηλικία. Η απάντηση είναι αυτή της ερώτησης αυτοαξιολόγησης 8 του ΑΠΘ.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 890, 897 (ερ. 8)</p>"
+  },
+  {
+    "id": 985,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 37–40 — Αγγειοχειρουργική",
+    "question": "Ποιο από τα παρακάτω ΔΕΝ είναι σύμπτωμα των πρωτοπαθών φλεβικών κιρσών των κάτω άκρων;",
+    "options": [
+      "Η αιμωδία και η ψυχρότητα του πέλματος ή των δακτύλων",
+      "Η καυσαλγία των κνημών",
+      "Το οίδημα των κνημών",
+      "Η κνησμώδης δερματοπάθεια και οι δερματικές αλλοιώσεις των κνημών",
+      "Η δημιουργία έλκους στο έσω σφυρό"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η αιμωδία και η ψυχρότητα του πέλματος ή των δακτύλων</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Στους κιρσούς η αρτηριακή αιμάτωση είναι φυσιολογική, οπότε το άκρο είναι θερμό και δεν υπάρχουν αιμωδίες ή ψυχρότητα· αυτά τα ευρήματα παραπέμπουν σε αρτηριακή ισχαιμία ή σε νευροπάθεια. Η φλεβική στάση προκαλεί βάρος, κόπωση και καυσαλγία στις κνήμες, που επιδεινώνονται στο τέλος της ημέρας και στην ορθοστασία και ανακουφίζονται με την ανύψωση των σκελών. Με την πάροδο του χρόνου εμφανίζονται οίδημα, κνησμός, φλεβικό έκζεμα, μελάγχρωση και τελικά έλκος στο έσω σφυρό.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 890</p>"
+  },
+  {
+    "id": 986,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 37–40 — Αγγειοχειρουργική",
+    "question": "Ποιο από τα παρακάτω ΔΕΝ αποτελεί σύμπτωμα ή επιπλοκή της επιπολής φλεβικής ανεπάρκειας των κάτω άκρων (κιρσών);",
+    "options": [
+      "Η καυσαλγία και το οίδημα στο κάτω άκρο",
+      "Η έκπτωση της αισθητικότητας και η μείωση της κινητικότητας του ποδός",
+      "Η επιπολής θρομβοφλεβίτιδα",
+      "Η υπέρχρωση και οι αλλοιώσεις του δέρματος στο έσω σφυρό",
+      "Το άτονο έλκος"
+    ],
+    "correctAnswer": 1,
+    "bookAnswerLetter": "Β",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η έκπτωση της αισθητικότητας και η μείωση της κινητικότητας του ποδός</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η απώλεια αισθητικότητας και κινητικότητας σημαίνει ισχαιμία νεύρων και μυών, όπως στην οξεία αρτηριακή απόφραξη, ή νευρολογική βλάβη, και δεν προκαλείται από την επιπολής φλεβική ανεπάρκεια. Αντίθετα, η στάση στους διατεταμένους κιρσούς ευνοεί την επιπολής θρομβοφλεβίτιδα, και η χρόνια φλεβική υπέρταση οδηγεί σε οίδημα, καυσαλγία, μελάγχρωση και άτονο έλκος. Σπάνια ένας κιρσός μπορεί να σπάσει και να αιμορραγήσει.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 890</p>"
+  },
+  {
+    "id": 987,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 37–40 — Αγγειοχειρουργική",
+    "question": "Οι δευτεροπαθείς κιρσοί των κάτω άκρων οφείλονται σε:",
+    "options": [
+      "Ορθοστασία",
+      "Εγκυμοσύνη",
+      "Προηγηθείσα θρόμβωση των εν τω βάθει φλεβών",
+      "Κληρονομικότητα",
+      "Όλα τα παραπάνω"
+    ],
+    "correctAnswer": 2,
+    "bookAnswerLetter": "Γ",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Προηγηθείσα θρόμβωση των εν τω βάθει φλεβών</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Οι δευτεροπαθείς κιρσοί εμφανίζονται κατά κανόνα μετά από εν τω βάθει θρόμβωση: η απόφραξη ή η καταστροφή των βαλβίδων των εν τω βάθει φλεβών κατά την επανασηραγγοποίηση αναγκάζει το αίμα να επιστρέφει από τις επιπολής φλέβες, που διατείνονται ως παράπλευρη οδός. Η διάγνωση τίθεται από το ιστορικό, την κλινική εικόνα και το triplex, και η θεραπεία είναι κυρίως συντηρητική (ελαστική συμπίεση), γιατί η αφαίρεση των κιρσών θα στερούσε μια απαραίτητη οδό φλεβικής επαναφοράς. Η ορθοστασία, η εγκυμοσύνη και η κληρονομικότητα είναι παράγοντες των πρωτοπαθών κιρσών.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 890</p>"
+  },
+  {
+    "id": 988,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 37–40 — Αγγειοχειρουργική",
+    "question": "Ποιο από τα επόμενα είναι σωστό για την εν τω βάθει φλεβοθρόμβωση;",
+    "options": [
+      "Η φλεβική στάση, ο τραυματισμός του ενδοθηλίου και η υπερπηκτικότητα αποτελούν τα κύρια αίτια",
+      "Το οίδημα και το άλγος της γαστροκνημίας είναι συχνά κλινικά ευρήματα",
+      "Η διαφορική διάγνωση περιλαμβάνει τη ρήξη κύστης Baker, το αιμάτωμα και την οξεία λεμφαγγειίτιδα",
+      "Η φλεβική γάγγραινα είναι σχετικά σπάνια εκδήλωση παραμελημένης λαγονομηριαίας φλεβοθρόμβωσης",
+      "Όλα τα προηγούμενα"
+    ],
+    "correctAnswer": 4,
+    "bookAnswerLetter": "Ε",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Όλα τα προηγούμενα</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η τριάδα του Virchow (στάση, βλάβη του ενδοθηλίου, υπερπηκτικότητα) εξηγεί τον σχηματισμό του θρόμβου, συνήθως στους κόλπους των βαλβίδων των φλεβών της γαστροκνημίας. Η απόφραξη της φλεβικής επαναφοράς προκαλεί οίδημα και άλγος του σκέλους, εικόνα που μοιάζει με άλλες παθήσεις (ρήξη κύστης Baker, μυϊκό αιμάτωμα, κυτταρίτιδα), οπότε η διάγνωση πρέπει να επιβεβαιωθεί με triplex. Στη βαριά λαγονομηριαία θρόμβωση η φλεβική πίεση μπορεί να αυξηθεί τόσο, ώστε να διακοπεί και η αρτηριακή εισροή, με αποτέλεσμα κυανή επώδυνη φλεγμονή και σπάνια φλεβική γάγγραινα.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 890–891</p>"
+  },
+  {
+    "id": 989,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 37–40 — Αγγειοχειρουργική",
+    "question": "Ποιο από τα επόμενα είναι σωστό για την εν τω βάθει φλεβοθρόμβωση;",
+    "options": [
+      "Μπορεί να είναι αιτία ήπιου μετεγχειρητικού πυρετού",
+      "Τα αυξημένα επίπεδα D-dimers επιβεβαιώνουν τη διάγνωση χωρίς άλλη εξέταση",
+      "Η φλεβογραφία είναι σήμερα η διαγνωστική μέθοδος εκλογής",
+      "Η πνευμονική εμβολή συμβαίνει στο 80–90% όλων των περιπτώσεων φλεβοθρόμβωσης των κάτω άκρων",
+      "Η θεραπεία εκλογής είναι η φλεβική θρομβεκτομή με καθετήρα Fogarty"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Μπορεί να είναι αιτία ήπιου μετεγχειρητικού πυρετού</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο θρόμβος προκαλεί τοπική φλεγμονή του φλεβικού τοιχώματος, που μπορεί να εκδηλωθεί με χαμηλό πυρετό τις πρώτες μετεγχειρητικές ημέρες, γι&#x27; αυτό η φλεβοθρόμβωση συγκαταλέγεται στις αιτίες μετεγχειρητικού πυρετού. Τα D-dimers είναι ευαίσθητα αλλά όχι ειδικά, αφού αυξάνονται και μετά από χειρουργείο, φλεγμονή ή καρκίνο, οπότε η θετική τιμή δεν θέτει τη διάγνωση. Η εξέταση εκλογής είναι το triplex, όχι η φλεβογραφία, και η θεραπεία είναι η αντιπηκτική αγωγή· η κλινικά εμφανής πνευμονική εμβολή αφορά πολύ μικρότερο ποσοστό από το 80–90%.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 891–892</p>"
+  },
+  {
+    "id": 990,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 37–40 — Αγγειοχειρουργική",
+    "question": "Για την εν τω βάθει φλεβοθρόμβωση ισχύει ότι:",
+    "options": [
+      "Η αιτιολογία της εξηγείται από την τριάδα του Virchow",
+      "Η κύρια διαγνωστική εξέταση είναι η φλεβογραφία",
+      "Τα D-dimers είναι μειωμένα στην αρχική φάση",
+      "Η θεραπεία περιλαμβάνει πάντα θρομβόλυση",
+      "Η πνευμονική εμβολή είναι απώτερη επιπλοκή"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">ℹ️ Σημείωση: η επιλογή Δ της κάρτας («η θεραπεία περιλαμβάνει αρχικά ηπαρίνη ενδοφλέβια») αντικαταστάθηκε, γιατί μπορεί να θεωρηθεί σωστή (κλασική ηπαρίνη ή ηπαρίνες χαμηλού μοριακού βάρους) και θα έδινε δεύτερη σωστή απάντηση.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η αιτιολογία της εξηγείται από την τριάδα του Virchow</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η τριάδα του Virchow (φλεβική στάση, βλάβη του ενδοθηλίου και υπερπηκτικότητα) εξηγεί την παθογένεια της θρόμβωσης. Η διάγνωση γίνεται με triplex και τα D-dimers αυξάνονται από την αρχή, αφού παράγονται από τη διάσπαση του ινώδους του θρόμβου. Η θεραπεία βασίζεται στην αντιπηκτική αγωγή, ενώ η θρομβόλυση επιφυλάσσεται για επιλεγμένες περιπτώσεις, όπως η κυανή επώδυνη φλεγμονή. Η πνευμονική εμβολή είναι οξεία επιπλοκή, ενώ απώτερη επιπλοκή είναι το μεταθρομβωτικό σύνδρομο.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 890–892</p>"
+  },
+  {
+    "id": 991,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 37–40 — Αγγειοχειρουργική",
+    "question": "Κατά τον Virchow, η αιτιοπαθογένεια της φλεβικής θρόμβωσης σχετίζεται με ποιους τρεις παράγοντες;",
+    "options": [
+      "Τη φλεβική στάση, την υπερπηκτικότητα (αύξηση της πηκτικότητας του αίματος) και τον τραυματισμό του αγγείου",
+      "Τη φλεβική στάση, την παράταση των χρόνων πήξης και τον τραυματισμό του αγγείου",
+      "Το άλγος, την ερυθρότητα και την αύξηση της θερμοκρασίας του δέρματος",
+      "Την αγγειακή κάκωση, την ορθοστασία και την παράταση των χρόνων πήξης",
+      "Το εμπύρετο, την αφυδάτωση και την απώλεια βάρους"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">ℹ️ Σημείωση: η «αύξηση της γλοιότητας του αίματος» της κάρτας διατυπώθηκε ως υπερπηκτικότητα, που είναι ο ακριβής όρος της τριάδας.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Τη φλεβική στάση, την υπερπηκτικότητα (αύξηση της πηκτικότητας του αίματος) και τον τραυματισμό του αγγείου</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η στάση του αίματος (ακινητοποίηση, χειρουργείο, παράλυση) επιτρέπει την τοπική συγκέντρωση ενεργοποιημένων παραγόντων πήξης, η βλάβη του ενδοθηλίου (τραύμα, καθετήρες) εκθέτει υποενδοθηλιακό ιστικό παράγοντα και κολλαγόνο, και η υπερπηκτικότητα (καρκίνος, θρομβοφιλίες, αντισυλληπτικά, εγκυμοσύνη) ευνοεί τη θρόμβωση. Η παράταση των χρόνων πήξης σημαίνει τάση για αιμορραγία, το αντίθετο της θρόμβωσης. Τα σημεία της Γ είναι τα σημεία της φλεγμονής.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 890</p>"
+  },
+  {
+    "id": 992,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 37–40 — Αγγειοχειρουργική",
+    "question": "Η κυανή επώδυνη φλεγμονή (phlegmasia cerulea dolens):",
+    "options": [
+      "Είναι μορφή επιπολής θρομβοφλεβίτιδας σε έδαφος πρωτοπαθών κιρσών με σημαντική ανεπάρκεια της σαφηνομηριαίας συμβολής",
+      "Είναι σοβαρή επιπλοκή της χρόνιας αποφρακτικής αρτηριοπάθειας σταδίου ΙΙΙ–IV κατά Fontaine, με έντονο άλγος λόγω κρίσιμης ισχαιμίας",
+      "Είναι είδος μικτής γάγγραινας, όπου συνυπάρχουν χρόνια φλεβική θρόμβωση και οξεία αρτηριακή απόφραξη",
+      "Είναι βαριά μορφή φλεβοθρόμβωσης με απόφραξη του λαγονομηριαίου φλεβικού άξονα, που προκαλεί αιφνίδιο άλγος, οίδημα και κυάνωση στο πάσχον σκέλος",
+      "Είναι η κλινική εικόνα αιφνίδιου οιδήματος, κυάνωσης και έντονου άλγους στο σκέλος, ανεξαρτήτως αιτιολογίας"
+    ],
+    "correctAnswer": 3,
+    "bookAnswerLetter": "Δ",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Είναι βαριά μορφή φλεβοθρόμβωσης με απόφραξη του λαγονομηριαίου φλεβικού άξονα, που προκαλεί αιφνίδιο άλγος, οίδημα και κυάνωση στο πάσχον σκέλος</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Στην κυανή επώδυνη φλεγμονή θρομβώνεται ολόκληρος ο λαγονομηριαίος φλεβικός άξονας και οι παράπλευρες φλέβες, οπότε το αίμα δεν μπορεί να επιστρέψει. Η φλεβική πίεση και το οίδημα αυξάνονται τόσο ώστε συμπιέζουν τα τριχοειδή και μειώνουν την αρτηριακή εισροή, με αποτέλεσμα κυανωτικό, πολύ επώδυνο, οιδηματώδες σκέλος και κίνδυνο φλεβικής γάγγραινας και καταπληξίας από την απώλεια υγρού στο άκρο. Αντιμετωπίζεται επειγόντως με ανύψωση, ηπαρίνη και θρομβόλυση ή θρομβεκτομή. Η «λευκή επώδυνη φλεγμονή» είναι η προηγούμενη, λιγότερο σοβαρή φάση, με ωχρό οιδηματώδες σκέλος.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 891</p>"
+  },
+  {
+    "id": 993,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 37–40 — Αγγειοχειρουργική",
+    "question": "Τι ΔΕΝ περιλαμβάνεται στη διαφορική διάγνωση της εν τω βάθει φλεβικής θρόμβωσης;",
+    "options": [
+      "Η ρήξη κύστης Baker",
+      "Η μυϊκή θλάση",
+      "Το λεμφοίδημα",
+      "Η επιπολής φλεβική ανεπάρκεια",
+      "Η τοπική αλλεργική αντίδραση"
+    ],
+    "correctAnswer": 4,
+    "bookAnswerLetter": "Ε",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η τοπική αλλεργική αντίδραση</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η διαφορική διάγνωση περιλαμβάνει καταστάσεις που προκαλούν μονόπλευρο οίδημα και πόνο της κνήμης: ρήξη κύστης Baker (υγρό στη γαστροκνημία), μυϊκή θλάση ή αιμάτωμα, κυτταρίτιδα ή λεμφαγγειίτιδα, λεμφοίδημα και χρόνια φλεβική ανεπάρκεια. Επειδή η κλινική εξέταση έχει μικρή ακρίβεια, κάθε υποψία επιβεβαιώνεται με triplex. Η τοπική αλλεργική αντίδραση προκαλεί κνησμό και εντοπισμένο εξάνθημα και δεν μιμείται τη φλεβοθρόμβωση.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 891</p>"
+  },
+  {
+    "id": 994,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 37–40 — Αγγειοχειρουργική",
+    "question": "Τι είναι σωστό για τα D-dimers στη διάγνωση της εν τω βάθει φλεβοθρόμβωσης;",
+    "options": [
+      "Τα θετικά D-dimers (>500) αποτελούν απόλυτη ένδειξη φλεβοθρόμβωσης, ανεξάρτητα από το αποτέλεσμα του υπερηχογραφικού ελέγχου",
+      "Η αρνητική εξέταση D-dimers δεν αποκλείει τη φλεβοθρόμβωση των κάτω άκρων",
+      "Η αρνητική εξέταση D-dimers αποκλείει πρακτικά τη φλεβοθρόμβωση",
+      "Σε ασθενή με θετικά D-dimers και αμφοτερόπλευρο οίδημα των κάτω άκρων, η διάγνωση τίθεται χωρίς triplex",
+      "Όλα τα παραπάνω"
+    ],
+    "correctAnswer": 2,
+    "bookAnswerLetter": "Γ",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">ℹ️ Σημείωση: η αρνητική τιμή αποκλείει τη φλεβοθρόμβωση σε ασθενή με χαμηλή ή μέτρια κλινική πιθανότητα (π.χ. κριτήρια Wells)· σε υψηλή πιθανότητα γίνεται triplex ανεξάρτητα από τα D-dimers.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η αρνητική εξέταση D-dimers αποκλείει πρακτικά τη φλεβοθρόμβωση</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Τα D-dimers είναι προϊόντα διάσπασης του σταθεροποιημένου ινώδους, οπότε αυξάνονται σχεδόν πάντα όταν υπάρχει πρόσφατος θρόμβος· γι&#x27; αυτό η εξέταση έχει πολύ υψηλή ευαισθησία και αρνητική προγνωστική αξία, και σύμφωνα με το ΑΠΘ μια φυσιολογική τιμή πρακτικά αποκλείει τη διάγνωση. Αντίθετα, η ειδικότητα είναι μικρή, γιατί τα D-dimers αυξάνονται και σε χειρουργείο, τραύμα, καρκίνο, λοίμωξη, εγκυμοσύνη και στην ηλικία, οπότε θετικά αποτελέσματα δεν θέτουν τη διάγνωση. Η επιβεβαίωση γίνεται πάντα με triplex φλεβών.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 891</p>"
+  },
+  {
+    "id": 995,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 37–40 — Αγγειοχειρουργική",
+    "question": "Τι ΔΕΝ ισχύει για την εν τω βάθει φλεβοθρόμβωση;",
+    "options": [
+      "Η τριάδα του Virchow εξηγεί την παθογένειά της",
+      "Η μέθοδος εκλογής για τη διάγνωση είναι το triplex φλεβών",
+      "Μπορεί να επιπλακεί με πνευμονική εμβολή",
+      "Τα D-dimers είναι συνήθως φυσιολογικά",
+      "Απώτερη επιπλοκή είναι το μεταθρομβωτικό σύνδρομο"
+    ],
+    "correctAnswer": 3,
+    "bookAnswerLetter": "Δ",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">ℹ️ Σημείωση: ανοιχτή κάρτα· μετατράπηκε σε ερώτηση 5 επιλογών με βάση την απάντησή της («D-dimers φυσιολογικά»).</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Τα D-dimers είναι συνήθως φυσιολογικά</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Στην οξεία φλεβοθρόμβωση το ινώδες του θρόμβου διασπάται συνεχώς από το ινωδολυτικό σύστημα, οπότε τα D-dimers είναι σχεδόν πάντα αυξημένα· μια φυσιολογική τιμή μάλλον αποκλείει τη διάγνωση. Η τριάδα του Virchow εξηγεί την παθογένεια, το triplex είναι η εξέταση εκλογής, και οι κύριες επιπλοκές είναι η οξεία πνευμονική εμβολή και, μακροπρόθεσμα, το μεταθρομβωτικό σύνδρομο. Το τελευταίο οφείλεται στην καταστροφή των βαλβίδων κατά την επανασηραγγοποίηση της φλέβας.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 890–891</p>"
+  },
+  {
+    "id": 996,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 37–40 — Αγγειοχειρουργική",
+    "question": "Ποιο από τα παρακάτω ΔΕΝ ισχύει για την εν τω βάθει φλεβοθρόμβωση;",
+    "options": [
+      "Αυξάνει τον κίνδυνο πνευμονικής εμβολής",
+      "Μπορεί να εκδηλωθεί ως κυανή επώδυνη φλεγμονή",
+      "Μπορεί να προκαλέσει παράδοξη εμβολή",
+      "Η θεραπεία εκλογής είναι η χειρουργική",
+      "Απαιτεί αντιπηκτική αγωγή για μεγάλο χρονικό διάστημα"
+    ],
+    "correctAnswer": 3,
+    "bookAnswerLetter": "Δ",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η θεραπεία εκλογής είναι η χειρουργική</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η θεραπεία της φλεβοθρόμβωσης είναι η αντιπηκτική αγωγή (ηπαρίνες χαμηλού μοριακού βάρους, ανταγωνιστές της βιταμίνης Κ ή νεότερα από του στόματος αντιπηκτικά) για τουλάχιστον 3 μήνες, που σταματά την επέκταση του θρόμβου και επιτρέπει στο ινωδολυτικό σύστημα να τον διαλύσει. Η χειρουργική ή η καθετηριακή θρομβεκτομή επιφυλάσσεται για εξαιρετικές περιπτώσεις, όπως η κυανή επώδυνη φλεγμονή. Ο θρόμβος μπορεί να εμβολίσει στους πνεύμονες ή, μέσω ανοικτού ωοειδούς τρήματος, στη συστηματική κυκλοφορία (παράδοξη εμβολή).</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 891–892</p>"
+  },
+  {
+    "id": 997,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 37–40 — Αγγειοχειρουργική",
+    "question": "Για τη θεραπεία της εν τω βάθει φλεβοθρόμβωσης ισχύει ότι:",
+    "options": [
+      "Συνίσταται σε διπλή αντιαιμοπεταλιακή αγωγή (ασπιρίνη και κλοπιδογρέλη) για 3–6 μήνες",
+      "Έχει ως σκοπό τη μείωση της πιθανότητας επέκτασης του θρόμβου, πνευμονικής εμβολής και μεταθρομβωτικού συνδρόμου",
+      "Η θρομβόλυση είναι η θεραπεία εκλογής σε όλες τις περιπτώσεις",
+      "Περιλαμβάνει πάντα τη διά βίου χορήγηση ανταγωνιστών της βιταμίνης Κ από το στόμα",
+      "Τα νεότερα από του στόματος αντιπηκτικά δεν είναι ασφαλή για τη θεραπεία της"
+    ],
+    "correctAnswer": 1,
+    "bookAnswerLetter": "Β",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Έχει ως σκοπό τη μείωση της πιθανότητας επέκτασης του θρόμβου, πνευμονικής εμβολής και μεταθρομβωτικού συνδρόμου</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η αντιπηκτική αγωγή δεν διαλύει άμεσα τον θρόμβο, αλλά σταματά την επέκτασή του και τον σχηματισμό νέου, επιτρέποντας στο ενδογενές ινωδολυτικό σύστημα να τον αποδομήσει· έτσι μειώνεται ο κίνδυνος πνευμονικής εμβολής, υποτροπής και μεταθρομβωτικού συνδρόμου. Τα αντιαιμοπεταλιακά δρουν κυρίως στους αρτηριακούς θρόμβους, που είναι πλούσιοι σε αιμοπετάλια, και δεν αρκούν στη φλεβική θρόμβωση, όπου κυριαρχεί το ινώδες. Η διάρκεια είναι συνήθως 3–6 μήνες για προκλητή θρόμβωση και μεγαλύτερη για μη προκλητή ή επί καρκίνου, και τα νεότερα αντιπηκτικά είναι ασφαλής και αποτελεσματική επιλογή.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 891–892</p>"
+  },
+  {
+    "id": 998,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 37–40 — Αγγειοχειρουργική",
+    "question": "Επιπλοκές της εν τω βάθει φλεβοθρόμβωσης αποτελούν:",
+    "options": [
+      "Η πνευμονική εμβολή",
+      "Το μεταθρομβωτικό σύνδρομο",
+      "Οι πρωτοπαθείς κιρσοί",
+      "Α + Β",
+      "Κανένα από τα παραπάνω"
+    ],
+    "correctAnswer": 3,
+    "bookAnswerLetter": "Δ",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Α + Β</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η οξεία επιπλοκή είναι η πνευμονική εμβολή, όταν τμήμα του θρόμβου αποσπάται και ενσφηνώνεται στην πνευμονική κυκλοφορία· ο κίνδυνος είναι μεγαλύτερος στις κεντρικές (ιγνυακή και άνω) θρομβώσεις. Η απώτερη επιπλοκή είναι το μεταθρομβωτικό σύνδρομο, που προκύπτει από την καταστροφή των βαλβίδων και την υπολειμματική απόφραξη, με χρόνια φλεβική υπέρταση, οίδημα, μελάγχρωση και έλκη. Οι κιρσοί που εμφανίζονται μετά από θρόμβωση είναι δευτεροπαθείς· οι πρωτοπαθείς οφείλονται σε εγγενή αδυναμία του φλεβικού τοιχώματος.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 891–892</p>"
+  },
+  {
+    "id": 999,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 37–40 — Αγγειοχειρουργική",
+    "question": "Για την εν τω βάθει φλεβοθρόμβωση ισχύει ότι:",
+    "options": [
+      "Μπορεί να επιπλακεί με πνευμονική εμβολή",
+      "Οφείλεται, μεταξύ άλλων, σε φλεβική στάση",
+      "Απώτερη επιπλοκή της είναι το μεταθρομβωτικό σύνδρομο",
+      "Όλα τα παραπάνω",
+      "Κανένα από τα παραπάνω"
+    ],
+    "correctAnswer": 3,
+    "bookAnswerLetter": "Δ",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">ℹ️ Σημείωση: η εκφώνηση της κάρτας αναφερόταν μόνο σε επιπλοκές, ενώ η Β αφορά την αιτιολογία· διατυπώθηκε γενικότερα και προστέθηκε η Ε. Παραλείφθηκε η πανομοιότυπη κάρτα 1005· παραλείφθηκε επίσης η κάρτα 1003, πανομοιότυπη με την 1002.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Όλα τα παραπάνω</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η φλεβική στάση είναι ένα από τα τρία σκέλη της τριάδας του Virchow, μαζί με τη βλάβη του ενδοθηλίου και την υπερπηκτικότητα, και εξηγεί γιατί η θρόμβωση είναι συχνή μετά από ακινητοποίηση, μεγάλα χειρουργεία και μακρινά ταξίδια. Η πνευμονική εμβολή είναι η άμεση, δυνητικά θανατηφόρα επιπλοκή, ενώ το μεταθρομβωτικό σύνδρομο εμφανίζεται μήνες ή χρόνια αργότερα σε έως το ένα τρίτο των ασθενών. Η άμεση αντιπηκτική αγωγή και η ελαστική συμπίεση μειώνουν τον κίνδυνο και των δύο.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 890–892</p>"
+  },
+  {
+    "id": 1000,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 37–40 — Αγγειοχειρουργική",
+    "question": "Για την επιπολής θρομβοφλεβίτιδα ισχύει ότι:",
+    "options": [
+      "Είναι πάντα αθώα κλινική κατάσταση",
+      "Είναι συνηθισμένη επιπλοκή των φλεβικών κιρσών των κάτω άκρων",
+      "Η θεραπεία εκλογής είναι η θρομβόλυση",
+      "Δεν επιπλέκεται ποτέ από πνευμονική εμβολή",
+      "Κανένα από τα προηγούμενα"
+    ],
+    "correctAnswer": 1,
+    "bookAnswerLetter": "Β",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Είναι συνηθισμένη επιπλοκή των φλεβικών κιρσών των κάτω άκρων</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η στάση του αίματος στους διατεταμένους κιρσούς ευνοεί τη θρόμβωση των επιπολής φλεβών, που εκδηλώνεται ως ερυθρή, σκληρή, επώδυνη χορδή. Δεν είναι πάντα αθώα: όταν ο θρόμβος βρίσκεται κοντά στη σαφηνομηριαία συμβολή μπορεί να επεκταθεί στη μηριαία φλέβα και να προκαλέσει εν τω βάθει θρόμβωση και πνευμονική εμβολή, ενώ συχνά συνυπάρχει και αφανής εν τω βάθει θρόμβωση. Γι&#x27; αυτό γίνεται triplex, και η θεραπεία περιλαμβάνει αντιφλεγμονώδη, συμπίεση και, όταν η θρόμβωση είναι εκτεταμένη ή κοντά στη συμβολή, αντιπηκτική αγωγή· η θρομβόλυση δεν έχει θέση.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 890–891</p>"
+  },
+  {
+    "id": 1001,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 37–40 — Αγγειοχειρουργική",
+    "question": "Ποιο από τα επόμενα είναι σωστό;",
+    "options": [
+      "Η πνευμονική εμβολή μπορεί να αποκλειστεί με την απλή ακτινογραφία θώρακος",
+      "Τα αρνητικά D-dimers αποκλείουν πρακτικά την εν τω βάθει φλεβοθρόμβωση",
+      "Η νεοπλασία και η συγγενής ή επίκτητη θρομβοφιλία συνοδεύονται από αυξημένη πιθανότητα φλεβοθρόμβωσης ή πνευμονικής εμβολής",
+      "Α + Β + Γ",
+      "Β + Γ"
+    ],
+    "correctAnswer": 4,
+    "bookAnswerLetter": "Ε",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Β + Γ</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η ακτινογραφία θώρακος είναι συχνά φυσιολογική στην πνευμονική εμβολή και χρησιμεύει κυρίως για να αποκλείσει άλλες αιτίες δύσπνοιας· η διάγνωση τίθεται με αξονική αγγειογραφία πνευμόνων ή σπινθηρογράφημα αερισμού-αιμάτωσης. Τα φυσιολογικά D-dimers αποκλείουν πρακτικά τη θρόμβωση, λόγω της υψηλής ευαισθησίας τους, όταν η κλινική πιθανότητα δεν είναι υψηλή. Ο καρκίνος (μέσω παραγωγής ιστικού παράγοντα και βλεννών) και οι θρομβοφιλίες (π.χ. παράγοντας V Leiden, αντιφωσφολιπιδικό σύνδρομο) αυξάνουν σημαντικά τον κίνδυνο φλεβικής θρομβοεμβολής.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 891–892</p>"
+  },
+  {
+    "id": 1002,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 37–40 — Αγγειοχειρουργική",
+    "question": "Σε ασθενή με πνευμονική εμβολή, ποια είναι η απόλυτη ένδειξη τοποθέτησης φίλτρου στην κάτω κοίλη φλέβα;",
+    "options": [
+      "Η παχυσαρκία",
+      "Ο ελεύθερος θρόμβος στην κάτω κοίλη ή στη λαγόνια φλέβα",
+      "Η υποτροπή της εμβολής σε ασθενή που λαμβάνει επαρκή αντιπηκτική αγωγή",
+      "Η συνύπαρξη έλκους, τραύματος ή παραπληγίας",
+      "Το ιστορικό κιρσών των κάτω άκρων"
+    ],
+    "correctAnswer": 2,
+    "bookAnswerLetter": "Γ",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">ℹ️ Σημείωση: η κάρτα είχε 4 επιλογές· προστέθηκε η Ε. Απόλυτη ένδειξη είναι επίσης η αντένδειξη ή η επιπλοκή της αντιπηκτικής αγωγής, που δεν περιλαμβάνεται στις επιλογές.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η υποτροπή της εμβολής σε ασθενή που λαμβάνει επαρκή αντιπηκτική αγωγή</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το φίλτρο της κάτω κοίλης φλέβας συγκρατεί τα έμβολα που αποσπώνται από τις φλέβες των κάτω άκρων και της πυέλου, αλλά δεν θεραπεύει τη θρόμβωση και μακροπρόθεσμα αυξάνει τον κίνδυνο νέας φλεβοθρόμβωσης. Γι&#x27; αυτό χρησιμοποιείται μόνο όταν η αντιπηκτική αγωγή δεν μπορεί να προστατέψει τον ασθενή: όταν αντενδείκνυται (π.χ. ενεργός αιμορραγία, πρόσφατο νευροχειρουργείο), όταν προκαλεί σοβαρή επιπλοκή ή όταν, παρά τη σωστή χορήγησή της, η εμβολή υποτροπιάζει. Ο ελεύθερος θρόμβος και οι καταστάσεις υψηλού κινδύνου αποτελούν σχετικές ενδείξεις, και προτιμώνται τα αφαιρούμενα φίλτρα.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 892</p>"
+  },
+  {
+    "id": 1003,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 37–40 — Αγγειοχειρουργική",
+    "question": "Ποιο από τα επόμενα είναι λάθος σχετικά με το λεμφοίδημα;",
+    "options": [
+      "Είναι συχνή πάθηση, ιδιαίτερα στα κάτω άκρα",
+      "Διακρίνεται σε πρωτοπαθές και δευτεροπαθές",
+      "Χαρακτηρίζεται από συσσώρευση πρωτεϊνών μικρού μοριακού βάρους στον μεσοκυττάριο χώρο",
+      "Χαρακτηρίζεται από πρόσληψη υγρών λόγω της μεγάλης ωσμωτικής πίεσης στους ιστούς",
+      "Συνδέεται με φλεγμονή και ίνωση των ιστών μετά από διήθηση από ινοβλάστες"
+    ],
+    "correctAnswer": 2,
+    "bookAnswerLetter": "Γ",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">ℹ️ Σημείωση: παραλείφθηκε η πανομοιότυπη κάρτα 1010.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Χαρακτηρίζεται από συσσώρευση πρωτεϊνών μικρού μοριακού βάρους στον μεσοκυττάριο χώρο</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Τα λεμφαγγεία απομακρύνουν από τον διάμεσο χώρο κυρίως τις μεγάλου μοριακού βάρους πρωτεΐνες, που διαφεύγουν από τα τριχοειδή και δεν μπορούν να επαναρροφηθούν από τις φλέβες. Όταν η λεμφική παροχέτευση αποτύχει, οι πρωτεΐνες αυτές συσσωρεύονται, αυξάνουν την κολλοειδοωσμωτική πίεση του διάμεσου χώρου και έλκουν νερό, προκαλώντας οίδημα πλούσιο σε πρωτεΐνες. Η χρόνια παρουσία τους διεγείρει φλεγμονή, διήθηση από ινοβλάστες και ίνωση, γι&#x27; αυτό το λεμφοίδημα σκληραίνει και δεν βυθίζεται εύκολα με την πίεση.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 893, 897 (ερ. 9)</p>"
+  },
+  {
+    "id": 1004,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 37–40 — Αγγειοχειρουργική",
+    "question": "Ποια από τις επόμενες παθήσεις ΔΕΝ εντάσσεται στο πρωτοπαθές λεμφοίδημα;",
+    "options": [
+      "Το κληρονομικό οικογενές λεμφοίδημα (νόσος Milroy)",
+      "Το πρώιμο λεμφοίδημα της περιεφηβικής ηλικίας (νόσος Meige)",
+      "Το όψιμο λεμφοίδημα του ενήλικα άνω των 35 ετών",
+      "Το λεμφοίδημα από παρασίτωση (φιλαρίαση)",
+      "Κανένα από τα προηγούμενα"
+    ],
+    "correctAnswer": 3,
+    "bookAnswerLetter": "Δ",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Το λεμφοίδημα από παρασίτωση (φιλαρίαση)</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το πρωτοπαθές λεμφοίδημα οφείλεται σε συγγενή ανωμαλία (υποπλασία, απλασία ή υπερπλασία) των λεμφαγγείων και ταξινομείται ανάλογα με την ηλικία εμφάνισης: συγγενές ή κληρονομικό (νόσος Milroy, από τη γέννηση), πρώιμο (νόσος Meige, γύρω από την εφηβεία, η συχνότερη μορφή) και όψιμο (μετά τα 35 έτη). Η φιλαρίαση από Wuchereria bancrofti προκαλεί απόφραξη των λεμφαγγείων από τα παράσιτα και είναι η συχνότερη αιτία δευτεροπαθούς λεμφοιδήματος παγκοσμίως. Στις αναπτυγμένες χώρες το δευτεροπαθές λεμφοίδημα οφείλεται συνήθως σε λεμφαδενικό καθαρισμό και ακτινοβολία για καρκίνο.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 893, 897 (ερ. 10)</p>"
+  },
+  {
+    "id": 1005,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 37–40 — Αγγειοχειρουργική",
+    "question": "Στο φαινόμενο Raynaud τι ΔΕΝ περιλαμβάνεται στη θεραπεία;",
+    "options": [
+      "Η αποφυγή του ψύχους",
+      "Η διόρθωση του ψυχικού στρες (άγχους)",
+      "Η χορήγηση ηπαρίνης",
+      "Ο αποκλεισμός ή η συμπαθεκτομή του αυχενικού συμπαθητικού σε ανθεκτικές περιπτώσεις",
+      "Οι αναστολείς διαύλων ασβεστίου (π.χ. νιφεδιπίνη)"
+    ],
+    "correctAnswer": 2,
+    "bookAnswerLetter": "Γ",
+    "explanation": "<div class=\"diverge\" style=\"background:#fffbeb;border:1px solid #f59e0b;border-left:5px solid #f59e0b;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#92400e;font-size:1.0rem;margin-bottom:6px;\">⚖️ ΑΠΟΚΛΙΣΗ ΑΠΟΨΕΩΝ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">η αρχική απάντηση της κάρτας ήταν Δ, η νεότερη Γ. Το ΑΠΘ δεν περιγράφει τη θεραπεία· σύμφωνα με τα συγγράμματα, η αυχενοθωρακική συμπαθεκτομή (ή ο αποκλεισμός) χρησιμοποιείται σε σοβαρές, ανθεκτικές μορφές, ενώ η ηπαρίνη δεν έχει θέση, γιατί το φαινόμενο οφείλεται σε αγγειόσπασμο και όχι σε θρόμβωση. Η κάρτα είχε 4 επιλογές· προστέθηκε η Ε.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η χορήγηση ηπαρίνης</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το φαινόμενο Raynaud είναι επεισοδιακός σπασμός των δακτυλικών αρτηριών με τυπική τρίχρωμη αλλαγή του χρώματος (λευκό, μπλε, κόκκινο), που προκαλείται από το ψύχος ή το συναισθηματικό στρες μέσω υπερβολικής α-αδρενεργικής αγγειοσύσπασης. Η θεραπεία στοχεύει στον μηχανισμό: αποφυγή του ψύχους και του καπνίσματος, μείωση του στρες, αγγειοδιασταλτικά (αναστολείς διαύλων ασβεστίου, αναστολείς φωσφοδιεστεράσης, προστανοειδή) και σε βαριές περιπτώσεις συμπαθεκτομή. Η ηπαρίνη δεν χρησιμοποιείται, γιατί δεν υπάρχει θρόμβος να προληφθεί ή να διαλυθεί.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: Sabiston · Cameron</p>"
+  },
+  {
+    "id": 1006,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 37–40 — Αγγειοχειρουργική",
+    "question": "Σε ποια από τις παρακάτω καταστάσεις ΔΕΝ εφαρμόζεται χειρουργική αντιμετώπιση για την ίαση της αρτηριακής υπέρτασης;",
+    "options": [
+      "Στη στένωση της νεφρικής αρτηρίας",
+      "Στη στένωση της αορτικής βαλβίδας",
+      "Στο σύνδρομο Cushing",
+      "Στο σύνδρομο Conn",
+      "Κανένα από τα παραπάνω"
+    ],
+    "correctAnswer": 1,
+    "bookAnswerLetter": "Β",
+    "explanation": "<div class=\"diverge\" style=\"background:#fffbeb;border:1px solid #f59e0b;border-left:5px solid #f59e0b;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#92400e;font-size:1.0rem;margin-bottom:6px;\">⚖️ ΑΠΟΚΛΙΣΗ ΑΠΟΨΕΩΝ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">η αρχική απάντηση της κάρτας ήταν Ε· η νεότερη (Β) στηρίζεται σε παλαιά θέματα. Η επιλογή Β διευκρινίστηκε ως στένωση της αορτικής βαλβίδας, που δεν προκαλεί υπέρταση· αντίθετα, η στένωση του ισθμού της αορτής είναι χειρουργικά ιάσιμη αιτία δευτεροπαθούς υπέρτασης. Η 2050 αναφέρει ως μη χειρουργική αιτία την αμφοτερόπλευρη παρεγχυματική νεφρική νόσο.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Στη στένωση της αορτικής βαλβίδας</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Χειρουργικά ιάσιμες αιτίες υπέρτασης είναι εκείνες όπου μια εντοπισμένη βλάβη προκαλεί την υπέρταση μέσω ορμονικού μηχανισμού: η στένωση της νεφρικής αρτηρίας (ενεργοποίηση του συστήματος ρενίνης-αγγειοτενσίνης), το αδένωμα που παράγει αλδοστερόνη (σύνδρομο Conn), το σύνδρομο Cushing, το φαιοχρωμοκύτωμα και η στένωση του ισθμού της αορτής. Η στένωση της αορτικής βαλβίδας αυξάνει το μεταφορτίο της αριστερής κοιλίας, αλλά η συστηματική πίεση είναι συνήθως φυσιολογική ή χαμηλή, με μικρή διαφορική πίεση· η αντικατάσταση της βαλβίδας γίνεται για τη βαλβιδοπάθεια, όχι για υπέρταση.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 840–851, 880 · Sabiston</p>"
+  },
+  {
+    "id": 1007,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 37–40 — Αγγειοχειρουργική",
+    "question": "Πού καταφύεται ο μείζων ψοΐτης μυς;",
+    "options": [
+      "Στον μείζονα τροχαντήρα",
+      "Στον ελάσσονα τροχαντήρα (ως λαγονοψοΐτης)",
+      "Στο έσω χείλος της τραχείας γραμμής",
+      "Στην πρόσθια άνω λαγόνια άκανθα",
+      "Στο ηβικό φύμα"
+    ],
+    "correctAnswer": 1,
+    "bookAnswerLetter": "Β",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">ℹ️ Σημείωση: η κάρτα είχε 2 επιλογές· συμπληρώθηκε σε 5.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Στον ελάσσονα τροχαντήρα (ως λαγονοψοΐτης)</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μείζων ψοΐτης εκφύεται από τα σώματα και τις εγκάρσιες αποφύσεις των σπονδύλων Θ12–Ο5, ενώνεται με τον λαγόνιο μυ σε κοινό τένοντα (λαγονοψοΐτης) και καταφύεται στον ελάσσονα τροχαντήρα του μηριαίου. Είναι ο ισχυρότερος καμπτήρας του ισχίου. Η χειρουργική σημασία του είναι ότι φλεγμονές του οπισθοπεριτοναίου (σκωληκοειδίτιδα σε οπισθοτυφλική θέση, απόστημα του ψοΐτη) προκαλούν πόνο κατά την έκταση του ισχίου (σημείο του ψοΐτη) και ότι τα αποστήματα μπορούν να κατέβουν μέσα στο έλυτρό του μέχρι τη βουβωνική χώρα.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: Ανατομία (Gray)</p>"
+  },
+  {
+    "id": 1008,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 37–40 — Αγγειοχειρουργική",
+    "question": "Ποιο από τα παρακάτω γαστρεντερικά υγρά έχει την πλησιέστερη σύσταση ηλεκτρολυτών προς το πλάσμα;",
+    "options": [
+      "Το γαστρικό υγρό",
+      "Η χολή",
+      "Ο σίελος",
+      "Το υγρό του παχέος εντέρου (διαρροϊκές κενώσεις)",
+      "Το παγκρεατικό υγρό"
+    ],
+    "correctAnswer": 1,
+    "bookAnswerLetter": "Β",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">ℹ️ Σημείωση: ανοιχτή κάρτα· μετατράπηκε σε ερώτηση 5 επιλογών με βάση την απάντησή της (χολή). Το υγρό του λεπτού εντέρου (ειλεός) έχει επίσης σύσταση κοντά στο πλάσμα.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η χολή</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η χολή είναι περίπου ισότονη με το πλάσμα, με νάτριο περίπου 145 mEq/L, κάλιο 5 και χλώριο 100, μαζί με διττανθρακικά περίπου 40 mEq/L. Αντίθετα, το γαστρικό υγρό είναι πλούσιο σε υδρογόνο και χλώριο και φτωχό σε νάτριο, ο σίελος είναι υπότονος και πλούσιος σε κάλιο, και το παγκρεατικό υγρό έχει πολύ υψηλά διττανθρακικά (έως 115 mEq/L) με χαμηλό χλώριο. Γι&#x27; αυτό οι απώλειες χολής από παροχέτευση ή συρίγγιο αναπληρώνονται με διάλυμα Ringer&#x27;s γαλακτικό, ενώ οι γαστρικές απώλειες προκαλούν υποχλωραιμική μεταβολική αλκάλωση.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ (Κεφ. υγρών και ηλεκτρολυτών) · Sabiston</p>"
+  },
+  {
+    "id": 1009,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 37–40 — Αγγειοχειρουργική",
+    "question": "Άνδρας 25 ετών έχει πολλαπλά ενδοκοιλιακά τραύματα από πυροβόλο όπλο. Στη λαπαροτομία βρίσκονται πολλαπλές βλάβες του λεπτού και του παχέος εντέρου και μεγάλη αιμορραγία από το ήπαρ. Μετά την αποκατάσταση του εντέρου η κοιλιά κλείνει αφήνοντας γάζες στο τραυματισμένο ήπαρ. Μετά από 12 ώρες η κοιλιά είναι πολύ διατεταμένη και η ενδοκοιλιακή πίεση ξεπερνά τα 35 mmHg. Το άμεσο βήμα αντιμετώπισης είναι:",
+    "options": [
+      "Η χορήγηση λευκωματίνης μέσα στη διατεταμένη κοιλιά",
+      "Η χορήγηση διουρητικών",
+      "Ο περιορισμός των ενδοφλέβιων υγρών",
+      "Η διάνοιξη της τομής της λαπαροτομίας για αποσυμπίεση της κοιλιάς",
+      "Η δημιουργία αρτηριοφλεβικής επικοινωνίας για αιμοκάθαρση"
+    ],
+    "correctAnswer": 3,
+    "bookAnswerLetter": "Δ",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η διάνοιξη της τομής της λαπαροτομίας για αποσυμπίεση της κοιλιάς</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ενδοκοιλιακή πίεση &gt;20 mmHg με νέα οργανική δυσλειτουργία ορίζει το σύνδρομο κοιλιακού διαμερίσματος· σε πίεση &gt;35 mmHg η αυξημένη πίεση συμπιέζει την κάτω κοίλη φλέβα και τις νεφρικές φλέβες, μειώνει τη φλεβική επαναφορά και την καρδιακή παροχή, ανυψώνει το διάφραγμα και προκαλεί ολιγουρία και αναπνευστική ανεπάρκεια. Η μόνη αποτελεσματική θεραπεία είναι η άμεση χειρουργική αποσυμπίεση, με ανοικτή κοιλία και προσωρινή κάλυψη (π.χ. σύστημα αρνητικής πίεσης). Τα διουρητικά και ο περιορισμός των υγρών δεν δρουν αρκετά γρήγορα και μπορεί να επιδεινώσουν την υποάρδευση.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 55</p>"
+  },
+  {
+    "id": 1010,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 37–40 — Αγγειοχειρουργική",
+    "question": "Ασθενής πρόκειται να υποβληθεί σε προγραμματισμένη αποκατάσταση βουβωνοκήλης. Στον προεγχειρητικό έλεγχο διαπιστώνεται ότι είχε υποστεί έμφραγμα του μυοκαρδίου, άγνωστου χρόνου, χωρίς να το γνωρίζει. Η αρτηριακή πίεση είναι 140/85 mmHg και δεν έχει ενοχλήματα. Πώς θα τον αντιμετωπίσετε;",
+    "options": [
+      "Θα προχωρήσουμε στην επέμβαση όπως έχει προγραμματιστεί, αφού είναι ασυμπτωματικός",
+      "Θα αναβάλουμε την προγραμματισμένη επέμβαση και θα ζητήσουμε καρδιολογική εκτίμηση (υπερηχοκαρδιογράφημα, έλεγχο ισχαιμίας) πριν από την απόφαση",
+      "Θα χειρουργήσουμε επειγόντως, πριν αυξηθεί ο καρδιακός κίνδυνος",
+      "Θα ματαιώσουμε οριστικά κάθε μελλοντική επέμβαση",
+      "Θα χορηγήσουμε μόνο αντιυπερτασική αγωγή και θα χειρουργήσουμε την επομένη"
+    ],
+    "correctAnswer": 1,
+    "bookAnswerLetter": "Β",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">η κάρτα δεν είχε απάντηση· μετατράπηκε σε ερώτηση 5 επιλογών με βάση τις αρχές προεγχειρητικής εκτίμησης. Η επιλογή στηρίζεται στις κατευθυντήριες οδηγίες, όχι σε συγκεκριμένη σελίδα του ΑΠΘ, και πρέπει να ελεγχθεί.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Θα αναβάλουμε την προγραμματισμένη επέμβαση και θα ζητήσουμε καρδιολογική εκτίμηση (υπερηχοκαρδιογράφημα, έλεγχο ισχαιμίας) πριν από την απόφαση</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το πρόσφατο έμφραγμα (τις τελευταίες 30–60 ημέρες) είναι από τους ισχυρότερους παράγοντες περιεγχειρητικού καρδιακού κινδύνου, γιατί το στρες της επέμβασης αυξάνει τις ανάγκες του μυοκαρδίου σε οξυγόνο και ευνοεί νέα ισχαιμία ή αρρυθμία. Όταν ο χρόνος του εμφράγματος είναι άγνωστος και η επέμβαση δεν είναι επείγουσα, η σωστή στάση είναι η αναβολή και η καρδιολογική εκτίμηση της λειτουργίας της αριστερής κοιλίας και της παρουσίας ενεργού ισχαιμίας. Οι προγραμματισμένες επεμβάσεις συνιστάται να αναβάλλονται τουλάχιστον 60 ημέρες μετά από έμφραγμα, ενώ μια μη επιπλεγμένη βουβωνοκήλη μπορεί με ασφάλεια να περιμένει.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 33–35 · Sabiston</p>"
+  },
+  {
+    "id": 1011,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 37–40 — Αγγειοχειρουργική",
+    "question": "Ποιο από τα παρακάτω ΔΕΝ ανήκει στη σημειολογία της απόφραξης της άνω κοίλης φλέβας;",
+    "options": [
+      "Το οίδημα του προσώπου και του τραχήλου",
+      "Η διάταση των σφαγίτιδων φλεβών",
+      "Η κατάργηση του σφαγιτιδικού σφυγμού",
+      "Η περιομφαλική διάταση φλεβών «δίκην κεφαλής μέδουσας»",
+      "Το θωρακικό επίφλεβο"
+    ],
+    "correctAnswer": 3,
+    "bookAnswerLetter": "Δ",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">η κάρτα δεν είχε απάντηση και η εκφώνηση ήταν ελλιπής· συμπληρώθηκε με την άνω κοίλη φλέβα. Η απάντηση Δ στηρίζεται στην παθοφυσιολογία· αντίστοιχη ερώτηση υπάρχει στην 4004 (Q692) με διαφορετική διατύπωση, και πρέπει να ελεγχθεί.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η περιομφαλική διάταση φλεβών «δίκην κεφαλής μέδουσας»</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η απόφραξη της άνω κοίλης φλέβας (συνήθως από καρκίνο του πνεύμονα ή λέμφωμα του μεσοθωρακίου) αυξάνει τη φλεβική πίεση στο κεφάλι, στον τράχηλο και στα άνω άκρα: εμφανίζονται οίδημα και κυάνωση του προσώπου, διατεταμένες σφαγίτιδες χωρίς σφύξεις (γιατί η στήλη αίματος δεν επικοινωνεί πια ελεύθερα με τον δεξιό κόλπο) και διατεταμένες φλέβες στο πρόσθιο θωρακικό τοίχωμα, που παροχετεύουν προς την κάτω κοίλη. Η «κεφαλή μέδουσας» γύρω από τον ομφαλό αντανακλά πυλαία υπέρταση, με επανασηραγγοποίηση των παραομφαλικών φλεβών, και δεν είναι τυπικό σημείο της απόφραξης της άνω κοίλης.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ (Κεφ. 37–40) · 4004 Q692</p>"
+  },
+  {
+    "id": 1012,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 37–40 — Αγγειοχειρουργική",
+    "question": "Τι υποψιάζεστε σε ασθενή με πόνο στο επιγάστριο και αναγωγές κατά την κατάκλιση;",
+    "options": [
+      "Οξεία χολοκυστίτιδα",
+      "Διαφραγματοκήλη του οισοφαγικού τρήματος με γαστροοισοφαγική παλινδρόμηση",
+      "Οξεία παγκρεατίτιδα",
+      "Νεφρολιθίαση",
+      "Οξεία σκωληκοειδίτιδα"
+    ],
+    "correctAnswer": 1,
+    "bookAnswerLetter": "Β",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">ανοιχτή κάρτα· μετατράπηκε σε ερώτηση 5 επιλογών. Η κάρτα αναφέρει αρχικά «οισοφαγίτιδα» και μετά από διασταύρωση «διαφραγματοκήλη»· η επιλογή Β περιλαμβάνει και τα δύο.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Διαφραγματοκήλη του οισοφαγικού τρήματος με γαστροοισοφαγική παλινδρόμηση</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η διαφραγματοκήλη του οισοφαγικού τρήματος μετακινεί τη γαστροοισοφαγική συμβολή πάνω από το διάφραγμα, οπότε χάνεται η εξωτερική πίεση των σκελών του διαφράγματος και η οξεία γωνία του His, που μαζί με τον κάτω οισοφαγικό σφιγκτήρα αποτελούν τον αντιπαλινδρομικό φραγμό. Στην κατάκλιση η βαρύτητα δεν βοηθά πια την κένωση του οισοφάγου, οπότε το γαστρικό περιεχόμενο παλινδρομεί και προκαλεί αναγωγές, καύσο και επιγαστρικό ή οπισθοστερνικό πόνο από οισοφαγίτιδα. Η χολοκυστίτιδα, η παγκρεατίτιδα και ο κωλικός του νεφρού δεν προκαλούν χαρακτηριστικά αναγωγές που εξαρτώνται από τη θέση.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 469–471</p>"
   }
 ];
