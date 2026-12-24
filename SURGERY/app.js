@@ -172,7 +172,9 @@
       Array.from(chMap.values()).sort((a, b) => a.id - b.id).forEach(ch => {
         const opt = document.createElement('option');
         opt.value = ch.id;
-        opt.textContent = `Κεφάλαιο ${ch.id}: ${ch.title} (${ch.count} Ερωτήσεις)`;
+        opt.textContent = /^Κεφ\./.test(ch.title)
+          ? `${ch.title} (${ch.count} Ερωτήσεις)`
+          : `Κεφάλαιο ${ch.id}: ${ch.title} (${ch.count} Ερωτήσεις)`;
         chapterSelect.appendChild(opt);
       });
     } else if (currentBank === 'bank_4004') {
