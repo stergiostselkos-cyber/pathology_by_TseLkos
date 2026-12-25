@@ -1121,6 +1121,43 @@
             return h;
         }
 
+        // === 1-CLICK APPROVAL CONFIG (Firebase Realtime DB + Web3Forms) ===
+        const FIREBASE_DB_URL = ''; // Π.χ. 'https://your-project-default-rtdb.europe-west1.firebasedatabase.app'
+        const WEB3FORMS_KEY = '';   // Π.χ. 'xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx'
+
+        // Handle 1-click Admin Approval Link (?approve=REQ_ID&key=SECRET)
+        (async function handleAdminApproval() {
+            const params = new URLSearchParams(window.location.search);
+            const appId = params.get('approve');
+            const appKey = params.get('key');
+            if (!appId || !appKey || !FIREBASE_DB_URL) return;
+
+            const base = FIREBASE_DB_URL.replace(/\/+$/, '');
+            try {
+                const res = await fetch(`${base}/requests/${encodeURIComponent(appId)}.json`);
+                const data = await res.json();
+                if (data && data.secret === appKey) {
+                    await fetch(`${base}/requests/${encodeURIComponent(appId)}.json`, {
+                        method: 'PATCH',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({ approved: true, approvedAt: Date.now() })
+                    });
+                    document.body.innerHTML = `
+                        <div style="min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;font-family:Inter,sans-serif;">
+                            <div style="max-width:480px;width:100%;background:#fff;border-radius:24px;padding:34px;text-align:center;box-shadow:0 24px 60px rgba(0,0,0,0.18);border:3px solid #10b981;">
+                                <div style="font-size:3rem;margin-bottom:10px;">✅</div>
+                                <h2 style="font-size:1.4rem;font-weight:900;color:#065f46;margin-bottom:8px;">Εγκρίθηκε η Είσοδος!</h2>
+                                <p style="font-size:1rem;color:#334155;font-weight:600;line-height:1.6;">
+                                    Ο/Η <strong>${(data.name || 'Φοιτητής').replace(/</g, '&lt;')}</strong> μπήκε αυτόματα στην πλατφόρμα.<br>Μπορείς να κλείσεις αυτό το παράθυρο.
+                                </p>
+                            </div>
+                        </div>`;
+                }
+            } catch (e) {
+                console.error('Approval error:', e);
+            }
+        })();
+
         // If user already unlocked within the last 14 days, let them straight in; or if VIP approval link (?vip=...) is valid
         const TWO_WEEKS_MS = 14 * 24 * 60 * 60 * 1000;
         const VIP_HASH = 0xbdf3c93a;
@@ -1418,7 +1455,18 @@
             }
         }
 
-        function submitPactAndEnter() {
+        let pollTimer = null;
+
+        function randomToken(len) {
+            const chars = 'ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz23456789';
+            let out = '';
+            const arr = new Uint8Array(len);
+            crypto.getRandomValues(arr);
+            for (let i = 0; i < len; i++) out += chars[arr[i] % chars.length];
+            return out;
+        }
+
+        async function submitPactAndEnter() {
             const nameVal = (document.getElementById('pactName').value || '').trim();
             const errEl = document.getElementById('pactError');
             if (!nameVal) {
@@ -1435,6 +1483,68 @@
 
             const now = new Date();
             const dtStr = now.toLocaleDateString('el-GR') + ' ' + now.toLocaleTimeString('el-GR', { hour: '2-digit', minute: '2-digit' });
+            const pendingBox = document.getElementById('pactPendingBox');
+
+            // If Firebase + Web3Forms are configured: silent email + 1-click auto-unlock!
+            if (FIREBASE_DB_URL && WEB3FORMS_KEY) {
+                const reqId = 'req_' + Date.now() + '_' + randomToken(6);
+                const secret = randomToken(16);
+                const base = FIREBASE_DB_URL.replace(/\/+$/, '');
+                const baseUrl = window.location.origin + window.location.pathname;
+                const approveLink = `${baseUrl}?approve=${encodeURIComponent(reqId)}&key=${encodeURIComponent(secret)}`;
+
+                try {
+                    await fetch(`${base}/requests/${reqId}.json`, {
+                        method: 'PUT',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({ name: nameVal, dt: dtStr, approved: false, secret })
+                    });
+
+                    await fetch('https://api.web3forms.com/submit', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({
+                            access_key: WEB3FORMS_KEY,
+                            subject: `📜 Αίτημα Εισόδου Παθολογίας — ${nameVal}`,
+                            from_name: nameVal,
+                            message:
+                                `Ονοματεπώνυμο: ${nameVal}\n` +
+                                `Ημερομηνία & Ώρα: ${dtStr}\n\n` +
+                                `Υπέγραψε το Συμφωνητικό Τιμής (δωρεάν ιατρικές πράξεις & Πλαστικοί).\n\n` +
+                                `👉 ΠΑΤΗΣΕ ΑΥΤΟ ΤΟ LINK ΓΙΑ ΑΥΤΟΜΑΤΗ ΕΓΚΡΙΣΗ (1-ΚΛΙΚ):\n${approveLink}`
+                        })
+                    });
+
+                    if (pendingBox) {
+                        pendingBox.style.display = 'block';
+                        pendingBox.innerHTML = '⏳ <strong>Το αίτημά σου στάλθηκε στον Στέργιο!</strong><br>Μόλις πατήσει έγκριση, η σελίδα θα ανοίξει <strong>αυτόματα</strong> μπροστά σου…';
+                    }
+
+                    // Poll every 3 seconds for 1-click approval
+                    if (pollTimer) clearInterval(pollTimer);
+                    pollTimer = setInterval(async () => {
+                        try {
+                            const r = await fetch(`${base}/requests/${reqId}.json`);
+                            const d = await r.json();
+                            if (d && d.approved === true) {
+                                clearInterval(pollTimer);
+                                localStorage.setItem('pathologia_access_granted', '888888');
+                                localStorage.setItem('pathologia_access_ts', String(Date.now()));
+                                if (pendingBox) {
+                                    pendingBox.innerHTML = '🎉 <strong>Εγκρίθηκες!</strong> Καλώς ήρθες στην πλατφόρμα…';
+                                }
+                                launchConfetti();
+                                setTimeout(() => { window.location.href = 'index.html'; }, 1200);
+                            }
+                        } catch (e) {}
+                    }, 3000);
+                    return;
+                } catch (e) {
+                    console.error('Auto-approval request failed, falling back to Gmail:', e);
+                }
+            }
+
+            // Fallback: Open Gmail compose directly
             const subject = encodeURIComponent('Συμφωνητικό Τιμής Μελλοντικού Γιατρού — ' + nameVal);
             const body = encodeURIComponent(
                 'Ονοματεπώνυμο: ' + nameVal + '\n' +
@@ -1442,13 +1552,8 @@
                 'Δηλώνω υπεύθυνα ότι όταν με το καλό γίνω καλός/ή γιατρός, θα παρέχω στον Στέργιο όλες τις ιατρικές πράξεις ΔΩΡΕΑΝ και θα φροντίσω να τον προσέχουν οι καλύτεροι Πλαστικοί Χειρουργοί!\n\n' +
                 '(Υπογεγραμμένο ψηφιακά από την είσοδο της Παθολογίας)'
             );
-
-            // Open Gmail compose directly (instead of default mail client like Outlook)
             const gmailUrl = 'https://mail.google.com/mail/?view=cm&fs=1&to=' + encodeURIComponent('stergiostselkos@gmail.com') + '&su=' + subject + '&body=' + body;
             window.open(gmailUrl, '_blank', 'noopener');
-
-            // Do NOT unlock yet! Show pending confirmation until admin approves via link/code
-            const pendingBox = document.getElementById('pactPendingBox');
             if (pendingBox) pendingBox.style.display = 'block';
         }
 
