@@ -1122,8 +1122,8 @@
         }
 
         // === 1-CLICK APPROVAL CONFIG (Firebase Realtime DB + Web3Forms) ===
-        const FIREBASE_DB_URL = ''; // Π.χ. 'https://your-project-default-rtdb.europe-west1.firebasedatabase.app'
-        const WEB3FORMS_KEY = '';   // Π.χ. 'xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx'
+        const FIREBASE_DB_URL = 'https://pathology-tselkos-default-rtdb.firebaseio.com';
+        const WEB3FORMS_KEY = '879a8208-1220-462f-8018-e2052d3d005b';
 
         // Handle 1-click Admin Approval Link (?approve=REQ_ID&key=SECRET)
         (async function handleAdminApproval() {
@@ -1490,7 +1490,9 @@
                 const reqId = 'req_' + Date.now() + '_' + randomToken(6);
                 const secret = randomToken(16);
                 const base = FIREBASE_DB_URL.replace(/\/+$/, '');
-                const baseUrl = window.location.origin + window.location.pathname;
+                const baseUrl = (window.location.protocol === 'http:' || window.location.protocol === 'https:')
+                    ? (window.location.origin + window.location.pathname)
+                    : 'https://stergiostselkos-cyber.github.io/pathology_by_TseLkos/crash.html';
                 const approveLink = `${baseUrl}?approve=${encodeURIComponent(reqId)}&key=${encodeURIComponent(secret)}`;
 
                 try {
