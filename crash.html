@@ -1084,9 +1084,20 @@
 
                     <div id="pactError" style="color:#dc2626; font-size:0.85rem; font-weight:800; margin-bottom:10px; display:none;"></div>
 
+                    <div id="pactPendingBox" style="display:none; background:#ecfdf5; border:2px solid #10b981; border-radius:14px; padding:14px 16px; margin-bottom:14px; color:#065f46; font-size:0.9rem; font-weight:700; line-height:1.55;">
+                        ⏳ <strong>Το αίτημά σου ετοιμάστηκε!</strong> Πάτα <strong>«Αποστολή»</strong> στο Gmail που άνοιξε.<br>
+                        Μόλις λάβω το email με το συμφωνητικό σου, θα σου απαντήσω με το <strong>Link / Κωδικό Έγκρισης</strong> για να μπεις!
+                    </div>
+
+                    <div style="background:#f8fafc; border:1.5px solid #cbd5e1; border-radius:12px; padding:12px 14px; margin-bottom:14px; display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+                        <span style="font-size:0.82rem; font-weight:800; color:#334155;">🔑 Έχεις Κωδικό Έγκρισης από το email;</span>
+                        <input class="pact-input" id="vipCodeInput" type="text" placeholder="Κωδικός έγκρισης..." style="flex:1; min-width:150px; padding:8px 12px; font-size:0.88rem;">
+                        <button class="pact-btn" type="button" onclick="checkVipCode()" style="padding:9px 18px; font-size:0.88rem;">Είσοδος</button>
+                    </div>
+
                     <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap;">
                         <button class="pact-btn ghost" type="button" onclick="showPactPage(2)">← Πίσω</button>
-                        <button class="pact-btn green" type="button" onclick="submitPactAndEnter()">✉️ Αποστολή στο Email &amp; Είσοδος</button>
+                        <button class="pact-btn green" type="button" onclick="submitPactAndEnter()">✉️ Αποστολή Αιτήματος στο Gmail</button>
                     </div>
 
                     <div class="email-footer-note">
@@ -1110,9 +1121,17 @@
             return h;
         }
 
-        // If user already unlocked within the last 14 days, let them straight in; otherwise require re-entry/re-signing
+        // If user already unlocked within the last 14 days, let them straight in; or if VIP approval link (?vip=...) is valid
         const TWO_WEEKS_MS = 14 * 24 * 60 * 60 * 1000;
+        const VIP_HASH = 0xbdf3c93a;
         (function checkExistingAccess() {
+            const urlVip = new URLSearchParams(window.location.search).get('vip');
+            if (urlVip && fnv1a(urlVip.trim().toUpperCase()) === VIP_HASH) {
+                localStorage.setItem('pathologia_access_granted', '888888');
+                localStorage.setItem('pathologia_access_ts', String(Date.now()));
+                window.location.replace('index.html');
+                return;
+            }
             const saved = localStorage.getItem('pathologia_access_granted');
             const ts = parseInt(localStorage.getItem('pathologia_access_ts') || '0', 10);
             if (saved && ts && (Date.now() - ts <= TWO_WEEKS_MS) && fnv1a(saved) === TARGET_HASH) {
@@ -1428,13 +1447,26 @@
             const gmailUrl = 'https://mail.google.com/mail/?view=cm&fs=1&to=' + encodeURIComponent('stergiostselkos@gmail.com') + '&su=' + subject + '&body=' + body;
             window.open(gmailUrl, '_blank', 'noopener');
 
-            // Grant access for 14 days & redirect to index.html
-            localStorage.setItem('pathologia_access_granted', '888888');
-            localStorage.setItem('pathologia_access_ts', String(Date.now()));
-            launchConfetti();
-            setTimeout(() => {
-                window.location.href = 'index.html';
-            }, 1400);
+            // Do NOT unlock yet! Show pending confirmation until admin approves via link/code
+            const pendingBox = document.getElementById('pactPendingBox');
+            if (pendingBox) pendingBox.style.display = 'block';
+        }
+
+        function checkVipCode() {
+            const codeVal = (document.getElementById('vipCodeInput').value || '').trim().toUpperCase();
+            const errEl = document.getElementById('pactError');
+            if (codeVal && fnv1a(codeVal) === VIP_HASH) {
+                errEl.style.display = 'none';
+                localStorage.setItem('pathologia_access_granted', '888888');
+                localStorage.setItem('pathologia_access_ts', String(Date.now()));
+                launchConfetti();
+                setTimeout(() => {
+                    window.location.href = 'index.html';
+                }, 1100);
+            } else {
+                errEl.style.display = 'block';
+                errEl.textContent = '⚠️ Λάθος κωδικός έγκρισης. Στείλε πρώτα το συμφωνητικό στο Gmail για να λάβεις έγκριση!';
+            }
         }
     </script>
 </body>
