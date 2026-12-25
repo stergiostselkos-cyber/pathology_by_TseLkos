@@ -1502,9 +1502,12 @@
                         body: JSON.stringify({ name: nameVal, dt: dtStr, approved: false, secret })
                     });
 
-                    await fetch('https://api.web3forms.com/submit', {
+                    const wfRes = await fetch('https://api.web3forms.com/submit', {
                         method: 'POST',
-                        headers: { 'Content-Type': 'application/json' },
+                        headers: {
+                            'Content-Type': 'application/json',
+                            'Accept': 'application/json'
+                        },
                         body: JSON.stringify({
                             access_key: WEB3FORMS_KEY,
                             subject: `📜 Αίτημα Εισόδου Παθολογίας — ${nameVal}`,
@@ -1516,6 +1519,10 @@
                                 `👉 ΠΑΤΗΣΕ ΑΥΤΟ ΤΟ LINK ΓΙΑ ΑΥΤΟΜΑΤΗ ΕΓΚΡΙΣΗ (1-ΚΛΙΚ):\n${approveLink}`
                         })
                     });
+                    const wfJson = await wfRes.json();
+                    if (!wfRes.ok || !wfJson.success) {
+                        throw new Error(wfJson.message || 'Web3Forms error');
+                    }
 
                     if (pendingBox) {
                         pendingBox.style.display = 'block';
