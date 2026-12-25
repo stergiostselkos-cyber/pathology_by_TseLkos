@@ -21598,5 +21598,5605 @@ const surgery3000Questions = [
     "correctAnswer": 2,
     "bookAnswerLetter": "Γ",
     "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Λοίμωξη από μεταφορά σηπτικού υλικού από εξωπεριτοναϊκές θέσεις</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο σχηματισμός των περιτοναϊκών συμφύσεων δεν οφείλεται σε λοίμωξη από μεταφορά σηπτικού υλικού από εξωπεριτοναϊκές θέσεις.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: κάθε κάκωση του μεσοθηλίου του περιτοναίου → εξίδρωση πλούσια σε ινωδογόνο → σχηματισμός ινικής ανάμεσα στις επιφάνειες. Φυσιολογικά, το ινωδολυτικό σύστημα του μεσοθηλίου (ενεργοποιητής του πλασμινογόνου) διαλύει την ινική σε 3–5 ημέρες. Όταν η ινωδόλυση καταστέλλεται, η ινική οργανώνεται από ινοβλάστες και αγγεία → μόνιμες ινώδεις συμφύσεις.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η ινωδόλυση καταστέλλεται από την ισχαιμία (Α, απολινώσεις, ράμματα υπό τάση), τον μηχανικό τραυματισμό (Β, ξήρανση, τριβή με γάζες), την ενδοπεριτοναϊκή λοίμωξη (Δ, περιτονίτιδα) και τα ξένα σώματα (Ε, ταλκ από γάντια, ράμματα, γάζες).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Γι&#x27; αυτό οι καλές χειρουργικές τεχνικές (ήπιος χειρισμός των ιστών, υγρές επιφάνειες, λαπαροσκόπηση, αποφυγή ξένων σωμάτων) μειώνουν τις συμφύσεις.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: Συγγράμματα (Schwartz, ESGAR) · ΑΠΘ Κεφ. 24</p>"
+  },
+  {
+    "id": 1351,
+    "chapterId": 18,
+    "chapterTitle": "Κεφ. 21 — Παθήσεις οισοφάγου και διαφράγματος",
+    "question": "Ο διάχυτος οισοφαγικός σπασμός χαρακτηρίζεται από:",
+    "options": [
+      "Δυσφαγία και οπισθοστερνικό άλγος",
+      "Γαστροοισοφαγική παλινδρόμηση",
+      "Συνεχή συμπτώματα",
+      "Απώλεια βάρους",
+      "Μέτρια αυξημένο κίνδυνο καρκινώματος του οισοφάγου"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Δυσφαγία και οπισθοστερνικό άλγος</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο διάχυτος οισοφαγικός σπασμός χαρακτηρίζεται από δυσφαγία και οπισθοστερνικό άλγος, που εμφανίζονται κατά διαστήματα.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: οι ανασταλτικοί νευρώνες του μυεντερικού πλέγματος (μονοξείδιο του αζώτου) δεν λειτουργούν σωστά → στο λείο μυϊκό τμήμα του οισοφάγου η κατάποση προκαλεί ταυτόχρονες (μη προωθητικές) συσπάσεις αντί για περισταλτικό κύμα → η τροφή δεν προωθείται (δυσφαγία) και οι ισχυρές συσπάσεις δίνουν πόνο που μοιάζει με στηθάγχη. Στο βαριούχο γεύμα δίνει εικόνα «εκπωματιστήρα» (τιρμπουσόν).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Τα συμπτώματα είναι διαλείποντα και όχι συνεχή (Γ). Η απώλεια βάρους (Δ) είναι ασυνήθης, η παλινδρόμηση (Β) δεν είναι χαρακτηριστικό του, και ο κίνδυνος καρκίνου (Ε) δεν αυξάνεται.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 21 · συγγράμματα</p>"
+  },
+  {
+    "id": 1352,
+    "chapterId": 18,
+    "chapterTitle": "Κεφ. 21 — Παθήσεις οισοφάγου και διαφράγματος",
+    "question": "Ποια είναι η χειρουργική προσπέλαση για ριζική εκτομή καρκινώματος καρδιοοισοφαγικής συμβολής:",
+    "options": [
+      "Μέση υπερομφάλιος",
+      "Δεξιά θωρακοτομή",
+      "Μέση υπερομφάλιος και αριστερά θωρακοτομή",
+      "Μέση υπερομφάλιος και δεξιά θωρακοτομή",
+      "Αριστερά Kocher"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div class=\"diverge\" style=\"background:#fffbeb;border:1px solid #f59e0b;border-left:5px solid #f59e0b;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#92400e;font-size:1.0rem;margin-bottom:6px;\">⚖️ ΑΠΟΚΛΙΣΗ ΑΠΟΨΕΩΝ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Παλαιότερα κλειδιά δίνουν τη λαπαροτομία με αριστερή θωρακοτομή (Γ). Το ΑΠΘ αντιμετωπίζει τους όγκους Siewert Ι–ΙΙ ως όγκους του οισοφάγου, για τους οποίους η συνήθης ριζική επέμβαση είναι η Ivor Lewis (Δ).</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Μέση υπερομφάλιος και δεξιά θωρακοτομή</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Για ριζική εκτομή καρκινώματος της καρδιοοισοφαγικής συμβολής, σήμερα προτιμάται η οισοφαγεκτομή κατά Ivor Lewis: άνω μέση λαπαροτομία και δεξιά θωρακοτομή, με ενδοθωρακική αναστόμωση.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός της επιλογής: κατά την ταξινόμηση Siewert, οι όγκοι τύπου Ι και ΙΙ αντιμετωπίζονται ως όγκοι του οισοφάγου → χρειάζεται εκτομή του κάτω οισοφάγου με επαρκές κεντρικό όριο και λεμφαδενικός καθαρισμός στην κοιλιά και στο μεσοθωράκιο → η κοιλιακή φάση κινητοποιεί τον στόμαχο (γαστρικός σωλήνας) και η δεξιά θωρακοτομή δίνει πλήρη πρόσβαση στον θωρακικό οισοφάγο, αφού εκεί δεν παρεμβάλλεται η αορτή.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η αριστερή θωρακοκοιλιακή προσπέλαση (Γ) ήταν η κλασική παλαιότερη απάντηση· δίνει καλή έκθεση της καρδίας, αλλά περιορισμένο κεντρικό όριο λόγω του αορτικού τόξου. Οι όγκοι τύπου ΙΙΙ αντιμετωπίζονται ως όγκοι του στομάχου, μόνο από την κοιλιά (Α), με διευρυμένη ολική γαστρεκτομή.</p><div class=\"research\" style=\"background:#f5f3ff;border:1px solid #a78bfa;border-left:5px solid #7c3aed;border-radius:12px;padding:10px 14px;margin-top:10px;\"><div style=\"font-weight:800;color:#5b21b6;font-size:0.95rem;margin-bottom:4px;\">🔎 ΕΡΕΥΝΑ ΣΕ ΙΑΤΡΙΚΕΣ ΒΑΣΕΙΣ ΚΑΙ ΒΙΒΛΙΟΘΗΚΕΣ</div><p style=\"margin:0 0 6px 0;line-height:1.5;text-align:justify;font-size:11pt;color:#1e293b;\">Το ΑΠΘ (σ. 465–467) κατατάσσει τους όγκους Siewert Ι και ΙΙ στους όγκους του οισοφάγου και περιγράφει ως κύριες διαθωρακικές επεμβάσεις την Ivor Lewis και την McKeown. Οι οδηγίες της ESMO (European Society for Medical Oncology, 2022) αντιμετωπίζουν επίσης τους όγκους της συμβολής με διαθωρακική οισοφαγεκτομή μετά από νεοεπικουρική θεραπεία. Η αριστερή θωρακοκοιλιακή προσπέλαση παραμένει αποδεκτή εναλλακτική, γι&#x27; αυτό η Γ δεν είναι λάθος ιστορικά.</p><ul style=\"margin:0;padding-left:18px;font-size:10pt;\"><li><a href=\"https://pubmed.ncbi.nlm.nih.gov/35914638/\" target=\"_blank\" rel=\"noopener\">Obermannová και συν. Oesophageal cancer: ESMO Clinical Practice Guideline. Ann Oncol 2022</a></li></ul></div><div class=\"apth-cit\" style=\"background:#f8fafc;border:1px solid #cbd5e1;border-left:5px solid #64748b;border-radius:12px;padding:10px 14px;margin-top:10px;\"><div style=\"font-weight:800;color:#334155;font-size:0.95rem;margin-bottom:4px;\">📜 ΠΑΡΑΘΕΣΗ ΑΠΟ ΤΟ ΑΠΘ</div><p style=\"margin:0 0 4px 0;line-height:1.45;text-align:justify;font-size:10pt;color:#334155;font-style:italic;\">ΑΠΘ σ. 465: «Από τα νεοπλάσματα αυτά τα τύπου Ι και ΙΙ (...) τύπου ΙΙΙ θεωρούνται νεοπλάσματα στομάχου και ως τέτοια αντιμετωπίζονται.»</p></div><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 464–467 · οδηγίες ESMO 2022</p>"
+  },
+  {
+    "id": 1353,
+    "chapterId": 18,
+    "chapterTitle": "Κεφ. 21 — Παθήσεις οισοφάγου και διαφράγματος",
+    "question": "Η εγχείρηση κατά Heller ενδείκνυται σε:",
+    "options": [
+      "Έλκος δωδεκαδακτύλου",
+      "Συγγενές μεγάκολο",
+      "Σύνδρομο Mallory – Weiss",
+      "Συγγενή πυλωρική στένωση",
+      "Αχαλασία οισοφάγου"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Αχαλασία οισοφάγου</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η επέμβαση κατά Heller (καρδιομυοτομή) ενδείκνυται στην αχαλασία του οισοφάγου.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: στην αχαλασία καταστρέφονται οι ανασταλτικοί νευρώνες του μυεντερικού πλέγματος → ο κατώτερος οισοφαγικός σφιγκτήρας δεν χαλαρώνει στην κατάποση και η περίσταλση χάνεται → λειτουργική απόφραξη. Η επιμήκης διατομή των μυϊκών ινών του σφιγκτήρα (περίπου 6 cm στον οισοφάγο και 2–3 cm στον στόμαχο), με διατήρηση του βλεννογόνου, καταργεί την αντίσταση. Συνήθως συνδυάζεται με μερική θολοπτύχωση (Dor ή Toupet) για να μη δημιουργηθεί παλινδρόμηση.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η συγγενής πυλωρική στένωση (Δ) αντιμετωπίζεται με πυλωρομυοτομή κατά Ramstedt, το συγγενές μεγάκολο (Β) με εκτομή του αγαγγλιακού τμήματος, και το σύνδρομο Mallory–Weiss (Γ) κυρίως συντηρητικά ή ενδοσκοπικά.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 21</p>"
+  },
+  {
+    "id": 1354,
+    "chapterId": 18,
+    "chapterTitle": "Κεφ. 21 — Παθήσεις οισοφάγου και διαφράγματος",
+    "question": "Η ρήξη του οισοφάγου γίνεται ευκολότερα επειδή:",
+    "options": [
+      "Έχει λεπτό τοίχωμα",
+      "Στερείται ορογόνου",
+      "Συμβάλλει η αρνητική ενδοθωρακική πίεση",
+      "Ο μυϊκός χιτώνας είναι λεπτός",
+      "Είναι η πρώτη μοίρα του πεπτικού σωλήνα"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Στερείται ορογόνου</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο οισοφάγος σπάει (και διαφεύγει μετά από ραφή) ευκολότερα επειδή στερείται ορογόνου χιτώνα.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: ο ορογόνος, σε άλλα τμήματα του πεπτικού, είναι μια ισχυρή στοιβάδα που συγκρατεί το τοίχωμα και σφραγίζει γρήγορα μικρές βλάβες με ινική. Ο οισοφάγος έχει μόνο χαλαρό συνδετικό ιστό (έξω χιτώνα) → το τοίχωμα αντέχει λιγότερο στην απότομη αύξηση της πίεσης (έμετος) → και μια διάτρηση επεκτείνεται ελεύθερα στο μεσοθωράκιο. Επιπλέον, οι επιμήκεις μυϊκές ίνες του δεν συγκρατούν καλά τα ράμματα.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η αρνητική ενδοθωρακική πίεση (Γ) δεν προκαλεί τη ρήξη, αλλά διευκολύνει τη διασπορά του γαστρικού περιεχομένου στο μεσοθωράκιο μετά από αυτήν.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 21 · συγγράμματα</p>"
+  },
+  {
+    "id": 1355,
+    "chapterId": 18,
+    "chapterTitle": "Κεφ. 21 — Παθήσεις οισοφάγου και διαφράγματος",
+    "question": "Στη χάλαση του διαφράγματος το ημιδιάφραγμα βρίσκεται σε:",
+    "options": [
+      "Φυσιολογική θέση",
+      "Χαμηλή θέση",
+      "Υψηλή θέση",
+      "Ενδιάμεση θέση",
+      "Μικτή θέση"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Υψηλή θέση</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Στη χάλαση του διαφράγματος το ημιδιάφραγμα βρίσκεται σε υψηλή θέση.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: στη χάλαση (eventratio) ο μυϊκός ιστός του ημιδιαφράγματος είναι υποπλαστικός ή αντικαθίσταται από ινώδη ιστό, ή το φρενικό νεύρο έχει παραλύσει → το ημιδιάφραγμα γίνεται λεπτή, χαλαρή μεμβράνη → η θετική ενδοκοιλιακή πίεση και η αρνητική ενδοθωρακική το σπρώχνουν προς τα πάνω. Στην ακτινοσκόπηση μπορεί να κινείται παράδοξα (σημείο Hitzenberger, ανυψώνεται στην εισπνοή).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η διαφορά από τη διαφραγματοκήλη είναι ότι το διάφραγμα είναι συνεχές, χωρίς έλλειμμα. Η χάλαση είναι συχνότερη αριστερά και συχνά είναι ασυμπτωματική.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 21 · συγγράμματα</p>"
+  },
+  {
+    "id": 1356,
+    "chapterId": 18,
+    "chapterTitle": "Κεφ. 21 — Παθήσεις οισοφάγου και διαφράγματος",
+    "question": "Το 50% των όγκων του οισοφάγου εντοπίζεται στο:",
+    "options": [
+      "Άνω τριτημόριο αυτού",
+      "Μέσο τριτημόριο",
+      "Κάτω τριτημόριο",
+      "Στην καρδιοοισοφαγική γωνία",
+      "Άνω- μέσο τριτημόριο"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Μέσο τριτημόριο</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Περίπου το 50% των όγκων του οισοφάγου εντοπίζεται στο μέσο τριτημόριο.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: το πλακώδες καρκίνωμα, που αποτελεί παγκοσμίως τη μεγάλη πλειονότητα των όγκων του οισοφάγου, οφείλεται σε καρκινογόνα που περνούν από τον αυλό (αλκοόλ, καπνός, νιτροζαμίνες, θερμά ροφήματα) → η έκθεση είναι μεγαλύτερη στα στενώματα και στο μεσαίο θωρακικό τμήμα (στην περιοχή του αορτικού τόξου και του αριστερού βρόγχου) → εκεί αναπτύσσεται συχνότερα. Κλασικά: άνω τριτημόριο 15–20%, μέσο 50%, κάτω 30–35%.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Στον δυτικό κόσμο η εικόνα αλλάζει: το αδενοκαρκίνωμα, που αναπτύσσεται σε έδαφος οισοφάγου Barrett, εντοπίζεται στο κάτω τριτημόριο και στη συμβολή (Γ, Δ) και είναι πλέον συχνότερο από το πλακώδες.</p><div class=\"apth-cit\" style=\"background:#f8fafc;border:1px solid #cbd5e1;border-left:5px solid #64748b;border-radius:12px;padding:10px 14px;margin-top:10px;\"><div style=\"font-weight:800;color:#334155;font-size:0.95rem;margin-bottom:4px;\">📜 ΠΑΡΑΘΕΣΗ ΑΠΟ ΤΟ ΑΠΘ</div><p style=\"margin:0 0 4px 0;line-height:1.45;text-align:justify;font-size:10pt;color:#334155;font-style:italic;\">ΑΠΘ σ. 464: «Λόγω της αιτιολογικής συσχέτισης με παλινδρόμηση, το αδενοκαρκίνωμα στην (...) που εντοπίζεται κυρίως στον μέσο και ανώτερο θωρακικό οισοφάγο.»</p></div><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 464 · συγγράμματα</p>"
+  },
+  {
+    "id": 1357,
+    "chapterId": 18,
+    "chapterTitle": "Κεφ. 21 — Παθήσεις οισοφάγου και διαφράγματος",
+    "question": "Ποια από τις παρακάτω μεθόδους εμφανίζει τη μεγαλύτερη ευαισθησία στην ανίχνευση της γαστροοισοφαγικής παλινδρόμησης:",
+    "options": [
+      "Το βαριούχο γεύμα",
+      "Η οισοφαγοσκόπηση",
+      "Η 24ωρη καταγραφή του pH του οισοφάγου",
+      "Η μανομετρία",
+      "Κανένα από τα παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η 24ωρη καταγραφή του pH του οισοφάγου</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Τη μεγαλύτερη ευαισθησία στην ανίχνευση της γαστροοισοφαγικής παλινδρόμησης έχει η 24ωρη καταγραφή του pH του οισοφάγου (ευαισθησία περίπου 90%).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η παλινδρόμηση είναι λειτουργική διαταραχή που συμβαίνει κατά επεισόδια. Ένας αισθητήρας 5 cm πάνω από τον κατώτερο οισοφαγικό σφιγκτήρα καταγράφει κάθε πτώση του pH κάτω από 4 → μετριέται ο συνολικός χρόνος έκθεσης στο οξύ (φυσιολογικό κάτω από 4–5%) και η σχέση των επεισοδίων με τα συμπτώματα (βαθμολογία DeMeester). Ο συνδυασμός με μέτρηση εμπέδησης ανιχνεύει και τη μη όξινη παλινδρόμηση.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η ενδοσκόπηση (Β) δείχνει τις επιπλοκές (οισοφαγίτιδα, Barrett), αλλά είναι φυσιολογική σε πάνω από τους μισούς ασθενείς. Το βαριούχο γεύμα (Α) δείχνει τη διαφραγματοκήλη, και η μανομετρία (Δ) τη λειτουργία του σφιγκτήρα και της περίσταλσης πριν από τη θολοπτύχωση.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 21 · συγγράμματα</p>"
+  },
+  {
+    "id": 1358,
+    "chapterId": 18,
+    "chapterTitle": "Κεφ. 21 — Παθήσεις οισοφάγου και διαφράγματος",
+    "question": "Τα εκκολπώματα του Zenker είναι:",
+    "options": [
+      "Εκκολπώματα του κόλου",
+      "Φαρυγγοοισοφαγικό εκκόλπωμα",
+      "Δωδεκαδακτυλικό εκκόλπωμα",
+      "Εκκόλπωμα οισοφάγου εξ έλξεως",
+      "Κανένα από τα παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Φαρυγγοοισοφαγικό εκκόλπωμα</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το εκκόλπωμα του Zenker είναι φαρυγγοοισοφαγικό εκκόλπωμα.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: ο κρικοφαρυγγικός μυς (ανώτερος οισοφαγικός σφιγκτήρας) δεν χαλαρώνει σωστά στην κατάποση → αυξάνεται η πίεση στον υποφάρυγγα → ο βλεννογόνος και ο υποβλεννογόνιος προβάλλουν από το ασθενές σημείο του οπίσθιου τοιχώματος, το τρίγωνο του Killian (ανάμεσα στον κάτω σφιγκτήρα του φάρυγγα και τον κρικοφαρυγγικό) → σχηματίζεται ψευδές εκκόλπωμα εξ ώσεως, συνήθως προς τα αριστερά.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Τα εκκολπώματα εξ έλξεως (Δ) είναι τα μεσοοισοφαγικά (παραβρογχικά), από ουλοποίηση λεμφαδένων του μεσοθωρακίου.</p><div class=\"apth-cit\" style=\"background:#f8fafc;border:1px solid #cbd5e1;border-left:5px solid #64748b;border-radius:12px;padding:10px 14px;margin-top:10px;\"><div style=\"font-weight:800;color:#334155;font-size:0.95rem;margin-bottom:4px;\">📜 ΠΑΡΑΘΕΣΗ ΑΠΟ ΤΟ ΑΠΘ</div><p style=\"margin:0 0 4px 0;line-height:1.45;text-align:justify;font-size:10pt;color:#334155;font-style:italic;\">ΑΠΘ σ. 454: «Φαρυγγοοισοφαγικά εκκολπώματα (Zenker). Αποτελούν τα συχνότερα εκκολπώματα, εντοπίζονται στο (...) του ανώτερου οισοφαγικού σφιγκτήρα και είναι εκκολπώματα εξ ώσεως.»</p></div><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 454</p>"
+  },
+  {
+    "id": 1359,
+    "chapterId": 28,
+    "chapterTitle": "Κεφ. 32 — Ήπαρ και πυλαία κυκλοφορία",
+    "question": "Η ρήξη των κιρσών του οισοφάγου οφείλεται σε:",
+    "options": [
+      "Θρόμβωση των οισοφαγικών φλεβών",
+      "Λήψη καυστικών ουσιών",
+      "Θρόμβωση της αζύγου φλέβας",
+      "Εμβολή της άνω μεσεντερίου αρτηρίας",
+      "Κανένα από τα παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Κανένα από τα παραπάνω</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η ρήξη των κιρσών του οισοφάγου οφείλεται στην αυξημένη πίεση της πυλαίας κυκλοφορίας και στην τάση του τοιχώματός τους, και όχι σε κάποιο από τα αναφερόμενα.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η πυλαία υπέρταση (κυρίως η κίρρωση) ανοίγει τις αναστομώσεις της αριστερής γαστρικής φλέβας με τις αζύγους → οι υποβλεννογόνιες φλέβες του κάτω οισοφάγου διατείνονται. Κατά τον νόμο του Laplace, η τάση του τοιχώματος = πίεση × ακτίνα / πάχος τοιχώματος → οι μεγάλοι κιρσοί με λεπτό τοίχωμα (κόκκινα σημεία) σπάνε όταν η κλίση της πυλαίας πίεσης ξεπεράσει τα 12 mmHg.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η θρόμβωση (Α, Γ) και η εμβολή (Δ) δεν είναι μηχανισμοί ρήξης. Τα καυστικά (Β) προκαλούν εγκαύματα και στενώσεις του οισοφάγου.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 32 · Baveno VII</p>"
+  },
+  {
+    "id": 1360,
+    "chapterId": 18,
+    "chapterTitle": "Κεφ. 21 — Παθήσεις οισοφάγου και διαφράγματος",
+    "question": "Ποια η συχνότερη αιτία διάτρησης του οισοφάγου:",
+    "options": [
+      "Η τραχειοστομία",
+      "Η ενδοσκόπηση",
+      "Το ξένο σώμα",
+      "Η αυτόματη ρήξη",
+      "Το τραύμα"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η ενδοσκόπηση</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η συχνότερη αιτία διάτρησης του οισοφάγου είναι η ιατρογενής, κυρίως η ενδοσκόπηση (περίπου 60% των περιπτώσεων).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: το ενδοσκόπιο ή τα εργαλεία (διαστολείς, προθέσεις, θερμικές μέθοδοι) περνούν από τα φυσικά στενώματα του οισοφάγου → η διάτρηση συμβαίνει συνήθως στον κρικοφαρυγγικό μυ (το στενότερο σημείο, πάνω από το οστεόφυτο της αυχενικής μοίρας) ή πάνω από μια παθολογική στένωση που διαστέλλεται.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η αυτόματη ρήξη (Δ, σύνδρομο Boerhaave) είναι περίπου το 15%, τα ξένα σώματα (Γ) περίπου το 12% και το τραύμα (Ε) περίπου το 10%.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 21 · συγγράμματα</p>"
+  },
+  {
+    "id": 1361,
+    "chapterId": 18,
+    "chapterTitle": "Κεφ. 21 — Παθήσεις οισοφάγου και διαφράγματος",
+    "question": "Ποια είναι η θεραπεία εκλογής για εκκόλπωμα Zenker:",
+    "options": [
+      "Θολοπτύχωση στομάχου κατά Nissen",
+      "Εκτομή του εκκολπώματος",
+      "Εκτομή του εκκολπώματος και κρικοφαρυγγική μυοτομή",
+      "Επιμήκης μυοτομή με αναδίπλωση του εκκολπώματος",
+      "Τοπική οισοφαγεκτομή"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Εκτομή του εκκολπώματος και κρικοφαρυγγική μυοτομή</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η θεραπεία εκλογής για το εκκόλπωμα Zenker είναι η εκτομή (ή η ανάρτηση) του εκκολπώματος μαζί με κρικοφαρυγγική μυοτομή.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η αιτία του εκκολπώματος είναι η αυξημένη πίεση από τον κρικοφαρυγγικό μυ που δεν χαλαρώνει → αν αφαιρεθεί μόνο το εκκόλπωμα (Β), η υψηλή πίεση παραμένει → υποτροπή ή διαφυγή της ραφής. Η μυοτομή καταργεί την αιτία. Σήμερα συχνά γίνεται ενδοσκοπικά (διατομή του κοινού τοιχώματος με συρραπτικό ή διαθερμία, που είναι και αυτή μυοτομή).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η μυοτομή μόνη της αρκεί για τα μικρά εκκολπώματα (κάτω από 2 cm). Η θολοπτύχωση κατά Nissen (Α) αφορά την παλινδρόμηση.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 454–455</p>"
+  },
+  {
+    "id": 1362,
+    "chapterId": 18,
+    "chapterTitle": "Κεφ. 21 — Παθήσεις οισοφάγου και διαφράγματος",
+    "question": "Ποια είναι η αιτιολογία της οισοφαγίτιδας από παλινδρόμηση:",
+    "options": [
+      "Το ελεύθερο γαστρικό υγρό",
+      "Το γαστρικό υγρό χωρίς πρόσμιξη χολής",
+      "Το γαστρικό υγρό αναμεμιγμένο με χολή",
+      "Όλα τα παραπάνω",
+      "Κανένα από τα παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Όλα τα παραπάνω</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Την οισοφαγίτιδα από παλινδρόμηση προκαλεί το γαστρικό υγρό, είτε μόνο του είτε αναμεμιγμένο με χολή.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: το υδροχλωρικό οξύ και η πεψίνη καταστρέφουν τις μεσοκυττάριες συνδέσεις του πλακώδους επιθηλίου → διάβρωση και φλεγμονή. Όταν συνυπάρχει δωδεκαδακτυλογαστρική παλινδρόμηση, τα χολικά οξέα και η θρυψίνη πολλαπλασιάζουν τη βλάβη → οι βαρύτερες μορφές οισοφαγίτιδας και ο οισοφάγος Barrett σχετίζονται με τη μικτή παλινδρόμηση.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Γι&#x27; αυτό και οι τρεις μορφές (Α, Β, Γ) μπορούν να προκαλέσουν οισοφαγίτιδα.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 21 · συγγράμματα</p>"
+  },
+  {
+    "id": 1363,
+    "chapterId": 18,
+    "chapterTitle": "Κεφ. 21 — Παθήσεις οισοφάγου και διαφράγματος",
+    "question": "Ποιο από τα παρακάτω αποτελεί το αίτιο της γαστροοισοφαγικής παλινδρόμησης:",
+    "options": [
+      "Η αχαλασία του οισοφάγου",
+      "Η λειτουργική ανεπάρκεια του κατώτερου οισοφαγικού σφιγκτήρα",
+      "Οι κινητικές διαταραχές του οισοφάγου",
+      "Η σκληροδερμία",
+      "Όλα τα παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η λειτουργική ανεπάρκεια του κατώτερου οισοφαγικού σφιγκτήρα</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η κύρια αιτία της γαστροοισοφαγικής παλινδρόμησης είναι η λειτουργική ανεπάρκεια του κατώτερου οισοφαγικού σφιγκτήρα.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: ο σφιγκτήρας ανεπαρκεί είτε με χαμηλή πίεση ηρεμίας (κάτω από 6 mmHg), είτε με μικρό μήκος, είτε με συχνές παροδικές χαλάσεις χωρίς κατάποση (ο κυριότερος μηχανισμός στους περισσότερους ασθενείς) → το γαστρικό περιεχόμενο ανεβαίνει στον οισοφάγο. Η διαφραγματοκήλη συμβάλλει, γιατί απομακρύνει τον σφιγκτήρα από τα σκέλη του διαφράγματος.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η σκληροδερμία (Δ) και οι κινητικές διαταραχές (Γ) προκαλούν παλινδρόμηση επειδή καταστρέφουν τον σφιγκτήρα, άρα πάλι μέσω της ανεπάρκειάς του. Η αχαλασία (Α) είναι το αντίθετο: σφιγκτήρας που δεν χαλαρώνει.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 456 · συγγράμματα</p>"
+  },
+  {
+    "id": 1364,
+    "chapterId": 18,
+    "chapterTitle": "Κεφ. 21 — Παθήσεις οισοφάγου και διαφράγματος",
+    "question": "Ποιο από τα παρακάτω εμφανίζουν συχνότερα οι ασθενείς που πάσχουν από κατ’ επολίσθηση διαφραγματοκήλη:",
+    "options": [
+      "Μικρή αιμορραγία από το πεπτικό",
+      "Συνεχή αιμορραγία από το πεπτικό",
+      "Διάφορα συμπτώματα μετά από λήψη πλούσιου γεύματος",
+      "Υπερέκκριση γαστρικού υγρού",
+      "Ασυμπτωματική πορεία"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Ασυμπτωματική πορεία</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Οι περισσότεροι ασθενείς με διαφραγματοκήλη κατ&#x27; επολίσθηση δεν έχουν συμπτώματα.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η κήλη είναι η μετατόπιση της γαστροοισοφαγικής συμβολής πάνω από το διάφραγμα. Συμπτώματα προκαλεί μόνο όταν συνοδεύεται από ανεπάρκεια του κατώτερου οισοφαγικού σφιγκτήρα → παλινδρόμηση (καύσος, αναγωγές). Μεγάλο μέρος του πληθυσμού, ιδίως οι ηλικιωμένοι, έχει μικρή κήλη ως τυχαίο εύρημα.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η μικρή χρόνια αιμορραγία (Α) μπορεί να προκληθεί από οισοφαγίτιδα ή από έλκη Cameron στο σημείο του διαφράγματος, αλλά είναι επιπλοκή και όχι το συνηθισμένο.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 21 · συγγράμματα</p>"
+  },
+  {
+    "id": 1365,
+    "chapterId": 18,
+    "chapterTitle": "Κεφ. 21 — Παθήσεις οισοφάγου και διαφράγματος",
+    "question": "Ποιος τύπος διαφραγματοκήλης εμφανίζεται συχνότερα:",
+    "options": [
+      "Η τραυματική",
+      "Η παραοισοφαγική",
+      "Η κατ’ επολίσθηση",
+      "Ο βραχυοισοφάγος",
+      "Η επιφρενική"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η κατ’ επολίσθηση</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο συχνότερος τύπος διαφραγματοκήλης είναι η κατ&#x27; επολίσθηση (τύπος Ι, περίπου 90–95%).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: με την ηλικία και την αυξημένη ενδοκοιλιακή πίεση (παχυσαρκία, κύηση) χαλαρώνει η φρενοοισοφαγική μεμβράνη → η γαστροοισοφαγική συμβολή και ο θόλος του στομάχου ολισθαίνουν μέσα από το οισοφαγικό τρήμα στον θώρακα, μαζί με το περιτόναιο που τους καλύπτει.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Στην παραοισοφαγική (τύπος ΙΙ, Β) η συμβολή μένει στη θέση της και ο θόλος προβάλλει δίπλα στον οισοφάγο· είναι σπάνια, αλλά κινδυνεύει από περίσφιγξη και συστροφή. Οι τραυματικές (Α) είναι σπάνιες.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 21</p>"
+  },
+  {
+    "id": 1366,
+    "chapterId": 18,
+    "chapterTitle": "Κεφ. 21 — Παθήσεις οισοφάγου και διαφράγματος",
+    "question": "Ποια από τις παρακάτω καταστάσεις συνήθως είναι ασυμπτωματική:",
+    "options": [
+      "Το εκκόλπωμα Meckel",
+      "Το εκκόλπωμα της μεσότητας του οισοφάγου",
+      "Το εκκόλπωμα του Zenker",
+      "Το επιφρενικό εκκόλπωμα",
+      "Το εκκόλπωμα της νήστιδας"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">και η απόφυση του Meckel (Α) είναι ασυμπτωματική στη μεγάλη πλειονότητα των φορέων (περίπου 4% εκδηλώνουν επιπλοκή). Η απάντηση Β προτιμάται ως η κλασική του κεφαλαίου των εκκολπωμάτων του οισοφάγου.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Το εκκόλπωμα της μεσότητας του οισοφάγου</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το εκκόλπωμα της μεσότητας του οισοφάγου (παραβρογχικό) είναι συνήθως ασυμπτωματικό.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: είναι αληθές εκκόλπωμα εξ έλξεως, που δημιουργείται από τη ρίκνωση φλεγμαινόντων λεμφαδένων του μεσοθωρακίου (φυματίωση, ιστοπλάσμωση) → το τοίχωμα «τραβιέται» προς τα έξω → σχηματίζεται κωνικό εκκόλπωμα με ευρύ στόμιο που αδειάζει εύκολα → δεν κατακρατεί τροφές και σπάνια δίνει συμπτώματα.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το Zenker (Γ) και το επιφρενικό (Δ) είναι εκκολπώματα εξ ώσεως με κινητική διαταραχή, που δίνουν δυσφαγία και αναγωγές. Η απόφυση Meckel (Α) είναι επίσης ασυμπτωματική στους περισσότερους, αλλά η ερώτηση αφορά τα εκκολπώματα του οισοφάγου.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 454</p>"
+  },
+  {
+    "id": 1367,
+    "chapterId": 18,
+    "chapterTitle": "Κεφ. 21 — Παθήσεις οισοφάγου και διαφράγματος",
+    "question": "Ποιο από τα παρακάτω δεν χαρακτηρίζει το σύνδρομο Plummer-Vinson:",
+    "options": [
+      "Η δυσκαταποσία",
+      "Η γαστρική αχυλία",
+      "Η έλλειψη των πλεγμάτων Auerbach-Meisner",
+      "Η ατροφία των ονύχων",
+      "Το Β και το Γ"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η έλλειψη των πλεγμάτων Auerbach-Meisner</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το σύνδρομο Plummer–Vinson δεν χαρακτηρίζεται από έλλειψη των πλεγμάτων Auerbach–Meissner· αυτή είναι η βλάβη της αχαλασίας.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός του συνδρόμου: η χρόνια σιδηροπενία → ατροφία των επιθηλίων με γρήγορη ανανέωση → σχηματισμός μεμβράνης (web) στον ανώτερο οισοφάγο (δυσκαταποσία, Α), γλωσσίτιδα, κοιλωνυχία (Δ) και ατροφική γαστρίτιδα με αχυλία (Β). Είναι προκαρκινική κατάσταση για πλακώδες καρκίνωμα του υποφάρυγγα και του ανώτερου οισοφάγου.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το Ε είναι λάθος, γιατί η γαστρική αχυλία συνοδεύει το σύνδρομο.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 21 · συγγράμματα</p>"
+  },
+  {
+    "id": 1368,
+    "chapterId": 18,
+    "chapterTitle": "Κεφ. 21 — Παθήσεις οισοφάγου και διαφράγματος",
+    "question": "Ποιος θεωρείται ως προδιαθεσικός παράγοντας για την ανάπτυξη καρκίνου του οισοφάγου:",
+    "options": [
+      "Το οινόπνευμα",
+      "Οι πολύ θερμές τροφές",
+      "Το κάπνισμα",
+      "Οι λιπαρές τροφές",
+      "Όλα τα παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Όλα τα παραπάνω</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Όλα τα αναφερόμενα έχουν συσχετιστεί με τον καρκίνο του οισοφάγου.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός για το πλακώδες καρκίνωμα: το οινόπνευμα (Α) λειτουργεί ως διαλύτης των καρκινογόνων και ο μεταβολίτης του (ακεταλδεΰδη) βλάπτει το DNA· το κάπνισμα (Γ) δίνει νιτροζαμίνες και πολυκυκλικούς υδρογονάνθρακες, με πολλαπλασιαστική δράση μαζί με το αλκοόλ· τα πολύ θερμά ροφήματα (Β) προκαλούν χρόνια θερμική βλάβη και αναγέννηση του επιθηλίου.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Οι λιπαρές τροφές (Δ) συνδέονται κυρίως με το αδενοκαρκίνωμα, μέσω της παχυσαρκίας και της παλινδρόμησης (Barrett). Είναι η πιο αδύναμη συσχέτιση από τις τέσσερις.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 21 · συγγράμματα</p>"
+  },
+  {
+    "id": 1369,
+    "chapterId": 18,
+    "chapterTitle": "Κεφ. 21 — Παθήσεις οισοφάγου και διαφράγματος",
+    "question": "Ποιο από τα παρακάτω κλινικά συμπτώματα ή σημεία εμφανίζεται συχνότερα στον καρκίνο του οισοφάγου:",
+    "options": [
+      "Ο περιοδικός πυρετός",
+      "Η αιφνίδια αιμορραγία",
+      "Ο επιγαστρικός πόνος",
+      "Η προοδευτική δυσφαγία",
+      "Η περιοδική δυσφαγία"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η προοδευτική δυσφαγία</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το συχνότερο σύμπτωμα του καρκίνου του οισοφάγου είναι η προοδευτική δυσφαγία (πάνω από 90%).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: ο οισοφάγος δεν έχει ορογόνο και διατείνεται εύκολα → η δυσφαγία εμφανίζεται όταν ο όγκος καλύψει περίπου τα 2/3 της περιφέρειας του αυλού → γι&#x27; αυτό είναι όψιμο σύμπτωμα. Προχωρά από τις στερεές τροφές στις μαλακές και τελικά στα υγρά, χωρίς υφέσεις, και συνοδεύεται από απώλεια βάρους.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η περιοδική δυσφαγία (Ε) χαρακτηρίζει τις λειτουργικές διαταραχές (διάχυτος σπασμός) και τον δακτύλιο Schatzki. Η αιφνίδια αιμορραγία (Β) και ο πυρετός (Α) είναι σπάνια.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 21</p>"
+  },
+  {
+    "id": 1370,
+    "chapterId": 21,
+    "chapterTitle": "Κεφ. 25 — Αιμορραγία από το πεπτικό",
+    "question": "Το σύνδρομο Mallory-Weiss προκαλείται από:",
+    "options": [
+      "Αιμορραγία από πολύποδα του στομάχου",
+      "Ρωγμώδη ρήξη στον οισοφάγο",
+      "Ρωγμώδη ρήξη στο βλεννογόνο του στομάχου",
+      "Ρωγμώδη ρήξη στο βλεννογόνο της γαστροοισοφαγικής συμβολής",
+      "Τίποτε από τα παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Ρωγμώδη ρήξη στο βλεννογόνο της γαστροοισοφαγικής συμβολής</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το σύνδρομο Mallory–Weiss είναι ρωγμώδης (επιμήκης) ρήξη του βλεννογόνου στη γαστροοισοφαγική συμβολή.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: στον βίαιο έμετο ή στις αναγούλες, συχνά μετά από κατάχρηση αλκοόλ, το περιεχόμενο του στομάχου πιέζεται απότομα προς τον οισοφάγο ενώ ο ανώτερος σφιγκτήρας μένει κλειστός → η γαστροοισοφαγική συμβολή διατείνεται → ο βλεννογόνος σχίζεται κατά μήκος, συνήθως στη μικρό τόξο του στομάχου. Η ρήξη αφορά μόνο τον βλεννογόνο (στη διαφορά από το Boerhaave, όπου είναι διατοιχωματική).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Προκαλεί αιματέμεση. Περίπου το 90% σταματά αυτόματα· οι υπόλοιποι αντιμετωπίζονται ενδοσκοπικά (κλιπ, έγχυση αδρεναλίνης).</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 25</p>"
+  },
+  {
+    "id": 1371,
+    "chapterId": 18,
+    "chapterTitle": "Κεφ. 21 — Παθήσεις οισοφάγου και διαφράγματος",
+    "question": "Ποια πάθηση ευθύνεται συχνότερα στην εμφάνιση οισοφαγίτιδας από παλινδρόμηση:",
+    "options": [
+      "Η αχαλασία",
+      "Η κατ’ επολίσθηση διαφραγματοκήλη",
+      "Η παραοισοφαγική διαφραγματοκήλη",
+      "Ο καρκίνος του οισοφάγου",
+      "Ο έκτοπος βλεννογόνος του στομάχου"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η κατ’ επολίσθηση διαφραγματοκήλη</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η πάθηση που ευθύνεται συχνότερα για οισοφαγίτιδα από παλινδρόμηση είναι η διαφραγματοκήλη κατ&#x27; επολίσθηση.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: φυσιολογικά τα σκέλη του διαφράγματος πιέζουν εξωτερικά τον κατώτερο οισοφαγικό σφιγκτήρα και η ενδοκοιλιακή του μοίρα δέχεται τη θετική κοιλιακή πίεση. Όταν η συμβολή ανεβαίνει στον θώρακα → χάνεται αυτός ο εξωτερικός μηχανισμός και η γωνία του His → η αντίσταση στην παλινδρόμηση πέφτει → και ο σάκος της κήλης λειτουργεί ως δεξαμενή οξέος που ξαναμπαίνει στον οισοφάγο.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η παραοισοφαγική (Γ) διατηρεί τη συμβολή στη θέση της, άρα σπανιότερα προκαλεί παλινδρόμηση. Στην αχαλασία (Α) ο σφιγκτήρας δεν χαλαρώνει.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 456</p>"
+  },
+  {
+    "id": 1372,
+    "chapterId": 18,
+    "chapterTitle": "Κεφ. 21 — Παθήσεις οισοφάγου και διαφράγματος",
+    "question": "Στην αυτόματη ρήξη του οισοφάγου (Σύνδρομο Boerhaave) παρατηρείται:",
+    "options": [
+      "Έντονος πόνος στον τράχηλο ή στον θώρακα",
+      "Υποδόριο εμφύσημα στις υπερκλείδιες χώρες",
+      "Δυσφαγία",
+      "Όλα τα παραπάνω",
+      "Μόνο τα Α και Γ"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Όλα τα παραπάνω</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Στο σύνδρομο Boerhaave παρατηρούνται όλα τα αναφερόμενα: έντονος πόνος, υποδόριο εμφύσημα και δυσφαγία.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: ο βίαιος έμετος σπάει όλο το πάχος του τοιχώματος, συνήθως στο αριστερό οπισθοπλάγιο τοίχωμα του κάτω θωρακικού οισοφάγου → γαστρικό περιεχόμενο και αέρας μπαίνουν στο μεσοθωράκιο → χημική και μικροβιακή μεσοθωρακίτιδα (έντονος πόνος, Α) → ο αέρας ανεβαίνει κατά μήκος των περιτονιών στον τράχηλο (υποδόριο εμφύσημα, Β) → η φλεγμονή και ο πόνος δυσκολεύουν την κατάποση (Γ).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η κλασική τριάδα του Mackler είναι έμετος, θωρακικός πόνος και υποδόριο εμφύσημα. Συχνά υπάρχει και αριστερή πλευριτική συλλογή.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 21 · συγγράμματα</p>"
+  },
+  {
+    "id": 1373,
+    "chapterId": 18,
+    "chapterTitle": "Κεφ. 21 — Παθήσεις οισοφάγου και διαφράγματος",
+    "question": "Η διαφορική διάγνωση του καρκίνου του οισοφάγου θα γίνει από όλα τα παρακάτω εκτός:",
+    "options": [
+      "Αχαλασία",
+      "Λειομύωμα",
+      "Κιρσοί οισοφάγου",
+      "Μετεγκαυματική ουλώδης ρίκνωση",
+      "Θηλώματα"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Θηλώματα</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Από τα αναφερόμενα, τα θηλώματα είναι η κατάσταση που λιγότερο απασχολεί τη διαφορική διάγνωση του καρκίνου του οισοφάγου.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός της διαφορικής διάγνωσης: ο καρκίνος δίνει προοδευτική δυσφαγία και στένωση στην ακτινογραφία → την ίδια εικόνα μπορούν να δώσουν η αχαλασία (Α, ιδίως η ψευδοαχαλασία από όγκο της καρδίας), το λειομύωμα (Β, έλλειμμα πλήρωσης με λεία όρια), οι κιρσοί (Γ, ελλείμματα πλήρωσης σαν χάντρες) και η ουλώδης στένωση μετά από κατάποση καυστικών (Δ, που είναι επιπλέον και προκαρκινική).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το πλακώδες θήλωμα είναι μικρή, συνήθως τυχαία ενδοσκοπική αλλοίωση λίγων χιλιοστών, που δεν δίνει δυσφαγία. Σε κάθε περίπτωση, η ενδοσκόπηση με βιοψία είναι αυτή που ξεχωρίζει όλες αυτές τις καταστάσεις.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 21 · συγγράμματα</p>"
+  },
+  {
+    "id": 1374,
+    "chapterId": 28,
+    "chapterTitle": "Κεφ. 32 — Ήπαρ και πυλαία κυκλοφορία",
+    "question": "Ποιες από τις παρακλινικές εξετάσεις είναι διαγνωστικές για κιρσούς οισοφάγου:",
+    "options": [
+      "Η αξονική τομογραφία",
+      "Η οισοφαγοσκόπηση",
+      "Το βαριούχο γεύμα",
+      "Το υπερηχοτομογράφημα",
+      "Το Β και Γ"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Το Β και Γ</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Διαγνωστικές για κιρσούς του οισοφάγου είναι η οισοφαγοσκόπηση και το βαριούχο γεύμα.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: οι κιρσοί είναι διατεταμένες υποβλεννογόνιες φλέβες που προβάλλουν στον αυλό → στην ενδοσκόπηση φαίνονται άμεσα, με το μέγεθος και τα κόκκινα σημεία που προβλέπουν τη ρήξη (εξέταση εκλογής) → στο βαριούχο γεύμα δίνουν σκωληκοειδή ελλείμματα πλήρωσης («σαν χάντρες»), αλλά με μικρότερη ευαισθησία.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η αξονική τομογραφία (Α) δείχνει τις παράπλευρες φλέβες, αλλά δεν είναι η εξέταση διάγνωσης των κιρσών. Το υπερηχογράφημα (Δ) δείχνει την πυλαία υπέρταση (διάμετρο της πυλαίας, σπληνομεγαλία, ασκίτη).</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 32 · Baveno VII</p>"
+  },
+  {
+    "id": 1375,
+    "chapterId": 18,
+    "chapterTitle": "Κεφ. 21 — Παθήσεις οισοφάγου και διαφράγματος",
+    "question": "Η θεραπεία εκλογής σε αχαλασία του οισοφάγου είναι:",
+    "options": [
+      "Σπασμολυτικά",
+      "Οισοφαγεκτομή (τμηματική)",
+      "Καρδιομυοτομή",
+      "Ενδοπρόθεση",
+      "Διαστολές με ειδικό μπαλόνι"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div class=\"diverge\" style=\"background:#fffbeb;border:1px solid #f59e0b;border-left:5px solid #f59e0b;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#92400e;font-size:1.0rem;margin-bottom:6px;\">⚖️ ΑΠΟΚΛΙΣΗ ΑΠΟΨΕΩΝ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Οι χειρουργικές τράπεζες δίνουν την καρδιομυοτομή (Γ). Οι ευρωπαϊκές οδηγίες θεωρούν ισοδύναμες ως πρώτη θεραπεία την αεροδιαστολή με μπαλόνι (Ε), τη λαπαροσκοπική μυοτομή και την ενδοσκοπική μυοτομή, με επιλογή ανάλογα με τον τύπο της αχαλασίας και τον ασθενή.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Καρδιομυοτομή</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η κλασική θεραπεία εκλογής στην αχαλασία είναι η καρδιομυοτομή κατά Heller (σήμερα λαπαροσκοπική, με μερική θολοπτύχωση).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η αχαλασία δεν θεραπεύεται, γιατί οι νευρώνες έχουν καταστραφεί → η θεραπεία μειώνει την αντίσταση του κατώτερου οισοφαγικού σφιγκτήρα, ώστε ο οισοφάγος να αδειάζει με τη βαρύτητα. Η μυοτομή το πετυχαίνει με διάρκεια· η αεροδιαστολή με μπαλόνι (Ε) σχίζει τις μυϊκές ίνες χωρίς τομή, αλλά συχνά χρειάζεται επανάληψη. Νεότερη μέθοδος είναι η ενδοσκοπική μυοτομή (POEM, Peroral Endoscopic Myotomy).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Τα φάρμακα (Α: νιτρώδη, ανταγωνιστές ασβεστίου) και η αλλαντική τοξίνη έχουν παροδικό αποτέλεσμα. Η οισοφαγεκτομή (Β) γίνεται μόνο στον τελικού σταδίου «σιγμοειδή» οισοφάγο.</p><div class=\"research\" style=\"background:#f5f3ff;border:1px solid #a78bfa;border-left:5px solid #7c3aed;border-radius:12px;padding:10px 14px;margin-top:10px;\"><div style=\"font-weight:800;color:#5b21b6;font-size:0.95rem;margin-bottom:4px;\">🔎 ΕΡΕΥΝΑ ΣΕ ΙΑΤΡΙΚΕΣ ΒΑΣΕΙΣ ΚΑΙ ΒΙΒΛΙΟΘΗΚΕΣ</div><p style=\"margin:0 0 6px 0;line-height:1.5;text-align:justify;font-size:11pt;color:#1e293b;\">Οι οδηγίες της UEG (United European Gastroenterology) και της ESNM (European Society of Neurogastroenterology and Motility, 2020) συστήνουν ως ισοδύναμες θεραπείες πρώτης γραμμής την αεροδιαστολή με μπαλόνι, τη λαπαροσκοπική μυοτομή Heller με θολοπτύχωση και την ενδοσκοπική μυοτομή (POEM), με προτίμηση της POEM στην αχαλασία τύπου ΙΙΙ. Επειδή η ερώτηση είναι χειρουργική και η μυοτομή έχει το πιο σταθερό μακροπρόθεσμο αποτέλεσμα, η Γ παραμένει η απάντηση.</p><ul style=\"margin:0;padding-left:18px;font-size:10pt;\"><li><a href=\"https://doi.org/10.1177/2050640620903213\" target=\"_blank\" rel=\"noopener\">Oude Nijhuis και συν. European guidelines on achalasia (UEG/ESNM). United European Gastroenterol J 2020</a></li></ul></div><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 21 · οδηγίες UEG/ESNM 2020</p>"
+  },
+  {
+    "id": 1376,
+    "chapterId": 18,
+    "chapterTitle": "Κεφ. 21 — Παθήσεις οισοφάγου και διαφράγματος",
+    "question": "Ποιο από τα παρακάτω ισχύει για το εκκόλπωμα του Zenker:",
+    "options": [
+      "Είναι συχνότερο στα αγόρια κάτω από την ηλικία των έξι ετών",
+      "Είναι συχνότερο στη δεξιά πλευρά",
+      "Η μυοτομή αρκεί για τη θεραπεία του",
+      "Όλα τα παραπάνω",
+      "Κανένα από τα παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Κανένα από τα παραπάνω</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Καμία από τις προτάσεις δεν ισχύει για το εκκόλπωμα του Zenker.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός και τα χαρακτηριστικά: προκύπτει από ασυνέργεια και ίνωση του κρικοφαρυγγικού μυός που εγκαθίσταται με την ηλικία → εμφανίζεται σε ηλικιωμένους (συνήθως άνδρες μετά τα 60), όχι σε παιδιά (Α). Προβάλλει συνήθως προς τα αριστερά (Β), γιατί ο οισοφάγος στον τράχηλο είναι ελαφρά αριστερά της μέσης γραμμής.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η μυοτομή μόνη (Γ) αρκεί μόνο στα πολύ μικρά εκκολπώματα· στα μεγαλύτερα χρειάζεται και εκτομή ή ανάρτηση του σάκου.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 454–455</p>"
+  },
+  {
+    "id": 1377,
+    "chapterId": 18,
+    "chapterTitle": "Κεφ. 21 — Παθήσεις οισοφάγου και διαφράγματος",
+    "question": "Ποιο από τα παρακάτω ευρήματα είναι περισσότερο παθογνωμονικό σε αυτόματη ρήξη του οισοφάγου (Boerhaave syndrome):",
+    "options": [
+      "Η δύσπνοια",
+      "Η ταχυκαρδία",
+      "Το έντονο άλγος στον θώρακα",
+      "Η παρουσία αέρα στο μεσοθωράκιο και υποδορίου εμφυσήματος στον τράχηλο",
+      "Η παρεκτόπιση της καρδιακής σκιάς"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η παρουσία αέρα στο μεσοθωράκιο και υποδορίου εμφυσήματος στον τράχηλο</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το πιο χαρακτηριστικό εύρημα στη ρήξη του οισοφάγου είναι η παρουσία αέρα στο μεσοθωράκιο (πνευμομεσοθωράκιο) με υποδόριο εμφύσημα στον τράχηλο.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: ο αέρας του αυλού διαφεύγει από τη διατοιχωματική ρήξη στο μεσοθωράκιο → ανεβαίνει κατά μήκος των περιτονιών του τραχήλου → κρέμασμα (κριγμός) στην ψηλάφηση του τραχήλου και ήχος «τριγμού» συγχρονισμένος με την καρδιά (σημείο Hamman).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η δύσπνοια (Α), η ταχυκαρδία (Β) και ο θωρακικός πόνος (Γ) συνοδεύουν πολλές καταστάσεις (έμφραγμα, πνευμονική εμβολή, διαχωρισμός της αορτής), γι&#x27; αυτό δεν είναι παθογνωμονικά. Η διάγνωση επιβεβαιώνεται με οισοφαγογραφία με υδατοδιαλυτό σκιαγραφικό ή αξονική τομογραφία.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 21 · συγγράμματα</p>"
+  },
+  {
+    "id": 1378,
+    "chapterId": 18,
+    "chapterTitle": "Κεφ. 21 — Παθήσεις οισοφάγου και διαφράγματος",
+    "question": "Ποιο από τα παρακάτω κλινικά και απεικονιστικά ευρήματα αποτελεί το ισχυρότερο διαφοροδιαγνωστικά μεταξύ μιας αχαλασίας και ενός νεοπλάσματος της καρδιοοισοφαγικής συμβολής:",
+    "options": [
+      "Η δυσκαταποσία",
+      "Η παρουσία, στην οισοφαγογραφία, στένωσης στην κατώτερη μοίρα του οισοφάγου",
+      "Η ηλικία του ασθενούς",
+      "Η παρουσία, στην οισοφαγογραφία, στένωσης υψηλότερα της σκιάς του αριστερού ημιδιαφράγματος",
+      "Η διάρκεια των συμπτωμάτων"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η παρουσία, στην οισοφαγογραφία, στένωσης υψηλότερα της σκιάς του αριστερού ημιδιαφράγματος</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το ισχυρότερο διαφοροδιαγνωστικό εύρημα ανάμεσα στην αχαλασία και στον όγκο της καρδιοοισοφαγικής συμβολής είναι η στένωση που αρχίζει πιο ψηλά από τη σκιά του αριστερού ημιδιαφράγματος στην οισοφαγογραφία.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: στην αχαλασία η στένωση είναι ο ίδιος ο σφιγκτήρας → λεία, συμμετρική στένωση σαν «ράμφος πτηνού», ακριβώς στο επίπεδο του διαφράγματος, με διατεταμένο οισοφάγο από πάνω. Ο όγκος διηθεί το τοίχωμα και επεκτείνεται προς τα πάνω → η στένωση είναι ανώμαλη, ασύμμετρη και ξεκινά πάνω από το διάφραγμα.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η ηλικία πάνω από 50 (Γ), τα σύντομα συμπτώματα (Ε) και η γρήγορη απώλεια βάρους υποψιάζουν όγκο (ψευδοαχαλασία), αλλά δεν είναι τόσο ειδικά. Η δυσκαταποσία (Α) υπάρχει και στα δύο. Η διάγνωση επιβεβαιώνεται πάντα με ενδοσκόπηση και βιοψία.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 21 · συγγράμματα</p>"
+  },
+  {
+    "id": 1379,
+    "chapterId": 18,
+    "chapterTitle": "Κεφ. 21 — Παθήσεις οισοφάγου και διαφράγματος",
+    "question": "Ποια από τις παρακάτω παθολογικές καταστάσεις του οισοφάγου απεικονίζεται ακτινογραφικά με την χαρακτηριστική εικόνα του «εκπωματιστήρα» (τυρμπουσόν):",
+    "options": [
+      "Ο καρκίνος",
+      "Η αχαλασία",
+      "Ο διάχυτος οισοφαγικός σπασμός",
+      "Η μεικτή οισοφαγοκήλη",
+      "Κανένα από τα παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Ο διάχυτος οισοφαγικός σπασμός</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η εικόνα του «εκπωματιστήρα» (τιρμπουσόν) είναι χαρακτηριστική του διάχυτου οισοφαγικού σπασμού.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: στον διάχυτο σπασμό το λείο μυϊκό τμήμα του οισοφάγου συσπάται ταυτόχρονα σε πολλά σημεία, αντί για ένα περισταλτικό κύμα → τα τμήματα ανάμεσα στις συσπάσεις γεμίζουν με βάριο → ο οισοφάγος παίρνει σπειροειδή μορφή με διαδοχικά στενώματα και διατάσεις.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η αχαλασία (Β) δίνει διατεταμένο οισοφάγο με απόληξη σε «ράμφος πτηνού». Ο καρκίνος (Α) δίνει ανώμαλη στένωση με «ποντικοφαγωμένα» όρια (σημείο «μήλου που έχει δαγκωθεί»).</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 21</p>"
+  },
+  {
+    "id": 1380,
+    "chapterId": 18,
+    "chapterTitle": "Κεφ. 21 — Παθήσεις οισοφάγου και διαφράγματος",
+    "question": "Στη διάγνωση της αχαλασίας του οισοφάγου συμβάλλει:",
+    "options": [
+      "Μαγνητική τομογραφία",
+      "Υπερηχοτομογράφημα",
+      "Οισοφαγογραφία",
+      "Εκλεκτική αγγειογραφία",
+      "Αξονική τομογραφία"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Οισοφαγογραφία</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Στη διάγνωση της αχαλασίας, από τις αναφερόμενες εξετάσεις, συμβάλλει η οισοφαγογραφία (βαριούχο γεύμα).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: ο σφιγκτήρας δεν χαλαρώνει και η περίσταλση λείπει → το βάριο μένει στον οισοφάγο, που διατείνεται, με επίπεδο υγρού-βαρίου και λεία στένωση σε «ράμφος πτηνού» στη συμβολή. Η χρονομετρημένη οισοφαγογραφία δείχνει πόσο αδειάζει ο οισοφάγος.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η εξέταση που θέτει τη διάγνωση είναι η μανομετρία υψηλής ανάλυσης (ταξινόμηση Chicago: τύποι Ι, ΙΙ, ΙΙΙ), ενώ η ενδοσκόπηση αποκλείει όγκο. Οι αξονικές, μαγνητικές και αγγειογραφίες (Α, Δ, Ε) δεν δείχνουν τη λειτουργική διαταραχή.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 21</p>"
+  },
+  {
+    "id": 1381,
+    "chapterId": 18,
+    "chapterTitle": "Κεφ. 21 — Παθήσεις οισοφάγου και διαφράγματος",
+    "question": "Η αυτόματη ρήξη του οισοφάγου (σύνδρομο BOERHAAVE) προκαλείται εξαιτίας:",
+    "options": [
+      "Σύσπασης του ανώτερου οισοφαγικού σφιγκτήρα (ανώτερου οισοφαγικού σφιγκτήρα)",
+      "Σύσπασης του κατώτερου οισοφαγικού σφιγκτήρα (ΚΟΣ)",
+      "Ασυνέργειας του ΚΟΣ και του ΑΟΣ",
+      "Διάχυτου σπασμού του οισοφάγου",
+      "Τριτογενείς συσπάσεις"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Ασυνέργειας του ΚΟΣ και του ΑΟΣ</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η αυτόματη ρήξη του οισοφάγου προκαλείται από ασυνέργεια του κατώτερου και του ανώτερου οισοφαγικού σφιγκτήρα κατά τον έμετο.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: στον έμετο οι κοιλιακοί μύες και το διάφραγμα συσπώνται και ο κατώτερος σφιγκτήρας χαλαρώνει → το γαστρικό περιεχόμενο ωθείται στον οισοφάγο. Αν ο ανώτερος σφιγκτήρας (κρικοφαρυγγικός) δεν χαλαρώσει συντονισμένα → ο οισοφάγος γίνεται κλειστός σωλήνας με απότομη, πολύ υψηλή πίεση → σπάει στο πιο αδύναμο σημείο, το αριστερό οπισθοπλάγιο τοίχωμα 2–3 cm πάνω από τη συμβολή.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η σύσπαση μόνο του ενός σφιγκτήρα (Α, Β) ή οι σπασμοί του σώματος (Δ, Ε) δεν δημιουργούν τον «κλειστό χώρο» υψηλής πίεσης που απαιτείται.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 21 · συγγράμματα</p>"
+  },
+  {
+    "id": 1382,
+    "chapterId": 18,
+    "chapterTitle": "Κεφ. 21 — Παθήσεις οισοφάγου και διαφράγματος",
+    "question": "Ο σημαντικότερος παράγοντας κινδύνου, για την ανάπτυξη αδενοκαρκινώματος του οισοφάγου, είναι:",
+    "options": [
+      "Η κατάχρηση αλκοόλ",
+      "Ο οισοφάγος του Barrett",
+      "Η μακροχρόνια αχαλασία",
+      "Η στένωση λόγω της κατάποσης καυστικών ουσιών",
+      "Το κάπνισμα"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Ο οισοφάγος του Barrett</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο σημαντικότερος παράγοντας κινδύνου για την ανάπτυξη αδενοκαρκινώματος του οισοφάγου είναι ο οισοφάγος του Barrett.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η χρόνια γαστροοισοφαγική παλινδρόμηση → το οξύ και η χολή καταστρέφουν το πλακώδες επιθήλιο → τα βλαστικά κύτταρα διαφοροποιούνται σε κυλινδρικό επιθήλιο με καλυκοειδή κύτταρα (εντερική μεταπλασία), που αντέχει καλύτερα στο οξύ → με τη συνεχιζόμενη έκθεση συσσωρεύονται μεταλλάξεις (p53, p16) → χαμηλού βαθμού δυσπλασία → υψηλού βαθμού δυσπλασία → αδενοκαρκίνωμα. Ο κίνδυνος είναι περίπου 0,2–0,5% τον χρόνο.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Γι&#x27; αυτό οι ασθενείς με Barrett παρακολουθούνται ενδοσκοπικά με βιοψίες, και η δυσπλασία αντιμετωπίζεται με ενδοσκοπική εκτομή και κατάλυση.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το αλκοόλ (Α), η αχαλασία (Γ), η στένωση από καυστικά (Δ) και το κάπνισμα (Ε, που είναι παράγοντας και για τους δύο τύπους) σχετίζονται κυρίως με το πλακώδες καρκίνωμα.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η ερώτηση είναι ίδια με την ερώτηση 241.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 463 · συγγράμματα</p>"
+  },
+  {
+    "id": 1383,
+    "chapterId": 18,
+    "chapterTitle": "Κεφ. 21 — Παθήσεις οισοφάγου και διαφράγματος",
+    "question": "Άνδρας 60 ετών έρχεται, μετά από βίαιο έμετο, με πόνο στην άνω κοιλία και τον θώρακα. Κατά την εξέταση διαπιστώνεται υποδόριο εμφύσημα στον τράχηλο και πλευριτική συλλογή. Η πιο πιθανή αιτία είναι:",
+    "options": [
+      "Στραγγαλισθείσα διαφραγματοκήλη",
+      "Ρήξη οισοφάγου",
+      "Ρήξη εμφυσηματικής φυσαλίδας του πνεύμονα",
+      "Ρήξη τραχείας",
+      "Διάτρηση δωδεκαδακτυλικού έλκους"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Ρήξη οισοφάγου</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η πιο πιθανή διάγνωση είναι η ρήξη του οισοφάγου (σύνδρομο Boerhaave).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: ο βίαιος έμετος σπάει το τοίχωμα του κάτω οισοφάγου → διαφυγή αέρα και γαστρικού περιεχομένου στο μεσοθωράκιο και, μέσω του μεσοθωρακικού υπεζωκότα, στην αριστερή υπεζωκοτική κοιλότητα → πόνος στον θώρακα και στην άνω κοιλιά, υποδόριο εμφύσημα στον τράχηλο και πλευριτική συλλογή (συνήθως αριστερά).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η διάτρηση δωδεκαδακτυλικού έλκους (Ε) δίνει πνευμοπεριτόναιο και όχι εμφύσημα στον τράχηλο. Η ρήξη εμφυσηματικής φυσαλίδας (Γ) δίνει πνευμοθώρακα χωρίς συλλογή, ενώ η στραγγαλισμένη διαφραγματοκήλη (Α) δεν προκαλεί εμφύσημα. Η ρήξη του οισοφάγου έχει πολύ υψηλή θνητότητα αν η θεραπεία καθυστερήσει πάνω από 24 ώρες.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 21</p>"
+  },
+  {
+    "id": 1384,
+    "chapterId": 18,
+    "chapterTitle": "Κεφ. 21 — Παθήσεις οισοφάγου και διαφράγματος",
+    "question": "Ποια από τις παρακάτω μεθόδους ενδείκνυται για τη θεραπεία του καρκίνου του οισοφάγου που έχει αναπτυχθεί σε υπόστρωμα οισοφάγου Barrett:",
+    "options": [
+      "Η ακτινοθεραπεία",
+      "Η χειρουργική εκτομή",
+      "Η χειρουργική εκτομή και ακτινοθεραπεία",
+      "Η προεγχειρητική χημειοθεραπεία, χειρουργική εκτομή και μετεγχειρητική ακτινοθεραπεία",
+      "Όλες οι παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">η Β είναι η απάντηση για τον εντοπισμένο όγκο. Στον τοπικά προχωρημένο όγκο, κατά τις οδηγίες ESMO, η εκτομή συνδυάζεται με προεγχειρητική θεραπεία.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η χειρουργική εκτομή</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η θεραπεία του αδενοκαρκινώματος σε έδαφος οισοφάγου Barrett είναι η χειρουργική εκτομή (οισοφαγεκτομή).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: το Barrett είναι συχνά πολυεστιακό, με εστίες δυσπλασίας γύρω από τον όγκο → η εκτομή του κάτω οισοφάγου και της συμβολής αφαιρεί τον όγκο, όλο το μεταπλαστικό επιθήλιο και τους λεμφαδένες. Στα πολύ πρώιμα (T1a, στον βλεννογόνο) αρκεί η ενδοσκοπική εκτομή του βλεννογόνου με εκρίζωση του Barrett.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Στα τοπικά προχωρημένα (T3 ή N+) προστίθεται σήμερα προεγχειρητική χημειοακτινοθεραπεία ή περιεγχειρητική χημειοθεραπεία. Ο συνδυασμός του Δ (μετεγχειρητική ακτινοθεραπεία) δεν είναι πρότυπη θεραπεία, και η ακτινοθεραπεία μόνη (Α) έχει θέση μόνο ανακουφιστικά.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 21 · οδηγίες ESMO 2022</p>"
+  },
+  {
+    "id": 1385,
+    "chapterId": 18,
+    "chapterTitle": "Κεφ. 21 — Παθήσεις οισοφάγου και διαφράγματος",
+    "question": "Το κύριο και αρχικό σύμπτωμα του καρκίνου του οισοφάγου είναι:",
+    "options": [
+      "Βήχας",
+      "Απώλεια βάρους",
+      "Αναιμία",
+      "Βράγχος φωνής",
+      "Δυσφαγία"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Δυσφαγία</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το κύριο και πρώτο σύμπτωμα του καρκίνου του οισοφάγου είναι η δυσφαγία.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: ο όγκος στενεύει προοδευτικά τον αυλό → δυσκολία πρώτα στις στερεές και μετά στις υγρές τροφές → ο ασθενής αλλάζει τη δίαιτά του → ακολουθεί η απώλεια βάρους (Β), από τη μειωμένη πρόσληψη και τον καρκινικό καταβολισμό.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο βήχας (Α, από συρίγγιο με την τραχεία ή εισρόφηση) και το βράγχος φωνής (Δ, από διήθηση του αριστερού παλίνδρομου λαρυγγικού νεύρου) δείχνουν προχωρημένη, συνήθως ανεγχείρητη νόσο.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 21</p>"
+  },
+  {
+    "id": 1386,
+    "chapterId": 18,
+    "chapterTitle": "Κεφ. 21 — Παθήσεις οισοφάγου και διαφράγματος",
+    "question": "Το εκκόλπωμα τύπου Zenker χαρακτηρίζεται ως:",
+    "options": [
+      "Αληθές εκκόλπωμα",
+      "Εξ’ έλξεως",
+      "Ψευδές",
+      "Μεικτό",
+      "Κανένα από τα παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Ψευδές</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το εκκόλπωμα τύπου Zenker είναι ψευδές εκκόλπωμα.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: δημιουργείται εξ ώσεως, από την αυξημένη πίεση στον υποφάρυγγα πάνω από έναν κρικοφαρυγγικό μυ που δεν χαλαρώνει → μόνο ο βλεννογόνος και ο υποβλεννογόνιος προβάλλουν από το κενό των μυών (τρίγωνο Killian) → το τοίχωμά του δεν έχει μυϊκό χιτώνα, γι&#x27; αυτό λέγεται ψευδές.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Τα αληθή εκκολπώματα (Α) περιέχουν όλους τους χιτώνες και είναι εξ έλξεως (Β), όπως τα παραβρογχικά του μέσου οισοφάγου.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 454</p>"
+  },
+  {
+    "id": 1387,
+    "chapterId": 18,
+    "chapterTitle": "Κεφ. 21 — Παθήσεις οισοφάγου και διαφράγματος",
+    "question": "Η θεραπεία εκλογής για τη διάτρηση του αυχενικού οισοφάγου είναι:",
+    "options": [
+      "Η κατάκλιση και η χρήση αντιβιοτικών",
+      "Η ρινογαστρική διασωλήνωση και χρήση αντιβιοτικών",
+      "Η αυχενική διερεύνηση και παροχέτευση του άνω μεσοθωρακίου και η χρήση αντιβιοτικών",
+      "Η εκτομή και η παρεμβολή τμήματος του κόλου",
+      "Η οισοφαγοσκόπηση και ο καυτηριασμός"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η αυχενική διερεύνηση και παροχέτευση του άνω μεσοθωρακίου και η χρήση αντιβιοτικών</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η θεραπεία εκλογής για τη διάτρηση του αυχενικού οισοφάγου είναι η διερεύνηση του τραχήλου με παροχέτευση του άνω μεσοθωρακίου και αντιβιοτικά.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: ο αυχενικός οισοφάγος περιβάλλεται από χώρους που επικοινωνούν με το μεσοθωράκιο (οπισθοοισοφάγειος χώρος) → η διαφυγή σιέλου και μικροβίων κατεβαίνει με τη βαρύτητα → τραχηλικό απόστημα και μεσοθωρακίτιδα. Η τομή στο πρόσθιο χείλος του στερνοκλειδομαστοειδούς και η παροχέτευση εκτρέπουν τα υγρά προς τα έξω. Το έλλειμμα συρράπτεται αν βρεθεί εύκολα· η σύγκλειση γίνεται συχνά μόνη της.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Οι μικρές, περιορισμένες διατρήσεις χωρίς σήψη μπορούν να αντιμετωπιστούν συντηρητικά (Β), αλλά η κατάκλιση (Α) δεν αρκεί. Η εκτομή με παρεμβολή κόλου (Δ) είναι υπερβολική.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 21 · συγγράμματα</p>"
+  },
+  {
+    "id": 1388,
+    "chapterId": 22,
+    "chapterTitle": "Κεφ. 26 — Στόμαχος και δωδεκαδάκτυλο",
+    "question": "Στη χειρουργική αντιμετώπιση του δωδεκαδακτυλικού έλκους περιλαμβάνονται οι κατωτέρω επεμβάσεις εκτός:",
+    "options": [
+      "Βαγοτομή και παροχετευτική επέμβαση",
+      "Βαγοτομή και αντρεκτομή",
+      "Απλή εκτομή του έλκους και συρραφή",
+      "Υφολική γαστρεκτομή",
+      "Βαγοτομή και γαστρεντεροαναστόμωση"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Απλή εκτομή του έλκους και συρραφή</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η απλή εκτομή του έλκους με συρραφή δεν αποτελεί θεραπεία του δωδεκαδακτυλικού έλκους.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: το έλκος οφείλεται στην υπερέκκριση οξέος και στο Helicobacter pylori → αν αφαιρεθεί μόνο το έλκος, η αιτία μένει → υποτροπή. Οι κλασικές επεμβάσεις μειώνουν το οξύ: η βαγοτομή καταργεί τη χολινεργική διέγερση των τοιχωματικών κυττάρων (Α, Ε: βαγοτομή με πυλωροπλαστική ή γαστροεντεροαναστόμωση για να αδειάζει ο στόμαχος), η αντρεκτομή αφαιρεί τα κύτταρα G που παράγουν γαστρίνη (Β), και η υφολική γαστρεκτομή μειώνει τη μάζα των τοιχωματικών κυττάρων (Δ).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η απλή συρραφή (με επίπλουν) γίνεται στη διάτρηση του έλκους, και ακολουθεί φαρμακευτική εκρίζωση του Helicobacter.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 26</p>"
+  },
+  {
+    "id": 1389,
+    "chapterId": 22,
+    "chapterTitle": "Κεφ. 26 — Στόμαχος και δωδεκαδάκτυλο",
+    "question": "Τι ισχύει για τους γαστρικούς πολύποδες:",
+    "options": [
+      "Είναι μονήρεις ή πολλαπλοί",
+      "Αναπτύσσονται συχνότερα στους ηλικιωμένους",
+      "Οι αδενωματώδεις πολύποδες εμφανίζουν δυνητική κακοήθεια",
+      "Οι υπερπλαστικοί πολύποδες δεν εμφανίζουν δυνητική κακοήθεια",
+      "Όλα τα παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Όλα τα παραπάνω</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Όλα τα αναφερόμενα ισχύουν για τους γαστρικούς πολύποδες.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Είναι μονήρεις ή πολλαπλοί (Α) και συχνότεροι στους ηλικιωμένους (Β). Οι αδενωματώδεις (Γ) είναι αληθή νεοπλάσματα από δυσπλαστικό επιθήλιο → ακολουθούν την αλληλουχία αδενώματος-καρκινώματος, και ο κίνδυνος αυξάνεται με το μέγεθος (πάνω από 2 cm) → αφαιρούνται ενδοσκοπικά.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Οι υπερπλαστικοί (Δ) προκύπτουν από υπερβολική αναγέννηση σε έδαφος χρόνιας γαστρίτιδας → κλασικά δεν θεωρούνται προκαρκινικοί, αν και σπάνια εμφανίζουν εστίες δυσπλασίας στους μεγάλους. Οι πολύποδες των θόλου αδένων είναι οι συχνότεροι σήμερα, λόγω των αναστολέων της αντλίας πρωτονίων.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 26</p>"
+  },
+  {
+    "id": 1390,
+    "chapterId": 22,
+    "chapterTitle": "Κεφ. 26 — Στόμαχος και δωδεκαδάκτυλο",
+    "question": "Το σύνδρομο των άνω μεσεντερίων αγγείων οφείλεται σε:",
+    "options": [
+      "Δακτυλοειδές πάγκρεας",
+      "Όγκο του μεσοκόλου",
+      "Θρόμβωση",
+      "Ταχεία απώλεια βάρους",
+      "Εμβολή"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Ταχεία απώλεια βάρους</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το σύνδρομο της άνω μεσεντερίου αρτηρίας οφείλεται συνήθως σε ταχεία απώλεια βάρους.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: το τρίτο τμήμα του δωδεκαδακτύλου περνά ανάμεσα στην αορτή και την άνω μεσεντέριο αρτηρία, σε μια γωνία που διατηρεί ανοικτή το μεσεντέριο λίπος (φυσιολογικά 25–60°) → με τη γρήγορη απώλεια βάρους (εγκαύματα, καρκίνος, νευρογενής ανορεξία, μετά από βαριατρική επέμβαση) ή με γύψο σώματος χάνεται το λίπος → η γωνία κλείνει κάτω από 20° → το δωδεκαδάκτυλο πιέζεται → μεταγευματικός πόνος, έμετοι και απώλεια βάρους (φαύλος κύκλος).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το δακτυλοειδές πάγκρεας (Α) πιέζει το δεύτερο τμήμα του δωδεκαδακτύλου. Η θρόμβωση και η εμβολή (Γ, Ε) προκαλούν μεσεντέριο ισχαιμία.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 26–27 · συγγράμματα</p>"
+  },
+  {
+    "id": 1391,
+    "chapterId": 22,
+    "chapterTitle": "Κεφ. 26 — Στόμαχος και δωδεκαδάκτυλο",
+    "question": "Η γαστρίνη παράγεται κυρίως:",
+    "options": [
+      "Στο άντρο του στομάχου",
+      "Στον πυλωρό",
+      "Στον θόλο του στομάχου",
+      "Στο πάγκρεας",
+      "Στο ήπαρ"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Στο άντρο του στομάχου</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η γαστρίνη παράγεται κυρίως στο άντρο του στομάχου, από τα κύτταρα G.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός ρύθμισης: η παρουσία πρωτεϊνών και αμινοξέων στο άντρο, η διάταση και το πνευμονογαστρικό (μέσω του GRP, Gastrin-Releasing Peptide) διεγείρουν τα κύτταρα G → η γαστρίνη μέσω του αίματος διεγείρει τα κύτταρα ECL (Enterochromaffin-Like) να εκκρίνουν ισταμίνη και τα τοιχωματικά κύτταρα του σώματος να εκκρίνουν οξύ. Όταν το pH του άντρου πέσει κάτω από 2–3, η σωματοστατίνη από τα κύτταρα D αναστέλλει την έκκρισή της (αρνητική παλίνδρομη ρύθμιση).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Λιγότερη γαστρίνη παράγεται στο δωδεκαδάκτυλο. Το πάγκρεας (Δ) την παράγει μόνο στους όγκους (γαστρινώματα).</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 26</p>"
+  },
+  {
+    "id": 1392,
+    "chapterId": 18,
+    "chapterTitle": "Κεφ. 21 — Παθήσεις οισοφάγου και διαφράγματος",
+    "question": "Η κύρια λειτουργία του γαστροοισοφαγικού σφιγκτήρα είναι:",
+    "options": [
+      "Να επιτρέπει την είσοδο γαστρικού υγρού στον οισοφάγο",
+      "Να διατηρεί την τροφή στον οισοφάγο για πέψη",
+      "Να αποτρέπει την παλινδρόμηση του γαστρικού περιεχομένου",
+      "Όλα τα παραπάνω",
+      "Κανένα από τα παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Να αποτρέπει την παλινδρόμηση του γαστρικού περιεχομένου</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η κύρια λειτουργία του γαστροοισοφαγικού (κατώτερου οισοφαγικού) σφιγκτήρα είναι να εμποδίζει την παλινδρόμηση του γαστρικού περιεχομένου.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: ο σφιγκτήρας είναι ζώνη 3–4 cm με τονική σύσπαση (πίεση ηρεμίας περίπου 15–25 mmHg) → λειτουργεί ως φραγμός ανάμεσα στον στόμαχο (θετική πίεση) και τον οισοφάγο (αρνητική ενδοθωρακική πίεση). Χαλαρώνει μόνο με την κατάποση, για να περάσει η τροφή. Τον ενισχύουν τα σκέλη του διαφράγματος, η ενδοκοιλιακή του μοίρα και η οξεία γωνία του His.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Στον οισοφάγο δεν γίνεται πέψη (Β), και η είσοδος γαστρικού υγρού (Α) είναι ακριβώς αυτό που πρέπει να αποτρέψει.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 21</p>"
+  },
+  {
+    "id": 1393,
+    "chapterId": 21,
+    "chapterTitle": "Κεφ. 25 — Αιμορραγία από το πεπτικό",
+    "question": "Ποια πάθηση αποτελεί τη συχνότερη αιτία αιμορραγίας από το ανώτερο πεπτικό σύστημα:",
+    "options": [
+      "Το λέμφωμα του στομάχου",
+      "Το έλκος του στομάχου",
+      "Ο καρκίνος του στομάχου",
+      "Η οξεία διαβρωτική γαστρίτιδα",
+      "Οι πολύποδες του στομάχου"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Το έλκος του στομάχου</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Από τα αναφερόμενα, η συχνότερη αιτία αιμορραγίας από το ανώτερο πεπτικό είναι το πεπτικό έλκος (εδώ, το έλκος του στομάχου).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: το έλκος διαβρώνει σε βάθος το τοίχωμα → ανοίγει ένα αγγείο στη βάση του → αιμορραγία, που είναι σοβαρότερη όταν διαβρώνεται μεγάλη αρτηρία (η αριστερή γαστρική για το έλκος του μικρού τόξου, η γαστροδωδεκαδακτυλική για το οπίσθιο δωδεκαδακτυλικό έλκος). Το πεπτικό έλκος (στομάχου και δωδεκαδακτύλου μαζί) ευθύνεται για περίπου 30–50% των αιμορραγιών.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η οξεία διαβρωτική γαστρίτιδα (Δ) είναι η δεύτερη αιτία, αλλά οι διαβρώσεις είναι επιφανειακές και σπάνια δίνουν σοβαρή αιμορραγία. Οι όγκοι (Α, Γ, Ε) είναι σπάνιες αιτίες.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 25 · ESGE 2021</p>"
+  },
+  {
+    "id": 1394,
+    "chapterId": 22,
+    "chapterTitle": "Κεφ. 26 — Στόμαχος και δωδεκαδάκτυλο",
+    "question": "Ποιος από τους παρακάτω χαρακτήρες πόνου ανταποκρίνεται στο γαστροδωδεκαδακτυλικό έλκος:",
+    "options": [
+      "Είναι κολικοειδής",
+      "Είναι σταθερός",
+      "Είναι περιοδικός",
+      "Όλοι οι παραπάνω",
+      "Κανένας από τους παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Είναι περιοδικός</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο πόνος του γαστροδωδεκαδακτυλικού έλκους είναι περιοδικός.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: ο πόνος εμφανίζεται όταν το οξύ έρχεται σε επαφή με την ελκωτική επιφάνεια και ερεθίζει τις νευρικές απολήξεις → σχετίζεται με τα γεύματα (στο δωδεκαδακτυλικό έλκος ανακουφίζεται με το φαγητό, που ρυθμίζει το οξύ, και επανέρχεται 2–3 ώρες μετά). Επιπλέον, η νόσος εμφανίζει εξάρσεις εβδομάδων με διαστήματα ύφεσης, συχνά εποχικές (άνοιξη, φθινόπωρο).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο σταθερός πόνος (Β), που δεν σχετίζεται με το φαγητό, δείχνει διάτρηση προς το πάγκρεας (διατιτραίνον έλκος). Ο κολικοειδής πόνος (Α) χαρακτηρίζει τα κοίλα όργανα που αποφράσσονται.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 26</p>"
+  },
+  {
+    "id": 1395,
+    "chapterId": 21,
+    "chapterTitle": "Κεφ. 25 — Αιμορραγία από το πεπτικό",
+    "question": "Ποιος είναι ο καλύτερος τρόπος πρόληψης της αιμορραγίας του στομάχου από οξύ έλκος:",
+    "options": [
+      "Η ρινογαστρική αναρρόφηση",
+      "Οι πλύσεις του στομάχου με παγωμένο νερό",
+      "Η έγκαιρη αφαίρεση του ρινογαστρικού σωλήνα",
+      "Η περιοδική χορήγηση αντιόξινων φαρμάκων από τον ρινογαστρικό σωλήνα και αναρρόφηση",
+      "Η συνεχής χορήγηση αντιόξινων φαρμάκων"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">η απάντηση αφορά την κλασική τεχνική. Η «συνεχής» χορήγηση (Ε) αντιστοιχεί στη σημερινή λογική της σταθερής αναστολής του οξέος με φάρμακα και όχι με αντιόξινα.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η περιοδική χορήγηση αντιόξινων φαρμάκων από τον ρινογαστρικό σωλήνα και αναρρόφηση</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Κλασικά, ο καλύτερος τρόπος πρόληψης της αιμορραγίας από οξύ έλκος stress ήταν η περιοδική χορήγηση αντιόξινων από τον ρινογαστρικό σωλήνα, με αναρρόφηση και έλεγχο του pH.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: στο stress (σήψη, shock, μηχανικός αερισμός) η ισχαιμία του βλεννογόνου μειώνει τον φραγμό βλέννης-διττανθρακικών → το οξύ διαπερνά (ανάστροφη διάχυση ιόντων υδρογόνου) → διαβρώσεις και αιμορραγία. Η διατήρηση του γαστρικού pH πάνω από 3,5–4 με ωριαία χορήγηση αντιόξινου και αναρρόφηση (ώστε να μετριέται το pH και να αφαιρούνται το οξύ και το αίμα) προλαμβάνει τη βλάβη.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Σήμερα η πρόληψη γίνεται με αναστολείς της αντλίας πρωτονίων ή ανταγωνιστές Η2 ενδοφλέβια, και με την πρώιμη εντερική σίτιση, μόνο στους ασθενείς υψηλού κινδύνου (μηχανικός αερισμός πάνω από 48 ώρες, διαταραχή πήξης). Οι πλύσεις με παγωμένο νερό (Β) δεν βοηθούν.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 25 · συγγράμματα</p>"
+  },
+  {
+    "id": 1396,
+    "chapterId": 22,
+    "chapterTitle": "Κεφ. 26 — Στόμαχος και δωδεκαδάκτυλο",
+    "question": "Σε ποια περιοχή του στομάχου εμφανίζεται συχνότερα ο καρκίνος:",
+    "options": [
+      "Στην καρδιοοισοφαγική συμβολή",
+      "Στην καρδία",
+      "Στον θόλο",
+      "Στο σώμα",
+      "Στο άντρο και τον πυλωρό"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Στο άντρο και τον πυλωρό</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο καρκίνος του στομάχου εμφανίζεται συχνότερα στο άντρο και στον πυλωρό (περίπου 50%).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η λοίμωξη από Helicobacter pylori ξεκινά από το άντρο → χρόνια ατροφική γαστρίτιδα → εντερική μεταπλασία → δυσπλασία → καρκίνος εντερικού τύπου, με προτίμηση στο άντρο και στο μικρό τόξο.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Στις δυτικές χώρες ο καρκίνος της καρδίας και της συμβολής (Α, Β) αυξάνεται σταθερά, σε σχέση με την παχυσαρκία και την παλινδρόμηση, ενώ οι όγκοι του άντρου μειώνονται.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 26</p>"
+  },
+  {
+    "id": 1397,
+    "chapterId": 22,
+    "chapterTitle": "Κεφ. 26 — Στόμαχος και δωδεκαδάκτυλο",
+    "question": "Ποιο είναι το συχνότερο κλινικό εύρημα στην πυλωρική στένωση:",
+    "options": [
+      "Ο πυρετός",
+      "Ο πόνος",
+      "Ο έμετος",
+      "Τα κολικοειδή άλγη",
+      "Η διάρροια"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Ο έμετος</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το συχνότερο κλινικό εύρημα στην πυλωρική στένωση είναι ο έμετος.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η στένωση (από ουλές του έλκους ή όγκο) εμποδίζει την κένωση → το περιεχόμενο κατακρατείται και ο στόμαχος διατείνεται → έμετοι, συχνά μεγάλου όγκου, με τροφές που φαγώθηκαν πριν από ώρες, χωρίς χολή (η απόφραξη είναι πάνω από το φύμα του Vater). Η απώλεια υδροχλωρικού οξέος οδηγεί σε υποχλωραιμική, υποκαλιαιμική μεταβολική αλκάλωση.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Στην κλινική εξέταση ακούγεται «παφλασμός» στο επιγάστριο ώρες μετά το φαγητό. Ο πόνος (Β) είναι λιγότερο σταθερό εύρημα.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 26</p>"
+  },
+  {
+    "id": 1398,
+    "chapterId": 22,
+    "chapterTitle": "Κεφ. 26 — Στόμαχος και δωδεκαδάκτυλο",
+    "question": "Ποιος από τους παρακάτω όγκους του δωδεκαδακτύλου παρατηρείται συχνότερα:",
+    "options": [
+      "Ο λαχνωτός όγκος",
+      "Το πρωτοπαθές αδενοκαρκίνωμα",
+      "Το λειομύωμα",
+      "Το λιποσάρκωμα",
+      "Το λίπωμα"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Ο λαχνωτός όγκος</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Από τους όγκους του δωδεκαδακτύλου, συχνότερος είναι ο λαχνωτός όγκος (λαχνωτό αδένωμα), κυρίως γύρω από το φύμα του Vater.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: το περιληκυθικό επιθήλιο εκτίθεται στη χολή και στο παγκρεατικό υγρό → τα χολικά οξέα ευνοούν τον πολλαπλασιασμό του → αδενώματα, ιδιαίτερα συχνά στην οικογενή αδενωματώδη πολυποδίαση. Ο λαχνωτός τύπος έχει τον μεγαλύτερο κίνδυνο εξαλλαγής σε αδενοκαρκίνωμα.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το πρωτοπαθές αδενοκαρκίνωμα (Β) είναι ο συχνότερος κακοήθης όγκος του δωδεκαδακτύλου, αλλά συνολικά σπανιότερο από τα αδενώματα. Το λειομύωμα, το λίπωμα και το λιποσάρκωμα (Γ, Δ, Ε) είναι σπάνια.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 26–27 · συγγράμματα</p>"
+  },
+  {
+    "id": 1399,
+    "chapterId": 22,
+    "chapterTitle": "Κεφ. 26 — Στόμαχος και δωδεκαδάκτυλο",
+    "question": "Σε ποιο από τα παρακάτω όργανα ο καρκίνος εμφανίζει μείωση της συχνότητάς του τα τελευταία σαράντα χρόνια:",
+    "options": [
+      "Στον πνεύμονα",
+      "Στο στόμαχο",
+      "Στο πάγκρεας",
+      "Στο κόλον",
+      "Στον προστάτη"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Στο στόμαχο</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο καρκίνος του στομάχου είναι αυτός που μειώθηκε στις δυτικές χώρες τα τελευταία 40–50 χρόνια.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η καλύτερη υγιεινή μείωσε τη μετάδοση του Helicobacter pylori στην παιδική ηλικία → λιγότερη χρόνια ατροφική γαστρίτιδα. Η ψύξη των τροφίμων μείωσε τη χρήση αλατιού και καπνιστών τροφών (νιτροζαμίνες), και η κατανάλωση φρούτων και λαχανικών αυξήθηκε → μειώθηκε κυρίως ο εντερικός τύπος του άντρου.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Αντίθετα, ο καρκίνος του πνεύμονα στις γυναίκες, του παγκρέατος, του κόλου και του προστάτη (Α, Γ, Δ, Ε) αυξήθηκαν ή έμειναν σταθεροί στο ίδιο διάστημα.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 545</p>"
+  },
+  {
+    "id": 1400,
+    "chapterId": 21,
+    "chapterTitle": "Κεφ. 25 — Αιμορραγία από το πεπτικό",
+    "question": "Ποια ομάδα ασθενών κινδυνεύει να αιμορραγίσει από stress έλκος:",
+    "options": [
+      "Οι άρρωστοι με κρανιοεγκεφαλικές κακώσεις",
+      "Οι εγκαυματίες",
+      "Οι άρρωστοι με τραυματισμό του θώρακα και δύσπνοια",
+      "Οι άρρωστοι με ευρεία βλάβη μαλακών μορίων, από σφαίρες",
+      "Όλες οι παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Όλες οι παραπάνω</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Όλες οι αναφερόμενες ομάδες ασθενών κινδυνεύουν από αιμορραγία από έλκος stress.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: σε κάθε βαριά κατάσταση με shock, υποξία ή σήψη, η αγγειοσύσπαση στο σπλαγχνικό κύκλωμα → ισχαιμία του γαστρικού βλεννογόνου → μειώνεται η βλέννη και τα διττανθρακικά → το οξύ προκαλεί πολλαπλές διαβρώσεις, συνήθως στον θόλο και στο σώμα. Ειδικές μορφές: έλκη Cushing στις κρανιοεγκεφαλικές κακώσεις (Α, από αυξημένη πνευμονογαστρική διέγερση και υπερέκκριση οξέος) και έλκη Curling στα εγκαύματα (Β, από υπογκαιμία).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο τραυματίας θώρακα με δύσπνοια (Γ) έχει υποξία και συχνά μηχανικό αερισμό, και ο τραυματίας με ευρεία βλάβη μαλακών μορίων (Δ) έχει shock και σήψη· γι&#x27; αυτό κινδυνεύουν εξίσου.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 25</p>"
+  },
+  {
+    "id": 1401,
+    "chapterId": 22,
+    "chapterTitle": "Κεφ. 26 — Στόμαχος και δωδεκαδάκτυλο",
+    "question": "Η συγγενής πυλωρική στένωση συνήθως εκδηλώνεται για πρώτη φορά στην ηλικία των:",
+    "options": [
+      "1-2 ημερών",
+      "1-2 εβδομάδων",
+      "10 ημέρες έως τρεις μήνες",
+      "6 μήνες-2 χρόνια",
+      "10 χρόνια-20 χρόνια"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">10 ημέρες έως τρεις μήνες</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η συγγενής υπερτροφική πυλωρική στένωση εκδηλώνεται συνήθως από τις 10 ημέρες έως τους 3 μήνες, με αιχμή την 3η–6η εβδομάδα.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: μετά τη γέννηση ο κυκλικός μυς του πυλωρού υπερτρέφεται προοδευτικά (πιθανώς από έλλειψη του νευρικού μονοξειδίου του αζώτου που χαλαρώνει τον μυ) → ο αυλός στενεύει σταδιακά → τα συμπτώματα δεν υπάρχουν στη γέννηση, αλλά εμφανίζονται όταν η υπερτροφία γίνει σημαντική: έμετοι εκτινασσόμενοι, χωρίς χολή, αμέσως μετά τον θηλασμό, με πεινασμένο βρέφος.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ψηλαφάται ο πυλωρός σαν «ελιά» στο επιγάστριο και η διάγνωση επιβεβαιώνεται με υπερηχογράφημα. Θεραπεία: διόρθωση της υποχλωραιμικής αλκάλωσης και πυλωρομυοτομή κατά Ramstedt. Οι έμετοι από την 1η–2η ημέρα (Α) δείχνουν ατρησία.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 26 · παιδοχειρουργική</p>"
+  },
+  {
+    "id": 1402,
+    "chapterId": 22,
+    "chapterTitle": "Κεφ. 26 — Στόμαχος και δωδεκαδάκτυλο",
+    "question": "Η ψηλάφηση μεγάλου λεμφαδένα στον αριστερό υπερκλείδιο βόθρο (λεμφαδένας Virchow) σε ασθενή με επιγαστρικό ενόχλημα, καταβολή και απώλεια βάρους υποδηλώνει:",
+    "options": [
+      "Πρωτοπαθές (non-Hodgkin) λέμφωμα του στομάχου",
+      "Πρώιμο γαστρικό καρκίνο",
+      "Έλκος στομάχου",
+      "Μετάσταση από καρκίνο του θυροειδούς",
+      "Ανεγχείρητο γαστρικό καρκίνο"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Ανεγχείρητο γαστρικό καρκίνο</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο διογκωμένος λεμφαδένας Virchow σε ασθενή με επιγαστρικό ενόχλημα και απώλεια βάρους υποδηλώνει ανεγχείρητο (μεταστατικό) γαστρικό καρκίνο.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η λέμφος από την κοιλιά καταλήγει στον θωρακικό πόρο, που εκβάλλει στη συμβολή της αριστερής σφαγίτιδας και της αριστερής υποκλείδιας φλέβας → καρκινικά κύτταρα που μεταναστεύουν από τους κοιλιακούς λεμφαδένες εγκαθίστανται στους αριστερούς υπερκλείδιους λεμφαδένες (σημείο Troisier). Είναι απομακρυσμένη μετάσταση (Μ1), άρα η νόσος δεν είναι πλέον ριζικά εξαιρέσιμη.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Δεν συμβαίνει στον πρώιμο καρκίνο (Β) ούτε στο έλκος (Γ). Άλλα σημεία προχωρημένης νόσου είναι ο οζίσκος της αδελφής Mary Joseph στον ομφαλό και η πτυχή Blumer στο δουγλάσειο.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 26</p>"
+  },
+  {
+    "id": 1403,
+    "chapterId": 22,
+    "chapterTitle": "Κεφ. 26 — Στόμαχος και δωδεκαδάκτυλο",
+    "question": "Στην υπερεκλεκτική βαγοτομή για τη θεραπεία του δωδεκαδακτυλικού έλκους:",
+    "options": [
+      "Διατέμνεται το νεύρο του Latarget",
+      "Εκτελείται ταυτόχρονα και αντρεκτομή",
+      "Δεν απαιτείται παροχετευτική επέμβαση",
+      "Συνοδεύεται από μικρότερο ποσοστό υποτροπής του έλκους σε σχέση με τη στελεχιαία βαγοτομή",
+      "Όλα τα παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Δεν απαιτείται παροχετευτική επέμβαση</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Στην υπερεκλεκτική βαγοτομή δεν απαιτείται παροχετευτική επέμβαση.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: διατέμνονται μόνο οι κλάδοι του πνευμονογαστρικού που νευρώνουν το σώμα και τον θόλο (τα τοιχωματικά κύτταρα), ενώ διατηρούνται οι τελικοί κλάδοι προς το άντρο και τον πυλωρό («πόδι της χήνας» του νεύρου Latarjet) → η κινητικότητα του άντρου και η λειτουργία του πυλωρού παραμένουν → ο στόμαχος αδειάζει φυσιολογικά. Γι&#x27; αυτό έχει τις λιγότερες παρενέργειες (dumping, διάρροια).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το νεύρο Latarjet δεν διατέμνεται (Α), δεν γίνεται αντρεκτομή (Β), και η υποτροπή του έλκους είναι μεγαλύτερη (10–15%) από τη στελεχιαία βαγοτομή με αντρεκτομή (Δ), γιατί η βαγοτομή συχνά είναι ατελής.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 26</p>"
+  },
+  {
+    "id": 1404,
+    "chapterId": 22,
+    "chapterTitle": "Κεφ. 26 — Στόμαχος και δωδεκαδάκτυλο",
+    "question": "Το πρώιμο γαστρικό καρκίνωμα:",
+    "options": [
+      "Περιορίζεται μόνον στον βλεννογόνο",
+      "Περιορίζεται στον βλεννογόνο και υποβλεννογόνο",
+      "Καταλαμβάνει και τον μυϊκό χιτώνα",
+      "Παρουσιάζει μονήρη μετάσταση στο ήπαρ",
+      "Δεν έχει ποτέ λεμφαδενικές μεταστάσεις"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Περιορίζεται στον βλεννογόνο και υποβλεννογόνο</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το πρώιμο γαστρικό καρκίνωμα περιορίζεται στον βλεννογόνο και στον υποβλεννογόνιο, ανεξάρτητα από τους λεμφαδένες.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός του ορισμού: ο όγκος δεν έχει διηθήσει ακόμα τον μυϊκό χιτώνα (Τ1) → η πρόγνωση εξαρτάται κυρίως από το βάθος → πενταετής επιβίωση πάνω από 90%. Ο κίνδυνος λεμφαδενικών μεταστάσεων είναι μικρός, αλλά υπάρχει: περίπου 3% στους βλεννογόνιους και έως 20% στους υποβλεννογόνιους όγκους.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Γι&#x27; αυτό το Ε είναι λάθος. Οι μικροί, διαφοροποιημένοι, βλεννογόνιοι όγκοι αντιμετωπίζονται με ενδοσκοπική υποβλεννογόνια εκτομή, ενώ οι υπόλοιποι με γαστρεκτομή και λεμφαδενεκτομή.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 549</p>"
+  },
+  {
+    "id": 1405,
+    "chapterId": 22,
+    "chapterTitle": "Κεφ. 26 — Στόμαχος και δωδεκαδάκτυλο",
+    "question": "Πότε παρατηρείται συχνότερα το σύνδρομο Dumping:",
+    "options": [
+      "Μετά από στελεχιαία βαγοτομή",
+      "Μετά από εκλεκτική βαγοτομή",
+      "Μετά από πυλωροπλαστική",
+      "Μετά από γαστρεκτομή Billroth I",
+      "Μετά από γαστρεκτομή Billroth II"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Μετά από γαστρεκτομή Billroth II</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το σύνδρομο dumping εμφανίζεται συχνότερα μετά από γαστρεκτομή με αναστόμωση Billroth II.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η αφαίρεση του πυλωρού και του άντρου → ο στόμαχος χάνει τη δυνατότητα να ρυθμίζει την κένωση → το υπερωσμωτικό περιεχόμενο πέφτει απότομα στη νήστιδα (στο Billroth II παρακάμπτεται και το δωδεκαδάκτυλο) → υγρά μετακινούνται από τα αγγεία στον αυλό → υπογκαιμία και απελευθέρωση αγγειοδραστικών ουσιών (πρώιμο dumping, 15–30 λεπτά). Αργότερα, η γρήγορη απορρόφηση της γλυκόζης → υπερέκκριση ινσουλίνης → αντιδραστική υπογλυκαιμία (όψιμο dumping, 1–3 ώρες).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Μετά από βαγοτομή με πυλωροπλαστική (Α, Γ) εμφανίζεται σπανιότερα και ηπιότερα, και μετά από Billroth I (Δ) λιγότερο, γιατί διατηρείται η δίοδος από το δωδεκαδάκτυλο.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 26</p>"
+  },
+  {
+    "id": 1406,
+    "chapterId": 22,
+    "chapterTitle": "Κεφ. 26 — Στόμαχος και δωδεκαδάκτυλο",
+    "question": "Η πυλωρική στένωση σε χρόνιο γαστροδωδεκαδακτυλικό έλκος οφείλεται σε:",
+    "options": [
+      "Πρωτοπαθή ρίκνωση και στένωση του αυλού του δωδεκαδακτύλου",
+      "Επανειλημμένες εξελκώσεις και επουλώσεις",
+      "Υπερμέγεθες έλκος",
+      "Εξαλλαγή του έλκους",
+      "Μετάσταση στο δωδεκαδάκτυλο"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Επανειλημμένες εξελκώσεις και επουλώσεις</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η πυλωρική στένωση στο χρόνιο έλκος οφείλεται στις επανειλημμένες εξελκώσεις και επουλώσεις.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: κάθε έξαρση του έλκους στο κανάλι του πυλωρού ή στον βολβό του δωδεκαδακτύλου προκαλεί φλεγμονή και οίδημα (αναστρέψιμη στένωση) → κάθε επούλωση αφήνει ινώδη ιστό → οι διαδοχικές ουλές ρικνώνονται και στενεύουν μόνιμα τον αυλό.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Γι&#x27; αυτό η αρχική θεραπεία με αναστολείς της αντλίας πρωτονίων και ρινογαστρική αναρρόφηση βελτιώνει το οίδημα, αλλά η ουλώδης στένωση χρειάζεται ενδοσκοπική διαστολή ή επέμβαση. Σε κάθε στένωση του πυλωρού στους ενήλικες πρέπει να αποκλειστεί καρκίνος με βιοψία.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 26</p>"
+  },
+  {
+    "id": 1407,
+    "chapterId": 21,
+    "chapterTitle": "Κεφ. 25 — Αιμορραγία από το πεπτικό",
+    "question": "Ποια είναι η πιο αξιόπιστη μέθοδος για την εντόπιση βλάβης του ανωτέρω πεπτικού που αιμορραγεί:",
+    "options": [
+      "Ακτινολογικός έλεγχος ανωτέρω πεπτικού",
+      "Ερευνητική λαπαροτομία",
+      "Ενδοσκόπηση ανωτέρω πεπτικού",
+      "Αγγειογραφία",
+      "Σπινθηρογράφημα με σεσημασμένα ερυθρά"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Ενδοσκόπηση ανωτέρω πεπτικού</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η πιο αξιόπιστη μέθοδος για την εντόπιση της αιμορραγούσας βλάβης του ανώτερου πεπτικού είναι η ενδοσκόπηση.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η ενδοσκόπηση βλέπει απευθείας την πηγή στο 90–95% των περιπτώσεων, εκτιμά τον κίνδυνο επαναιμορραγίας από την εικόνα της βάσης του έλκους (ταξινόμηση Forrest: ενεργός αιμορραγία, ορατό αγγείο, θρόμβος) και ταυτόχρονα θεραπεύει (κλιπ, θερμοπηξία, έγχυση αδρεναλίνης). Κατά την ESGE γίνεται μέσα σε 24 ώρες μετά την ανάνηψη.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η αγγειογραφία (Δ) χρειάζεται ροή πάνω από 0,5 ml/λεπτό και χρησιμοποιείται για εμβολισμό, όταν αποτύχει η ενδοσκόπηση. Το σπινθηρογράφημα (Ε) ανιχνεύει πολύ μικρή ροή, αλλά εντοπίζει την περιοχή ανακριβώς. Ο ακτινολογικός έλεγχος με βάριο (Α) αντενδείκνυται, γιατί εμποδίζει την ενδοσκόπηση.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 25 · ESGE 2021</p>"
+  },
+  {
+    "id": 1408,
+    "chapterId": 22,
+    "chapterTitle": "Κεφ. 26 — Στόμαχος και δωδεκαδάκτυλο",
+    "question": "Οι όγκοι Krukenberg των ωοθηκών προκαλούνται από καρκίνο:",
+    "options": [
+      "Πνεύμονα",
+      "Στομάχου",
+      "Ήπατος",
+      "Σπλήνα",
+      "Οισοφάγου"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Στομάχου</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Οι όγκοι Krukenberg των ωοθηκών προέρχονται κυρίως από καρκίνο του στομάχου.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: ο διάχυτος γαστρικός καρκίνος με κύτταρα «σε σχήμα δακτυλίου σφραγίδας» διηθεί τον ορογόνο → καρκινικά κύτταρα αποπίπτουν στην περιτοναϊκή κοιλότητα και κατεβαίνουν με τη βαρύτητα στην πύελο (διακοιλωμική διασπορά), ή φτάνουν μέσω λεμφαγγείων → εμφυτεύονται στις ωοθήκες, συνήθως αμφοτερόπλευρα.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Λιγότερο συχνά, μπορεί να προέρχονται από το παχύ έντερο, τον μαστό και τα χοληφόρα.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 26</p>"
+  },
+  {
+    "id": 1409,
+    "chapterId": 22,
+    "chapterTitle": "Κεφ. 26 — Στόμαχος και δωδεκαδάκτυλο",
+    "question": "Η παρουσία διογκωμένων υπερκλείδιων λεμφαδένων αριστερά (λεμφαδένας Virchow) οφείλεται σε καρκίνο:",
+    "options": [
+      "Παγκρέατος",
+      "Οισοφάγου",
+      "Παχέος εντέρου",
+      "Πνεύμονα",
+      "Στομάχου"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Στομάχου</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο λεμφαδένας Virchow (αριστερός υπερκλείδιος) οφείλεται κλασικά σε καρκίνο του στομάχου.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: ο θωρακικός πόρος συγκεντρώνει τη λέμφο της κοιλιάς και εκβάλλει στη γωνία της αριστερής σφαγίτιδας και υποκλείδιας φλέβας → οι καρκίνοι της άνω κοιλίας μεθίστανται σε αυτόν τον λεμφαδένα (σημείο Troisier).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Μπορεί να εμφανιστεί και σε καρκίνους του παγκρέατος, του οισοφάγου, του πνεύμονα ή του κόλου (Α–Δ), αλλά η κλασική συσχέτιση είναι με το στομάχι. Η ερώτηση είναι ίδια με την ερώτηση 402.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 26</p>"
+  },
+  {
+    "id": 1410,
+    "chapterId": 22,
+    "chapterTitle": "Κεφ. 26 — Στόμαχος και δωδεκαδάκτυλο",
+    "question": "Η νόσος του Menetrier είναι:",
+    "options": [
+      "Πολυποδίαση του στομάχου",
+      "Υπερτροφική γαστρίτιδα",
+      "Ατροφία του γαστρικού βλεννογόνου",
+      "Αιμορραγική γαστρίτιδα",
+      "Κανένα από τα παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Υπερτροφική γαστρίτιδα</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η νόσος του Ménétrier είναι υπερτροφική γαστρίτιδα (γιγαντιαίες πτυχές του γαστρικού βλεννογόνου).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: υπερβολική έκφραση του TGF-α (Transforming Growth Factor alpha), που διεγείρει τον υποδοχέα του επιδερμικού αυξητικού παράγοντα → υπερπλασία των βλεννογόνων κυττάρων της επιφάνειας → τεράστιες πτυχές στο σώμα και στον θόλο, με απώλεια των τοιχωματικών κυττάρων (υποχλωρυδρία) → διαρροή πρωτεϊνών στον αυλό → υπολευκωματιναιμία και οιδήματα (εντεροπάθεια με απώλεια πρωτεϊνών).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Αυξάνει τον κίνδυνο καρκίνου του στομάχου. Θεραπεία: σετουξιμάμπη (αντίσωμα κατά του υποδοχέα) ή, στις βαριές μορφές, γαστρεκτομή.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 26</p>"
+  },
+  {
+    "id": 1411,
+    "chapterId": 22,
+    "chapterTitle": "Κεφ. 26 — Στόμαχος και δωδεκαδάκτυλο",
+    "question": "Για την θεραπεία του έλκους του δωδεκαδακτύλου έχουν προταθεί όλες οι παρακάτω εγχειρήσεις εκτός από:",
+    "options": [
+      "Γαστροεντεροαναστόμωση",
+      "Ευρεία γαστρεκτομή",
+      "Διατομή των πνευμονογαστρικών",
+      "Αντρεκτομή και βαγοτομή",
+      "Ολική γαστρεκτομή"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Ολική γαστρεκτομή</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η ολική γαστρεκτομή δεν έχει θέση στη θεραπεία του δωδεκαδακτυλικού έλκους.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: όλες οι επεμβάσεις για το έλκος στοχεύουν στη μείωση του οξέος → η γαστροεντεροαναστόμωση (Α) αποσυμφόρησε το δωδεκαδάκτυλο (ιστορικά, με πολλές υποτροπές), η ευρεία γαστρεκτομή (Β) αφαιρεί μεγάλη μάζα τοιχωματικών κυττάρων, η βαγοτομή (Γ) καταργεί τη χολινεργική διέγερση και η αντρεκτομή με βαγοτομή (Δ) αφαιρεί επιπλέον τα κύτταρα G. Η ολική γαστρεκτομή θα προκαλούσε δυσανάλογες συνέπειες (έλλειψη B12, απώλεια βάρους) για μια καλοήθη νόσο.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η μόνη ιστορική ένδειξη ολικής γαστρεκτομής για έλκη ήταν το σύνδρομο Zollinger–Ellison, πριν από τους αναστολείς της αντλίας πρωτονίων.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 26</p>"
+  },
+  {
+    "id": 1412,
+    "chapterId": 22,
+    "chapterTitle": "Κεφ. 26 — Στόμαχος και δωδεκαδάκτυλο",
+    "question": "Οι επιπλοκές του δωδεκαδακτυλικού έλκους είναι:",
+    "options": [
+      "Διάτρηση",
+      "Αιμορραγία",
+      "Πυλωρική στένωση",
+      "Όλες οι παραπάνω",
+      "Καμία από τις παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Όλες οι παραπάνω</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Επιπλοκές του δωδεκαδακτυλικού έλκους είναι η αιμορραγία, η διάτρηση και η πυλωρική στένωση.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: το οπίσθιο έλκος διαβρώνει τη γαστροδωδεκαδακτυλική αρτηρία → αιμορραγία (η συχνότερη επιπλοκή, Β). Το πρόσθιο έλκος δεν καλύπτεται από όργανο → διάτρηση στην ελεύθερη περιτοναϊκή κοιλότητα (Α). Οι επανειλημμένες επουλώσεις ρικνώνουν τον βολβό → στένωση (Γ). Ένα οπίσθιο έλκος μπορεί και να διατιτράνει στο πάγκρεας.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το δωδεκαδακτυλικό έλκος, σε αντίθεση με το γαστρικό, δεν εξαλλάσσεται κακοήθως.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 26</p>"
+  },
+  {
+    "id": 1413,
+    "chapterId": 22,
+    "chapterTitle": "Κεφ. 26 — Στόμαχος και δωδεκαδάκτυλο",
+    "question": "Ποια από τις παρακάτω φάσεις καταργεί η βαγοτομή:",
+    "options": [
+      "Κεφαλική",
+      "Εντερική",
+      "Γαστρική",
+      "Όλες οι παραπάνω",
+      "Καμία από τις παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Κεφαλική</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η βαγοτομή καταργεί την κεφαλική φάση της γαστρικής έκκρισης.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η κεφαλική φάση (θέα, οσμή, γεύση της τροφής) μεταδίδεται εξ ολοκλήρου μέσω του πνευμονογαστρικού → ακετυλοχολίνη στα τοιχωματικά κύτταρα, απελευθέρωση γαστρίνης από τα κύτταρα G και ισταμίνης από τα κύτταρα ECL → περίπου 30% της έκκρισης οξέος. Με τη διατομή του νεύρου αυτή η φάση χάνεται.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η γαστρική φάση (Γ) μειώνεται, γιατί η διάταση και τα αμινοξέα δρουν εν μέρει μέσω τοπικών νευρικών αντανακλαστικών και τα τοιχωματικά κύτταρα αντιδρούν λιγότερο στη γαστρίνη χωρίς χολινεργικό τόνο, αλλά δεν καταργείται. Η εντερική φάση (Β) είναι ορμονική.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 26</p>"
+  },
+  {
+    "id": 1414,
+    "chapterId": 22,
+    "chapterTitle": "Κεφ. 26 — Στόμαχος και δωδεκαδάκτυλο",
+    "question": "Κλινικά σημεία προχωρημένου-εκτεταμένου καρκίνου στομάχου:",
+    "options": [
+      "Πόνος",
+      "Ψηλαφητή μάζα στο επιγάστριο",
+      "Ναυτία",
+      "Έμετος",
+      "Πυρετός"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Ψηλαφητή μάζα στο επιγάστριο</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Σημείο προχωρημένου καρκίνου του στομάχου είναι η ψηλαφητή μάζα στο επιγάστριο.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: για να γίνει ψηλαφητός μέσα από το κοιλιακό τοίχωμα, ο όγκος πρέπει να είναι μεγάλος, συνήθως να έχει διηθήσει όλο το τοίχωμα και τους γύρω ιστούς → η ψηλαφητή μάζα είναι αντικειμενικό σημείο εκτεταμένης νόσου, όπως και ο ασκίτης, η ηπατομεγαλία και ο λεμφαδένας Virchow.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο πόνος, η ναυτία και ο έμετος (Α, Γ, Δ) είναι συμπτώματα που μπορεί να εμφανιστούν σε κάθε στάδιο και δεν είναι ειδικά. Ο πυρετός (Ε) είναι σπάνιος.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 26</p>"
+  },
+  {
+    "id": 1415,
+    "chapterId": 22,
+    "chapterTitle": "Κεφ. 26 — Στόμαχος και δωδεκαδάκτυλο",
+    "question": "Ο τυπικός πόνος που οφείλεται σε έλκος δωδεκαδακτύλου είναι:",
+    "options": [
+      "Πριν τα γεύματα",
+      "Συνεχής",
+      "Μετά τα γεύματα",
+      "Νυκτερινός",
+      "Κατά τη χειμερινή περίοδο"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">και ο νυκτερινός πόνος (Δ) είναι χαρακτηριστικός του δωδεκαδακτυλικού έλκους. Προτιμάται η Α, γιατί ο πόνος πριν από το φαγητό που ανακουφίζεται με αυτό είναι ο ορισμός του «πόνου πείνας».</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Πριν τα γεύματα</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο τυπικός πόνος του δωδεκαδακτυλικού έλκους είναι ο πόνος πείνας, πριν από τα γεύματα (2–3 ώρες μετά το προηγούμενο), που ανακουφίζεται με το φαγητό.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: μετά το γεύμα η τροφή ρυθμίζει (εξουδετερώνει) το οξύ → ανακούφιση. Όταν ο στόμαχος αδειάσει, το οξύ που εξακολουθεί να εκκρίνεται φτάνει στον βολβό χωρίς ρυθμιστή → ερεθίζει το έλκος → πόνος. Γι&#x27; αυτό ο ασθενής ξυπνά συχνά τη νύχτα (Δ), γύρω στις 1–2, όταν η έκκριση οξέος είναι μέγιστη.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Στο γαστρικό έλκος ο πόνος εμφανίζεται συνήθως αμέσως μετά το γεύμα (Γ), γιατί η τροφή διεγείρει την έκκριση πάνω στο έλκος.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 26</p>"
+  },
+  {
+    "id": 1416,
+    "chapterId": 22,
+    "chapterTitle": "Κεφ. 26 — Στόμαχος και δωδεκαδάκτυλο",
+    "question": "Άμεσες μετεγχειρητικές επιπλοκές μετά γαστρεκτομή:",
+    "options": [
+      "Ειλεός",
+      "Ίκτερος",
+      "Σύνδρομο προσιούσας έλικας",
+      "Δυσφαγία",
+      "Αιμορραγία"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Αιμορραγία</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Άμεση μετεγχειρητική επιπλοκή της γαστρεκτομής είναι η αιμορραγία.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: τις πρώτες 24–48 ώρες μπορεί να αιμορραγήσει η γραμμή της αναστόμωσης ή ένα αγγείο του επιπλόου ή του σπλήνα (που τραυματίζεται στην κινητοποίηση του θόλου) → ενδοαυλική αιμορραγία (αίμα από τον ρινογαστρικό σωλήνα) ή ενδοκοιλιακή (από τις παροχετεύσεις, πτώση αιμοσφαιρίνης). Άλλες πρώιμες επιπλοκές είναι η διαφυγή του κολοβώματος του δωδεκαδακτύλου ή της αναστόμωσης.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο ειλεός (Α) είναι αναμενόμενη, παροδική κατάσταση. Το σύνδρομο της προσιούσας έλικας (Γ) μπορεί να εμφανιστεί και νωρίς σε οξεία μορφή, αλλά είναι κυρίως όψιμη επιπλοκή, όπως και τα dumping.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 26</p>"
+  },
+  {
+    "id": 1417,
+    "chapterId": 22,
+    "chapterTitle": "Κεφ. 26 — Στόμαχος και δωδεκαδάκτυλο",
+    "question": "Για αφαίρεση ξένου σώματος του στομάχου η επέμβαση που κάνουμε καλείται:",
+    "options": [
+      "Γαστρεκτομή",
+      "Γαστροεντεροαναστόμωση",
+      "Γαστροτομή",
+      "Βαγοτομή",
+      "Πυλωροπλαστική"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Γαστροτομή</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η επέμβαση για αφαίρεση ξένου σώματος από τον στόμαχο είναι η γαστροτομή.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ορολογία: η κατάληξη «-τομή» σημαίνει άνοιγμα του οργάνου που μετά συρράπτεται (γαστροτομή), η «-εκτομή» αφαίρεση τμήματος (γαστρεκτομή, Α), η «-στομία» επικοινωνία με το δέρμα ή με άλλο όργανο (γαστροστομία, γαστροεντεροαναστόμωση, Β).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Σήμερα τα περισσότερα ξένα σώματα του στομάχου αφαιρούνται ενδοσκοπικά. Η γαστροτομή γίνεται για μεγάλα ξένα σώματα ή βεζοάρια που δεν αφαιρούνται με το ενδοσκόπιο.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 26</p>"
+  },
+  {
+    "id": 1418,
+    "chapterId": 22,
+    "chapterTitle": "Κεφ. 26 — Στόμαχος και δωδεκαδάκτυλο",
+    "question": "Ποιος είναι ο συχνότερα απαντώμενος καλοήθης όγκος του στομάχου:",
+    "options": [
+      "Το ίνωμα",
+      "Το λειομύωμα",
+      "Το σάρκωμα",
+      "Το αγγείωμα",
+      "Το λίπωμα"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Το λειομύωμα</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Από τους αναφερόμενους, ο συχνότερος καλοήθης όγκος του στομάχου είναι το λειομύωμα (κλασικός όρος).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: οι υποβλεννογόνιοι μεσεγχυματικοί όγκοι του στομάχου αναπτύσσονται από τον μυϊκό χιτώνα → μεγαλώνουν κάτω από ακέραιο βλεννογόνο → όταν μεγαλώσουν, η κορυφή τους εξελκώνεται → αιμορραγία. Οι περισσότεροι όγκοι που παλαιότερα χαρακτηρίζονταν λειομυώματα είναι σήμερα γνωστοί ως GIST (Gastrointestinal Stromal Tumors), με θετικό c-KIT (CD117), που έχουν δυνητικά κακοήθη συμπεριφορά ανάλογα με το μέγεθος και τις μιτώσεις.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το σάρκωμα (Γ) είναι κακόηθες. Το ίνωμα, το λίπωμα και το αγγείωμα (Α, Δ, Ε) είναι σπάνια. Οι πολύποδες του βλεννογόνου δεν δίνονται ως επιλογή.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 26</p>"
+  },
+  {
+    "id": 1419,
+    "chapterId": 22,
+    "chapterTitle": "Κεφ. 26 — Στόμαχος και δωδεκαδάκτυλο",
+    "question": "Το όψιμο Dumping οφείλεται σε:",
+    "options": [
+      "Ελευθέρωση αγγειοδραστικών ουσιών (σεροτονίνη, VIP)",
+      "Υπερέκκριση ινσουλίνης",
+      "Μετακίνηση μεγάλων ποσοτήτων υγρών από τον ενδαγγειακό χώρο στο έντερο",
+      "Ελευθέρωση μεγάλων ποσοτήτων κατεχολαμινών",
+      "Όλα τα παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Υπερέκκριση ινσουλίνης</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το όψιμο dumping οφείλεται σε υπερέκκριση ινσουλίνης (αντιδραστική υπογλυκαιμία).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: το γεύμα με υδατάνθρακες φτάνει γρήγορα στο λεπτό έντερο → η γλυκόζη απορροφάται απότομα → υπεργλυκαιμία → μεγάλη απελευθέρωση ινσουλίνης (ενισχυμένη από το GLP-1, Glucagon-Like Peptide 1) → 1–3 ώρες μετά, όταν η γλυκόζη έχει ήδη απορροφηθεί, η ινσουλίνη παραμένει υψηλή → υπογλυκαιμία με εφίδρωση, τρόμο, σύγχυση.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η απελευθέρωση αγγειοδραστικών ουσιών (Α) και η μετακίνηση υγρών στο έντερο (Γ) είναι ο μηχανισμός του πρώιμου dumping (15–30 λεπτά μετά το γεύμα). Αντιμετώπιση: μικρά συχνά γεύματα, λίγοι απλοί υδατάνθρακες, και σε ανθεκτικές περιπτώσεις οκτρεοτίδη.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 26</p>"
+  },
+  {
+    "id": 1420,
+    "chapterId": 22,
+    "chapterTitle": "Κεφ. 26 — Στόμαχος και δωδεκαδάκτυλο",
+    "question": "Στον πρώιμο γαστρικό καρκίνο:",
+    "options": [
+      "Η διήθηση αφορά μόνο στον γαστρικό βλεννογόνο",
+      "Η διήθηση αφορά στον βλεννογόνο, υποβλεννογόνιο και μυϊκό χιτώνα, χωρίς μεταστάσεις στους λεμφαδένες",
+      "Η διήθηση αφορά μόνο στον βλεννογόνο ή και τον υποβλεννογόνιο, ανεξαρτήτως αν υπάρχουν ή όχι διηθημένοι λεμφαδένες",
+      "Η διήθηση αφορά μόνο στον γαστρικό βλεννογόνο, ανεξαρτήτως αν υπάρχουν ηπατικές μεταστάσεις",
+      "Κανένα από τα παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η διήθηση αφορά μόνο στον βλεννογόνο ή και τον υποβλεννογόνιο, ανεξαρτήτως αν υπάρχουν ή όχι διηθημένοι λεμφαδένες</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Στον πρώιμο γαστρικό καρκίνο η διήθηση αφορά μόνο τον βλεννογόνο ή και τον υποβλεννογόνιο, ανεξάρτητα από την ύπαρξη διηθημένων λεμφαδένων.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός του ορισμού (Ιαπωνική Εταιρεία Ενδοσκόπησης): ο όρος ορίζεται από το βάθος της διήθησης του τοιχώματος (Τ1) και όχι από τους λεμφαδένες → ακόμα και με μεταστατικούς λεμφαδένες ο όγκος παραμένει «πρώιμος». Η πρόγνωση είναι εξαιρετική (πάνω από 90%), αλλά οι λεμφαδένες τη χειροτερεύουν.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η Β είναι λάθος, γιατί η διήθηση του μυϊκού χιτώνα κάνει τον όγκο Τ2 (προχωρημένο). Η Δ είναι λάθος, γιατί οι ηπατικές μεταστάσεις σημαίνουν στάδιο IV.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 549</p>"
+  },
+  {
+    "id": 1421,
+    "chapterId": 22,
+    "chapterTitle": "Κεφ. 26 — Στόμαχος και δωδεκαδάκτυλο",
+    "question": "Σε έναν ασθενή με καρκίνο στομάχου, ποια από τις παρακάτω εξετάσεις είναι πιο αξιόπιστη για τη διαπίστωση διασποράς της νόσου στην περιτοναϊκή κοιλότητα:",
+    "options": [
+      "Η CT κοιλίας",
+      "Η MRI κοιλίας",
+      "Το υπερηχογράφημα κοιλίας",
+      "Η προεγχειρητική λαπαροσκόπηση",
+      "Ο προσδιορισμός των καρκινικών δεικτών CEA και CA 19-9"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η προεγχειρητική λαπαροσκόπηση</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η πιο αξιόπιστη εξέταση για την περιτοναϊκή διασπορά του γαστρικού καρκίνου είναι η σταδιοποιητική λαπαροσκόπηση (με κυτταρολογική εξέταση εκπλύματος).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: οι περιτοναϊκές εμφυτεύσεις είναι συνήθως μικρά οζίδια λίγων χιλιοστών, κάτω από τη διακριτική ικανότητα της αξονικής και της μαγνητικής → η λαπαροσκόπηση τις βλέπει απευθείας και τις βιοψιάζει, και το έκπλυμα ανιχνεύει ελεύθερα καρκινικά κύτταρα (κυτταρολογία θετική = Μ1). Βρίσκει διασπορά σε περίπου 20–30% των ασθενών που φαίνονται εξαιρέσιμοι στην αξονική.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Γι&#x27; αυτό συστήνεται σε όλους τους όγκους πάνω από Τ1 πριν από τη νεοεπικουρική χημειοθεραπεία ή την εκτομή. Οι καρκινικοί δείκτες (Ε) δεν εντοπίζουν διασπορά.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 26 · οδηγίες ESMO</p>"
+  },
+  {
+    "id": 1422,
+    "chapterId": 39,
+    "chapterTitle": "Γενική χειρουργική — περιτονίτιδα και οξεία κοιλία",
+    "question": "Η διάτρηση κοίλου σπλάχνου διαγιγνώσκεται:",
+    "options": [
+      "Με την ακρόαση",
+      "Με την επίκρουση",
+      "Με απλή ακτινογραφία κοιλίας",
+      "Το Β και Γ",
+      "Με όλες τις παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Το Β και Γ</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η διάτρηση κοίλου σπλάχνου διαγιγνώσκεται με την επίκρουση και την απλή ακτινογραφία.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: ο αέρας που διαφεύγει από τον αυλό ανεβαίνει στο υψηλότερο σημείο της κοιλιάς, κάτω από το διάφραγμα → στην επίκρουση η φυσιολογική αμβλύτητα του ήπατος αντικαθίσταται από τυμπανικό ήχο (Β) → στην όρθια ακτινογραφία θώρακα ή στην πλάγια κατακεκλιμένη φαίνεται ελεύθερος αέρας κάτω από το διάφραγμα (Γ, σε περίπου 75–80%).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η ακρόαση (Α) δείχνει σιγή του εντέρου σε κάθε περιτονίτιδα, χωρίς να είναι ειδική για τη διάτρηση. Όταν η ακτινογραφία είναι αρνητική, η αξονική τομογραφία είναι η πιο ευαίσθητη εξέταση.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 23 · συγγράμματα</p>"
+  },
+  {
+    "id": 1423,
+    "chapterId": 22,
+    "chapterTitle": "Κεφ. 26 — Στόμαχος και δωδεκαδάκτυλο",
+    "question": "Ποιες είναι οι επιπλοκές του δωδεκαδακτυλικού έλκους:",
+    "options": [
+      "Αιμορραγία",
+      "Πυλωρική στένωση",
+      "Διάτρηση",
+      "Καρκίνος",
+      "Το Α, Β και Γ"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Το Α, Β και Γ</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Επιπλοκές του δωδεκαδακτυλικού έλκους είναι η αιμορραγία, η πυλωρική στένωση και η διάτρηση.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η διάβρωση της γαστροδωδεκαδακτυλικής αρτηρίας από οπίσθιο έλκος → αιμορραγία· η διάτρηση πρόσθιου έλκους → χημική και μετά μικροβιακή περιτονίτιδα· οι επαναλαμβανόμενες ουλές → στένωση του βολβού.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο καρκίνος (Δ) δεν είναι επιπλοκή του δωδεκαδακτυλικού έλκους, σε αντίθεση με το γαστρικό έλκος, όπου κάθε έλκος βιοψιάζεται για να αποκλειστεί κακοήθεια. Η ερώτηση μοιάζει με την ερώτηση 412.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 26</p>"
+  },
+  {
+    "id": 1424,
+    "chapterId": 22,
+    "chapterTitle": "Κεφ. 26 — Στόμαχος και δωδεκαδάκτυλο",
+    "question": "Ποια η συχνότερη επιπλοκή του γαστρικού έλκους:",
+    "options": [
+      "Η αιμορραγία",
+      "Η διάτρηση",
+      "Η πυλωρική στένωση",
+      "Ο αποφρακτικός ίκτερος",
+      "Η κακοήθης εξαλλαγή"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η αιμορραγία</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η συχνότερη επιπλοκή του γαστρικού έλκους είναι η αιμορραγία.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: το έλκος του μικρού τόξου, όπου εντοπίζεται συνήθως, βρίσκεται πάνω από τους κλάδους της αριστερής γαστρικής αρτηρίας → η διάβρωση της βάσης ανοίγει αγγείο → αιμορραγία. Τα γαστρικά έλκη αιμορραγούν συχνότερα και βαρύτερα σε ηλικιωμένους που λαμβάνουν μη στεροειδή αντιφλεγμονώδη.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ακολουθούν η διάτρηση (Β) και, πιο σπάνια, η στένωση (Γ, στα προπυλωρικά έλκη). Η κακοήθης εξαλλαγή (Ε) είναι μάλλον κακοήθης όγκος που φαινόταν σαν έλκος από την αρχή.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 26</p>"
+  },
+  {
+    "id": 1425,
+    "chapterId": 22,
+    "chapterTitle": "Κεφ. 26 — Στόμαχος και δωδεκαδάκτυλο",
+    "question": "Από τις εγχειρήσεις για δωδεκαδακτυλικό έλκος η εμφάνιση διαρροιών σχετίζεται με:",
+    "options": [
+      "Την υπερεκλεκτική βαγοτομή",
+      "Την ευρεία γαστρεκτομή",
+      "Την αποκατάσταση της συνέχειας του ΓΕΣ κατά Billroth II",
+      "Τη στελεχιαία βαγοτομή",
+      "Καμία από τις παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Τη στελεχιαία βαγοτομή</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Από τις επεμβάσεις για το δωδεκαδακτυλικό έλκος, η διάρροια σχετίζεται κυρίως με τη στελεχιαία βαγοτομή.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η διατομή των κύριων στελεχών του πνευμονογαστρικού απονευρώνει και τα άλλα σπλάχνα της κοιλιάς (χοληδόχο κύστη, πάγκρεας, λεπτό έντερο) → η χοληδόχος κύστη αδειάζει ανεπαρκώς σε συνεχή ροή χολής, χωρίς συντονισμό με τα γεύματα → τα χολικά οξέα φτάνουν στο κόλον και προκαλούν εκκριτική διάρροια· επιπλέον αλλάζει η κινητικότητα του εντέρου. Εμφανίζεται σε περίπου 20–30%, σοβαρή σε 1–2%.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η υπερεκλεκτική βαγοτομή (Α) διατηρεί τους κλάδους προς τα άλλα σπλάχνα, γι&#x27; αυτό σχεδόν δεν προκαλεί διάρροια.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 26</p>"
+  },
+  {
+    "id": 1426,
+    "chapterId": 22,
+    "chapterTitle": "Κεφ. 26 — Στόμαχος και δωδεκαδάκτυλο",
+    "question": "Ποιο από τα παρακάτω συμπτώματα χαρακτηρίζει τα αρχικά στάδια ενός καρκίνου στομάχου:",
+    "options": [
+      "Οι έμετοι",
+      "Η καταβολή δυνάμεων και απώλεια βάρους",
+      "Ο πόνος στο επιγάστριο",
+      "Η ανορεξία",
+      "Όλα τα παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Ο πόνος στο επιγάστριο</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Στα αρχικά στάδια του καρκίνου του στομάχου το συνηθέστερο σύμπτωμα είναι ο ασαφής πόνος ή η δυσφορία στο επιγάστριο (δυσπεψία).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: ο πρώιμος όγκος είναι μικρός, επιφανειακός και συχνά εξελκωμένος → δεν αποφράσσει, αλλά το εξέλκωμα ερεθίζεται από το οξύ → ήπια επιγαστρική ενόχληση που μοιάζει με πεπτικό έλκος και ανακουφίζεται με τα αντιόξινα. Γι&#x27; αυτό η νόσος διαγιγνώσκεται συχνά αργά στις δυτικές χώρες.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η απώλεια βάρους, η καταβολή (Β), οι έμετοι (Α) και η ανορεξία (Δ) εμφανίζονται όταν ο όγκος έχει μεγαλώσει. Γι&#x27; αυτό η δυσπεψία που εμφανίζεται πρώτη φορά σε άτομο πάνω από 55 ετών ή με «σημεία κινδύνου» χρειάζεται ενδοσκόπηση.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 26</p>"
+  },
+  {
+    "id": 1427,
+    "chapterId": 22,
+    "chapterTitle": "Κεφ. 26 — Στόμαχος και δωδεκαδάκτυλο",
+    "question": "Σε ολική γαστρεκτομή πρέπει να χορηγείται εφ’ όρου ζωής:",
+    "options": [
+      "Κάλιο",
+      "Βιταμίνη C",
+      "Βιταμίνη B12",
+      "Βιταμίνη A",
+      "Σίδηρος"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Βιταμίνη B12</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Μετά από ολική γαστρεκτομή πρέπει να χορηγείται εφ&#x27; όρου ζωής βιταμίνη B12 (παρεντερικά).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: τα τοιχωματικά κύτταρα του σώματος και του θόλου παράγουν τον ενδογενή παράγοντα → η B12 της τροφής συνδέεται μαζί του → το σύμπλεγμα απορροφάται στον τελικό ειλεό. Χωρίς στόμαχο δεν υπάρχει ενδογενής παράγοντας → η B12 δεν απορροφάται → όταν εξαντληθούν τα αποθέματα του ήπατος (2–5 χρόνια), εμφανίζεται μεγαλοβλαστική αναιμία και νευρολογικές βλάβες (υποξεία συνδυασμένη εκφύλιση του νωτιαίου μυελού).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο σίδηρος (Ε) συχνά χρειάζεται επίσης, γιατί η απορρόφησή του μειώνεται χωρίς οξύ και με την παράκαμψη του δωδεκαδακτύλου, αλλά η B12 είναι η απαραίτητη και ισόβια χορήγηση.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 26</p>"
+  },
+  {
+    "id": 1428,
+    "chapterId": 22,
+    "chapterTitle": "Κεφ. 26 — Στόμαχος και δωδεκαδάκτυλο",
+    "question": "Η συνολική πενταετής επιβίωση στον καρκίνο του στομάχου είναι:",
+    "options": [
+      "10%",
+      "20%",
+      "30%",
+      "40%",
+      "50%"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">20%</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η συνολική πενταετής επιβίωση στον καρκίνο του στομάχου, στις δυτικές χώρες, είναι περίπου 20% (21–27% κατά το ΑΠΘ).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: στη Δύση η πλειονότητα διαγιγνώσκεται σε προχωρημένο στάδιο, γιατί τα πρώιμα συμπτώματα είναι ασαφή και δεν γίνεται προσυμπτωματικός έλεγχος → πολλοί έχουν ήδη λεμφαδενικές ή περιτοναϊκές μεταστάσεις → μόνο περίπου οι μισοί υποβάλλονται σε ριζική εκτομή.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Στην Ιαπωνία και την Κορέα, με μαζικό ενδοσκοπικό έλεγχο, μεγάλο μέρος των όγκων βρίσκεται στο πρώιμο στάδιο και η πενταετής επιβίωση ξεπερνά το 50–60%.</p><div class=\"apth-cit\" style=\"background:#f8fafc;border:1px solid #cbd5e1;border-left:5px solid #64748b;border-radius:12px;padding:10px 14px;margin-top:10px;\"><div style=\"font-weight:800;color:#334155;font-size:0.95rem;margin-bottom:4px;\">📜 ΠΑΡΑΘΕΣΗ ΑΠΟ ΤΟ ΑΠΘ</div><p style=\"margin:0 0 4px 0;line-height:1.45;text-align:justify;font-size:10pt;color:#334155;font-style:italic;\">ΑΠΘ σ. 545: «Η πενταετής επιβίωση επίσης ποικίλλει σημαντικά με καλύτερη αυτήν (...) τη Δυτική Ευρώπη που κυμαίνεται μεταξύ 21% και 27%.»</p></div><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 545</p>"
+  },
+  {
+    "id": 1429,
+    "chapterId": 22,
+    "chapterTitle": "Κεφ. 26 — Στόμαχος και δωδεκαδάκτυλο",
+    "question": "Ποια είναι η σπανιότερη θέση εντόπισης του καρκινώματος του στομάχου:",
+    "options": [
+      "Στην περιοχή του θόλου",
+      "Στην καρδία",
+      "Προπυλωρικά",
+      "Στο μείζον τόξο του στομάχου",
+      "Στην καρδιοοισοφαγική συμβολή"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Στο μείζον τόξο του στομάχου</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η σπανιότερη θέση του καρκίνου του στομάχου είναι το μείζον τόξο (περίπου 3%).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η κατανομή ακολουθεί την περιοχή της χρόνιας ατροφικής γαστρίτιδας και της εντερικής μεταπλασίας, που ξεκινά από το άντρο και επεκτείνεται κατά μήκος του μικρού τόξου → άντρο και πυλωρός περίπου 50%, μικρό τόξο 15–20%, καρδία και συμβολή 25–30% (αυξανόμενα), ενώ το μείζον τόξο προσβάλλεται σπάνια.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Κλασικά, ένα έλκος στο μείζον τόξο θεωρείται ύποπτο για κακοήθεια, γιατί τα καλοήθη έλκη εκεί είναι επίσης σπάνια.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 26 · συγγράμματα</p>"
+  },
+  {
+    "id": 1430,
+    "chapterId": 22,
+    "chapterTitle": "Κεφ. 26 — Στόμαχος και δωδεκαδάκτυλο",
+    "question": "Ποια ουσία εκκρίνεται από τα G κύτταρα του στομάχου:",
+    "options": [
+      "Γαστρίνη",
+      "Πεψίνη",
+      "Υδροχλωρικό οξύ",
+      "Πεψινογόνο",
+      "Γλουκαγόνο"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Γαστρίνη</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Τα κύτταρα G του άντρου εκκρίνουν γαστρίνη.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: είναι ενδοκρινή κύτταρα του αδενικού επιθηλίου του άντρου με μικρολάχνες προς τον αυλό → «αισθάνονται» τα αμινοξέα της τροφής και τη διάταση → απελευθερώνουν γαστρίνη στο αίμα → η γαστρίνη διεγείρει τα κύτταρα ECL (ισταμίνη) και τα τοιχωματικά κύτταρα (οξύ), και έχει τροφική δράση στον βλεννογόνο.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το υδροχλωρικό οξύ (Γ) εκκρίνεται από τα τοιχωματικά κύτταρα, το πεψινογόνο (Δ) από τα κύρια κύτταρα, και η πεψίνη (Β) σχηματίζεται από το πεψινογόνο στο όξινο περιβάλλον. Το γλουκαγόνο (Ε) παράγεται από τα κύτταρα Α του παγκρέατος.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 26</p>"
+  },
+  {
+    "id": 1431,
+    "chapterId": 23,
+    "chapterTitle": "Κεφ. 27 — Χειρουργικές παθήσεις λεπτού εντέρου",
+    "question": "Ποια είναι η συχνότερη επιπλοκή της νόσου του Crohn:",
+    "options": [
+      "Η αιμορραγία",
+      "Η διάτρηση",
+      "Η εντερική απόφραξη",
+      "Τα εσωτερικά συρίγγια",
+      "Η δημιουργία αποστήματος"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η εντερική απόφραξη</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η συχνότερη επιπλοκή της νόσου του Crohn είναι η εντερική απόφραξη.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η φλεγμονή είναι διατοιχωματική → στην οξεία φάση το οίδημα και ο σπασμός στενεύουν τον αυλό (αναστρέψιμα) → οι επαναλαμβανόμενες εξάρσεις αφήνουν ίνωση και πάχυνση του τοιχώματος → ινώδεις στενώσεις, κυρίως στον τελικό ειλεό («σημείο της χορδής» στην ακτινογραφία).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η απόφραξη είναι και η συχνότερη ένδειξη χειρουργικής επέμβασης. Ακολουθούν τα συρίγγια και τα αποστήματα (Δ, Ε), ενώ η μαζική αιμορραγία (Α) και η ελεύθερη διάτρηση (Β) είναι σπάνιες.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 27</p>"
+  },
+  {
+    "id": 1432,
+    "chapterId": 23,
+    "chapterTitle": "Κεφ. 27 — Χειρουργικές παθήσεις λεπτού εντέρου",
+    "question": "Πού εντοπίζεται πιο συχνά η νόσος του Crohn:",
+    "options": [
+      "Μαστός",
+      "Οισοφάγος",
+      "Παχύ έντερο",
+      "Ειλεός",
+      "Στόμαχος"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Ειλεός</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η νόσος του Crohn εντοπίζεται συχνότερα στον ειλεό (τελικό ειλεό).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: ο τελικός ειλεός έχει την πιο πυκνή συγκέντρωση λεμφικού ιστού (πλάκες Peyer) και το μεγαλύτερο μικροβιακό φορτίο του λεπτού εντέρου → η ανώμαλη ανοσολογική απάντηση στη χλωρίδα (μεταλλάξεις του NOD2, δυσλειτουργία των κυττάρων Paneth) εκφράζεται κυρίως εκεί. Περίπου 40% έχει νόσο ειλεού και κόλου, 30% μόνο λεπτού εντέρου και 25% μόνο κόλου.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η νόσος μπορεί να προσβάλει οποιοδήποτε σημείο από το στόμα ως τον πρωκτό, αλλά ο οισοφάγος και ο στόμαχος (Β, Ε) προσβάλλονται σπάνια.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 27</p>"
+  },
+  {
+    "id": 1433,
+    "chapterId": 18,
+    "chapterTitle": "Κεφ. 21 — Παθήσεις οισοφάγου και διαφράγματος",
+    "question": "Ποιο από τα παρακάτω τμήματα του πεπτικού σωλήνα δεν εμφανίζει έλκος:",
+    "options": [
+      "Το άνω τμήμα του οισοφάγου",
+      "Το κάτω τμήμα του οισοφάγου",
+      "Η απόφυση Meckel",
+      "Ο τελικός ειλεός",
+      "Όλα εμφανίζουν"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Το άνω τμήμα του οισοφάγου</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Από τα αναφερόμενα τμήματα, το άνω τμήμα του οισοφάγου δεν εμφανίζει πεπτικό έλκος.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: το πεπτικό έλκος δημιουργείται όπου ο βλεννογόνος εκτίθεται σε οξύ και πεψίνη → στον κάτω οισοφάγο από την παλινδρόμηση (Β), στην απόφυση Meckel από έκτοπο γαστρικό βλεννογόνο που εκκρίνει οξύ και πληγώνει τον γειτονικό βλεννογόνο του ειλεού (Γ, Δ). Ο ανώτερος οισοφάγος δεν εκτίθεται συνήθως σε οξύ.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Σπάνια, έλκος στον άνω οισοφάγο μπορεί να εμφανιστεί σε έκτοπο γαστρικό βλεννογόνο (inlet patch) ή από φάρμακα, αλλά αυτές δεν είναι οι τυπικές θέσεις.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 26–27</p>"
+  },
+  {
+    "id": 1434,
+    "chapterId": 20,
+    "chapterTitle": "Κεφ. 24, 27 — Ειλεός και λεπτό έντερο",
+    "question": "Ποια είναι η συνηθέστερη θέση της εντερικής απόφραξης από χολόλιθο:",
+    "options": [
+      "Η ορθοπρωκτική γωνία",
+      "Το δωδεκαδάκτυλο",
+      "Η νήστιδα",
+      "Ο ειλεός",
+      "Το σιγμοειδές κόλον"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Ο ειλεός</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η απόφραξη από χολόλιθο (χολολιθιασικός ειλεός) συμβαίνει συνήθως στον τελικό ειλεό.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η χρόνια φλεγμονή κολλά τη χοληδόχο κύστη στο δωδεκαδάκτυλο → ένας μεγάλος λίθος (πάνω από 2,5 cm) διαβρώνει το κοινό τοίχωμα → χολοκυστοδωδεκαδακτυλικό συρίγγιο → ο λίθος περνά στο έντερο και προχωρά με την περίσταλση → ενσφηνώνεται στο στενότερο σημείο του λεπτού εντέρου, τον τελικό ειλεό πριν από την ειλεοτυφλική βαλβίδα.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Στην ακτινογραφία φαίνεται η τριάδα του Rigler: αέρας στα χοληφόρα, απόφραξη του λεπτού εντέρου και έκτοπος λίθος. Η απόφραξη στο δωδεκαδάκτυλο (Β) λέγεται σύνδρομο Bouveret.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 24</p>"
+  },
+  {
+    "id": 1435,
+    "chapterId": 23,
+    "chapterTitle": "Κεφ. 27 — Χειρουργικές παθήσεις λεπτού εντέρου",
+    "question": "Ποια επιπλοκή προκαλεί η απόφυση του Meckel:",
+    "options": [
+      "Απόφραξη του λεπτού εντέρου",
+      "Πεπτικό έλκος και διάτρηση",
+      "Αιμορραγία",
+      "Εγκολεασμό",
+      "Όλες τις παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Όλες τις παραπάνω</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η απόφυση του Meckel μπορεί να προκαλέσει όλες τις αναφερόμενες επιπλοκές.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός της καθεμίας: ο έκτοπος γαστρικός βλεννογόνος εκκρίνει οξύ → έλκος στον γειτονικό βλεννογόνο του ειλεού → αιμορραγία (Γ) ή διάτρηση (Β). Η απόφυση μπορεί να γίνει οδηγό σημείο για εγκολεασμό (Δ), ή μια ινώδης ταινία από την κορυφή της προς τον ομφαλό μπορεί να προκαλέσει συστροφή ή εσωτερική κήλη → απόφραξη (Α). Μπορεί επίσης να φλεγμαίνει (εκκολπωματίτιδα, που μιμείται τη σκωληκοειδίτιδα).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Μόνο το 4% περίπου των φορέων εμφανίζει επιπλοκές, συνήθως στα παιδιά.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 27</p>"
+  },
+  {
+    "id": 1436,
+    "chapterId": 20,
+    "chapterTitle": "Κεφ. 24, 27 — Ειλεός και λεπτό έντερο",
+    "question": "Ποια είναι η ονομασία που δίνεται στην στροφή του εντέρου περί τον άξονά του:",
+    "options": [
+      "Στραγγαλισμός",
+      "Εγκολεασμός",
+      "Συστροφή",
+      "Περίσφιγξη",
+      "Απόφραξη"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Συστροφή</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η στροφή του εντέρου γύρω από τον άξονα του μεσεντερίου του ονομάζεται συστροφή.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: μια έλικα με μακρύ μεσεντέριο και στενή βάση (όπως το σιγμοειδές) περιστρέφεται → αποφράσσεται ο αυλός και στις δύο άκρες (απόφραξη κλειστής έλικας) → η έλικα γεμίζει αέρια και υγρά και διατείνεται → συστρέφονται και τα αγγεία του μεσεντερίου → πρώτα αποφράσσονται οι φλέβες, μετά οι αρτηρίες → ισχαιμία, γάγγραινα και διάτρηση.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο εγκολεασμός (Β) είναι η είσοδος ενός τμήματος του εντέρου μέσα στο επόμενο. Ο στραγγαλισμός (Α) είναι η διαταραχή της αιμάτωσης σε κάθε μορφή απόφραξης.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 24</p>"
+  },
+  {
+    "id": 1437,
+    "chapterId": 25,
+    "chapterTitle": "Κεφ. 29 — Χειρουργικές παθήσεις παχέος εντέρου",
+    "question": "Σε ποια από τις παρακάτω κληρονομικές παθήσεις ΔΕΝ παρατηρείται εξαλλαγή των πολυπόδων:",
+    "options": [
+      "Στο σύνδρομο Gardner",
+      "Στην οικογενή πολυποδίαση",
+      "Στο σύνδρομο Peutz-Jeghers",
+      "Σε καμία από τις παραπάνω",
+      "Σε όλες τις παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Στο σύνδρομο Peutz-Jeghers</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Στο σύνδρομο Peutz–Jeghers οι πολύποδες δεν εξαλλάσσονται συνήθως, γιατί είναι αμαρτώματα.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η μετάλλαξη του γονιδίου STK11 (LKB1) προκαλεί αμαρτωματώδεις πολύποδες, κυρίως στο λεπτό έντερο, που αποτελούνται από φυσιολογικό επιθήλιο πάνω σε δενδροειδείς δεσμίδες λείων μυϊκών ινών → δεν είναι δυσπλαστικοί, οπότε σπάνια γίνονται καρκίνος. Οι ασθενείς όμως έχουν αυξημένο συνολικό κίνδυνο καρκίνου (παχέος εντέρου, παγκρέατος, μαστού, ωοθηκών), γι&#x27; αυτό παρακολουθούνται.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Στην οικογενή αδενωματώδη πολυποδίαση και στο σύνδρομο Gardner (Α, Β), οι πολύποδες είναι αδενώματα από μετάλλαξη του APC → ο καρκίνος είναι σχεδόν βέβαιος ως τα 40 χρόνια χωρίς κολεκτομή.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 27, 29</p>"
+  },
+  {
+    "id": 1438,
+    "chapterId": 23,
+    "chapterTitle": "Κεφ. 27 — Χειρουργικές παθήσεις λεπτού εντέρου",
+    "question": "Η Μεκέλεια απόφυση είναι:",
+    "options": [
+      "Όγκος του λεπτού εντέρου",
+      "Όγκος του παχέος εντέρου",
+      "Εκκολπωματοειδής προβολή του ειλεού",
+      "Ενδοκρινικός όγκος",
+      "Αναδίπλωση του λεπτού εντέρου"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Εκκολπωματοειδής προβολή του ειλεού</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η απόφυση του Meckel είναι εκκολπωματοειδής προβολή του ειλεού (αληθές εκκόλπωμα).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: στο έμβρυο ο ομφαλομεσεντέριος (λεκιθικός) πόρος συνδέει το μέσο έντερο με τον λεκιθικό ασκό και κλείνει την 5η–7η εβδομάδα → αν δεν απορροφηθεί το εντερικό του άκρο, μένει μια τυφλή προβολή στο αντιμεσεντέριο χείλος του ειλεού. Περιέχει όλους τους χιτώνες του εντέρου (αληθές) και συχνά έκτοπο ιστό (γαστρικό, παγκρεατικό).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο κανόνας των «2»: 2% του πληθυσμού, 2 πόδια (περίπου 60 cm) από την ειλεοτυφλική βαλβίδα, μήκος περίπου 2 ίντσες (5 cm), 2 είδη έκτοπου ιστού, συμπτώματα συνήθως πριν από τα 2 χρόνια.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 27</p>"
+  },
+  {
+    "id": 1439,
+    "chapterId": 25,
+    "chapterTitle": "Κεφ. 29 — Χειρουργικές παθήσεις παχέος εντέρου",
+    "question": "Σε ασθενή με νόσο του Crohn που έχει προσβάλει και το ορθό, η σιγμοειδοσκόπηση ποιο τυπικό εύρημα θα αποκαλύψει:",
+    "options": [
+      "Φυσιολογικός βλεννογόνος",
+      "Έλκη του βλεννογόνου και ραγάδες κοντά σε φυσιολογικό βλεννογόνο",
+      "Ψευδοπολύποδες",
+      "Φλεγμονή του βλεννογόνου και αθροίσεις λευκών αιμοσφαιρίων",
+      "Οίδημα"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Έλκη του βλεννογόνου και ραγάδες κοντά σε φυσιολογικό βλεννογόνο</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Στη νόσο του Crohn του ορθού, η σιγμοειδοσκόπηση δείχνει έλκη και ραγάδες του βλεννογόνου δίπλα σε φυσιολογικό βλεννογόνο.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η φλεγμονή του Crohn είναι εστιακή και διατοιχωματική → ξεκινά από τα λεμφοζίδια με αφθώδη έλκη → αυτά γίνονται βαθιά, επιμήκη, ρωγμοειδή έλκη, με ενδιάμεσα νησίδες φυσιολογικού, οιδηματώδους βλεννογόνου → εικόνα «λιθόστρωτου» και «διαλειπουσών αλλοιώσεων» (skip lesions).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Στην ελκώδη κολίτιδα αντίθετα, η φλεγμονή είναι συνεχής από το ορθό, με διάχυτα εύθρυπτο, αιμορραγικό βλεννογόνο, και στις χρόνιες μορφές ψευδοπολύποδες (Γ). Πολύ συχνά στον Crohn το ορθό δεν προσβάλλεται.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 27, 29</p>"
+  },
+  {
+    "id": 1440,
+    "chapterId": 23,
+    "chapterTitle": "Κεφ. 27 — Χειρουργικές παθήσεις λεπτού εντέρου",
+    "question": "Όλα τα παρακάτω αποτελούν συνήθεις επιπλοκές της μαζικής εκτομής του λεπτού εντέρου ΕΚΤΟΣ από:",
+    "options": [
+      "Ακατάσχετη διάρροια",
+      "Απώλεια πρωτεϊνών και λίπους",
+      "Απώλεια βάρους",
+      "Αύξηση του ασβεστίου του πλάσματος",
+      "Μειωμένο επίπεδο πρωτεϊνών του πλάσματος"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Αύξηση του ασβεστίου του πλάσματος</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Μετά από μαζική εκτομή του λεπτού εντέρου, το ασβέστιο του πλάσματος δεν αυξάνεται· αντίθετα, μειώνεται.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: μειώνεται η επιφάνεια απορρόφησης → το λίπος δεν απορροφάται (στεατόρροια) και τα ελεύθερα λιπαρά οξέα στον αυλό δεσμεύουν το ασβέστιο και το μαγνήσιο σε αδιάλυτους σάπωνες → επιπλέον χάνεται η βιταμίνη D (λιποδιαλυτή) → υπασβεστιαιμία, οστεομαλακία. Το οξαλικό, που δεν δεσμεύεται πλέον από το ασβέστιο, απορροφάται στο κόλον → λίθοι οξαλικού ασβεστίου στους νεφρούς.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η διάρροια, η απώλεια πρωτεϊνών και λίπους, η απώλεια βάρους και η υπολευκωματιναιμία (Α, Β, Γ, Ε) είναι οι αναμενόμενες συνέπειες του συνδρόμου βραχέος εντέρου.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 27</p>"
+  },
+  {
+    "id": 1441,
+    "chapterId": 23,
+    "chapterTitle": "Κεφ. 27 — Χειρουργικές παθήσεις λεπτού εντέρου",
+    "question": "Το μήκος της Μεκέλειας απόφυσης είναι:",
+    "options": [
+      "1–2 cm",
+      "4–5 cm",
+      "5–7 cm",
+      "15–20 cm",
+      "5–10 cm"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">4–5 cm</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το μήκος της απόφυσης του Meckel είναι συνήθως περίπου 5 cm (4–5 cm).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο κανόνας των «2»: σε 2% του πληθυσμού, περίπου 2 πόδια (45–60 cm) από την ειλεοτυφλική βαλβίδα, μήκος περίπου 2 ίντσες (5 cm), με 2 τύπους έκτοπου ιστού (γαστρικό και παγκρεατικό), συχνότερη 2 φορές στους άνδρες, με επιπλοκές συνήθως πριν από τα 2 χρόνια.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το μήκος ποικίλλει από 1 έως περισσότερο από 10 cm. Τα μακριά, στενά εκκολπώματα με έκτοπο ιστό έχουν μεγαλύτερο κίνδυνο επιπλοκών.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 27 · συγγράμματα</p>"
+  },
+  {
+    "id": 1442,
+    "chapterId": 20,
+    "chapterTitle": "Κεφ. 24, 27 — Ειλεός και λεπτό έντερο",
+    "question": "Ποιο είναι το συχνότερο αίτιο απόφραξης του λεπτού εντέρου:",
+    "options": [
+      "Κήλη (περίσφιγξη)",
+      "Όγκοι",
+      "Συμφύσεις",
+      "Ξένα σώματα",
+      "Χολόλιθοι"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Συμφύσεις</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το συχνότερο αίτιο απόφραξης του λεπτού εντέρου στις δυτικές χώρες είναι οι συμφύσεις (περίπου 60–75%).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: κάθε χειρουργικός τραυματισμός του περιτοναίου → εξίδρωση ινικής → αν η ινωδόλυση δεν επαρκέσει (ισχαιμία, ξένα σώματα, λοίμωξη), η ινική οργανώνεται από ινοβλάστες → ινώδεις ταινίες και συμφύσεις → οι έλικες κάμπτονται ή περιστρέφονται γύρω από μια ταινία.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ακολουθούν οι κήλες (Α, η πρώτη αιτία σε χώρες με λίγες επεμβάσεις ή σε ασθενείς χωρίς προηγούμενη επέμβαση) και οι όγκοι (Β). Οι χολόλιθοι και τα ξένα σώματα (Δ, Ε) είναι σπάνια αίτια.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 24</p>"
+  },
+  {
+    "id": 1443,
+    "chapterId": 23,
+    "chapterTitle": "Κεφ. 27 — Χειρουργικές παθήσεις λεπτού εντέρου",
+    "question": "Το εκκόλπωμα του Meckel είναι μια γενετική ανωμαλία του:",
+    "options": [
+      "Οισοφάγου",
+      "Δωδεκαδακτύλου",
+      "Νήστιδας",
+      "Ειλεού",
+      "Του ορθού"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Ειλεού</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το εκκόλπωμα του Meckel είναι γενετική ανωμαλία του ειλεού.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: είναι το εντερικό υπόλειμμα του ομφαλομεσεντέριου πόρου, που ενώνει το μέσο έντερο με τον λεκιθικό ασκό στο σημείο που αργότερα γίνεται ο τελικός ειλεός → βρίσκεται στο αντιμεσεντέριο χείλος του ειλεού, 45–60 cm από την ειλεοτυφλική βαλβίδα.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Δεν είναι κληρονομική (γενετική με τη σημασία της μετάλλαξης) αλλά συγγενής, αναπτυξιακή ανωμαλία.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 27</p>"
+  },
+  {
+    "id": 1444,
+    "chapterId": 23,
+    "chapterTitle": "Κεφ. 27 — Χειρουργικές παθήσεις λεπτού εντέρου",
+    "question": "Μετά από μαζική εκτομή του λεπτού εντέρου, η κατάσταση εξισορροπείται με:",
+    "options": [
+      "Την αύξηση του αριθμού των λαχνών",
+      "Την επιμήκυνση μεμονωμένων λαχνών",
+      "Την αύξηση της διάρκειας ζωής των απορροφητικών κυττάρων",
+      "Την αύξηση της σύνθεσης πεπτικών ενζύμων από απορροφητικά κύτταρα",
+      "Την αύξηση του απορροφητικού έργου του επιθηλίου των λαχνών"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Την επιμήκυνση μεμονωμένων λαχνών</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Μετά από μαζική εκτομή του λεπτού εντέρου, η προσαρμογή επιτυγχάνεται κυρίως με την επιμήκυνση των λαχνών (υπερπλασία του επιθηλίου).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η παρουσία θρεπτικών ουσιών στον αυλό και ορμόνες όπως το GLP-2 (Glucagon-Like Peptide 2) → αυξάνεται ο πολλαπλασιασμός των κυττάρων στις κρύπτες → οι κρύπτες βαθαίνουν και οι λάχνες μακραίνουν (υπερπλασία, δηλαδή περισσότερα κύτταρα ανά λάχνη) → αυξάνεται η επιφάνεια απορρόφησης. Το έντερο επίσης διατείνεται και επιμηκύνεται ελαφρά. Η προσαρμογή διαρκεί 1–2 χρόνια και είναι εντονότερη στον ειλεό.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο αριθμός των λαχνών (Α) δεν αυξάνεται. Η διάρκεια ζωής των κυττάρων (Γ) μάλλον μειώνεται, λόγω της ταχύτερης ανανέωσης. Η απορροφητική ικανότητα κάθε κυττάρου (Δ, Ε) δεν αυξάνεται ουσιαστικά.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 27 · Schwartz</p>"
+  },
+  {
+    "id": 1445,
+    "chapterId": 23,
+    "chapterTitle": "Κεφ. 27 — Χειρουργικές παθήσεις λεπτού εντέρου",
+    "question": "Σε σύνδρομο βραχέος εντέρου (μετά από εκτεταμένη εκτομή της νήστιδος και παραμονή τμήματος μόνον του ειλεού, μήκους < 2 μέτρων) διαταράσσεται η απορρόφηση όλων των παρακάτω θρεπτικών ουσιών εκτός:",
+    "options": [
+      "Υδατανθράκων και ύδατος",
+      "Μεταλλικών στοιχείων (Ca, Mg, Fe)",
+      "Βιταμινών, φυλλικού και ιχνοστοιχείων",
+      "B12, λίπους και χολικών αλάτων",
+      "Του ενδογενούς παράγοντα του Castle"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">B12, λίπους και χολικών αλάτων</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Όταν αφαιρεθεί η νήστιδα και μείνει ο ειλεός, διατηρείται η απορρόφηση της βιταμίνης B12, των λιπών και των χολικών αλάτων.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η B12 (μαζί με τον ενδογενή παράγοντα) και τα χολικά άλατα απορροφώνται ειδικά στον τελικό ειλεό, με ειδικούς μεταφορείς που δεν υπάρχουν στη νήστιδα → αφού ο ειλεός παραμένει, η εντεροηπατική κυκλοφορία των χολικών αλάτων συνεχίζεται και η πέψη του λίπους είναι ικανοποιητική. Ο ειλεός μπορεί επίσης να προσαρμοστεί και να αναλάβει μέρος της λειτουργίας της νήστιδας.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Αντίθετα, η νήστιδα είναι το κύριο σημείο απορρόφησης των υδατανθράκων, του νερού (Α), του σιδήρου, του ασβεστίου (Β), του φυλλικού οξέος (Γ) και των ιχνοστοιχείων → αυτά διαταράσσονται. Η εκτομή του ειλεού είναι πολύ πιο επιβλαβής από την εκτομή της νήστιδας.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 27</p>"
+  },
+  {
+    "id": 1446,
+    "chapterId": 23,
+    "chapterTitle": "Κεφ. 27 — Χειρουργικές παθήσεις λεπτού εντέρου",
+    "question": "Ποια η συχνότερη επιπλοκή της απόφυσης του Meckel:",
+    "options": [
+      "Διάτρηση",
+      "Εξαλλαγή",
+      "Αιμορραγία",
+      "Φλεγμονή",
+      "Απόφραξη"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div class=\"diverge\" style=\"background:#fffbeb;border:1px solid #f59e0b;border-left:5px solid #f59e0b;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#92400e;font-size:1.0rem;margin-bottom:6px;\">⚖️ ΑΠΟΚΛΙΣΗ ΑΠΟΨΕΩΝ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Στα παιδιά η συχνότερη επιπλοκή είναι η αιμορραγία (Γ), στους ενήλικες η απόφραξη (Ε). Επειδή η ερώτηση δεν διευκρινίζει ηλικία, κρατήθηκε η κλασική απάντηση, όπως στην ερώτηση 238.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Αιμορραγία</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Συνολικά (κυρίως στα παιδιά), η συχνότερη επιπλοκή της απόφυσης του Meckel είναι η αιμορραγία.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: ο έκτοπος γαστρικός βλεννογόνος εκκρίνει οξύ → ο γειτονικός βλεννογόνος του ειλεού, που δεν έχει προστασία, εξελκώνεται → ανώδυνη, συχνά μαζική αιμορραγία με κόκκινο αίμα ή «κόπρανα σαν ζελέ φραγκοστάφυλου» σε παιδί κάτω των 2 ετών. Η διάγνωση γίνεται με σπινθηρογράφημα με τεχνήτιο-99m υπερτεχνητικό (σάρωση Meckel), που προσλαμβάνεται από τον γαστρικό βλεννογόνο.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Στους ενήλικες συχνότερη είναι η απόφραξη (Ε), από εγκολεασμό, συστροφή γύρω από την ινώδη ταινία ή εσωτερική κήλη. Η φλεγμονή (Δ) ακολουθεί.</p><div class=\"research\" style=\"background:#f5f3ff;border:1px solid #a78bfa;border-left:5px solid #7c3aed;border-radius:12px;padding:10px 14px;margin-top:10px;\"><div style=\"font-weight:800;color:#5b21b6;font-size:0.95rem;margin-bottom:4px;\">🔎 ΕΡΕΥΝΑ ΣΕ ΙΑΤΡΙΚΕΣ ΒΑΣΕΙΣ ΚΑΙ ΒΙΒΛΙΟΘΗΚΕΣ</div><p style=\"margin:0 0 6px 0;line-height:1.5;text-align:justify;font-size:11pt;color:#1e293b;\">Σε σειρά 69 παιδιών με απόφυση του Meckel η αιμορραγία από το κατώτερο πεπτικό ήταν η συχνότερη εκδήλωση (52%), και ακολουθούσε η απόφραξη (29%). Στους ενήλικες, κατά την ανασκόπηση του Radiographics, συχνότερη είναι η απόφραξη. Η Γ κρατήθηκε για συνέπεια με την ερώτηση 238.</p><ul style=\"margin:0;padding-left:18px;font-size:10pt;\"><li><a href=\"https://doi.org/10.1007/s00383-025-06183-8\" target=\"_blank\" rel=\"noopener\">Meckel&#x27;s diverticulum: differences between children and adults. Pediatr Surg Int 2025</a></li><li><a href=\"https://doi.org/10.1148/rg.250185\" target=\"_blank\" rel=\"noopener\">Imaging and Complications of Meckel Diverticulum. Radiographics 2026</a></li></ul></div><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 27 · συγγράμματα</p>"
+  },
+  {
+    "id": 1447,
+    "chapterId": 23,
+    "chapterTitle": "Κεφ. 27 — Χειρουργικές παθήσεις λεπτού εντέρου",
+    "question": "Ποιο από τα παρακάτω θρεπτικά συστατικά θα πρέπει να χορηγείται παρεντερικά μετά από εκτομή του τελικού ειλεού σε ασθενή με νόσο του Crohn:",
+    "options": [
+      "Βιταμίνη Ε",
+      "Σίδηρος",
+      "Χολικά άλατα",
+      "Βιταμίνη B12",
+      "Ασβέστιο"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Βιταμίνη B12</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Μετά από εκτομή του τελικού ειλεού πρέπει να χορηγείται παρεντερικά η βιταμίνη B12.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: το σύμπλεγμα B12–ενδογενούς παράγοντα απορροφάται μόνο στον τελικό ειλεό, με ειδικούς υποδοχείς (κουμπιλίνη) → μετά από εκτομή πάνω από 60–100 cm ειλεού, η B12 από το στόμα δεν απορροφάται → μεγαλοβλαστική αναιμία και νευροπάθεια μετά από χρόνια. Γι&#x27; αυτό χορηγείται ενδομυϊκά κάθε 1–3 μήνες, ισόβια.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο σίδηρος (Β) απορροφάται στο δωδεκαδάκτυλο και το ασβέστιο (Ε) στο εγγύς λεπτό έντερο, άρα χορηγούνται από το στόμα. Τα χολικά άλατα (Γ) χάνονται, αλλά η χορήγησή τους από το στόμα θα επιδείνωνε τη διάρροια· αντίθετα, χορηγείται χολεστυραμίνη όταν η εκτομή είναι μικρή.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 27</p>"
+  },
+  {
+    "id": 1448,
+    "chapterId": 23,
+    "chapterTitle": "Κεφ. 27 — Χειρουργικές παθήσεις λεπτού εντέρου",
+    "question": "Ποια η συχνότερη επιπλοκή της νόσου του Crohn:",
+    "options": [
+      "Αιμορραγία",
+      "Κακοήθης εξαλλαγή",
+      "Περιπρωκτικά συρίγγια",
+      "Εσωτερικά συρίγγια",
+      "Δημιουργία συμφύσεων"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div class=\"diverge\" style=\"background:#fffbeb;border:1px solid #f59e0b;border-left:5px solid #f59e0b;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#92400e;font-size:1.0rem;margin-bottom:6px;\">⚖️ ΑΠΟΚΛΙΣΗ ΑΠΟΨΕΩΝ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ορισμένες τράπεζες δίνουν τα εσωτερικά συρίγγια (Δ). Στις πληθυσμιακές μελέτες τα περιπρωκτικά συρίγγια είναι συχνότερα από τα εσωτερικά.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Περιπρωκτικά συρίγγια</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Από τις αναφερόμενες, η συχνότερη επιπλοκή της νόσου του Crohn είναι τα περιπρωκτικά συρίγγια.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η διατοιχωματική φλεγμονή δημιουργεί βαθιά ρωγμοειδή έλκη → αυτά διαπερνούν το τοίχωμα και φτάνουν στους γύρω ιστούς → στην περιοχή του πρωκτού, όπου οι πρωκτικοί αδένες και οι σφιγκτήρες διηθούνται → περιπρωκτικά αποστήματα και συρίγγια, συχνά πολλαπλά και σύνθετα. Αλλού, τα ρωγμοειδή έλκη κολλούν σε γειτονικές έλικες, στην κύστη ή στον κόλπο → εσωτερικά συρίγγια (Δ).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Στη μελέτη του πληθυσμού της κομητείας Olmsted, το ένα τρίτο των ασθενών εμφάνισε συρίγγιο μέσα σε 20 χρόνια, και τα περισσότερα ήταν περιπρωκτικά. Η κακοήθης εξαλλαγή (Β) και η μαζική αιμορραγία (Α) είναι σπάνιες. Αν το «απόφραξη» ήταν επιλογή, θα ήταν η απάντηση (ερώτηση 431).</p><div class=\"research\" style=\"background:#f5f3ff;border:1px solid #a78bfa;border-left:5px solid #7c3aed;border-radius:12px;padding:10px 14px;margin-top:10px;\"><div style=\"font-weight:800;color:#5b21b6;font-size:0.95rem;margin-bottom:4px;\">🔎 ΕΡΕΥΝΑ ΣΕ ΙΑΤΡΙΚΕΣ ΒΑΣΕΙΣ ΚΑΙ ΒΙΒΛΙΟΘΗΚΕΣ</div><p style=\"margin:0 0 6px 0;line-height:1.5;text-align:justify;font-size:11pt;color:#1e293b;\">Στη μελέτη της κομητείας Olmsted (Gastroenterology 2002), η αθροιστική συχνότητα συριγγίων ήταν 33% στα 10 και 50% στα 20 χρόνια. Τα περιπρωκτικά ήταν το 54% των συριγγίων, τα εντεροεντερικά το 24% και τα υπόλοιπα (ορθοκολπικά, εντεροκυστικά, εντεροδερματικά) λιγότερα. Γι&#x27; αυτό η Γ προτιμάται έναντι της Δ.</p><ul style=\"margin:0;padding-left:18px;font-size:10pt;\"><li><a href=\"https://pubmed.ncbi.nlm.nih.gov/11910338/\" target=\"_blank\" rel=\"noopener\">Schwartz και συν. The natural history of fistulizing Crohn&#x27;s disease in Olmsted County. Gastroenterology 2002</a></li></ul></div><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 27, 30 · συγγράμματα</p>"
+  },
+  {
+    "id": 1449,
+    "chapterId": 23,
+    "chapterTitle": "Κεφ. 27 — Χειρουργικές παθήσεις λεπτού εντέρου",
+    "question": "Η πιο συχνή ένδειξη για εγχείρηση σε νόσο του Crohn είναι:",
+    "options": [
+      "Εσωτερικό συρίγγιο",
+      "Εξωτερικό συρίγγιο",
+      "Κοιλιακή μάζα",
+      "Εντερική απόφραξη",
+      "Διαρροϊκό σύνδρομο"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Εντερική απόφραξη</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η πιο συχνή ένδειξη χειρουργικής επέμβασης στη νόσο του Crohn είναι η εντερική απόφραξη.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η χρόνια διατοιχωματική φλεγμονή καταλήγει σε ινώδεις στενώσεις που δεν απαντούν στα αντιφλεγμονώδη και στα βιολογικά φάρμακα (αυτά μειώνουν τη φλεγμονή, όχι την ίνωση) → υποτροπιάζουσα απόφραξη → εκτομή του τμήματος ή στενοπλαστική, για να διατηρηθεί το μήκος του εντέρου. Περίπου 70% των ασθενών χειρουργούνται τουλάχιστον μία φορά στη ζωή τους.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Τα συρίγγια (Α, Β) και τα αποστήματα είναι η δεύτερη ένδειξη. Η επέμβαση δεν θεραπεύει τη νόσο, που υποτροπιάζει συνήθως στην αναστόμωση.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 27</p>"
+  },
+  {
+    "id": 1450,
+    "chapterId": 25,
+    "chapterTitle": "Κεφ. 29 — Χειρουργικές παθήσεις παχέος εντέρου",
+    "question": "Ποια απεδείχθη η πλέον αξιόπιστη μέθοδος για την διερεύνηση υποτροπής μετά από χειρουργική εκτομή καρκινώματος του παχέος εντέρου:",
+    "options": [
+      "Η σιγμοειδοσκόπηση",
+      "Η εξέταση κοπράνων για αίμα (αφανές αίμα)",
+      "Η κυτταρολογική εξέταση των κοπράνων",
+      "Ο προσδιορισμός των επιπέδων του καρκινοεμβρυικού αντιγόνου (CEA)",
+      "Η κολοσκόπηση"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Ο προσδιορισμός των επιπέδων του καρκινοεμβρυικού αντιγόνου (CEA)</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η πιο αξιόπιστη μέθοδος για την έγκαιρη ανίχνευση υποτροπής μετά από εκτομή καρκίνου του παχέος εντέρου είναι η τακτική μέτρηση του καρκινοεμβρυικού αντιγόνου (CEA, Carcinoembryonic Antigen).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: όταν ο αρχικός όγκος εκκρίνει CEA, μετά τη ριζική εκτομή η τιμή επανέρχεται στα φυσιολογικά μέσα σε 4–6 εβδομάδες → μια προοδευτική αύξηση δείχνει υποτροπή (συχνά στο ήπαρ), συχνά μήνες πριν εμφανιστούν συμπτώματα ή απεικονιστικά ευρήματα → ακολουθεί αξονική ή PET για εντοπισμό, ώστε να εκτομηθεί η υποτροπή (π.χ. ηπατικές μεταστάσεις).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η κολονοσκόπηση (Ε) ανιχνεύει τις ενδοαυλικές υποτροπές και τους νέους (μετάχρονους) όγκους, αλλά οι περισσότερες υποτροπές είναι εκτός του αυλού. Η εξέταση κοπράνων για αφανές αίμα (Β) δεν έχει θέση στην παρακολούθηση.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 630, 636</p>"
+  },
+  {
+    "id": 1451,
+    "chapterId": 24,
+    "chapterTitle": "Κεφ. 28 — Παθήσεις σκωληκοειδούς απόφυσης",
+    "question": "Το συχνότερο νεόπλασμα της σκωληκοειδούς απόφυσης είναι:",
+    "options": [
+      "Βλεννοκήλη",
+      "Καρκινοειδές",
+      "Σάρκωμα",
+      "Αδενοκαρκίνωμα",
+      "Λέμφωμα"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Καρκινοειδές</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το συχνότερο νεόπλασμα της σκωληκοειδούς απόφυσης είναι κλασικά το καρκινοειδές (νευροενδοκρινής όγκος).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η σκωληκοειδής έχει πολλά υποεπιθηλιακά νευροενδοκρινή κύτταρα → ο όγκος αναπτύσσεται συνήθως στην κορυφή της και βρίσκεται τυχαία σε περίπου 0,3–0,9% των σκωληκοειδεκτομών. Οι όγκοι κάτω από 1 cm σπάνια μεθίστανται και θεραπεύονται με σκωληκοειδεκτομή· πάνω από 2 cm χρειάζονται δεξιά ημικολεκτομή.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η βλεννοκήλη (Α) δεν είναι ιστολογικός τύπος αλλά περιγραφικός όρος για τη διάταση από βλέννα (από καλοήθη ή κακοήθη βλεννώδη νεοπλάσματα). Σε νεότερες σειρές, τα βλεννώδη νεοπλάσματα και τα αδενοκαρκινώματα (Δ) πλησιάζουν ή ξεπερνούν τα καρκινοειδή.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 28</p>"
+  },
+  {
+    "id": 1452,
+    "chapterId": 25,
+    "chapterTitle": "Κεφ. 29 — Χειρουργικές παθήσεις παχέος εντέρου",
+    "question": "Το CEA είναι καρκινικός δείκτης για:",
+    "options": [
+      "Καρκίνο των ωοθηκών",
+      "Καρκίνο του στομάχου",
+      "Καρκίνο του παγκρέατος",
+      "Καρκίνο του παχέος εντέρου",
+      "Το Β και Δ"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">το CEA αυξάνεται και στον καρκίνο του στομάχου, αλλά ο κλασικός και κύριος δείκτης χρήσης του είναι ο καρκίνος του παχέος εντέρου· γι&#x27; αυτό προτιμάται η Δ και όχι το Ε, που θα έπρεπε να περιλαμβάνει και το πάγκρεας.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Καρκίνο του παχέος εντέρου</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το CEA (καρκινοεμβρυικό αντιγόνο) είναι καρκινικός δείκτης κυρίως για τον καρκίνο του παχέος εντέρου.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: είναι γλυκοπρωτεΐνη της επιφάνειας των εμβρυικών κυττάρων του εντέρου, που επανεκφράζεται από τα αδενοκαρκινώματα του παχέος εντέρου → απελευθερώνεται στο αίμα → η τιμή σχετίζεται με τον όγκο της νόσου. Χρησιμοποιείται για την πρόγνωση πριν από την επέμβαση και κυρίως για την παρακολούθηση μετά την εκτομή· δεν είναι κατάλληλο για προσυμπτωματικό έλεγχο.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Αυξάνεται επίσης σε καρκίνους του στομάχου, του παγκρέατος, του πνεύμονα και του μαστού, και σε καπνιστές, κίρρωση και φλεγμονώδη νοσήματα του εντέρου → γι&#x27; αυτό δεν είναι ειδικό. Για το πάγκρεας χρησιμοποιείται το CA 19-9 και για τις ωοθήκες το CA 125.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 630, 636</p>"
+  },
+  {
+    "id": 1453,
+    "chapterId": 25,
+    "chapterTitle": "Κεφ. 29 — Χειρουργικές παθήσεις παχέος εντέρου",
+    "question": "Η ελκώδης κολίτιδα που εντοπίζεται πιο συχνά:",
+    "options": [
+      "Στο τυφλό",
+      "Στο εγκάρσιο",
+      "Στο ορθό",
+      "Στο ανιόν",
+      "Στο κατιόν"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Στο ορθό</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η ελκώδης κολίτιδα εντοπίζεται σχεδόν πάντα στο ορθό.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η φλεγμονή αφορά μόνο τον βλεννογόνο και τον υποβλεννογόνιο, ξεκινά από τη γραμμή του πρωκτού και επεκτείνεται συνεχώς προς τα πάνω, χωρίς ενδιάμεσα υγιή τμήματα → πρωκτίτιδα (περίπου 30–40%), αριστερή κολίτιδα ως τη σπληνική καμπή (30–40%) ή πανκολίτιδα (20–30%).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Αυτό τη διακρίνει από τη νόσο του Crohn, όπου το ορθό συχνά δεν προσβάλλεται και οι αλλοιώσεις είναι διάσπαρτες. Το ορθό μπορεί να φαίνεται απαλλαγμένο μόνο μετά από τοπική θεραπεία με υπόθετα ή υποκλυσμούς.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 29</p>"
+  },
+  {
+    "id": 1454,
+    "chapterId": 25,
+    "chapterTitle": "Κεφ. 29 — Χειρουργικές παθήσεις παχέος εντέρου",
+    "question": "Η συστροφή εντοπίζεται πιο συχνά:",
+    "options": [
+      "Στο τυφλό",
+      "Στο εγκάρσιο",
+      "Στο σιγμοειδές",
+      "Στο ανιόν",
+      "Στο κατιόν"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Στο σιγμοειδές</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η συστροφή του εντέρου εντοπίζεται συχνότερα στο σιγμοειδές (περίπου 60–75% των συστροφών του κόλου).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: το σιγμοειδές έχει μακρύ και κινητό μεσεντέριο με στενή βάση εκφύσεως → τα δύο σκέλη του βρίσκονται κοντά → με χρόνια δυσκοιλιότητα, δίαιτα πλούσια σε φυτικές ίνες, ηλικία και νευρολογικά νοσήματα το σιγμοειδές μακραίνει και διατείνεται → στρέφεται γύρω από τον άξονα του μεσεντερίου του.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Δεύτερη θέση είναι το τυφλό (Α, 25–40%), όταν δεν έχει καθηλωθεί στο οπίσθιο κοιλιακό τοίχωμα. Το εγκάρσιο (Β) προσβάλλεται σπάνια.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 24, 29</p>"
+  },
+  {
+    "id": 1455,
+    "chapterId": 23,
+    "chapterTitle": "Κεφ. 27 — Χειρουργικές παθήσεις λεπτού εντέρου",
+    "question": "Ένα από τα παρακάτω δεν ισχύει για το καρκινοειδές σύνδρομο:",
+    "options": [
+      "Εκδηλώνεται με flushing στο πρόσωπο και στον κορμό",
+      "Ανταποκρίνεται στην οκτρεοτίδη",
+      "Δε βελτιώνεται με ογκομειωτικές επεμβάσεις",
+      "Σχετίζεται με διάρροια",
+      "Εντοπίζεται στη σκωληκοειδή απόφυση"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Δε βελτιώνεται με ογκομειωτικές επεμβάσεις</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Δεν ισχύει ότι το καρκινοειδές σύνδρομο δεν βελτιώνεται με ογκομειωτικές επεμβάσεις· αντίθετα, η μείωση της μάζας του όγκου βελτιώνει τα συμπτώματα.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: ο όγκος εκκρίνει σεροτονίνη, ισταμίνη, ταχυκινίνες και καλλικρεΐνες → αυτές αδρανοποιούνται στο ήπαρ όταν φτάνουν μέσω της πυλαίας → το σύνδρομο (εξάψεις στο πρόσωπο και τον κορμό, Α· διάρροια, Δ· βρογχόσπασμος· ίνωση των βαλβίδων της δεξιάς καρδιάς) εμφανίζεται όταν υπάρχουν ηπατικές μεταστάσεις, που εκκρίνουν απευθείας στις ηπατικές φλέβες. Η εκτομή ή η καταστροφή πάνω από το 70–90% της ηπατικής μάζας μειώνει τις ουσίες → βελτίωση.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Τα ανάλογα σωματοστατίνης (οκτρεοτίδη, Β) αναστέλλουν την έκκριση των ουσιών. Η σκωληκοειδής (Ε) είναι συχνή θέση καρκινοειδούς, αλλά σπάνια προκαλεί σύνδρομο, γιατί σπάνια μεθίσταται.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 27–28 · συγγράμματα</p>"
+  },
+  {
+    "id": 1456,
+    "chapterId": 24,
+    "chapterTitle": "Κεφ. 28 — Παθήσεις σκωληκοειδούς απόφυσης",
+    "question": "Όλα τα ακόλουθα συμπτώματα και σημεία υποδηλώνουν οξεία μη ραγείσα σκωληκοειδίτιδα, ΕΚΤΟΣ από:",
+    "options": [
+      "Την ανορεξία",
+      "Την παραομφαλική μετατόπιση προς το δεξιό κάτω τεταρτημόριο",
+      "Την έντονη αγωνία του ασθενούς",
+      "Τη θερμοκρασία ορθού της τάξεως των 38,1 °C",
+      "Τους εμέτους"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Την έντονη αγωνία του ασθενούς</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η έντονη αγωνία (ανησυχία) του ασθενούς δεν είναι χαρακτηριστική της οξείας μη ραγείσας σκωληκοειδίτιδας.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: στη σκωληκοειδίτιδα ο ερεθισμός του τοιχωματικού περιτοναίου προκαλεί πόνο με κάθε κίνηση → ο ασθενής μένει ακίνητος, συχνά με τον δεξιό μηρό σε κάμψη, και αποφεύγει να βήχει ή να μετακινείται. Η έντονη ανησυχία με συνεχή αλλαγή θέσης είναι χαρακτηριστική του κολικού (νεφρικού ή χολικού), όπου δεν υπάρχει περιτονίτιδα.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Τα τυπικά ευρήματα είναι η ανορεξία (Α, σχεδόν πάντα), ο πόνος που αρχίζει περιομφαλικά (σπλαγχνικός, από τη διάταση της απόφυσης) και μετακινείται στο δεξιό λαγόνιο βόθρο (Β, σωματικός, όταν ερεθιστεί το τοιχωματικό περιτόναιο), οι έμετοι (Ε) μετά την έναρξη του πόνου και η ήπια πυρεξία γύρω στους 38 °C (Δ).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Υψηλός πυρετός (πάνω από 38,5 °C) δείχνει συνήθως διάτρηση. Αυτά τα στοιχεία συνδυάζονται σε κλίμακες όπως οι Alvarado και AIR.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η ερώτηση είναι ίδια με την ερώτηση 255.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 28 · συγγράμματα</p>"
+  },
+  {
+    "id": 1457,
+    "chapterId": 24,
+    "chapterTitle": "Κεφ. 28 — Παθήσεις σκωληκοειδούς απόφυσης",
+    "question": "Στα παιδιά, η πάθηση η οποία είναι πολύ πιθανό να διαγνωστεί εσφαλμένα ως οξεία σκωληκοειδίτιδα είναι:",
+    "options": [
+      "Οξεία γαστρεντερίτιδα",
+      "Οξεία μεσεντέριος λεμφαδενίτιδα",
+      "Οξεία τοπική εντερίτιδα",
+      "Οξεία πυελονεφρίτιδα",
+      "Εγκολεασμός"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Οξεία μεσεντέριος λεμφαδενίτιδα</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Στα παιδιά, η πάθηση που διαγιγνώσκεται συχνότερα λανθασμένα ως οξεία σκωληκοειδίτιδα είναι η οξεία μεσεντέριος λεμφαδενίτιδα.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: μετά από μια ιογενή λοίμωξη του ανώτερου αναπνευστικού ή του εντέρου (αδενοϊοί, Yersinia), οι μεσεντέριοι λεμφαδένες του ειλεοτυφλικού διογκώνονται και φλεγμαίνουν → πόνος στον δεξιό λαγόνιο βόθρο, που μοιάζει με σκωληκοειδίτιδα.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Διαφορές: στη λεμφαδενίτιδα ο πυρετός είναι συχνά υψηλότερος από την αρχή, προηγείται λοίμωξη του αναπνευστικού, ο πόνος είναι λιγότερο εντοπισμένος και η ευαισθησία μετακινείται όταν το παιδί γυρίσει στο πλάι. Το υπερηχογράφημα δείχνει διογκωμένους λεμφαδένες και φυσιολογική σκωληκοειδή.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η γαστρεντερίτιδα (Α) έχει συνήθως διάρροια πριν από τον πόνο. Η πυελονεφρίτιδα (Δ) έχει πυουρία και πόνο στην οσφύ. Ο εγκολεασμός (Ε) αφορά συνήθως βρέφη 6–24 μηνών.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η ερώτηση είναι ίδια με την ερώτηση 256.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 28 · συγγράμματα</p>"
+  },
+  {
+    "id": 1458,
+    "chapterId": 25,
+    "chapterTitle": "Κεφ. 29 — Χειρουργικές παθήσεις παχέος εντέρου",
+    "question": "Το τοξικό μεγάκολο είναι επιπλοκή συχνότερα επί:",
+    "options": [
+      "Νόσου Crohn",
+      "Καρκίνο του κόλου",
+      "Ελκώδους κολίτιδας",
+      "Ψευδομεμβρανώδους κολίτιδας",
+      "Εκκολπωμάτωσης"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Ελκώδους κολίτιδας</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το τοξικό μεγάκολο είναι επιπλοκή κυρίως της ελκώδους κολίτιδας.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: σε βαριά έξαρση η φλεγμονή επεκτείνεται από τον βλεννογόνο στον μυϊκό χιτώνα → το μονοξείδιο του αζώτου και οι κυτταροκίνες παραλύουν τις λείες μυϊκές ίνες → το κόλον χάνει τον τόνο του και διατείνεται (εγκάρσιο πάνω από 6 cm) → συστηματική τοξικότητα (πυρετός, ταχυκαρδία, λευκοκυττάρωση) → κίνδυνος διάτρησης. Η υποκαλιαιμία, τα οπιοειδή, τα αντιχολινεργικά και ο βαριούχος υποκλυσμός το πυροδοτούν.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Μπορεί να εμφανιστεί και στη νόσο του Crohn του κόλου (Α) και στην ψευδομεμβρανώδη κολίτιδα από Clostridioides difficile (Δ), αλλά σπανιότερα.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 29</p>"
+  },
+  {
+    "id": 1459,
+    "chapterId": 24,
+    "chapterTitle": "Κεφ. 28 — Παθήσεις σκωληκοειδούς απόφυσης",
+    "question": "Ποιο από τα παρακάτω συμπτώματα δεν χαρακτηρίζει την οξεία σκωληκοειδίτιδα:",
+    "options": [
+      "Άλγος στο δεξιό λαγόνιο βόθρο",
+      "Ναυτία, τάση για έμετο",
+      "Υψηλός πυρετός",
+      "Ανορεξία",
+      "Άλγος δεξιού σκέλους"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Υψηλός πυρετός</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο υψηλός πυρετός δεν χαρακτηρίζει την οξεία (μη επιπλεγμένη) σκωληκοειδίτιδα.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: στην αρχή η φλεγμονή περιορίζεται στο τοίχωμα της σκωληκοειδούς → η απάντηση του οργανισμού είναι ήπια → δέκατα (37,5–38 °C). Ο υψηλός πυρετός (πάνω από 38,5–39 °C) σημαίνει ότι η φλεγμονή έχει ξεφύγει από το όργανο: γάγγραινα, διάτρηση, απόστημα ή περιτονίτιδα, ή άλλη διάγνωση (πυελονεφρίτιδα, γαστρεντερίτιδα).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Τα τυπικά είναι: πόνος στο δεξιό λαγόνιο βόθρο (Α), ναυτία (Β), ανορεξία (Δ), και, όταν η σκωληκοειδής είναι οπισθοτυφλική και ερεθίζει τον λαγονοψοΐτη, πόνος στο δεξιό σκέλος (Ε, σημείο ψοΐτη).</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 28</p>"
+  },
+  {
+    "id": 1460,
+    "chapterId": 25,
+    "chapterTitle": "Κεφ. 29 — Χειρουργικές παθήσεις παχέος εντέρου",
+    "question": "Ποιο από τα παρακάτω χαρακτηρίζει συνήθως τον καρκίνο του δεξιού κόλου:",
+    "options": [
+      "Ο αποφρακτικός ειλεός",
+      "Ο τεινεσμός",
+      "Η αναιμία",
+      "Απώλεια βάρους",
+      "Εναλλαγή διάρροιας και δυσκοιλιότητας"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η αναιμία</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο καρκίνος του δεξιού κόλου εκδηλώνεται συνήθως με αναιμία (σιδηροπενική).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: ο αυλός του τυφλού και του ανιόντος είναι ευρύς και το περιεχόμενο υδαρές → ο όγκος μεγαλώνει πολύ πριν αποφράξει → η εξελκωμένη επιφάνειά του χάνει μικρές ποσότητες αίματος για μεγάλο διάστημα, που ανακατεύεται με τα κόπρανα και δεν φαίνεται → χρόνια απώλεια σιδήρου → μικροκυτταρική αναιμία με καταβολή και δύσπνοια.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο αποφρακτικός ειλεός και η εναλλαγή διάρροιας-δυσκοιλιότητας (Α, Ε) χαρακτηρίζουν τον καρκίνο του αριστερού κόλου, και ο τεινεσμός (Β) τον καρκίνο του ορθού. Κάθε άνδρας ή μετεμμηνοπαυσιακή γυναίκα με σιδηροπενική αναιμία χωρίς άλλη εξήγηση χρειάζεται κολονοσκόπηση.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 29</p>"
+  },
+  {
+    "id": 1461,
+    "chapterId": 25,
+    "chapterTitle": "Κεφ. 29 — Χειρουργικές παθήσεις παχέος εντέρου",
+    "question": "Σε λαχνωτό αδένωμα του ορθού, ποιο δεν αποτελεί βιοχημική διαταραχή:",
+    "options": [
+      "Η ουραιμία",
+      "Η υπασβεστιαιμία",
+      "Η υποκαλιαιμία",
+      "Η υποχλωραιμία",
+      "Η υπονατριαιμία"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η υπασβεστιαιμία</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Στο λαχνωτό αδένωμα του ορθού, η υπασβεστιαιμία δεν αποτελεί τυπική βιοχημική διαταραχή.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: τα μεγάλα λαχνωτά αδενώματα του ορθού εκκρίνουν άφθονη βλέννη πλούσια σε κάλιο, νάτριο και χλώριο (μέσω της προσταγλανδίνης Ε2) → εκκριτική διάρροια (σύνδρομο McKittrick–Wheelock) → υποκαλιαιμία (Γ), υπονατριαιμία (Ε) και υποχλωραιμία (Δ) → αφυδάτωση → προνεφρική αζωθαιμία (ουραιμία, Α).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το ασβέστιο δεν χάνεται σημαντικά με τη βλέννη. Θεραπεία είναι η εκτομή του αδενώματος.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 29</p>"
+  },
+  {
+    "id": 1462,
+    "chapterId": 25,
+    "chapterTitle": "Κεφ. 29 — Χειρουργικές παθήσεις παχέος εντέρου",
+    "question": "Ο καρκίνος του δεξιού κόλου εκδηλώνεται με:",
+    "options": [
+      "Πυρετό",
+      "Αναιμία",
+      "Αιμορραγικές κενώσεις",
+      "Καχεξία",
+      "Βλεννώδεις κενώσεις"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Αναιμία</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο καρκίνος του δεξιού κόλου εκδηλώνεται συχνότερα με αναιμία.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: ο ευρύς αυλός και το ρευστό περιεχόμενο επιτρέπουν στον όγκο να μεγαλώσει χωρίς απόφραξη → η χρόνια, αφανής απώλεια αίματος από την εξελκωμένη επιφάνεια → σιδηροπενική αναιμία, συχνά το πρώτο εύρημα.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Οι αιμορραγικές κενώσεις με ορατό αίμα (Γ) και οι βλεννώδεις κενώσεις (Ε) χαρακτηρίζουν τους όγκους του αριστερού κόλου και του ορθού, όπου το αίμα δεν προλαβαίνει να ανακατευτεί με τα κόπρανα. Η καχεξία (Δ) είναι όψιμη. Η ερώτηση μοιάζει με την ερώτηση 460.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 29</p>"
+  },
+  {
+    "id": 1463,
+    "chapterId": 24,
+    "chapterTitle": "Κεφ. 28 — Παθήσεις σκωληκοειδούς απόφυσης",
+    "question": "Ποιο από τα παρακάτω θεωρείται σοβαρή επιπλοκή της οξείας σκωληκοειδίτιδας:",
+    "options": [
+      "Αιμορραγία",
+      "Ειλεός",
+      "Περιτονίτιδα",
+      "Εγκολεασμός",
+      "Μεσεντέρια λεμφαδενίτιδα"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Περιτονίτιδα</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η σοβαρή επιπλοκή της οξείας σκωληκοειδίτιδας είναι η περιτονίτιδα, από διάτρηση.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η απόφραξη του αυλού → αυξάνεται η πίεση μέσα στη σκωληκοειδή → αποφράσσονται πρώτα οι φλέβες και μετά οι αρτηρίες → γάγγραινα του τοιχώματος (συνήθως στην κορυφή ή στο αντιμεσεντέριο χείλος) → διάτρηση, συνήθως 24–72 ώρες μετά την έναρξη → αν το επίπλουν και οι έλικες δεν περιχαρακώσουν τη φλεγμονή → διάχυτη πυώδης περιτονίτιδα, με σήψη. Αν περιχαρακωθεί, σχηματίζεται απόστημα ή φλεγμονώδης μάζα.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η διάτρηση είναι συχνότερη στα μικρά παιδιά και στους ηλικιωμένους, γιατί η διάγνωση καθυστερεί και το επίπλουν περιχαρακώνει λιγότερο.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 28</p>"
+  },
+  {
+    "id": 1464,
+    "chapterId": 26,
+    "chapterTitle": "Κεφ. 30 — Χειρουργικές παθήσεις πρωκτού και περινέου",
+    "question": "Πού οφείλεται η εμφάνιση αιμορροΐδων σε πυλαία υπέρταση:",
+    "options": [
+      "Στις αναστομώσεις μεταξύ άνω και μέσων-κάτω αιμορροϊδικών φλεβών",
+      "Στην εκβολή της άνω αιμορροϊδικής στην κάτω μεσεντέριο φλέβα",
+      "Στην εκβολή των μέσων-κάτω αιμορροϊδικών στις έσω λαγόνιες φλέβες",
+      "Σε όλα τα παραπάνω",
+      "Σε κανένα από τα παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Στις αναστομώσεις μεταξύ άνω και μέσων-κάτω αιμορροϊδικών φλεβών</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Στην πυλαία υπέρταση, οι αιμορροΐδες (ορθικοί κιρσοί) οφείλονται στις αναστομώσεις της άνω με τις μέσες και κάτω αιμορροϊδικές φλέβες.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η άνω αιμορροϊδική φλέβα εκβάλλει στην κάτω μεσεντέριο → ανήκει στο πυλαίο σύστημα. Οι μέσες και κάτω αιμορροϊδικές εκβάλλουν στις έσω λαγόνιες και τις έσω αιδοιικές → ανήκουν στο σύστημα της κάτω κοίλης. Όταν αυξηθεί η πίεση της πυλαίας → το αίμα ρέει από το πυλαίο προς το συστηματικό σύστημα μέσω αυτών των αναστομώσεων → οι φλέβες του ορθού διατείνονται.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Οι Β και Γ περιγράφουν απλώς την ανατομική εκβολή κάθε φλέβας, όχι την αιτία. Σήμερα θεωρείται ότι οι ορθικοί κιρσοί της πυλαίας υπέρτασης είναι διαφορετική οντότητα από τις κοινές αιμορροΐδες (που είναι αγγειακά «μαξιλαράκια»), και ότι η πυλαία υπέρταση δεν αυξάνει τη συχνότητα των αιμορροΐδων.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 30, 32</p>"
+  },
+  {
+    "id": 1465,
+    "chapterId": 8,
+    "chapterTitle": "Κεφ. 10 — Χειρουργικές λοιμώξεις και χρήση αντιβιοτικών",
+    "question": "Ο μικροοργανισμός, που εμφανίζεται συχνότερα στο κόλον ονομάζεται:",
+    "options": [
+      "Bacteroides",
+      "Clostridium difficile",
+      "Escherichia coli",
+      "Salmonella",
+      "Shigella"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Bacteroides</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μικροοργανισμός που βρίσκεται συχνότερα (σε μεγαλύτερο αριθμό) στο κόλον είναι το Bacteroides.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: στο κόλον το περιεχόμενο λιμνάζει και το δυναμικό οξειδοαναγωγής είναι πολύ χαμηλό → επικρατούν τα αυστηρά αναερόβια, που είναι 100–1.000 φορές περισσότερα από τα αερόβια. Ανάμεσά τους κυριαρχεί το γένος Bacteroides (B. fragilis και συγγενή είδη).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το Escherichia coli (Γ) είναι το συχνότερο αερόβιο (επαμφοτερίζον) μικρόβιο του κόλου, αλλά σε πολύ μικρότερο αριθμό.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η χειρουργική σημασία: στις λοιμώξεις από το κόλον (περιτονίτιδα, αποστήματα, λοίμωξη του τραύματος) η αντιβιοτική θεραπεία πρέπει να καλύπτει και τα αναερόβια και τα αερόβια αρνητικά κατά Gram. Η Salmonella (Δ), η Shigella (Ε) και το Clostridium difficile (Β) είναι παθογόνα και όχι μέρος της φυσιολογικής χλωρίδας σε μεγάλο αριθμό.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η ερώτηση είναι ίδια με την ερώτηση 249.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: Συγγράμματα (μικροβιολογία) · ΑΠΘ Κεφ. 10</p>"
+  },
+  {
+    "id": 1466,
+    "chapterId": 25,
+    "chapterTitle": "Κεφ. 29 — Χειρουργικές παθήσεις παχέος εντέρου",
+    "question": "Όλα τα παρακάτω ισχύουν για τη συστροφή του σιγμοειδούς εκτός:",
+    "options": [
+      "Η συστροφή συμβαίνει σε κατεύθυνση όμοια με αυτήν των δεικτών του ωρολογίου",
+      "Η απόφραξη είναι του τύπου της κλειστής έλικας",
+      "Στο βαριούχο υποκλυσμό με σκιαστικό δίνεται η εικόνα «ράμφους πτηνού»",
+      "Σε ασθενείς υψηλού κινδύνου επιχειρείται ανάταξη της συστραφείσας έλικας με το κολοσκόπιο",
+      "Εγχείρηση εκλογής είναι η σιγμοειδεκτομή, χωρίς άμεση αποκατάσταση της συνέχειας του εντέρου (εγχείρηση Hartmann)"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η συστροφή συμβαίνει σε κατεύθυνση όμοια με αυτήν των δεικτών του ωρολογίου</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Δεν ισχύει ότι η συστροφή του σιγμοειδούς γίνεται σύμφωνα με τους δείκτες του ρολογιού· γίνεται συνήθως αντίθετα προς αυτούς.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: το σιγμοειδές στρέφεται γύρω από τον άξονα του μεσεντερίου του, κατά κανόνα αντίθετα προς τη φορά των δεικτών του ρολογιού (όπως φαίνεται από μπροστά) → και τα δύο άκρα της έλικας αποφράσσονται (απόφραξη κλειστής έλικας, Β) → στον βαριούχο υποκλυσμό το σκιαγραφικό σταματά σε σχήμα «ράμφους πτηνού» (Γ) και στην απλή ακτινογραφία φαίνεται «κόκκος καφέ».</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Χωρίς σημεία γάγγραινας γίνεται ενδοσκοπική ανάταξη (Δ) με τοποθέτηση σωλήνα και, στην ίδια νοσηλεία, προγραμματισμένη σιγμοειδεκτομή (η υποτροπή φτάνει το 60%). Η Hartmann (Ε) γίνεται όταν υπάρχει γάγγραινα ή διάτρηση.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 29</p>"
+  },
+  {
+    "id": 1467,
+    "chapterId": 26,
+    "chapterTitle": "Κεφ. 30 — Χειρουργικές παθήσεις πρωκτού και περινέου",
+    "question": "Πού μεθίσταται λεμφογενώς (πρώτος σταθμός) το επιδερμοειδές καρκίνωμα του ορθού:",
+    "options": [
+      "Στους περιορθικούς λεμφαδένες",
+      "Στους μεσεντέριους λεμφαδένες",
+      "Στους βουβωνικούς λεμφαδένες",
+      "Στους παραορτικούς λεμφαδένες",
+      "Στους επικολικούς λεμφαδένες"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Στους βουβωνικούς λεμφαδένες</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το επιδερμοειδές (πλακώδες) καρκίνωμα της πρωκτικής περιοχής μεθίσταται λεμφογενώς πρώτα στους βουβωνικούς λεμφαδένες.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η λεμφική παροχέτευση ακολουθεί την εμβρυολογική προέλευση → πάνω από την οδοντωτή γραμμή (ενδόδερμα) η λέμφος πηγαίνει στους περιορθικούς και έσω λαγόνιους λεμφαδένες, ενώ κάτω από αυτήν (εξώδερμα, πλακώδες επιθήλιο) στους επιπολής βουβωνικούς λεμφαδένες. Το πλακώδες καρκίνωμα αναπτύσσεται στο πλακώδες επιθήλιο του πρωκτικού σωλήνα (από τον ιό HPV, Human Papillomavirus) → οι βουβωνικοί είναι ο πρώτος σταθμός.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το αδενοκαρκίνωμα του ορθού μεθίσταται στους περιορθικούς λεμφαδένες (Α) και κατά μήκος της κάτω μεσεντερίου αρτηρίας. Θεραπεία του πλακώδους είναι η χημειοακτινοθεραπεία κατά Nigro, όχι η εκτομή.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 30</p>"
+  },
+  {
+    "id": 1468,
+    "chapterId": 25,
+    "chapterTitle": "Κεφ. 29 — Χειρουργικές παθήσεις παχέος εντέρου",
+    "question": "Προδιαθεσικοί παράγοντες καρκινογένεσης στο παχύ έντερο είναι:",
+    "options": [
+      "Εκκολπώματα",
+      "Συστροφή του παχέος εντέρου",
+      "Νόσος Crohn",
+      "Ισχαιμική κολίτιδα",
+      "Φαρμακευτική κολίτιδα"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Νόσος Crohn</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η νόσος του Crohn του παχέος εντέρου είναι προδιαθεσικός παράγοντας για καρκίνο.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η χρόνια φλεγμονή του βλεννογόνου → συνεχής καταστροφή και αναγέννηση του επιθηλίου, με οξειδωτικό stress από τα ουδετερόφιλα → συσσωρεύονται μεταλλάξεις (p53 νωρίς, σε αντίθεση με τον σποραδικό καρκίνο) → δυσπλασία → καρκίνος. Ο κίνδυνος αυξάνεται με τη διάρκεια (πάνω από 8–10 χρόνια) και την έκταση της κολίτιδας, όπως στην ελκώδη κολίτιδα.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Τα εκκολπώματα (Α), η συστροφή (Β), η ισχαιμική και η φαρμακευτική κολίτιδα (Δ, Ε) δεν αυξάνουν τον κίνδυνο καρκίνου.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 29</p>"
+  },
+  {
+    "id": 1469,
+    "chapterId": 25,
+    "chapterTitle": "Κεφ. 29 — Χειρουργικές παθήσεις παχέος εντέρου",
+    "question": "Σε περίπτωση καρκινώματος του αριστερού κόλου που προκαλεί απόφραξη, η σε έναν χρόνο εντερεκτομή και τελικοτελική αναστόμωση ως απολύτως απαραίτητη προϋπόθεση έχει:",
+    "options": [
+      "Την χορήγηση αντιβίωσης",
+      "Την χορήγηση παρεντερικής θρέψης",
+      "Την διεγχειρητική έκπλυση του εντέρου",
+      "Την χορήγηση υγρών και ηλεκτρολυτών",
+      "Την τοποθέτηση ρινογαστρικού καθετήρα Levin"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Την διεγχειρητική έκπλυση του εντέρου</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Για εκτομή και πρωτογενή τελικοτελική αναστόμωση σε απόφραξη του αριστερού κόλου, απολύτως απαραίτητη προϋπόθεση είναι η διεγχειρητική έκπλυση του εντέρου.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: πάνω από τον όγκο το κόλον είναι διατεταμένο και γεμάτο με κόπρανα → μια αναστόμωση πάνω σε φορτωμένο έντερο έχει υψηλό κίνδυνο διαφυγής, γιατί τα κόπρανα πιέζουν τη ραφή και το μικροβιακό φορτίο είναι μεγάλο. Η έκπλυση με καθετήρα από το τυφλό (μέσω της σκωληκοειδούς ή μιας ειλεοτομίας) καθαρίζει το κόλον και επιτρέπει την αναστόμωση σε έναν χρόνο.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Τα αντιβιοτικά, τα υγρά και ο ρινογαστρικός σωλήνας (Α, Δ, Ε) χρειάζονται σε κάθε απόφραξη, αλλά δεν είναι η ειδική προϋπόθεση για την αναστόμωση. Εναλλακτικές είναι η Hartmann ή η ενδοπρόθεση ως «γέφυρα» προς προγραμματισμένη επέμβαση.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 29</p>"
+  },
+  {
+    "id": 1470,
+    "chapterId": 25,
+    "chapterTitle": "Κεφ. 29 — Χειρουργικές παθήσεις παχέος εντέρου",
+    "question": "Ο τεινεσμός ως σύμπτωμα χαρακτηρίζει το καρκίνωμα:",
+    "options": [
+      "Του δεξιού κόλου",
+      "Του ορθού",
+      "Της αριστερής κολικής καμπής",
+      "Του εγκάρσιου",
+      "Κανένα από τα παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Του ορθού</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο τεινεσμός χαρακτηρίζει το καρκίνωμα του ορθού.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: ο όγκος καταλαμβάνει την ορθική λήκυθο → ερεθίζει τους υποδοχείς τάσης του τοιχώματος, που φυσιολογικά ενεργοποιούνται όταν φτάνουν κόπρανα → ο ασθενής αισθάνεται συνεχή ανάγκη για κένωση, με επώδυνη προσπάθεια χωρίς αποτέλεσμα ή με αποβολή βλέννης και αίματος («αίσθημα ατελούς κένωσης»).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Τα καρκινώματα του δεξιού και του εγκάρσιου κόλου (Α, Δ) δεν ερεθίζουν την ορθική λήκυθο.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 29</p>"
+  },
+  {
+    "id": 1471,
+    "chapterId": 25,
+    "chapterTitle": "Κεφ. 29 — Χειρουργικές παθήσεις παχέος εντέρου",
+    "question": "Σε χαμηλή πρόσθια εκτομή για καρκίνο του ορθού ποιο είναι το ασφαλές όριο περιφερικά σε εκατοστόμετρα:",
+    "options": [
+      "1 cm",
+      "8 cm",
+      "2 cm",
+      "10 cm",
+      "Κανένα από τα παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">2 cm</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Στη χαμηλή πρόσθια εκτομή για καρκίνο του ορθού, ασφαλές περιφερικό όριο θεωρείται τα 2 cm (και 1 cm μετά από νεοεπικουρική χημειοακτινοθεραπεία).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: το αδενοκαρκίνωμα του ορθού σπάνια επεκτείνεται ενδοτοιχωματικά περιφερικότερα από 1–2 cm από το ορατό όριο → ένα όριο 2 cm αφαιρεί όλη την ενδοτοιχωματική διασπορά. Πιο σημαντικό για την τοπική υποτροπή είναι το περιμετρικό όριο, που εξασφαλίζεται με την ολική εκτομή του μεσοορθού (TME, Total Mesorectal Excision).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο παλιός κανόνας των 5 cm έκανε πολλούς ασθενείς να χρειάζονται κοιλιοπερινεϊκή εκτομή. Με τον κανόνα των 2 cm διατηρούνται οι σφιγκτήρες σε περισσότερους ασθενείς.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 29 · οδηγίες ESMO</p>"
+  },
+  {
+    "id": 1472,
+    "chapterId": 25,
+    "chapterTitle": "Κεφ. 29 — Χειρουργικές παθήσεις παχέος εντέρου",
+    "question": "Ποια από τις παρακάτω επεμβάσεις χαρακτηρίζεται παρηγορική για το καρκίνωμα του σιγμοειδούς:",
+    "options": [
+      "Η κοιλιοπερινεϊκή εκτομή",
+      "Η εγχείρηση Hartmann",
+      "Η αριστερά λαγόνιος κολοστομία",
+      "Το βλεννογονικό συρίγγιο",
+      "Η σιγμοειδεκτομή"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η αριστερά λαγόνιος κολοστομία</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Παρηγορική επέμβαση για το καρκίνωμα του σιγμοειδούς είναι η αριστερή λαγόνιος κολοστομία (κολοστομία εκτροπής).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: ο όγκος μένει στη θέση του → η κολοστομία κεντρικότερα παρακάμπτει την απόφραξη, χωρίς να αφαιρεί τη νόσο → ανακουφίζει τα συμπτώματα σε ασθενή με ανεγχείρητο όγκο ή απομακρυσμένες μεταστάσεις, ή κερδίζει χρόνο.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η κοιλιοπερινεϊκή εκτομή, η Hartmann και η σιγμοειδεκτομή (Α, Β, Ε) αφαιρούν τον όγκο → είναι ριζικές επεμβάσεις. Το βλεννογονικό συρίγγιο (Δ) είναι το περιφερικό άκρο του εντέρου που βγαίνει στο δέρμα, όταν δεν κλείνει σαν κολόβωμα. Σήμερα, εναλλακτική παρηγορική λύση είναι η αυτοδιατεινόμενη ενδοπρόθεση.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 29</p>"
+  },
+  {
+    "id": 1473,
+    "chapterId": 24,
+    "chapterTitle": "Κεφ. 28 — Παθήσεις σκωληκοειδούς απόφυσης",
+    "question": "Ποιο είναι το συχνότερο νεόπλασμα της σκωληκοειδούς:",
+    "options": [
+      "Το αδενοκαρκίνωμα",
+      "Το λέμφωμα",
+      "Το καρκινοειδές",
+      "Η νόσος του Crohn",
+      "Κανένα από τα παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Το καρκινοειδές</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το συχνότερο νεόπλασμα της σκωληκοειδούς είναι κλασικά το καρκινοειδές.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: τα νευροενδοκρινή κύτταρα είναι άφθονα στο τοίχωμα της σκωληκοειδούς → όγκοι συνήθως μικροί, στην κορυφή, που βρίσκονται τυχαία σε σκωληκοειδεκτομή για σκωληκοειδίτιδα. Η πρόγνωση είναι άριστη όταν είναι κάτω από 2 cm.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η νόσος του Crohn (Δ) δεν είναι νεόπλασμα. Η ερώτηση είναι ίδια με την ερώτηση 451.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 28</p>"
+  },
+  {
+    "id": 1474,
+    "chapterId": 25,
+    "chapterTitle": "Κεφ. 29 — Χειρουργικές παθήσεις παχέος εντέρου",
+    "question": "Σε αποφρακτικό ειλεό από καρκίνο του ορθού, η επαπειλούμενη ρήξη του εντέρου είναι πιθανότερο να γίνει:",
+    "options": [
+      "Στο σιγμοειδές",
+      "Αμέσως πάνω από τον όγκο",
+      "Στην περιοχή του τυφλού",
+      "Στην περιοχή του όγκου",
+      "Στην αριστερή κολική καμπή"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Στην περιοχή του τυφλού</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Σε αποφρακτικό ειλεό από καρκίνο του ορθού, η επαπειλούμενη ρήξη του εντέρου γίνεται πιθανότερα στο τυφλό.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός (νόμος του Laplace): η τάση του τοιχώματος = πίεση × ακτίνα → σε κλειστή έλικα (απόφραξη περιφερικά και ικανή ειλεοτυφλική βαλβίδα) η πίεση είναι ίδια σε όλο το κόλον, αλλά το τυφλό έχει τη μεγαλύτερη διάμετρο → η τάση του τοιχώματος είναι η μεγαλύτερη → συμπιέζονται τα αγγεία του τοιχώματος → ισχαιμία και διάτρηση. Διάμετρος του τυφλού πάνω από 10–12 cm θεωρείται επικίνδυνη.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Γι&#x27; αυτό ο ειλεός του παχέος εντέρου με ικανή βαλβίδα αντιμετωπίζεται ως επείγον. Η διάτρηση στην περιοχή του όγκου (Δ) είναι σπανιότερη.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 24, 29</p>"
+  },
+  {
+    "id": 1475,
+    "chapterId": 26,
+    "chapterTitle": "Κεφ. 30 — Χειρουργικές παθήσεις πρωκτού και περινέου",
+    "question": "Η πιο σοβαρή επιπλοκή των αιμορροΐδων είναι:",
+    "options": [
+      "Μεθαιμορραγική αναιμία",
+      "Στραγγαλισμός του αιμορροϊδικού όζου",
+      "Πυλαιοφλεβίτιδα",
+      "Θρόμβωση του αιμορροϊδικού όζου",
+      "Δυσκοιλιότητα"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Στραγγαλισμός του αιμορροϊδικού όζου</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η πιο σοβαρή επιπλοκή των αιμορροΐδων είναι ο στραγγαλισμός του αιμορροϊδικού όζου.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: οι πρόπτωτες εσωτερικές αιμορροΐδες (3ου–4ου βαθμού) παγιδεύονται έξω από τον πρωκτό από τον σπασμό του σφιγκτήρα → η φλεβική επιστροφή διακόπτεται → οίδημα και θρόμβωση → η αρτηριακή αιμάτωση διακόπτεται → νέκρωση και γάγγραινα του όζου, με πολύ έντονο πόνο. Αν δεν αντιμετωπιστεί, μπορεί να επιμολυνθεί και σπάνια να προκαλέσει πυλαία πυλαιοφλεβίτιδα ή σηψαιμία.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η θρόμβωση (Δ) είναι συχνή αλλά συνήθως αυτοπεριορίζεται. Η χρόνια αιμορραγία μπορεί να προκαλέσει αναιμία (Α), αλλά σπάνια. Η πυλαιοφλεβίτιδα (Γ) είναι πολύ σπάνια επιπλοκή του στραγγαλισμού.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 30</p>"
+  },
+  {
+    "id": 1476,
+    "chapterId": 26,
+    "chapterTitle": "Κεφ. 30 — Χειρουργικές παθήσεις πρωκτού και περινέου",
+    "question": "Από τα περιεδρικά συρίγγια, τη μεγαλύτερη συχνότητα εμφανίζουν:",
+    "options": [
+      "Τα διασφιγκτηριακά",
+      "Τα μεσοσφιγκτηριακά",
+      "Τα υπερσφιγκτηρικά",
+      "Τα εξωσφιγκτηριακά",
+      "Τα Α και Β"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Τα μεσοσφιγκτηριακά</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Από τα περιεδρικά συρίγγια, συχνότερα είναι τα μεσοσφιγκτηριακά (περίπου 45–70%).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός (κρυπτογλανδουλική θεωρία): ένας πρωκτικός αδένας στην οδοντωτή γραμμή αποφράσσεται και μολύνεται → οι αδένες αυτοί καταλήγουν στον χώρο ανάμεσα στον έσω και τον έξω σφιγκτήρα → το απόστημα σχηματίζεται εκεί → συνήθως κατεβαίνει στο δέρμα του περινέου, μένοντας ανάμεσα στους σφιγκτήρες → μεσοσφιγκτηριακό συρίγγιο. Ακολουθούν τα διασφιγκτηριακά (Α, περίπου 25%), που διαπερνούν τον έξω σφιγκτήρα, ενώ τα υπερσφιγκτηριακά και εξωσφιγκτηριακά (Γ, Δ) είναι σπάνια.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η ταξινόμηση Parks καθορίζει τη θεραπεία: τα μεσοσφιγκτηριακά αντιμετωπίζονται με απλή συριγγοτομή, ενώ τα υψηλά διασφιγκτηριακά χρειάζονται μεθόδους που προφυλάσσουν τον σφιγκτήρα (σήτον, κρημνός, LIFT).</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 30 · ταξινόμηση Parks</p>"
+  },
+  {
+    "id": 1477,
+    "chapterId": 25,
+    "chapterTitle": "Κεφ. 29 — Χειρουργικές παθήσεις παχέος εντέρου",
+    "question": "Στο τοξικό μεγάκολο παρατηρείται:",
+    "options": [
+      "Πυρετός",
+      "Σύσπαση κοιλιακού τοιχώματος",
+      "Απουσία εντερικών ήχων",
+      "Όλα τα παραπάνω",
+      "Το Β και Γ"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Όλα τα παραπάνω</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Στο τοξικό μεγάκολο παρατηρούνται πυρετός, σύσπαση του κοιλιακού τοιχώματος και απουσία εντερικών ήχων.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η βαριά διατοιχωματική φλεγμονή → παράλυση του μυϊκού χιτώνα (σιγή του εντέρου, Γ) και διάταση → είσοδος βακτηρίων και τοξινών στην κυκλοφορία → συστηματική τοξικότητα: πυρετός πάνω από 38,6 °C (Α), ταχυκαρδία πάνω από 120, λευκοκυττάρωση, αναιμία, σύγχυση. Όταν η φλεγμονή φτάσει στον ορογόνο ή υπάρχει επικείμενη διάτρηση → περιτοναϊκός ερεθισμός με σύσπαση (Β).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η χορήγηση κορτικοειδών μπορεί να καλύψει τα περιτοναϊκά σημεία. Αν δεν βελτιωθεί σε 24–72 ώρες με τη συντηρητική αγωγή, ενδείκνυται ολική κολεκτομή με τελική ειλεοστομία.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 29</p>"
+  },
+  {
+    "id": 1478,
+    "chapterId": 25,
+    "chapterTitle": "Κεφ. 29 — Χειρουργικές παθήσεις παχέος εντέρου",
+    "question": "Επιπλοκές της εκκολπωμάτωσης του παχέος εντέρου είναι όλα τα παρακάτω εκτός από:",
+    "options": [
+      "Φλεγμονή",
+      "Διάτρηση",
+      "Ενίοτε κακοήθης εξέλιξη",
+      "Αιμορραγία",
+      "Συρίγγιο"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Ενίοτε κακοήθης εξέλιξη</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η κακοήθης εξέλιξη δεν είναι επιπλοκή της εκκολπωμάτωσης.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: τα εκκολπώματα είναι ψευδή εκκολπώματα εξ ώσεως, όπου ο βλεννογόνος προβάλλει μέσα από τα σημεία εισόδου των αγγείων στον μυϊκό χιτώνα, λόγω υψηλής ενδοαυλικής πίεσης → δεν υπάρχει δυσπλασία του επιθηλίου, άρα δεν εξαλλάσσονται. Οι επιπλοκές τους είναι η φλεγμονή (Α, εκκολπωματίτιδα), η διάτρηση (Β), η αιμορραγία (Δ, από διάβρωση του αγγείου που περνά δίπλα στο εκκόλπωμα) και τα συρίγγια (Ε, συχνότερα το κολοκυστικό).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Επειδή η φλεγμονή του σιγμοειδούς μπορεί να μιμηθεί καρκίνο, συστήνεται κολονοσκόπηση 6–8 εβδομάδες μετά από επεισόδιο επιπλεγμένης εκκολπωματίτιδας.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 29</p>"
+  },
+  {
+    "id": 1479,
+    "chapterId": 24,
+    "chapterTitle": "Κεφ. 28 — Παθήσεις σκωληκοειδούς απόφυσης",
+    "question": "Τι από τα παρακάτω δεν παρατηρείται στην οξεία σκωληκοειδίτιδα:",
+    "options": [
+      "Έμετος",
+      "Πυρετός",
+      "Λόξυγγας",
+      "Ευαισθησία στο δεξιό λαγόνιο βόθρο",
+      "Αναπηδώσα ευαισθησία"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Λόξυγγας</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο λόξυγγας δεν παρατηρείται στην οξεία σκωληκοειδίτιδα.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: ο λόξυγγας προκαλείται από ερεθισμό του φρενικού νεύρου ή του διαφράγματος (υποδιαφραγματικό απόστημα, γαστρική διάταση, παγκρεατίτιδα) → η σκωληκοειδής βρίσκεται μακριά από το διάφραγμα, στον δεξιό λαγόνιο βόθρο.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο έμετος (Α) ακολουθεί τον πόνο, ο πυρετός (Β) είναι χαμηλός, και η ευαισθησία (Δ) με αναπηδώσα ευαισθησία (Ε, σημείο Blumberg) δείχνουν ερεθισμό του τοιχωματικού περιτοναίου.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 28</p>"
+  },
+  {
+    "id": 1480,
+    "chapterId": 24,
+    "chapterTitle": "Κεφ. 28 — Παθήσεις σκωληκοειδούς απόφυσης",
+    "question": "Ποιο είναι το πιο συχνό πρώιμο σημείο ή σύμπτωμα στην οξεία σκωληκοειδίτιδα:",
+    "options": [
+      "Ανορεξία",
+      "Έμετος",
+      "Ρίγος",
+      "Διάρροια",
+      "Δυσκοιλιότητα"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Ανορεξία</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το συχνότερο πρώιμο σύμπτωμα στην οξεία σκωληκοειδίτιδα είναι η ανορεξία (σχεδόν σε όλους τους ασθενείς).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η διάταση του αυλού της σκωληκοειδούς ενεργοποιεί σπλαγχνικές προσαγωγές ίνες (Θ8–Θ10) → αντανακλαστικά αναστέλλεται η κινητικότητα του στομάχου και η όρεξη μέσω του αυτόνομου νευρικού συστήματος → ανορεξία και ναυτία, μαζί με τον αρχικά περιομφαλικό πόνο. Η πείνα κάνει τη σκωληκοειδίτιδα απίθανη.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η σειρά των συμπτωμάτων κατά Murphy: πόνος (περιομφαλικά) → ανορεξία, ναυτία, έμετος (Β) → μετατόπιση του πόνου στον δεξιό λαγόνιο βόθρο → πυρετός. Αν ο έμετος προηγηθεί του πόνου, η διάγνωση είναι μάλλον γαστρεντερίτιδα.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 28</p>"
+  },
+  {
+    "id": 1481,
+    "chapterId": 25,
+    "chapterTitle": "Κεφ. 29 — Χειρουργικές παθήσεις παχέος εντέρου",
+    "question": "Η συχνότερη θέση του καρκινώματος στο κόλον είναι:",
+    "options": [
+      "Στο τυφλό",
+      "Στο ανιόν",
+      "Στο εγκάρσιο",
+      "Στο ορθοσιγμοειδές",
+      "Στην αριστερή κολική καμπή"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Στο ορθοσιγμοειδές</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η συχνότερη θέση του καρκινώματος στο παχύ έντερο είναι το ορθοσιγμοειδές (ορθό και σιγμοειδές μαζί, περίπου 50–60%).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: στο αριστερό κόλον τα κόπρανα είναι πιο συμπυκνωμένα και παραμένουν περισσότερο → ο βλεννογόνος εκτίθεται για περισσότερο χρόνο σε καρκινογόνα (δευτερογενή χολικά οξέα, μεταβολίτες της χλωρίδας) → περισσότερα αδενώματα και καρκίνοι. Τις τελευταίες δεκαετίες αυξάνεται η αναλογία των όγκων του δεξιού κόλου («μετατόπιση προς τα δεξιά»), κυρίως στους ηλικιωμένους.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το τυφλό (Α) είναι η επόμενη συχνή θέση, περίπου 15–20%.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 29</p>"
+  },
+  {
+    "id": 1482,
+    "chapterId": 25,
+    "chapterTitle": "Κεφ. 29 — Χειρουργικές παθήσεις παχέος εντέρου",
+    "question": "Ποιο από τα παρακάτω τμήματα του παχέος εντέρου νοσεί περισσότερο από τοξικό μεγάκολο στην ελκώδη κολίτιδα:",
+    "options": [
+      "Το τυφλό",
+      "Το εγκάρσιο",
+      "Το κατιόν κόλον",
+      "Το σιγμοειδές",
+      "Το ορθό"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Το εγκάρσιο</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Στο τοξικό μεγάκολο της ελκώδους κολίτιδας, το τμήμα που διατείνεται περισσότερο είναι το εγκάρσιο κόλον.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: ο ασθενής είναι ξαπλωμένος ανάσκελα → το εγκάρσιο είναι το υψηλότερο σημείο του κόλου → τα αέρια συγκεντρώνονται εκεί → η διάταση φαίνεται κυρίως στο εγκάρσιο (διάμετρος πάνω από 6 cm στην απλή ακτινογραφία). Επιπλέον, έχει μεγάλο μεσεντέριο και λιγότερη στήριξη.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η διάταση μπορεί να είναι και ολική. Στην απόφραξη κλειστής έλικας, αντίθετα, το σημείο υψηλότερου κινδύνου διάτρησης είναι το τυφλό.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 29</p>"
+  },
+  {
+    "id": 1483,
+    "chapterId": 25,
+    "chapterTitle": "Κεφ. 29 — Χειρουργικές παθήσεις παχέος εντέρου",
+    "question": "Ποιο είναι το συχνότερο εύρημα στην εκκολπωματίτιδα:",
+    "options": [
+      "Τάση προς έμετο και έμετος",
+      "Συχνουρία",
+      "Αδυναμία προώθησης του σιγμοειδοσκοπίου πέραν των 15 cm",
+      "Στένωση του κόλου",
+      "Κολικός του αριστερού κάτω τεταρτημορίου της κοιλίας"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Κολικός του αριστερού κάτω τεταρτημορίου της κοιλίας</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το συχνότερο εύρημα στην εκκολπωματίτιδα είναι ο πόνος (κολικός) στο αριστερό κάτω τεταρτημόριο της κοιλίας.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: τα εκκολπώματα εντοπίζονται κυρίως στο σιγμοειδές → κόπρανα αποφράσσουν το στόμιο ενός εκκολπώματος → φλεγμονή και μικροδιάτρηση → τοπικός ερεθισμός του περιτοναίου στον αριστερό λαγόνιο βόθρο → πόνος με ευαισθησία, πυρετός και λευκοκυττάρωση («σκωληκοειδίτιδα της αριστερής πλευράς»).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η συχνουρία (Β) εμφανίζεται όταν η φλεγμονή γειτνιάζει με την κύστη, και ο έμετος (Α) όταν υπάρχει ειλεός. Η ενδοσκόπηση αντενδείκνυται στην οξεία φάση, λόγω κινδύνου διάτρησης· η διάγνωση γίνεται με αξονική τομογραφία.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 29</p>"
+  },
+  {
+    "id": 1484,
+    "chapterId": 21,
+    "chapterTitle": "Κεφ. 25 — Αιμορραγία από το πεπτικό",
+    "question": "Ποιο είναι το συχνότερο αίτιο μαζικής αιμορραγίας από το κατώτερο γαστρεντερικό σύστημα:",
+    "options": [
+      "Καρκίνος του κόλου",
+      "Λαχνωτό αδένωμα",
+      "Εκκολπωμάτωση",
+      "Σύνδρομο Gardner",
+      "Εγκολεασμός"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Εκκολπωμάτωση</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η συχνότερη αιτία μαζικής αιμορραγίας από το κατώτερο πεπτικό είναι η εκκολπωμάτωση.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: το εκκόλπωμα σχηματίζεται εκεί όπου μια αρτηρία (vasa recta) διαπερνά τον μυϊκό χιτώνα → η αρτηρία τεντώνεται πάνω από τον θόλο του εκκολπώματος και χωρίζεται από τον αυλό μόνο από τον βλεννογόνο → με τον χρόνο το τοίχωμά της λεπταίνει ασύμμετρα → σπάει → αρτηριακή, ανώδυνη, άφθονη αιμορραγία. Παρότι τα εκκολπώματα είναι κυρίως αριστερά, η αιμορραγία προέρχεται συχνά από το δεξιό κόλον (ευρύτερα στόμια, λεπτότερο τοίχωμα).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Σταματά αυτόματα σε περίπου 75–80% των περιπτώσεων. Ο καρκίνος (Α) και τα αδενώματα (Β) δίνουν συνήθως μικρή, χρόνια αιμορραγία.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 25 · ACG 2023</p>"
+  },
+  {
+    "id": 1485,
+    "chapterId": 25,
+    "chapterTitle": "Κεφ. 29 — Χειρουργικές παθήσεις παχέος εντέρου",
+    "question": "Ποια είναι η συχνότερη θέση εμφάνισης των εντερικών εκκολπωμάτων:",
+    "options": [
+      "Το δωδεκαδάκτυλο",
+      "Η νήστιδα",
+      "Το εγκάρσιο κόλον",
+      "Το κατιόν κόλον",
+      "Το σιγμοειδές κόλον"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Το σιγμοειδές κόλον</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η συχνότερη θέση των εντερικών εκκολπωμάτων στις δυτικές χώρες είναι το σιγμοειδές κόλον (σε περίπου 90–95% των ασθενών με εκκολπωμάτωση).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: το σιγμοειδές έχει τη μικρότερη διάμετρο του κόλου → κατά τον νόμο του Laplace, για την ίδια τάση του τοιχώματος αναπτύσσει τη μεγαλύτερη ενδοαυλική πίεση → με δίαιτα φτωχή σε φυτικές ίνες τα κόπρανα είναι μικρά και σκληρά → έντονες τμηματικές συσπάσεις → ο βλεννογόνος προβάλλει από τα ασθενή σημεία εισόδου των αγγείων.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Στην Ασία συχνότερη είναι η εκκολπωμάτωση του δεξιού κόλου. Τα εκκολπώματα του δωδεκαδακτύλου και της νήστιδας (Α, Β) είναι σπανιότερα.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 29</p>"
+  },
+  {
+    "id": 1486,
+    "chapterId": 25,
+    "chapterTitle": "Κεφ. 29 — Χειρουργικές παθήσεις παχέος εντέρου",
+    "question": "Ποια είναι η συχνότερα εμφανιζόμενη επιπλοκή στην εκκολπωμάτωση του κόλου:",
+    "options": [
+      "Η αιμορραγία",
+      "Η φλεγμονή",
+      "Η διάτρηση",
+      "Η δυσκοιλιότητα",
+      "Όλες εξίσου"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η φλεγμονή</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η συχνότερη επιπλοκή της εκκολπωμάτωσης του κόλου είναι η φλεγμονή (εκκολπωματίτιδα).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Κατά το ΑΠΘ, περίπου 1 στους 10 ασθενείς με εκκολπώματα θα αναπτύξει συμπτώματα ή επιπλοκές. Η εκκολπωματίτιδα εμφανίζεται σε 10–25% των φορέων, ενώ η αιμορραγία (Α) σε 5–15%.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: ο αυλός του εκκολπώματος αποφράσσεται από κόπρανα (κοπρόλιθο) → στάση και πολλαπλασιασμός μικροβίων → φλεγμονή και μικροδιάτρηση του λεπτού τοιχώματος → περιεκκολπωματίτιδα. Η διάτρηση (Γ) είναι εξέλιξη της φλεγμονής.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η δυσκοιλιότητα (Δ) είναι προδιαθεσικός παράγοντας και όχι επιπλοκή.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η ερώτηση είναι ίδια με την ερώτηση 82.</p><div class=\"apth-cit\" style=\"background:#f8fafc;border:1px solid #cbd5e1;border-left:5px solid #64748b;border-radius:12px;padding:10px 14px;margin-top:10px;\"><div style=\"font-weight:800;color:#334155;font-size:0.95rem;margin-bottom:4px;\">📜 ΠΑΡΑΘΕΣΗ ΑΠΟ ΤΟ ΑΠΘ</div><p style=\"margin:0 0 4px 0;line-height:1.45;text-align:justify;font-size:10pt;color:#334155;font-style:italic;\">ΑΠΘ σ. 608: «Περίπου 1 στους 10 θα αναπτύξει συμπτώματα ή επιπλοκές, δηλαδή εκκολπωματική νόσο.»</p></div><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 608 · συγγράμματα</p>"
+  },
+  {
+    "id": 1487,
+    "chapterId": 25,
+    "chapterTitle": "Κεφ. 29 — Χειρουργικές παθήσεις παχέος εντέρου",
+    "question": "Ποιο από τα παρακάτω παρατηρείται συνήθως στα νεοπλάσματα του αριστερού κόλου:",
+    "options": [
+      "Αιμορραγία",
+      "Υψηλός πυρετός",
+      "Εντερική απόφραξη",
+      "Αναιμία",
+      "Ρήξη του παχέος εντέρου"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Εντερική απόφραξη</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Στους όγκους του αριστερού κόλου συνήθης εκδήλωση είναι η εντερική απόφραξη.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: ο αυλός του αριστερού κόλου είναι στενότερος και τα κόπρανα στερεά → οι όγκοι εδώ είναι συχνά δακτυλιοειδείς («σαν δαχτυλίδι χαρτοπετσέτας») και περιβάλλουν όλο τον αυλό → προοδευτική στένωση → αλλαγή στις συνήθειες του εντέρου (δυσκοιλιότητα, λεπτά κόπρανα, ψευδοδιάρροιες) → τελικά πλήρης απόφραξη.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η αναιμία (Δ) χαρακτηρίζει κυρίως τους όγκους του δεξιού κόλου. Η ορατή αιμορραγία (Α) μπορεί να υπάρχει, αλλά είναι συνήθως μικρή.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 29</p>"
+  },
+  {
+    "id": 1488,
+    "chapterId": 26,
+    "chapterTitle": "Κεφ. 30 — Χειρουργικές παθήσεις πρωκτού και περινέου",
+    "question": "Πώς ονομάζεται το απόστημα που βρίσκεται ανάμεσα στον έσω και τον έξω σφιγκτήρα του πρωκτού:",
+    "options": [
+      "Ενδοσφιγκτηριακό",
+      "Ισχιοορθικό",
+      "Ορθοπυελικό",
+      "Περιπρωκτικό",
+      "Επιπολής περιεδρικό"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Ενδοσφιγκτηριακό</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το απόστημα ανάμεσα στον έσω και τον έξω σφιγκτήρα ονομάζεται ενδοσφιγκτηριακό (μεσοσφιγκτηριακό).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: οι πρωκτικοί αδένες ξεκινούν από τις κρύπτες στην οδοντωτή γραμμή και διαπερνούν τον έσω σφιγκτήρα → τελειώνουν στον μεσοσφιγκτηριακό χώρο → η μόλυνσή τους δημιουργεί πρώτα απόστημα σε αυτόν τον χώρο → από εκεί μπορεί να επεκταθεί προς τα κάτω (περιπρωκτικό, Δ, το συχνότερο), προς τα έξω διαμέσου του έξω σφιγκτήρα (ισχιοορθικό, Β) ή προς τα πάνω (υπερανελκτήριο, ορθοπυελικό, Γ).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το ενδοσφιγκτηριακό απόστημα συχνά δεν φαίνεται εξωτερικά και δίνει έντονο πόνο με μια επώδυνη διόγκωση στη δακτυλική εξέταση.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 30</p>"
+  },
+  {
+    "id": 1489,
+    "chapterId": 25,
+    "chapterTitle": "Κεφ. 29 — Χειρουργικές παθήσεις παχέος εντέρου",
+    "question": "Η ελκώδης κολίτιδα είναι νόσος που διαδράμει χρόνια με διαφορετικές κλινικές εικόνες. Ποια είναι η μορφή που απαντάται συχνότερα:",
+    "options": [
+      "Η οξεία κεραυνοβόλος",
+      "Η χρόνια συνεχής",
+      "Η επαναλαμβανόμενη υφέσιμη",
+      "Η πλήρης ίαση και στη συνέχεια οξεία επανεμφάνιση",
+      "Η χρόνια συνεχής, με πλήρη ίαση μετά από 5-10 χρόνια"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η επαναλαμβανόμενη υφέσιμη</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η συχνότερη μορφή της ελκώδους κολίτιδας είναι η υποτροπιάζουσα-υφέσιμη (εξάρσεις με διαστήματα ύφεσης).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η νόσος προκύπτει από ανώμαλη ανοσολογική απάντηση του βλεννογόνου στη χλωρίδα → περιβαλλοντικοί παράγοντες (λοιμώξεις, αντιφλεγμονώδη, διακοπή της θεραπείας, stress) πυροδοτούν εξάρσεις → η θεραπεία συντήρησης (μεσαλαζίνη, θειοπουρίνες, βιολογικοί παράγοντες) παρατείνει την ύφεση. Περίπου 70–80% των ασθενών ακολουθεί αυτή την πορεία.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η χρόνια συνεχής μορφή (Β) αφορά περίπου 10–15%, και η οξεία κεραυνοβόλος (Α) περίπου 5–10%. Η νόσος δεν θεραπεύεται αυτόματα (Ε)· θεραπεύεται μόνο με ολική πρωκτοκολεκτομή.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 29</p>"
+  },
+  {
+    "id": 1490,
+    "chapterId": 25,
+    "chapterTitle": "Κεφ. 29 — Χειρουργικές παθήσεις παχέος εντέρου",
+    "question": "Όλα τα παρακάτω αποτελούν πρώιμα συμπτώματα καρκινώματος του ορθού εκτός από ένα:",
+    "options": [
+      "Βλέννη στα κόπρανα",
+      "Μικρή ποσότητα αίματος στα κόπρανα",
+      "Δυσκοιλιότητα και/ή διάρροια",
+      "Τεινεσμός",
+      "Πόνος"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Πόνος</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο πόνος δεν είναι πρώιμο σύμπτωμα του καρκινώματος του ορθού.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: το ορθό, πάνω από την οδοντωτή γραμμή, έχει σπλαγχνική νεύρωση, που δεν αντιλαμβάνεται τον πόνο από το βλεννογόνιο τραύμα → ο όγκος προκαλεί πρώτα αιμορραγία (Β), βλέννη (Α), αλλαγή στις κενώσεις (Γ) και τεινεσμό (Δ). Ο πόνος εμφανίζεται όταν ο όγκος διηθήσει τον πρωκτικό σωλήνα (σωματική νεύρωση), τους σφιγκτήρες, το ιερό οστό ή τα πυελικά νεύρα → σημάδι προχωρημένης νόσου.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Γι&#x27; αυτό κάθε ορθορραγία σε ενήλικα πάνω από 40–50 ετών χρειάζεται δακτυλική εξέταση και ενδοσκόπηση, και δεν αποδίδεται αυτόματα σε αιμορροΐδες.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 29</p>"
+  },
+  {
+    "id": 1491,
+    "chapterId": 25,
+    "chapterTitle": "Κεφ. 29 — Χειρουργικές παθήσεις παχέος εντέρου",
+    "question": "Στο σύνδρομο Gardner υπάρχουν όλα εκτός από:",
+    "options": [
+      "Οικογενής πολυποδίαση",
+      "Δεσμοειδής όγκος (σε μετεγχειρητικές ουλές)",
+      "Οστέωμα ή εξόστωση",
+      "Γλαύκωμα",
+      "Πιθανό καρκίνωμα του φύματος του Vater"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Γλαύκωμα</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το γλαύκωμα δεν ανήκει στο σύνδρομο Gardner.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: το σύνδρομο Gardner είναι παραλλαγή της οικογενούς αδενωματώδους πολυποδίασης (μετάλλαξη του APC) με εξωεντερικές εκδηλώσεις → πολυάριθμοι πολύποδες του κόλου (Α), δεσμοειδείς όγκοι του μεσεντερίου και του κοιλιακού τοιχώματος, συχνά μετά από επέμβαση (Β), οστεώματα της κάτω γνάθου και του κρανίου (Γ), επιδερμοειδείς κύστεις, υπερτροφία του μελάγχρου επιθηλίου του αμφιβληστροειδούς, και αδενώματα ή καρκίνος του δωδεκαδακτύλου και του φύματος του Vater (Ε).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η υπερτροφία του μελάγχρου επιθηλίου του αμφιβληστροειδούς είναι το οφθαλμικό εύρημα του συνδρόμου· δεν προκαλεί γλαύκωμα.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 620</p>"
+  },
+  {
+    "id": 1492,
+    "chapterId": 25,
+    "chapterTitle": "Κεφ. 29 — Χειρουργικές παθήσεις παχέος εντέρου",
+    "question": "Συμπτώματα του καρκίνου του αριστερού κόλου είναι:",
+    "options": [
+      "Εναλλαγή δυσκοιλιότητας και διαρροιών",
+      "Βλεννοαιματηρές κενώσεις",
+      "Αποφρακτικός ειλεός",
+      "Όλα τα παραπάνω",
+      "Μόνο τα Α και Γ"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Όλα τα παραπάνω</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Συμπτώματα του καρκίνου του αριστερού κόλου είναι η εναλλαγή δυσκοιλιότητας-διάρροιας, οι βλεννοαιματηρές κενώσεις και ο αποφρακτικός ειλεός.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: ο δακτυλιοειδής όγκος στενεύει τον αυλό → τα στερεά κόπρανα συσσωρεύονται πάνω από τη στένωση (δυσκοιλιότητα) → η βακτηριακή ζύμωση τα ρευστοποιεί και περνούν ως διάρροια (ψευδοδιάρροια, Α). Η εξελκωμένη επιφάνεια του όγκου δίνει αίμα και βλέννη που δεν ανακατεύονται με τα κόπρανα (Β). Τελικά η στένωση γίνεται πλήρης (Γ).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η αναιμία, αντίθετα, χαρακτηρίζει τους όγκους του δεξιού κόλου.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 29</p>"
+  },
+  {
+    "id": 1493,
+    "chapterId": 24,
+    "chapterTitle": "Κεφ. 28 — Παθήσεις σκωληκοειδούς απόφυσης",
+    "question": "Σε έναν ασθενή στον οποίο τίθεται η υποψία να πάσχει από οξεία σκωληκοειδίτιδα, το πιο επικίνδυνο είναι:",
+    "options": [
+      "Η τοποθέτηση πάγου στο δεξιό λαγόνιο βόθρο",
+      "Η χορήγηση αντιβιοτικών",
+      "Η χορήγηση καθαρτικών ή υποκλυσμού",
+      "Η εκτέλεση λαπαροτομίας",
+      "Η τοποθέτηση θερμών επιθεμάτων"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η χορήγηση καθαρτικών ή υποκλυσμού</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Σε υποψία οξείας σκωληκοειδίτιδας, το πιο επικίνδυνο είναι η χορήγηση καθαρτικών ή υποκλυσμού.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: τα καθαρτικά και ο υποκλυσμός αυξάνουν την περισταλτικότητα και την πίεση στον αυλό του εντέρου → αυξάνεται η πίεση στη φλεγμαίνουσα, ήδη ισχαιμική σκωληκοειδή → επιταχύνεται η διάτρηση → και η αυξημένη κινητικότητα εμποδίζει το επίπλουν να περιχαρακώσει τη φλεγμονή → διάχυτη περιτονίτιδα.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Τα θερμά επιθέματα (Ε) είναι επίσης ακατάλληλα, γιατί προκαλούν υπεραιμία, αλλά λιγότερο επικίνδυνα. Η λαπαροτομία (Δ) ή η λαπαροσκόπηση είναι η θεραπεία, όχι κίνδυνος.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 28</p>"
+  },
+  {
+    "id": 1494,
+    "chapterId": 26,
+    "chapterTitle": "Κεφ. 30 — Χειρουργικές παθήσεις πρωκτού και περινέου",
+    "question": "Την οξεία αιμορροϊδική κρίση χαρακτηρίζει:",
+    "options": [
+      "Μαζική απώλεια αίματος από το ορθό",
+      "Αιμορροΐδες ΙΙ βαθμού",
+      "Θρόμβωση και στραγγαλισμός των αιμορροϊδικών όζων",
+      "Αναιμία",
+      "Ψευδοδιάρροιες"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Θρόμβωση και στραγγαλισμός των αιμορροϊδικών όζων</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η οξεία αιμορροϊδική κρίση χαρακτηρίζεται από θρόμβωση και στραγγαλισμό των αιμορροϊδικών όζων.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: οι πρόπτωτοι όζοι παγιδεύονται από τον σπασμό του σφιγκτήρα → η φλεβική αποχέτευση διακόπτεται → οίδημα και θρόμβωση → η πίεση αυξάνεται ακόμη περισσότερο → ο σπασμός επιδεινώνεται από τον πόνο (φαύλος κύκλος) → τελικά ισχαιμία και νέκρωση του όζου.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Αντιμετώπιση: αναλγησία, καθίσματα με χλιαρό νερό, τοπικά σκευάσματα, και σε επιλεγμένες περιπτώσεις επείγουσα αιμορροϊδεκτομή. Η μαζική αιμορραγία (Α) είναι σπάνια στις αιμορροΐδες.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 30</p>"
+  },
+  {
+    "id": 1495,
+    "chapterId": 21,
+    "chapterTitle": "Κεφ. 25 — Αιμορραγία από το πεπτικό",
+    "question": "Ποια είναι η συχνότερη αιτία μαζικής αιμορραγίας του παχέος εντέρου:",
+    "options": [
+      "Καρκίνος",
+      "Εκκολπωμάτωση",
+      "Ελκώδης κολίτιδα",
+      "Πολύποδας",
+      "Νόσος Crohn"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Εκκολπωμάτωση</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η συχνότερη αιτία μαζικής αιμορραγίας του παχέος εντέρου είναι η εκκολπωμάτωση.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η αρτηρία που περνά από τον θόλο του εκκολπώματος λεπταίνει από τη μηχανική καταπόνηση → ρήξη → αρτηριακή, ανώδυνη, άφθονη αιμορραγία, συχνά σε ηλικιωμένους που λαμβάνουν αντιαιμοπεταλιακά ή αντιπηκτικά. Η δεύτερη αιτία είναι οι αγγειοδυσπλασίες του δεξιού κόλου.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο καρκίνος και οι πολύποδες (Α, Δ) αιμορραγούν συνήθως λίγο και χρόνια. Η ελκώδης κολίτιδα και η νόσος του Crohn (Γ, Ε) δίνουν αιματηρές διάρροιες, σπάνια μαζική αιμορραγία. Η ερώτηση μοιάζει με την ερώτηση 484.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 25 · ACG 2023</p>"
+  },
+  {
+    "id": 1496,
+    "chapterId": 23,
+    "chapterTitle": "Κεφ. 27 — Χειρουργικές παθήσεις λεπτού εντέρου",
+    "question": "Οι παθολογοανατομικές αλλοιώσεις στη νόσο του Crohn:",
+    "options": [
+      "Αφορούν πάντοτε στο ορθό",
+      "Προσβάλλεται μόνο ο βλεννογόνος του εντέρου",
+      "Προκαλούν πολύ ήπια ίνωση και στένωση του εντέρου",
+      "Όλα τα παραπάνω",
+      "Κανένα από τα παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Κανένα από τα παραπάνω</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Καμία από τις προτάσεις δεν ισχύει για τις αλλοιώσεις της νόσου του Crohn.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η φλεγμονή είναι διατοιχωματική (όχι μόνο στον βλεννογόνο, Β) → προσβάλλει όλους τους χιτώνες με μη τυροειδοποιά κοκκιώματα → η χρόνια φλεγμονή δίνει έντονη ίνωση και πάχυνση του τοιχώματος με στενώσεις (όχι ήπια, Γ) και «επέκταση του λίπους» του μεσεντερίου πάνω στο έντερο.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το ορθό δεν προσβάλλεται πάντα (Α)· αντίθετα, συχνά δεν προσβάλλεται, κάτι που τη διακρίνει από την ελκώδη κολίτιδα.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 27</p>"
+  },
+  {
+    "id": 1497,
+    "chapterId": 25,
+    "chapterTitle": "Κεφ. 29 — Χειρουργικές παθήσεις παχέος εντέρου",
+    "question": "Ποια από τα παρακάτω δεν αποτελεί συχνή εκδήλωση σε ασθενείς με παροξυσμό ελκώδους κολίτιδας:",
+    "options": [
+      "Πολύ σοβαρό διαρροϊκό σύνδρομο",
+      "Αιμορραγία από το ορθό",
+      "Επώδυνες διαρροϊκές κενώσεις",
+      "Οζώδες ερύθημα",
+      "Γενικευμένη αδυναμία και καταβολή"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Οζώδες ερύθημα</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το οζώδες ερύθημα δεν είναι συχνή εκδήλωση του παροξυσμού της ελκώδους κολίτιδας.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η έξαρση της φλεγμονής του βλεννογόνου → εξελκώσεις και απώλεια αίματος, βλέννης και υγρού → συχνές διαρροϊκές, αιματηρές κενώσεις (Α, Β) με τεινεσμό και κοιλιακό άλγος πριν από την κένωση (Γ), και συστηματικά συμπτώματα (Ε). Το οζώδες ερύθημα είναι εξωεντερική εκδήλωση (σε περίπου 3–10%) που συνοδεύει μεν τις εξάρσεις, αλλά δεν είναι συχνό.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Οι εξωεντερικές εκδηλώσεις που ακολουθούν τη δραστηριότητα της νόσου είναι η περιφερική αρθρίτιδα, το οζώδες ερύθημα και η επισκληρίτιδα· η σκληρυντική χολαγγειίτιδα και η αγκυλοποιητική σπονδυλίτιδα έχουν ανεξάρτητη πορεία.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 29</p>"
+  },
+  {
+    "id": 1498,
+    "chapterId": 25,
+    "chapterTitle": "Κεφ. 29 — Χειρουργικές παθήσεις παχέος εντέρου",
+    "question": "Ισχυρός παράγοντας πρόγνωσης του καρκίνου του παχέος εντέρου θεωρείται:",
+    "options": [
+      "Η κατάληψη των επιχώριων λεμφαδένων",
+      "Ο ιστολογικός τύπος",
+      "Η ηλικία",
+      "Η φλεγμονώδης διήθηση",
+      "Το μέγεθος του όγκου"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η κατάληψη των επιχώριων λεμφαδένων</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο ισχυρότερος προγνωστικός παράγοντας του καρκίνου του παχέος εντέρου είναι η διήθηση των επιχώριων λεμφαδένων.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η λεμφογενής διασπορά δείχνει ότι ο όγκος έχει αποκτήσει μεταστατική ικανότητα → η πενταετής επιβίωση πέφτει από περίπου 90% (στάδιο Ι) σε 60–70% (στάδιο ΙΙΙ) και εξαρτάται από τον αριθμό των διηθημένων λεμφαδένων (Ν1: 1–3, Ν2: 4 ή περισσότεροι). Η θετικότητα των λεμφαδένων είναι η κύρια ένδειξη επικουρικής χημειοθεραπείας. Για αξιόπιστη σταδιοποίηση εξετάζονται τουλάχιστον 12 λεμφαδένες.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το μέγεθος του όγκου (Ε) δεν έχει προγνωστική αξία στον καρκίνο του κόλου, σε αντίθεση με τον μαστό· σημασία έχει το βάθος της διήθησης του τοιχώματος (Τ).</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 29</p>"
+  },
+  {
+    "id": 1499,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 36 — Χειρουργικές παθήσεις ενδοκρινών αδένων",
+    "question": "Το 5-υδροξυινδολοξικό οξύ ανευρίσκεται στα ούρα στις παρακάτω παθήσεις:",
+    "options": [
+      "Το ινσουλίνωμα",
+      "Καρκινοειδές",
+      "Χωριοκαρκίνωμα",
+      "Φαιοχρωμοκύτωμα",
+      "Όγκος καρωτιδικού σωματίου"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Καρκινοειδές</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το 5-υδροξυινδολοξικό οξύ (5-HIAA) βρίσκεται αυξημένο στα ούρα στο καρκινοειδές.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: τα νευροενδοκρινή κύτταρα του όγκου μετατρέπουν την τρυπτοφάνη σε 5-υδροξυτρυπτοφάνη και μετά σε σεροτονίνη → η σεροτονίνη μεταβολίζεται από τη μονοαμινοξειδάση στο ήπαρ και στους πνεύμονες σε 5-HIAA → αποβάλλεται στα ούρα. Η μέτρηση στα ούρα 24ώρου είναι η διαγνωστική εξέταση του καρκινοειδούς συνδρόμου (μαζί με τη χρωμογρανίνη Α του ορού).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ορισμένες τροφές (μπανάνες, ντομάτες, καρύδια, αβοκάντο) πρέπει να αποφεύγονται πριν από την εξέταση. Το φαιοχρωμοκύτωμα (Δ) δίνει αυξημένα μετανεφρίνες και βανιλυλομανδελικό οξύ.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 27, 36</p>"
+  },
+  {
+    "id": 1500,
+    "chapterId": 21,
+    "chapterTitle": "Κεφ. 25 — Αιμορραγία από το πεπτικό",
+    "question": "Ασθενής ηλικίας 68 ετών προσέρχεται στο νοσοκομείο με αιματοχεσία. Το περιεχόμενο του ρινογαστρικού σωλήνα είναι χολώδες. Μετά την αρχική ανάνηψη του ασθενούς ποια θεωρείτε πρώτη εξέταση εκλογής:",
+    "options": [
+      "Αγγειογραφία",
+      "Κολοσκόπηση",
+      "Ορθοσκόπηση",
+      "Βαριούχος υποκλυσμός",
+      "Σπινθηρογράφημα"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Κολοσκόπηση</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Σε ασθενή με αιματοχεσία, χολώδες περιεχόμενο στον ρινογαστρικό σωλήνα και σταθεροποίηση μετά την ανάνηψη, πρώτη εξέταση εκλογής είναι η κολονοσκόπηση.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός της απόφασης: το χολώδες περιεχόμενο του ρινογαστρικού σημαίνει ότι το περιεχόμενο του δωδεκαδακτύλου έχει περάσει στον στόμαχο χωρίς αίμα → η αιμορραγία από το ανώτερο πεπτικό είναι απίθανη → η πηγή είναι στο κατώτερο πεπτικό. Η κολονοσκόπηση μετά από γρήγορη προετοιμασία με πολυαιθυλενογλυκόλη εντοπίζει την πηγή σε περίπου 70–90% (εκκολπώματα, αγγειοδυσπλασίες, όγκοι) και θεραπεύει (κλιπ, θερμοπηξία).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η αξονική αγγειογραφία και η αγγειογραφία (Α) προτιμώνται όταν ο ασθενής παραμένει αιμοδυναμικά ασταθής. Το σπινθηρογράφημα (Ε) είναι ευαίσθητο αλλά δεν θεραπεύει, και ο βαριούχος υποκλυσμός (Δ) αντενδείκνυται.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ACG 2023 · ESGE 2021 · ΑΠΘ Κεφ. 25</p>"
+  },
+  {
+    "id": 1501,
+    "chapterId": 26,
+    "chapterTitle": "Κεφ. 30 — Χειρουργικές παθήσεις πρωκτού και περινέου",
+    "question": "Με τις αιμορροΐδες συχνότερα συνυπάρχουν:",
+    "options": [
+      "Εγκυμοσύνη",
+      "Πυλαία υπέρταση",
+      "Καρκίνος του ορθού",
+      "Ραγάδα του δακτυλίου",
+      "Σπαστική κολίτιδα"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Εγκυμοσύνη</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Από τα αναφερόμενα, οι αιμορροΐδες συνυπάρχουν συχνότερα με την εγκυμοσύνη.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: στην κύηση η προγεστερόνη χαλαρώνει τις λείες μυϊκές ίνες των φλεβών και του εντέρου (δυσκοιλιότητα), ο αυξημένος όγκος αίματος διατείνει τα φλεβικά πλέγματα και η μήτρα πιέζει τις λαγόνιες φλέβες → μειώνεται η αποχέτευση από το ορθό → τα αγγειακά «μαξιλαράκια» του πρωκτικού σωλήνα διογκώνονται και προπίπτουν. Η προσπάθεια του τοκετού τις επιδεινώνει.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η πυλαία υπέρταση (Β) δίνει ορθικούς κιρσούς, που είναι διαφορετική οντότητα. Η ραγάδα (Δ) συνυπάρχει συχνά λόγω της κοινής αιτίας (σκληρά κόπρανα), αλλά δεν είναι η κλασική απάντηση. Ο καρκίνος του ορθού (Γ) πρέπει πάντα να αποκλείεται σε ορθορραγία.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 30</p>"
+  },
+  {
+    "id": 1502,
+    "chapterId": 24,
+    "chapterTitle": "Κεφ. 28 — Παθήσεις σκωληκοειδούς απόφυσης",
+    "question": "Ποιος είναι ο σημαντικότερος παράγοντας στην αιτιολογία της οξείας σκωληκοειδίτιδας:",
+    "options": [
+      "Οι χημικοί παράγοντες",
+      "Η αγγειακή ανεπάρκεια",
+      "Η μικροβιακή λοίμωξη",
+      "Η μηχανική απόφραξη",
+      "Ο λεμφικός ιστός της σκωληκοειδούς απόφυσης"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η μηχανική απόφραξη</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο σημαντικότερος παράγοντας στην αιτιολογία της οξείας σκωληκοειδίτιδας είναι η μηχανική απόφραξη του αυλού.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: κοπρόλιθος, υπερπλασία του λεμφικού ιστού (Ε, κυρίως σε παιδιά μετά από ίωση), όγκος ή παράσιτα κλείνουν τον αυλό → η βλέννη συνεχίζει να εκκρίνεται και τα μικρόβια πολλαπλασιάζονται → η πίεση αυξάνεται → αποφράσσονται πρώτα τα λεμφαγγεία και οι φλέβες, μετά οι αρτηρίες → ισχαιμία → μικροβιακή εισβολή στο τοίχωμα (Γ) → γάγγραινα και διάτρηση.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η μικροβιακή λοίμωξη και η ισχαιμία (Β) είναι συνέπειες της απόφραξης και όχι η αρχική αιτία. Ο λεμφικός ιστός (Ε) είναι μία από τις αιτίες της απόφραξης.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 28</p>"
+  },
+  {
+    "id": 1503,
+    "chapterId": 25,
+    "chapterTitle": "Κεφ. 29 — Χειρουργικές παθήσεις παχέος εντέρου",
+    "question": "Ποιο είναι το συχνότερο εύρημα στον καρκίνο του δεξιού κόλου:",
+    "options": [
+      "Ψηλαφητή μάζα στη δεξιά κοιλιακή χώρα",
+      "Διαταραχή κενώσεων",
+      "Σιδηροπενική αναιμία",
+      "Αιμορραγία κατωτέρω πεπτικού",
+      "Το Β και Δ"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Σιδηροπενική αναιμία</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το συχνότερο εύρημα στον καρκίνο του δεξιού κόλου είναι η σιδηροπενική αναιμία.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η χρόνια, αφανής απώλεια αίματος από την εξελκωμένη επιφάνεια ενός όγκου που δεν αποφράσσει τον ευρύ αυλό του τυφλού και του ανιόντος → εξάντληση του σιδήρου → μικροκυτταρική αναιμία, καταβολή, δύσπνοια στην κόπωση.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η ψηλαφητή μάζα στη δεξιά κοιλιακή χώρα (Α) υπάρχει σε περίπου 10–20% και η μακροσκοπική αιμορραγία (Δ) σπάνια. Η διαταραχή των κενώσεων (Β) χαρακτηρίζει τους όγκους του αριστερού κόλου.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 29</p>"
+  },
+  {
+    "id": 1504,
+    "chapterId": 25,
+    "chapterTitle": "Κεφ. 29 — Χειρουργικές παθήσεις παχέος εντέρου",
+    "question": "Η ψευδοαπόφραξη του παχέος εντέρου έχει συσχετιστεί με τα ακόλουθα ΕΚΤΟΣ από:",
+    "options": [
+      "Τον υπερβολικό παρασυμπαθητικό τόνο",
+      "Την κακοήθη διήθηση του κοιλιακού πλέγματος",
+      "Τα νευροληπτικά φάρμακα",
+      "Τη χρήση οπιούχων",
+      "Τη σοβαρή μεταβολική ασθένεια"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Τον υπερβολικό παρασυμπαθητικό τόνο</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η ψευδοαπόφραξη του παχέος εντέρου (σύνδρομο Ogilvie) δεν σχετίζεται με υπερβολικό παρασυμπαθητικό τόνο· αντίθετα, αποδίδεται σε μειωμένο παρασυμπαθητικό ή υπερβολικό συμπαθητικό τόνο.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: το παρασυμπαθητικό (πνευμονογαστρικό και ιερά νεύρα, Ι2–Ι4) διεγείρει την περισταλτικότητα του κόλου, ενώ το συμπαθητικό την αναστέλλει → όταν μειωθεί η παρασυμπαθητική νεύρωση του αριστερού κόλου (επεμβάσεις στην πύελο ή στη σπονδυλική στήλη, κατάγματα) ή επικρατήσει το συμπαθητικό (σήψη, έμφραγμα, βαριά νόσος, Ε) → λειτουργική απόφραξη με τεράστια διάταση του δεξιού κόλου και του τυφλού.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Συμβάλλουν τα οπιοειδή (Δ), τα νευροληπτικά και τα αντιχολινεργικά φάρμακα (Γ) και η διήθηση των αυτόνομων πλεγμάτων από όγκο (Β). Θεραπεία: διόρθωση της αιτίας και των ηλεκτρολυτών, και νεοστιγμίνη (που ενισχύει τη χολινεργική δράση) όταν το τυφλό ξεπερνά τα 10–12 cm.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 24, 29</p>"
+  },
+  {
+    "id": 1505,
+    "chapterId": 25,
+    "chapterTitle": "Κεφ. 29 — Χειρουργικές παθήσεις παχέος εντέρου",
+    "question": "Το συνηθέστερο σημείο συστροφής του εντέρου είναι:",
+    "options": [
+      "Το τυφλό",
+      "Η εγγύς νήστιδα",
+      "Το σιγμοειδές κόλον",
+      "Ο στόμαχος",
+      "Το εγκάρσιο κόλον"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Το σιγμοειδές κόλον</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το συνηθέστερο σημείο συστροφής του εντέρου είναι το σιγμοειδές κόλον.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: μακρύ, κινητό μεσεντέριο με στενή βάση → τα δύο σκέλη του σιγμοειδούς έρχονται κοντά → η έλικα, γεμάτη από κόπρανα και αέρια, στρέφεται γύρω από τον άξονα του μεσεντερίου της → απόφραξη κλειστής έλικας.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ακολουθούν το τυφλό (Α) και, σπανιότερα, ο στόμαχος (Δ) και το εγκάρσιο (Ε). Η ερώτηση είναι ίδια με την ερώτηση 454.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 24, 29</p>"
+  },
+  {
+    "id": 1506,
+    "chapterId": 25,
+    "chapterTitle": "Κεφ. 29 — Χειρουργικές παθήσεις παχέος εντέρου",
+    "question": "Η κοιλιοπερινεϊκή εκτομή του ορθοσιγμοειδούς έχει ένδειξη σε καρκίνο:",
+    "options": [
+      "Άνω τριτημορίου του ορθού",
+      "Του μέσου τριτημορίου του ορθού",
+      "Του κατωτέρου τριτημορίου του ορθού",
+      "Δεξιού κόλου",
+      "Εγκαρσίου κόλου"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Του κατωτέρου τριτημορίου του ορθού</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η κοιλιοπερινεϊκή εκτομή (επέμβαση Miles) ενδείκνυται στον καρκίνο του κατώτερου τριτημορίου του ορθού που διηθεί τον σφιγκτηριακό μηχανισμό ή δεν επιτρέπει ασφαλές περιφερικό όριο.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: για να αφαιρεθεί ο όγκος με καθαρό περιφερικό (τουλάχιστον 1–2 cm) και περιμετρικό όριο, όταν ο όγκος βρίσκεται κοντά στους σφιγκτήρες ή τους διηθεί → αφαιρούνται ορθό, πρωκτός και σφιγκτήρες, μαζί με τον μεσοορθό → μόνιμη τελική κολοστομία.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Οι όγκοι του άνω και του μέσου τριτημορίου (Α, Β) αντιμετωπίζονται με πρόσθια ή χαμηλή πρόσθια εκτομή με διατήρηση των σφιγκτήρων. Σήμερα και πολλοί χαμηλοί όγκοι διατηρούν τους σφιγκτήρες μετά από νεοεπικουρική χημειοακτινοθεραπεία, με εκτομή μεσοσφιγκτηριακή και κολοπρωκτική αναστόμωση.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 29</p>"
+  },
+  {
+    "id": 1507,
+    "chapterId": 25,
+    "chapterTitle": "Κεφ. 29 — Χειρουργικές παθήσεις παχέος εντέρου",
+    "question": "Το μήκος του ορθού είναι:",
+    "options": [
+      "10 εκ",
+      "12-15 εκ",
+      "15-20 εκ",
+      "25-30 εκ",
+      "50 εκ"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">12-15 εκ</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το μήκος του ορθού είναι περίπου 12–15 cm.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ανατομία: το ορθό αρχίζει στο ύψος του 3ου ιερού σπονδύλου, όπου οι ταινίες του κόλου ενώνονται σε συνεχή επιμήκη μυϊκή στιβάδα, και τελειώνει στον πρωκτικό δακτύλιο (ανελκτήρας του πρωκτού). Μετριέται κλινικά από το χείλος του πρωκτού με άκαμπτο ορθοσκόπιο (περίπου 15 cm).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Χωρίζεται σε άνω, μέσο και κάτω τριτημόριο (κάθε 5 cm περίπου), με διαφορετική περιτοναϊκή κάλυψη, λεμφική παροχέτευση και χειρουργική αντιμετώπιση των όγκων.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 29</p>"
+  },
+  {
+    "id": 1508,
+    "chapterId": 25,
+    "chapterTitle": "Κεφ. 29 — Χειρουργικές παθήσεις παχέος εντέρου",
+    "question": "Όλα τα κατωτέρω συνδέονται με αυξημένες πιθανότητες εμφάνισης καρκίνου του παχέος εντέρου εκτός από:",
+    "options": [
+      "Οικογενής πολυποδίαση του παχέος εντέρου",
+      "Ελκώδης κολίτιδα",
+      "Σπαστική κολίτιδα",
+      "Σύνδρομο του Lynch",
+      "Νόσος του Crohn του παχέος εντέρου"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Σπαστική κολίτιδα</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η σπαστική κολίτιδα (σύνδρομο ευερέθιστου εντέρου) δεν αυξάνει τον κίνδυνο καρκίνου του παχέος εντέρου.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: είναι λειτουργική διαταραχή της κινητικότητας και της σπλαγχνικής ευαισθησίας, χωρίς φλεγμονή ή βλάβη του βλεννογόνου → δεν υπάρχει η χρόνια αναγέννηση του επιθηλίου που οδηγεί σε δυσπλασία.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Αντίθετα: η οικογενής πολυποδίαση (Α, μετάλλαξη APC, σχεδόν 100% κίνδυνος), το σύνδρομο Lynch (Δ, ανεπάρκεια επιδιόρθωσης αταίριαστων βάσεων, 50–80%) και οι χρόνιες φλεγμονώδεις νόσοι του κόλου (Β, Ε) αυξάνουν σημαντικά τον κίνδυνο.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 29</p>"
+  },
+  {
+    "id": 1509,
+    "chapterId": 25,
+    "chapterTitle": "Κεφ. 29 — Χειρουργικές παθήσεις παχέος εντέρου",
+    "question": "Η συνηθέστερη θέση εμφάνισης της εκκολπωμάτωσης είναι:",
+    "options": [
+      "Ο οισοφάγος",
+      "Ο στόμαχος",
+      "Το δωδεκαδάκτυλο",
+      "Ο ειλεός",
+      "Το κόλον"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Το κόλον</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η συνηθέστερη θέση εμφάνισης της εκκολπωμάτωσης είναι το κόλον (κυρίως το σιγμοειδές).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η δίαιτα με λίγες φυτικές ίνες → μικρά, σκληρά κόπρανα → έντονες τμηματικές συσπάσεις για την προώθησή τους → υψηλή πίεση στον αυλό, μεγαλύτερη στο στενό σιγμοειδές → ο βλεννογόνος προβάλλει από τα ασθενή σημεία του μυϊκού χιτώνα όπου μπαίνουν τα αγγεία. Η συχνότητα αυξάνεται με την ηλικία (πάνω από 50% μετά τα 80 χρόνια).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Τα εκκολπώματα του οισοφάγου, του στομάχου, του δωδεκαδακτύλου και του ειλεού (Α–Δ) είναι πολύ σπανιότερα.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 29</p>"
+  },
+  {
+    "id": 1510,
+    "chapterId": 25,
+    "chapterTitle": "Κεφ. 29 — Χειρουργικές παθήσεις παχέος εντέρου",
+    "question": "Ποια από τις παρακάτω αποτελεί την επέμβαση εκλογής σε γυναίκα ηλικίας 80 ετών στην οποία ανευρέθη αποφρακτικός νεοπλασματικός όγκος στο εγκάρσιο κόλον:",
+    "options": [
+      "Κολεκτομή κατά Hartmann",
+      "Υφολική κολεκτομή και ειλεοορθική αναστόμωση",
+      "Εκτεταμένη δεξιά ημικολεκτομή",
+      "Κολεκτομή και προστατευτική κολοστομία",
+      "Τοποθέτηση αυτοδιατεινόμενης μεταλλικής ενδοπρόθεσης"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Εκτεταμένη δεξιά ημικολεκτομή</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Σε γυναίκα 80 ετών με αποφρακτικό όγκο του εγκάρσιου κόλου, επέμβαση εκλογής είναι η εκτεταμένη δεξιά ημικολεκτομή με πρωτογενή ειλεοκολική αναστόμωση.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός της επιλογής: (α) η εκτομή αφαιρεί τον όγκο με τα αγγεία και τους λεμφαδένες του (μέση κολική αρτηρία) → ογκολογικά επαρκής, (β) αφαιρεί μαζί και το διατεταμένο, ισχαιμικό τυφλό και ανιόν πάνω από την απόφραξη, (γ) η ειλεοκολική αναστόμωση γίνεται ανάμεσα σε λεπτό έντερο με καλή αιμάτωση και κόλον χωρίς κόπρανα → είναι ασφαλής ακόμα και στην επείγουσα επέμβαση → αποφεύγεται η στομία και η δεύτερη επέμβαση, που είναι επιβαρυντική για ηλικιωμένη.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η Hartmann (Α) και η προστατευτική κολοστομία (Δ) απαιτούν δεύτερη επέμβαση. Η ενδοπρόθεση (Ε) είναι λιγότερο αξιόπιστη στο εγκάρσιο, λόγω των γωνιών του κόλου, και προτιμάται σε όγκους του αριστερού κόλου ή ως παρηγορική λύση.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 29</p>"
+  },
+  {
+    "id": 1511,
+    "chapterId": 25,
+    "chapterTitle": "Κεφ. 29 — Χειρουργικές παθήσεις παχέος εντέρου",
+    "question": "Ποια από τις παρακάτω συστηματικές επιπλοκές είναι η συχνότερη στην ελκώδη κολίτιδα:",
+    "options": [
+      "Αρθριτίδα",
+      "Βλάβες του δέρματος",
+      "Βλάβη του ήπατος",
+      "Θρομβοφλεβίτιδα",
+      "Ιριδοκυκλίτιδα"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Αρθριτίδα</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η συχνότερη συστηματική (εξωεντερική) επιπλοκή της ελκώδους κολίτιδας είναι η αρθρίτιδα.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η περιφερική αρθροπάθεια εμφανίζεται σε 10–20% των ασθενών και είναι συνήθως ασύμμετρη, ολιγοαρθρική, στις μεγάλες αρθρώσεις των κάτω άκρων, χωρίς παραμορφώσεις.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: τα λεμφοκύτταρα που ενεργοποιούνται στο έντερο κυκλοφορούν και αναγνωρίζουν κοινά αντιγόνα στον αρθρικό υμένα → φλεγμονή. Γι&#x27; αυτό η περιφερική αρθρίτιδα ακολουθεί τη δραστηριότητα της κολίτιδας και υποχωρεί μετά την κολεκτομή.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Οι δερματικές βλάβες (Β) εμφανίζονται σε 5–15%, η ιριδοκυκλίτιδα (Ε) σε λιγότερο από 5%, η βλάβη του ήπατος (Γ) με τη μορφή σκληρυντικής χολαγγειίτιδας σε περίπου 3–5%.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η ερώτηση είναι ίδια με την ερώτηση 72.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 612 · συγγράμματα</p>"
+  },
+  {
+    "id": 1512,
+    "chapterId": 21,
+    "chapterTitle": "Κεφ. 25 — Αιμορραγία από το πεπτικό",
+    "question": "Ποιες είναι οι συνηθέστερες αιτίες αιμορραγίας του κατωτέρου πεπτικού:",
+    "options": [
+      "Καρκίνος του στομάχου",
+      "Έλκος του δωδεκαδακτύλου",
+      "Νόσος του Crohn",
+      "Εγκολεασμός",
+      "Νεοπλάσματα του παχέος εντέρου"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Νεοπλάσματα του παχέος εντέρου</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Από τις αναφερόμενες, συνηθέστερη αιτία αιμορραγίας του κατώτερου πεπτικού είναι τα νεοπλάσματα του παχέος εντέρου.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: το κατώτερο πεπτικό ξεκινά περιφερικότερα από τον σύνδεσμο του Treitz → οι πολύποδες και ο καρκίνος έχουν εύθρυπτη, εξελκωμένη επιφάνεια → χρόνια ή διαλείπουσα αιμορραγία, ορατή στους όγκους του αριστερού κόλου. Μαζί με την εκκολπωμάτωση, τις αγγειοδυσπλασίες, τις κολίτιδες και τις αιμορροΐδες είναι οι κύριες αιτίες.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο καρκίνος του στομάχου και το έλκος του δωδεκαδακτύλου (Α, Β) αιμορραγούν στο ανώτερο πεπτικό (το μαζικό έλκος μπορεί όμως να δώσει αιματοχεσία). Ο εγκολεασμός (Δ) αφορά κυρίως παιδιά.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 25</p>"
+  },
+  {
+    "id": 1513,
+    "chapterId": 30,
+    "chapterTitle": "Κεφ. 33 — Χειρουργικές παθήσεις χοληφόρων",
+    "question": "Στη διάγνωση της αιμοχολίας δυνατόν:",
+    "options": [
+      "Να χρειαστεί σπινθηρογράφημα με σημασμένα ερυθρά με τεχνήτιο-99m",
+      "Να χρειαστεί αρτηριογραφία",
+      "Να χρειαστεί εμβολισμός, που αποτελεί μέθοδο αντιμετώπισης",
+      "Η ηπατική αρτηρία να συμμετέχει στη συνδρομή",
+      "Όλα τα παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Όλα τα παραπάνω</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Στη διάγνωση και θεραπεία της αιμοχολίας ισχύουν όλα τα αναφερόμενα.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η αιμοχολία είναι η επικοινωνία ενός αγγείου, συνήθως κλάδου της ηπατικής αρτηρίας (Δ), με τα χοληφόρα, μετά από τραύμα του ήπατος ή ιατρογενή βλάβη (βιοψία, παροχέτευση χοληφόρων) → ψευδοανεύρυσμα που σπάει στα χοληφόρα → τριάδα του Quincke: κολικός των χοληφόρων, ίκτερος και αιμορραγία από το πεπτικό (συχνά διαλείπουσα).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το σπινθηρογράφημα με σημασμένα ερυθρά (Α) μπορεί να δείξει το σημείο της αιμορραγίας, η αρτηριογραφία (Β) εντοπίζει το ψευδοανεύρυσμα, και ο υπερεκλεκτικός εμβολισμός κατά την ίδια εξέταση (Γ) είναι η θεραπεία εκλογής, με επιτυχία πάνω από 80%.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 32–33</p>"
+  },
+  {
+    "id": 1514,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 36 — Χειρουργικές παθήσεις ενδοκρινών αδένων",
+    "question": "Σχετικά με το ινσουλίνωμα ισχύει:",
+    "options": [
+      "Εμφανίζεται με υπογλυκαιμικές κρίσεις",
+      "Συνοδεύεται κατά κανόνα με αύξηση του βάρους του σώματος",
+      "Μετά το πέρας του επεισοδίου ο ασθενής θυμάται τα συμβάντα",
+      "Η γλουκαγόνη του πλάσματος είναι υψηλή",
+      "Οι ασθενείς χρειάζονται δίαιτα πλούσια σε λευκώματα"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Εμφανίζεται με υπογλυκαιμικές κρίσεις</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το ινσουλίνωμα εμφανίζεται με υπογλυκαιμικές κρίσεις, κυρίως στη νηστεία και στην κόπωση.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: ο όγκος των κυττάρων Β εκκρίνει ινσουλίνη αυτόνομα, χωρίς να καταστέλλεται όταν πέφτει η γλυκόζη → υπογλυκαιμία → (α) νευρογλυκοπενικά συμπτώματα (σύγχυση, διαταραχές συμπεριφοράς, επιληπτικές κρίσεις, κώμα) και (β) αδρενεργικά συμπτώματα (εφίδρωση, τρόμος, αίσθημα παλμών). Ο ασθενής συνήθως δεν θυμάται τα επεισόδια (Γ λάθος).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η αύξηση του βάρους (Β) εμφανίζεται σε μέρος των ασθενών (που τρώνε συχνά για να αποφύγουν τα συμπτώματα), αλλά όχι «κατά κανόνα». Η γλυκαγόνη (Δ) δεν είναι αυξημένη, και η δίαιτα (Ε) περιλαμβάνει συχνά γεύματα με υδατάνθρακες βραδείας απορρόφησης.</p><div class=\"apth-cit\" style=\"background:#f8fafc;border:1px solid #cbd5e1;border-left:5px solid #64748b;border-radius:12px;padding:10px 14px;margin-top:10px;\"><div style=\"font-weight:800;color:#334155;font-size:0.95rem;margin-bottom:4px;\">📜 ΠΑΡΑΘΕΣΗ ΑΠΟ ΤΟ ΑΠΘ</div><p style=\"margin:0 0 4px 0;line-height:1.45;text-align:justify;font-size:10pt;color:#334155;font-style:italic;\">ΑΠΘ σ. 833: «Η κλασική διαγνωστική τριάδα (τριάδα του Whipple) που θέτει (...) 3) ανακούφιση των συμπτωμάτων με την ενδοφλέβια χορήγηση γλυκόζης.»</p></div><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 832–833</p>"
+  },
+  {
+    "id": 1515,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 36 — Χειρουργικές παθήσεις ενδοκρινών αδένων",
+    "question": "Στο σύνδρομο Zollinger–Ellison υπάρχει υπερέκκριση:",
+    "options": [
+      "Γλυκαγόνης",
+      "Εκκριματίνης",
+      "Ινσουλίνης",
+      "Γαστρίνης",
+      "Χολοκυστοκινίνης"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Γαστρίνης</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Στο σύνδρομο Zollinger–Ellison υπάρχει υπερέκκριση γαστρίνης από γαστρίνωμα.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η γαστρίνη από τον όγκο (συνήθως στο δωδεκαδάκτυλο ή στο πάγκρεας, στο «τρίγωνο των γαστρινωμάτων») → διαρκής διέγερση των κυττάρων ECL και των τοιχωματικών κυττάρων, με υπερπλασία τους → τεράστια έκκριση οξέος → πολλαπλά, υποτροπιάζοντα, άτυπα πεπτικά έλκη (και στη νήστιδα) και διάρροια, γιατί το οξύ αδρανοποιεί τη λιπάση και βλάπτει τον βλεννογόνο του λεπτού εντέρου.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η διάγνωση: γαστρίνη νηστείας πάνω από 10 φορές το φυσιολογικό με γαστρικό pH κάτω από 2, ή θετική δοκιμασία με σεκρετίνη (παράδοξη αύξηση της γαστρίνης).</p><div class=\"apth-cit\" style=\"background:#f8fafc;border:1px solid #cbd5e1;border-left:5px solid #64748b;border-radius:12px;padding:10px 14px;margin-top:10px;\"><div style=\"font-weight:800;color:#334155;font-size:0.95rem;margin-bottom:4px;\">📜 ΠΑΡΑΘΕΣΗ ΑΠΟ ΤΟ ΑΠΘ</div><p style=\"margin:0 0 4px 0;line-height:1.45;text-align:justify;font-size:10pt;color:#334155;font-style:italic;\">ΑΠΘ σ. 834: «Είναι ο δεύτερος σε συχνότητα νευροενδοκρινής όγκος του παγκρέατος (15-25%) και σίγουρα ο πιο κακοήθης (80%) και συμπτωματικός.»</p></div><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 834</p>"
+  },
+  {
+    "id": 1516,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 35 — Χειρουργικές παθήσεις παγκρέατος",
+    "question": "Σε ποιο όργανο εντοπίζεται το δακτυλιοειδές πάγκρεας:",
+    "options": [
+      "Στόμαχος",
+      "Δωδεκαδάκτυλο",
+      "Οισοφάγος",
+      "Νήστιδα",
+      "Σε κανένα από τα παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Δωδεκαδάκτυλο</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το δακτυλιοειδές πάγκρεας περιβάλλει το δωδεκαδάκτυλο (το δεύτερο τμήμα του).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: το πάγκρεας σχηματίζεται από ένα κοιλιακό και ένα ραχιαίο έκφυμα → το κοιλιακό στρέφεται πίσω από το δωδεκαδάκτυλο για να ενωθεί με το ραχιαίο → αν το κοιλιακό έκφυμα σχηματίσει δύο λοβούς που περιστρέφονται σε αντίθετες κατευθύνσεις, δημιουργείται δακτύλιος παγκρεατικού ιστού γύρω από το δεύτερο τμήμα του δωδεκαδακτύλου → απόφραξη του δωδεκαδακτύλου (στα νεογνά, με το σημείο της «διπλής φυσαλίδας»).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Θεραπεία: δωδεκαδακτυλοδωδεκαδακτυλική αναστόμωση (παράκαμψη)· ποτέ διατομή του δακτυλίου, γιατί προκαλεί παγκρεατικό συρίγγιο και παγκρεατίτιδα.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 35</p>"
+  },
+  {
+    "id": 1517,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 36 — Χειρουργικές παθήσεις ενδοκρινών αδένων",
+    "question": "Η υπεργαστριναιμία δεν παρουσιάζεται:",
+    "options": [
+      "Σε καρκίνωμα του στομάχου",
+      "Χολολιθίαση",
+      "Φαιοχρωμοκύτωμα",
+      "Σε σύνδρομο Zollinger–Ellison",
+      "Σε ινσουλίνωμα"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Χολολιθίαση</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η υπεργαστριναιμία δεν παρουσιάζεται στη χολολιθίαση.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός της υπεργαστριναιμίας στις άλλες καταστάσεις: στο γαστρίνωμα (Δ) η γαστρίνη εκκρίνεται αυτόνομα από τον όγκο. Στον καρκίνο του στομάχου (Α), που συχνά αναπτύσσεται σε έδαφος ατροφικής γαστρίτιδας με αχλωρυδρία → χάνεται η αναστολή από το οξύ → τα κύτταρα G εκκρίνουν περισσότερη γαστρίνη (δευτεροπαθής υπεργαστριναιμία). Στο σύνδρομο MEN-1, το ινσουλίνωμα (Ε) μπορεί να συνυπάρχει με γαστρίνωμα, και το φαιοχρωμοκύτωμα (Γ) σπάνια εκκρίνει γαστρίνη.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η χολολιθίαση δεν επηρεάζει τη ρύθμιση της γαστρίνης. Άλλες αιτίες υπεργαστριναιμίας είναι οι αναστολείς της αντλίας πρωτονίων, η νεφρική ανεπάρκεια και το κατακρατημένο άντρο μετά από Billroth II.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 26, 36</p>"
+  },
+  {
+    "id": 1518,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 36 — Χειρουργικές παθήσεις ενδοκρινών αδένων",
+    "question": "Σε έναν ασθενή, ο οποίος πάσχει από σύνδρομο Zollinger-Ellison, εντοπίζεται σύνδρομο πολλαπλής ενδοκρινικής νεοπλασίας τύπου Ι (MEN-I). Η κατάλληλη αντιμετώπιση των συμπτωμάτων του έλκους θα επιτευχθεί με:",
+    "options": [
+      "Σιμετιδίνη",
+      "Ομεπραζόλη",
+      "Παγκρεατεκτομή",
+      "Στρεπτοζοκίνη",
+      "Ολική γαστρεκτομή"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Ομεπραζόλη</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Σε ασθενή με Zollinger–Ellison στο πλαίσιο MEN-I, τα συμπτώματα του έλκους αντιμετωπίζονται με αναστολέα της αντλίας πρωτονίων (ομεπραζόλη).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η ομεπραζόλη αναστέλλει μη αναστρέψιμα την αντλία Η+/Κ+ του τοιχωματικού κυττάρου, το τελικό βήμα της έκκρισης οξέος, όποιο κι αν είναι το ερέθισμα (γαστρίνη, ισταμίνη, ακετυλοχολίνη) → ελέγχει την έκκριση ακόμα και στην πολύ υψηλή γαστρίνη, σε δόσεις μεγαλύτερες από τις συνήθεις.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Στο MEN-I τα γαστρινώματα είναι συνήθως πολλαπλά, μικρά, στο δωδεκαδάκτυλο → η χειρουργική ίαση είναι σπάνια → η θεραπεία είναι κυρίως φαρμακευτική, μαζί με παραθυρεοειδεκτομή (η υπερασβεστιαιμία αυξάνει την έκκριση γαστρίνης). Η σιμετιδίνη (Α) είναι ασθενέστερη. Η ολική γαστρεκτομή (Ε) ήταν η θεραπεία πριν από τους αναστολείς της αντλίας πρωτονίων.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 834</p>"
+  },
+  {
+    "id": 1519,
+    "chapterId": 30,
+    "chapterTitle": "Κεφ. 33 — Χειρουργικές παθήσεις χοληφόρων",
+    "question": "Ποια από τις παρακάτω καταστάσεις είναι η συχνότερη αιτία τραυματισμού των εξωηπατικών χοληφόρων:",
+    "options": [
+      "Ο τραυματισμός με πυροβόλο όπλο",
+      "Το αμβλύ τραύμα",
+      "Το τραύμα με τέμνον όργανο",
+      "Οι χειρουργικές επεμβάσεις",
+      "Καμία από τις παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Οι χειρουργικές επεμβάσεις</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η συχνότερη αιτία τραυματισμού των εξωηπατικών χοληφόρων είναι οι χειρουργικές επεμβάσεις, κυρίως η λαπαροσκοπική χολοκυστεκτομή.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η συνηθέστερη αιτία είναι η λανθασμένη αναγνώριση του κοινού χοληδόχου πόρου ως κυστικού πόρου, ιδίως όταν η φλεγμονή, οι συμφύσεις ή οι ανατομικές παραλλαγές θολώνουν το τρίγωνο του Calot → ο πόρος απολινώνεται ή διατέμνεται. Η συχνότητα είναι περίπου 0,3–0,6%. Η πρόληψη στηρίζεται στην «κρίσιμη άποψη ασφαλείας» (critical view of safety) πριν από κάθε διατομή.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Τα αμβλέα και τα διατιτραίνοντα τραύματα (Α, Β, Γ) τραυματίζουν σπάνια τα εξωηπατικά χοληφόρα, γιατί προστατεύονται από το ήπαρ, το δωδεκαδάκτυλο και το πάγκρεας.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 33</p>"
+  },
+  {
+    "id": 1520,
+    "chapterId": 30,
+    "chapterTitle": "Κεφ. 33 — Χειρουργικές παθήσεις χοληφόρων",
+    "question": "Ποια από τις παρακάτω εξετάσεις παρέχει περισσότερες πληροφορίες για τους πάσχοντες από χολοκυστίτιδα:",
+    "options": [
+      "Το υπερηχογράφημα άνω κοιλίας",
+      "Η διαδερμική διηπατική χολαγγειογραφία",
+      "Η χολοκυστογραφία",
+      "Η χολαγγειογραφία",
+      "Όλες οι παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Το υπερηχογράφημα άνω κοιλίας</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Τις περισσότερες πληροφορίες στη χολοκυστίτιδα δίνει το υπερηχογράφημα άνω κοιλίας.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: είναι εξέταση εύκολη, χωρίς ακτινοβολία, δίπλα στον ασθενή → δείχνει τους λίθους (ηχογενή σκίαση), την πάχυνση του τοιχώματος (πάνω από 4 mm), το περιχολοκυστικό υγρό και το υπερηχογραφικό σημείο Murphy, με ευαισθησία περίπου 85–90% → επιπλέον δείχνει τη διάταση των χοληφόρων και άλλες παθήσεις του ήπατος και του παγκρέατος.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το σπινθηρογράφημα χοληφόρων (HIDA) είναι η πιο ακριβής εξέταση όταν το υπερηχογράφημα είναι αμφίβολο. Η χολοκυστογραφία από το στόμα (Γ) δεν χρησιμοποιείται πια. Η διαδερμική χολαγγειογραφία (Β) είναι επεμβατική και αφορά την απόφραξη των χοληφόρων.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 33</p>"
+  },
+  {
+    "id": 1521,
+    "chapterId": 28,
+    "chapterTitle": "Κεφ. 32 — Ήπαρ και πυλαία κυκλοφορία",
+    "question": "Ποιος είναι ο συχνότερος κακοήθης όγκος του ήπατος:",
+    "options": [
+      "Το ηπατοβλάστωμα",
+      "Το ηπάτωμα",
+      "Το λέμφωμα",
+      "Το αιμαγγειοσάρκωμα",
+      "Το ηπατοχολαγγειοκαρκίνωμα"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Το ηπάτωμα</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο συχνότερος πρωτοπαθής κακοήθης όγκος του ήπατος είναι το ηπατοκυτταρικό καρκίνωμα (ηπάτωμα).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: περίπου 80–90% αναπτύσσεται σε κιρρωτικό ήπαρ (ηπατίτιδα Β και C, αλκοόλ, μη αλκοολική στεατοηπατίτιδα, αιμοχρωμάτωση) → η χρόνια φλεγμονή και η αναγέννηση των ηπατοκυττάρων, μαζί με την αφλατοξίνη και την ενσωμάτωση του DNA του ιού της ηπατίτιδας Β → συσσώρευση μεταλλάξεων → δυσπλαστικά οζίδια → καρκίνωμα. Είναι από τις συχνότερες αιτίες θανάτου από καρκίνο παγκοσμίως.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το ηπατοβλάστωμα (Α) είναι ο συχνότερος όγκος του ήπατος στα παιδιά. Συνολικά, οι μεταστάσεις (κυρίως από το παχύ έντερο) είναι οι συχνότερες κακοήθεις βλάβες του ήπατος.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 32</p>"
+  },
+  {
+    "id": 1522,
+    "chapterId": 30,
+    "chapterTitle": "Κεφ. 33 — Χειρουργικές παθήσεις χοληφόρων",
+    "question": "Ποιο σύμπτωμα από τα παρακάτω δεν ισχύει για την χοληδοχολιθίαση:",
+    "options": [
+      "Ο κολικός του ήπατος",
+      "Ο ασκίτης",
+      "Ο πυρετός",
+      "Ο ίκτερος",
+      "Όλα τα παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Ο ασκίτης</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο ασκίτης δεν είναι σύμπτωμα της χοληδοχολιθίασης.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: ο λίθος στον χοληδόχο πόρο → διαλείπουσα απόφραξη → κολικός (Α), ίκτερος (Δ) και, όταν επιμολυνθεί η στάσιμη χολή, χολαγγειίτιδα με πυρετό και ρίγος (Γ, τριάδα του Charcot). Ο ασκίτης χρειάζεται πυλαία υπέρταση με χαμηλή λευκωματίνη ή περιτοναϊκή νόσο, που δεν προκαλούνται από τη χοληδοχολιθίαση.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Μόνο η χρόνια απόφραξη που καταλήγει σε δευτεροπαθή χολική κίρρωση μπορεί, μετά από χρόνια, να δώσει ασκίτη.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 33</p>"
+  },
+  {
+    "id": 1523,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 35 — Χειρουργικές παθήσεις παγκρέατος",
+    "question": "Ποιες παθήσεις των παρακάτω περιοχών προκαλούν κόπρανα που μοιάζουν με στόκο:",
+    "options": [
+      "Της περιοχής του φύματος του Vater",
+      "Της ειλεοτυφλικής βαλβίδας",
+      "Της απόφυσης του Meckel",
+      "Του συνδέσμου του Treitz",
+      "Της καρδιακής μοίρας του στομάχου"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Της περιοχής του φύματος του Vater</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Κόπρανα σαν στόκο (ακολικά, αποχρωματισμένα) προκαλούν οι παθήσεις της περιοχής του φύματος του Vater.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: στο φύμα του Vater εκβάλλουν ο χοληδόχος και ο παγκρεατικός πόρος → ένας όγκος της περιοχής αποφράσσει και τους δύο → (α) η χολερυθρίνη δεν φτάνει στο έντερο → δεν σχηματίζεται στερκοβιλίνη που χρωματίζει τα κόπρανα (ακολικά κόπρανα) και (β) λείπει το παγκρεατικό υγρό → το λίπος δεν πέπτεται (στεατόρροια) → ογκώδη, λιπαρά, ανοιχτόχρωμα κόπρανα σαν στόκο.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Τα περιληκυθικά καρκινώματα μπορεί να δώσουν και τα κόπρανα «ασημί» χρώματος (ακολικά με λίγο αίμα από τον εξελκωμένο όγκο).</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 33, 35</p>"
+  },
+  {
+    "id": 1524,
+    "chapterId": 30,
+    "chapterTitle": "Κεφ. 33 — Χειρουργικές παθήσεις χοληφόρων",
+    "question": "Ποια είναι η πιθανότερη διάγνωση όταν διαπιστωθεί ακτινολογικώς η παρουσία αέρα ή βαρίου εντός των χοληφόρων:",
+    "options": [
+      "Η χολολιθίαση",
+      "Η χολοκυστίτιδα",
+      "Η σαλμονέλωση",
+      "Το εσωτερικό χοληφόρο συρίγγιο",
+      "Το εντεροκολικό συρίγγιο"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Το εσωτερικό χοληφόρο συρίγγιο</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η παρουσία αέρα ή βαρίου μέσα στα χοληφόρα δείχνει, πιθανότερα, εσωτερικό χολοπεπτικό συρίγγιο.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: φυσιολογικά ο σφιγκτήρας του Oddi εμποδίζει το περιεχόμενο του εντέρου να ανέβει στα χοληφόρα → όταν δημιουργηθεί συρίγγιο ανάμεσα στη χοληδόχο κύστη ή στον χοληδόχο πόρο και στο δωδεκαδάκτυλο ή το κόλον (συνήθως από λίθο που διαβρώνει το τοίχωμα) → ο αέρας και το βάριο του βαριούχου γεύματος μπαίνουν ελεύθερα στα χοληφόρα (πνευμοχολία).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Αέρα στα χοληφόρα δίνουν επίσης η προηγούμενη σφιγκτηροτομή ή χολοπεπτική αναστόμωση και, σπάνια, η χολαγγειίτιδα από αεριογόνα μικρόβια. Η απλή χολολιθίαση και η χολοκυστίτιδα (Α, Β) δεν δίνουν αέρα στα χοληφόρα (η εμφυσηματώδης χολοκυστίτιδα δίνει αέρα στο τοίχωμα της κύστης).</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 33</p>"
+  },
+  {
+    "id": 1525,
+    "chapterId": 28,
+    "chapterTitle": "Κεφ. 32 — Ήπαρ και πυλαία κυκλοφορία",
+    "question": "Τι υποδηλώνει η διεύρυνση των φλεβών γύρω από τον ομφαλού:",
+    "options": [
+      "Εντερική απόφραξη",
+      "Απόφραξη της πυλαίας φλέβας",
+      "Νόσο του παγκρέατος",
+      "Νόσο του νεφρού",
+      "Χολολιθίαση"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Απόφραξη της πυλαίας φλέβας</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η διεύρυνση των φλεβών γύρω από τον ομφαλό (κεφαλή της Μέδουσας) υποδηλώνει απόφραξη της πυλαίας κυκλοφορίας (πυλαία υπέρταση).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η ομφαλική φλέβα του εμβρύου κλείνει μετά τη γέννηση, αλλά μένει ως στρογγύλος σύνδεσμος → στην πυλαία υπέρταση η αυξημένη πίεση επανασηραγγοποιεί τις παραομφαλικές φλέβες → το αίμα της αριστερής πυλαίας ρέει προς τις φλέβες του κοιλιακού τοιχώματος (επιγάστριες) → διάταση των υποδόριων φλεβών, που ακτινοβολούν από τον ομφαλό, με ροή προς τα έξω.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Στην απόφραξη της κάτω κοίλης φλέβας, αντίθετα, οι διατεταμένες φλέβες βρίσκονται στα πλάγια του κοιλιακού τοιχώματος και η ροή τους είναι προς τα πάνω.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 32</p>"
+  },
+  {
+    "id": 1526,
+    "chapterId": 30,
+    "chapterTitle": "Κεφ. 33 — Χειρουργικές παθήσεις χοληφόρων",
+    "question": "Ποιο από τα παρακάτω αποτελεί ιδιαιτερότητα της οξείας χολοκυστίτιδας:",
+    "options": [
+      "Ο κολικός του ήπατος",
+      "Η τάση προς έμετο και ο έμετος",
+      "Ο πόνος στο δεξιό άνω τεταρτημόριο της κοιλίας",
+      "Η ευαισθησία του δεξιού υποχονδρίου",
+      "Όλα τα παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η ευαισθησία του δεξιού υποχονδρίου</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η ιδιαιτερότητα της οξείας χολοκυστίτιδας είναι η ευαισθησία του δεξιού υποχονδρίου (σημείο Murphy), που την ξεχωρίζει από τον απλό κολικό.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: στον κολικό των χοληφόρων ο λίθος αποφράσσει παροδικά τον κυστικό πόρο → σπλαγχνικός πόνος χωρίς φλεγμονή → η κοιλιά είναι μαλακή. Στη χολοκυστίτιδα η απόφραξη επιμένει → φλεγμονή του τοιχώματος της κύστης που φτάνει στον ορογόνο → ερεθισμός του τοιχωματικού περιτοναίου → τοπική ευαισθησία και αναστολή της εισπνοής στην ψηλάφηση (σημείο Murphy), με πυρετό και λευκοκυττάρωση.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο κολικός, ο έμετος και ο πόνος στο δεξιό άνω τεταρτημόριο (Α, Β, Γ) υπάρχουν και στον απλό κολικό, άρα δεν είναι ιδιαιτερότητα της χολοκυστίτιδας.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 33</p>"
+  },
+  {
+    "id": 1527,
+    "chapterId": 30,
+    "chapterTitle": "Κεφ. 33 — Χειρουργικές παθήσεις χοληφόρων",
+    "question": "Ποιο από τα παρακάτω δεν ισχύει για την πυώδη χολαγγειίτιδα:",
+    "options": [
+      "Ο πυρετός με ρίγος",
+      "Η καταπληξία",
+      "Ο ίκτερος",
+      "Η αιμορραγική διάθεση",
+      "Η καταστολή του κεντρικού νευρικού συστήματος (ΚΝΣ)"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η αιμορραγική διάθεση</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η αιμορραγική διάθεση δεν είναι χαρακτηριστικό της πυώδους χολαγγειίτιδας.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η απόφραξη του χοληδόχου (συνήθως από λίθο) με επιμόλυνση της στάσιμης χολής → η πίεση στα χοληφόρα ωθεί τα μικρόβια στο αίμα (χολοφλεβική παλινδρόμηση) → πυρετός με ρίγος (Α) και ίκτερος → τριάδα του Charcot. Στη βαριά μορφή προστίθενται shock (Β) και διαταραχή της συνείδησης (Ε) → πεντάδα του Reynolds.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η παρατεταμένη απόφραξη μπορεί να προκαλέσει έλλειψη βιταμίνης Κ και παράταση του χρόνου προθρομβίνης, αλλά η αιμορραγική διάθεση δεν είναι στοιχείο της κλινικής εικόνας.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 33</p>"
+  },
+  {
+    "id": 1528,
+    "chapterId": 28,
+    "chapterTitle": "Κεφ. 32 — Ήπαρ και πυλαία κυκλοφορία",
+    "question": "Σε ποια πάθηση αυξάνεται η α-εμβρυϊκή σφαιρίνη:",
+    "options": [
+      "Στο ηπάτωμα",
+      "Στο καρκίνωμα του κόλου",
+      "Στην ελκώδη κολίτιδα",
+      "Στη νόσο του Crohn",
+      "Στην παγκρεατίτιδα"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Στο ηπάτωμα</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η α-εμβρυϊκή σφαιρίνη (α-φετοπρωτεΐνη) αυξάνεται στο ηπατοκυτταρικό καρκίνωμα.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: είναι πρωτεΐνη που παράγεται από το εμβρυικό ήπαρ και τον λεκιθικό ασκό → μετά τη γέννηση η παραγωγή σταματά → τα καρκινικά ηπατοκύτταρα αποδιαφοροποιούνται και επανεκφράζουν το γονίδιο → αυξάνεται στον ορό σε περίπου 50–70% των ηπατοκυτταρικών καρκινωμάτων. Τιμές πάνω από 400 ng/ml σε κιρρωτικό ασθενή με όζο είναι πολύ ενδεικτικές.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Αυξάνεται επίσης στους μη σεμινωματώδεις όγκους των όρχεων (όγκος του λεκιθικού ασκού) και, λίγο, στην ενεργό ηπατίτιδα. Ο καρκίνος του κόλου (Β) αυξάνει το CEA.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 32</p>"
+  },
+  {
+    "id": 1529,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 35 — Χειρουργικές παθήσεις παγκρέατος",
+    "question": "Το κύριο ερέθισμα για έκκριση της σεκρετίνης είναι:",
+    "options": [
+      "Παράγωγα από την πέψη πρωτεϊνών στο στομάχι",
+      "Παράγωγα από την πέψη λιπών στο δωδεκαδάκτυλο",
+      "Όξινο περιβάλλον στο δωδεκαδάκτυλο",
+      "Διάταση του στομάχου",
+      "Παρουσία υδατανθράκων στο δωδεκαδάκτυλο"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Όξινο περιβάλλον στο δωδεκαδάκτυλο</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το κύριο ερέθισμα για την έκκριση της σεκρετίνης (εκκριματίνης) είναι το όξινο περιβάλλον στο δωδεκαδάκτυλο (pH κάτω από 4,5).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: το όξινο χυλός από τον στόμαχο φτάνει στο δωδεκαδάκτυλο → τα κύτταρα S του βλεννογόνου απελευθερώνουν σεκρετίνη → αυτή διεγείρει τα επιθηλιακά κύτταρα των παγκρεατικών και χοληφόρων πόρων να εκκρίνουν υγρό πλούσιο σε διττανθρακικά → εξουδετερώνεται το οξύ (αρνητική παλίνδρομη ρύθμιση), ώστε να λειτουργούν τα παγκρεατικά ένζυμα. Παράλληλα αναστέλλει την έκκριση οξέος και γαστρίνης.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Τα προϊόντα πέψης των λιπών και των πρωτεϊνών (Α, Β) διεγείρουν κυρίως τη χολοκυστοκινίνη από τα κύτταρα Ι.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 35</p>"
+  },
+  {
+    "id": 1530,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 35 — Χειρουργικές παθήσεις παγκρέατος",
+    "question": "Ασθενής με αποφρακτικό ίκτερο λόγω καρκινώματος της κεφαλής του παγκρέατος πιθανόν να παρουσιάζει όλα τα παρακάτω εκτός από:",
+    "options": [
+      "Ψηλαφητή χοληδόχο κύστη",
+      "Πόνο ενωρίς στην πορεία της νόσου",
+      "Πνευμονικές μεταστάσεις",
+      "Θρομβοφλεβίτιδα",
+      "Μάζα στην κεφαλή του παγκρέατος"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Πόνο ενωρίς στην πορεία της νόσου</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο καρκίνος της κεφαλής του παγκρέατος με αποφρακτικό ίκτερο δεν δίνει συνήθως πόνο νωρίς στην πορεία της νόσου· ο ίκτερος είναι κλασικά ανώδυνος.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: ο όγκος της κεφαλής βρίσκεται δίπλα στο ενδοπαγκρεατικό τμήμα του χοληδόχου → ακόμα και μικρός, τον αποφράσσει προοδευτικά και χωρίς φλεγμονή → ανώδυνος ίκτερος, συχνά με διατεταμένη, ψηλαφητή, ανώδυνη χοληδόχο κύστη (Α, σημείο Courvoisier). Ο πόνος (στην ράχη) εμφανίζεται όταν ο όγκος διηθήσει το κοιλιακό πλέγμα, δηλαδή αργά.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Μπορεί να υπάρχουν πνευμονικές μεταστάσεις (Γ), μεταναστευτική θρομβοφλεβίτιδα (Δ, σημείο Trousseau, από παράγοντες πήξης του όγκου) και μάζα στην κεφαλή (Ε).</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 35</p>"
+  },
+  {
+    "id": 1531,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 35 — Χειρουργικές παθήσεις παγκρέατος",
+    "question": "Ποιο από τα παρακάτω αναφερόμενα δεν σχετίζεται με την εμφάνιση οξείας παγκρεατίτιδας:",
+    "options": [
+      "Το οινόπνευμα",
+      "Η παραθυρεοειδική υπερασβεστιαιμία",
+      "Η παρωτίτιδα",
+      "Η αιμοχρωμάτωση",
+      "Η χολολιθίαση"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η αιμοχρωμάτωση</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η αιμοχρωμάτωση δεν σχετίζεται με την εμφάνιση οξείας παγκρεατίτιδας.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός της αιμοχρωμάτωσης: ο σίδηρος εναποτίθεται προοδευτικά στο πάγκρεας → καταστροφή των νησιδίων → «χάλκινος» διαβήτης· δεν προκαλεί οξεία ενεργοποίηση των ενζύμων.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Οι αιτίες οξείας παγκρεατίτιδας: η χολολιθίαση (Ε, απόφραξη του φύματος με παλινδρόμηση), το οινόπνευμα (Α, άμεση τοξικότητα στα κυψελιδικά κύτταρα), η υπερασβεστιαιμία (Β, πρόωρη ενεργοποίηση του θρυψινογόνου από το ασβέστιο), ορισμένες ιώσεις όπως η παρωτίτιδα (Γ) και ο κοξάκι, η υπερτριγλυκεριδαιμία, φάρμακα και η ERCP.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 778–780 · IAP/APA</p>"
+  },
+  {
+    "id": 1532,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 35 — Χειρουργικές παθήσεις παγκρέατος",
+    "question": "Όλα τα παρακάτω εκτός από ένα χρησιμοποιούνται στην θεραπεία της οξείας παγκρεατίτιδας:",
+    "options": [
+      "Ρινογαστρική αναρρόφηση",
+      "Αντιχολινεργικά",
+      "Μορφίνη",
+      "Υποστήριξη με υγρά και ηλεκτρολύτες",
+      "Ασβέστιο"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div class=\"diverge\" style=\"background:#fffbeb;border:1px solid #f59e0b;border-left:5px solid #f59e0b;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#92400e;font-size:1.0rem;margin-bottom:6px;\">⚖️ ΑΠΟΚΛΙΣΗ ΑΠΟΨΕΩΝ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η κλασική απάντηση είναι η μορφίνη (Γ), λόγω του σπασμού του σφιγκτήρα του Oddi. Οι σύγχρονες ανασκοπήσεις δεν βρίσκουν βλάβη από τα οπιοειδή, ενώ τα αντιχολινεργικά (Β) δεν έχουν θέση στη θεραπεία· με σημερινά κριτήρια, η Β θα ήταν η απάντηση.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Μορφίνη</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Κλασικά, από τα αναφερόμενα, δεν χρησιμοποιείται η μορφίνη στην οξεία παγκρεατίτιδα.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός του κλασικού κανόνα: η μορφίνη προκαλεί σπασμό του σφιγκτήρα του Oddi → θεωρητικά αυξάνει την πίεση στον παγκρεατικό πόρο και επιδεινώνει τη φλεγμονή → γι&#x27; αυτό προτιμούσαν την πεθιδίνη. Η υποστήριξη με υγρά (Δ) είναι η πιο σημαντική θεραπεία (μεγάλη απώλεια στον «τρίτο χώρο»), η ρινογαστρική αναρρόφηση (Α) χρησιμοποιείται σε ειλεό και εμέτους, τα αντιχολινεργικά (Β) χορηγούνταν για να μειώσουν την παγκρεατική έκκριση, και το ασβέστιο (Ε) χορηγείται όταν υπάρχει συμπτωματική υπασβεστιαιμία.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Σήμερα, ο σπασμός του Oddi δεν έχει αποδειχθεί ότι βλάπτει κλινικά, και τα οπιοειδή χρησιμοποιούνται κανονικά για την αναλγησία. Αντίθετα, τα αντιχολινεργικά δεν έχουν όφελος και δεν χρησιμοποιούνται.</p><div class=\"research\" style=\"background:#f5f3ff;border:1px solid #a78bfa;border-left:5px solid #7c3aed;border-radius:12px;padding:10px 14px;margin-top:10px;\"><div style=\"font-weight:800;color:#5b21b6;font-size:0.95rem;margin-bottom:4px;\">🔎 ΕΡΕΥΝΑ ΣΕ ΙΑΤΡΙΚΕΣ ΒΑΣΕΙΣ ΚΑΙ ΒΙΒΛΙΟΘΗΚΕΣ</div><p style=\"margin:0 0 6px 0;line-height:1.5;text-align:justify;font-size:11pt;color:#1e293b;\">Η συστηματική ανασκόπηση Cochrane (2013) για τα οπιοειδή στον πόνο της οξείας παγκρεατίτιδας δεν βρήκε διαφορά στις επιπλοκές ή στη θνητότητα σε σχέση με άλλα αναλγητικά, και θεωρεί τα οπιοειδή κατάλληλη επιλογή. Οι οδηγίες IAP/APA (2013) δεν περιλαμβάνουν τα αντιχολινεργικά στη θεραπεία. Η Γ κρατήθηκε ως η κλασική απάντηση, με τη σημείωση ότι η Β είναι σήμερα υποστηρίξιμη.</p><ul style=\"margin:0;padding-left:18px;font-size:10pt;\"><li><a href=\"https://doi.org/10.1002/14651858.CD009179.pub2\" target=\"_blank\" rel=\"noopener\">Basurto Ona και συν. Opioids for acute pancreatitis pain. Cochrane Database Syst Rev 2013</a></li><li><a href=\"https://doi.org/10.1016/j.pan.2013.07.063\" target=\"_blank\" rel=\"noopener\">IAP/APA evidence-based guidelines for the management of acute pancreatitis. Pancreatology 2013</a></li></ul></div><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 35 · κλασικά συγγράμματα</p>"
+  },
+  {
+    "id": 1533,
+    "chapterId": 30,
+    "chapterTitle": "Κεφ. 33 — Χειρουργικές παθήσεις χοληφόρων",
+    "question": "Κύριο σύμπτωμα της οξείας χολοκυστίτιδας είναι:",
+    "options": [
+      "Ίκτερος",
+      "Πόνος",
+      "Σύγχυση",
+      "Αιμοδυναμική αστάθεια",
+      "Ταχυκαρδία"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Πόνος</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το κύριο σύμπτωμα της οξείας χολοκυστίτιδας είναι ο πόνος στο δεξιό υποχόνδριο.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: ο λίθος ενσφηνώνεται στον κυστικό πόρο → η κύστη διατείνεται και φλεγμαίνει (αρχικά χημικά, από τη λυσολεκιθίνη, μετά μικροβιακά) → σπλαγχνικός πόνος στο επιγάστριο → όταν η φλεγμονή φτάσει στον ορογόνο, σωματικός πόνος στο δεξιό υποχόνδριο, με αντανάκλαση στην ωμοπλάτη, διάρκειας πάνω από 6 ώρες.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο ίκτερος (Α) είναι ασυνήθης· όταν υπάρχει, υποψιαζόμαστε χοληδοχολιθίαση ή σύνδρομο Mirizzi. Η αιμοδυναμική αστάθεια (Δ) δείχνει επιπλοκή (γάγγραινα, διάτρηση, σήψη).</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 33</p>"
+  },
+  {
+    "id": 1534,
+    "chapterId": 28,
+    "chapterTitle": "Κεφ. 32 — Ήπαρ και πυλαία κυκλοφορία",
+    "question": "Το υδατιδικό υγρό της κύστης παράγεται από:",
+    "options": [
+      "Τους σκώληκες",
+      "Την υαλώδη μεμβράνη",
+      "Την αντιδραστική κάψα",
+      "Τα βλαστικά κυστίδια",
+      "Τη βλαστική μεμβράνη"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Τη βλαστική μεμβράνη</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το υδατιδικό υγρό της κύστης του εχινοκόκκου παράγεται από τη βλαστική μεμβράνη.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η κύστη έχει τρία στρώματα: (α) την εσωτερική βλαστική μεμβράνη, ζωντανό στρώμα του παρασίτου, που εκκρίνει το διαυγές υδατιδικό υγρό και σχηματίζει τα βλαστικά κυστίδια με τα πρωτοσκώληκα (υδατιδική άμμος), (β) την υαλώδη (πεταλιώδη) μεμβράνη, άκυτταρο στρώμα που παράγει επίσης η βλαστική (Β), και (γ) την εξωτερική αντιδραστική κάψα (περικύστη, Γ), από τον ινώδη ιστό του ξενιστή.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το υγρό είναι αντιγονικό → η διασπορά του στην περιτοναϊκή κοιλότητα μπορεί να προκαλέσει αναφυλαξία.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 32</p>"
+  },
+  {
+    "id": 1535,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 35 — Χειρουργικές παθήσεις παγκρέατος",
+    "question": "Ποια από τις παρακάτω μετεγχειρητικές επιπλοκές εμφανίζεται συχνότερα μετά από εξωτερική παροχέτευση της ψευδοκύστης του παγκρέατος:",
+    "options": [
+      "Αιμορραγία",
+      "Παγκρεατίτιδα",
+      "Απόστημα",
+      "Συρίγγιο",
+      "Υποτροπή"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Συρίγγιο</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η συχνότερη επιπλοκή της εξωτερικής παροχέτευσης ψευδοκύστης του παγκρέατος είναι το παγκρεατικό συρίγγιο.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η ψευδοκύστη επικοινωνεί συχνά με τον παγκρεατικό πόρο (λόγω ρήξης του πόρου) → η εξωτερική παροχέτευση δημιουργεί δρόμο από τον πόρο προς το δέρμα → το παγκρεατικό υγρό συνεχίζει να εκκρίνεται προς τα έξω → εξωτερικό παγκρεατικό συρίγγιο (σε περίπου 10–20%), ιδιαίτερα όταν υπάρχει στένωση του πόρου περιφερικότερα.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Γι&#x27; αυτό, όταν το τοίχωμα έχει ωριμάσει, προτιμάται η εσωτερική παροχέτευση (στον στόμαχο ή σε έλικα Roux), σήμερα συχνά ενδοσκοπικά. Η υποτροπή (Ε) είναι επίσης συχνή μετά από εξωτερική παροχέτευση.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 35</p>"
+  },
+  {
+    "id": 1536,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 36 — Χειρουργικές παθήσεις ενδοκρινών αδένων",
+    "question": "Η παγκρεατική χολέρα (υδαρείς διάρροιες, υποκαλιαιμία και αχλωρυδρία) πιστεύεται ότι οφείλεται σε όγκο των μη βήτα κυττάρων του παγκρέατος που παράγει μεγάλη ποσότητα ποιας από τις παρακάτω ουσίες:",
+    "options": [
+      "Γλουκαγόνο",
+      "Ινσουλίνη",
+      "Αγγειοδραστικό εντερικό πεπτίδιο",
+      "Γαστρίνη",
+      "Παγκρεατικό πολυπεπτίδιο"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Αγγειοδραστικό εντερικό πεπτίδιο</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η παγκρεατική χολέρα (σύνδρομο Verner–Morrison, WDHA: Watery Diarrhea, Hypokalemia, Achlorhydria) οφείλεται σε όγκο που εκκρίνει αγγειοδραστικό εντερικό πεπτίδιο (VIP, Vasoactive Intestinal Peptide).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: το VIP ενεργοποιεί την αδενυλική κυκλάση στα κύτταρα του εντερικού επιθηλίου → αυξάνεται το κυκλικό AMP → εκκρίνονται χλώριο και νερό στον αυλό (όπως στη χολέρα) → υδαρής διάρροια πάνω από 3 L την ημέρα, που επιμένει στη νηστεία → απώλεια καλίου και διττανθρακικών. Το VIP αναστέλλει επίσης την έκκριση οξέος (αχλωρυδρία) και προκαλεί αγγειοδιαστολή (εξάψεις) και υπεργλυκαιμία.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η γαστρίνη (Δ) δίνει διάρροια με υπερέκκριση οξέος. Θεραπεία: ανάλογα σωματοστατίνης και εκτομή του όγκου.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 36</p>"
+  },
+  {
+    "id": 1537,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 35 — Χειρουργικές παθήσεις παγκρέατος",
+    "question": "Ποιος ο χρόνος ωρίμανσης του τοιχώματος μιας ψευδοκύστης του παγκρέατος που προσφέρεται σε εγχειρητικούς χειρισμούς:",
+    "options": [
+      "1-2 εβδομάδες",
+      "2-4 εβδομάδες",
+      "4-6 εβδομάδες",
+      "6-8 εβδομάδες",
+      "8-10 εβδομάδες"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">4-6 εβδομάδες</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το τοίχωμα της ψευδοκύστης ωριμάζει, ώστε να συγκρατεί ράμματα, σε περίπου 4–6 εβδομάδες.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η συλλογή παγκρεατικού υγρού αρχικά δεν έχει τοίχωμα → γύρω της οι γειτονικοί ιστοί αντιδρούν με φλεγμονή → ο κοκκιωματώδης ιστός οργανώνεται από ινοβλάστες σε ινώδη κάψα → μετά από 4 εβδομάδες (ορισμός της ψευδοκύστης κατά την αναθεωρημένη ταξινόμηση της Atlanta) το τοίχωμα είναι αρκετά παχύ και ινώδες ώστε να γίνει ασφαλής αναστόμωση με τον στόμαχο ή το έντερο.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η πρόωρη επέμβαση, με ανώριμο τοίχωμα, έχει κίνδυνο διαφυγής. Επιπλέον, πολλές ψευδοκύστεις απορροφώνται αυτόματα μέσα σε αυτό το διάστημα.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 35 · Atlanta 2012</p>"
+  },
+  {
+    "id": 1538,
+    "chapterId": 28,
+    "chapterTitle": "Κεφ. 32 — Ήπαρ και πυλαία κυκλοφορία",
+    "question": "Τα παρακάτω ισχύουν για τον κυψελιδικό ή πολύχωρο εχινόκοκκο (σε σύγκριση με τον κοκκιώδη) ΕΚΤΟΣ του ότι:",
+    "options": [
+      "Είναι διαφορετικός στη μορφολογία",
+      "Εμφανίζεται σε διαφορετικές ενδημικές περιοχές",
+      "Είναι ευρύτερα διαδεδομένος",
+      "Έχει κακοηθέστερη κλινική πορεία",
+      "Έχει διαφορετικό διάμεσο ξενιστή"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Είναι ευρύτερα διαδεδομένος</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Δεν ισχύει ότι ο κυψελιδικός εχινόκοκκος είναι ευρύτερα διαδεδομένος· αντίθετα, είναι σπανιότερος από τον κοκκιώδη.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός και οι διαφορές: ο Echinococcus multilocularis έχει ως οριστικό ξενιστή την αλεπού και ως διάμεσο ξενιστή τα τρωκτικά (Ε) και ενδημεί στο βόρειο ημισφαίριο (κεντρική Ευρώπη, Σιβηρία, Κίνα, Αλάσκα, Β). Η μορφή του είναι διαφορετική (Α): δεν σχηματίζει μία κύστη με κάψα, αλλά πολλές μικρές κυψελίδες που διηθούν τον ιστό σαν όγκος → αγγειακή και χοληφόρος διήθηση και απομακρυσμένες «μεταστάσεις» → κακοηθέστερη πορεία (Δ), με θνητότητα πάνω από 90% χωρίς θεραπεία.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο Echinococcus granulosus (κοκκιώδης) είναι παγκοσμίως διαδεδομένος, με διάμεσο ξενιστή τα πρόβατα, και είναι ο τύπος της Ελλάδας και της Μεσογείου.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 32</p>"
+  },
+  {
+    "id": 1539,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 35 — Χειρουργικές παθήσεις παγκρέατος",
+    "question": "Το προεξάρχον κλινικό σύμπτωμα στους ασθενείς με χρόνια παγκρεατίτιδα είναι:",
+    "options": [
+      "Η πλημμελής απορρόφηση",
+      "Η απώλεια βάρους",
+      "Ο ίκτερος",
+      "Το άλγος",
+      "Ο σακχαρώδης διαβήτης"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Το άλγος</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το προεξάρχον σύμπτωμα της χρόνιας παγκρεατίτιδας είναι το άλγος (σε περίπου 80–90%).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: (α) η ίνωση και οι λίθοι στενεύουν τον παγκρεατικό πόρο → αυξάνεται η πίεση στον πόρο και στο παρέγχυμα (σύνδρομο διαμερίσματος του παγκρέατος) και (β) η φλεγμονή διηθεί και βλάπτει τα νεύρα του παγκρέατος (νευροπάθεια, με κεντρική ευαισθητοποίηση) → συνεχής ή υποτροπιάζων επιγαστρικός πόνος που αντανακλά στη ράχη, χειροτερεύει μετά το φαγητό και οδηγεί σε εξάρτηση από αναλγητικά.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η δυσαπορρόφηση (Α, στεατόρροια), η απώλεια βάρους (Β) και ο διαβήτης (Ε) εμφανίζονται αργότερα, όταν καταστραφεί πάνω από το 90% του αδένα.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 35</p>"
+  },
+  {
+    "id": 1540,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 35 — Χειρουργικές παθήσεις παγκρέατος",
+    "question": "Τα παρακάτω αποτελούν πλεονέκτημα της ολικής παγκρεατεκτομής ΕΚΤΟΣ από ένα:",
+    "options": [
+      "Αντιμετώπιση του πολυεστιακού πορογενούς αδενοκαρκίνου",
+      "Αντιμετώπιση της εξάπλωσης του καρκίνου εντός του αδένα",
+      "Επιτέλεση ριζικής λεμφαδενεκτομής",
+      "Παραμονή επιμένοντος σακχαρώδους διαβήτη",
+      "Μη δημιουργία παγκρεατικού συριγγίου"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Παραμονή επιμένοντος σακχαρώδους διαβήτη</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μόνιμος σακχαρώδης διαβήτης δεν είναι πλεονέκτημα της ολικής παγκρεατεκτομής· είναι το κύριο μειονέκτημά της.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: αφαιρούνται όλα τα νησίδια, άρα και τα κύτταρα Β (ινσουλίνη) και Α (γλυκαγόνη) → «εύθραυστος» διαβήτης, με σοβαρές υπογλυκαιμίες, γιατί λείπει η γλυκαγόνη που αντιρροπεί την ινσουλίνη → και ολική εξωκρινής ανεπάρκεια, που χρειάζεται ισόβια ένζυμα.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Τα θεωρητικά πλεονεκτήματα: αφαιρεί όλο τον αδένα σε πολυεστιακό ή ενδοπαγκρεατικά επεκτεινόμενο καρκίνο (Α, Β), επιτρέπει ευρύτερο λεμφαδενικό καθαρισμό (Γ) και, χωρίς παγκρεατικό κολόβωμα, δεν υπάρχει παγκρεατικό συρίγγιο (Ε). Στην πράξη δεν βελτίωσε την επιβίωση σε σχέση με την παγκρεατοδωδεκαδακτυλεκτομή.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 35</p>"
+  },
+  {
+    "id": 1541,
+    "chapterId": 28,
+    "chapterTitle": "Κεφ. 32 — Ήπαρ και πυλαία κυκλοφορία",
+    "question": "Οι παρακάτω πρωτοπαθείς κακοήθεις όγκοι συχνότερα προκαλούν μετάσταση στο ήπαρ, ΕΚΤΟΣ από έναν:",
+    "options": [
+      "Καρκίνος του στομάχου",
+      "Του παγκρέατος",
+      "Του ανωτέρου οισοφάγου",
+      "Του κόλου",
+      "Του ανωτέρου ορθού"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Του ανωτέρου οισοφάγου</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Από τους αναφερόμενους, ο καρκίνος του ανώτερου οισοφάγου προκαλεί σπανιότερα μεταστάσεις στο ήπαρ.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: οι όγκοι που αποχετεύονται μέσω της πυλαίας φλέβας (στόμαχος, πάγκρεας, κόλον, άνω ορθό) στέλνουν τα καρκινικά κύτταρα πρώτα στο ήπαρ, που είναι το πρώτο τριχοειδικό δίκτυο που συναντούν → το ήπαρ είναι η συχνότερη θέση μεταστάσεων τους. Ο ανώτερος οισοφάγος αποχετεύεται στο σύστημα των αζύγων και των θυρεοειδικών φλεβών (συστηματική κυκλοφορία) → τα κύτταρα φτάνουν πρώτα στους πνεύμονες, και η λεμφογενής διασπορά στους τραχηλικούς λεμφαδένες προηγείται.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το κάτω ορθό, αντίθετα, αποχετεύεται και στις έσω λαγόνιες (συστηματική κυκλοφορία) → μεταστάσεις και στους πνεύμονες.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 32</p>"
+  },
+  {
+    "id": 1542,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 35 — Χειρουργικές παθήσεις παγκρέατος",
+    "question": "Ποια είναι η καλύτερη χειρουργική μέθοδος για τη θεραπεία ψευδοκύστης του παγκρέατος:",
+    "options": [
+      "Εξωτερική παροχέτευση",
+      "Εσωτερική παροχέτευση στην γαστρεντερική οδό",
+      "Παγκρεατεκτομή",
+      "Εκτομή της ψευδοκύστης",
+      "Εκτομή της ουράς του παγκρέατος και αναστόμωση του παγκρεατικού πόρου με το έντερο"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Εσωτερική παροχέτευση στην γαστρεντερική οδό</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η καλύτερη χειρουργική θεραπεία της ψευδοκύστης του παγκρέατος είναι η εσωτερική παροχέτευση στη γαστρεντερική οδό (κυστεογαστροστομία, κυστεοδωδεκαδακτυλοστομία ή κυστεονηστιδοστομία κατά Roux).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η ψευδοκύστη δεν έχει επιθήλιο και συχνά επικοινωνεί με τον παγκρεατικό πόρο → αν παροχετευτεί στον στόμαχο ή στο έντερο, το υγρό που συνεχίζει να έρχεται αδειάζει φυσιολογικά στο πεπτικό → η κοιλότητα συμπίπτει και κλείνει, χωρίς συρίγγιο. Η υποτροπή είναι περίπου 5–10%.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η εξωτερική παροχέτευση (Α) δίνει συχνά συρίγγιο και υποτροπή, και προτιμάται μόνο σε επιμολυσμένη ή ανώριμη κύστη. Η εκτομή (Δ, Ε) γίνεται μόνο για κύστεις στην ουρά ή όταν δεν αποκλείεται κυστικό νεόπλασμα. Σήμερα η πρώτη επιλογή είναι η ενδοσκοπική παροχέτευση με υπερηχογραφική καθοδήγηση.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 35</p>"
+  },
+  {
+    "id": 1543,
+    "chapterId": 28,
+    "chapterTitle": "Κεφ. 32 — Ήπαρ και πυλαία κυκλοφορία",
+    "question": "Ποιος από τους καλοήθεις όγκους του ήπατος απαντάται συχνότερα:",
+    "options": [
+      "Το ηπατικό αδένωμα",
+      "Το αιμαγγείωμα",
+      "Η εστιακή οζώδης υπερπλασία",
+      "Οι κύστεις",
+      "Εξίσου όλοι οι παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Το αιμαγγείωμα</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο συχνότερος καλοήθης όγκος του ήπατος είναι το αιμαγγείωμα (σε περίπου 5–20% του πληθυσμού στις νεκροτομές).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: είναι συγγενής αγγειακή δυσπλασία (αμάρτωμα) από ευρείς αγγειακούς χώρους με ενδοθήλιο, που γεμίζουν αργά με αίμα → σπάνια μεγαλώνει και σπάνια προκαλεί συμπτώματα. Στην αξονική με σκιαγραφικό δίνει χαρακτηριστική περιφερική οζώδη ενίσχυση που προχωρά κεντρομόλα.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ακολουθούν η εστιακή οζώδης υπερπλασία (Γ) και το ηπατικό αδένωμα (Α), που σχετίζεται με τα αντισυλληπτικά. Οι απλές κύστεις (Δ) είναι επίσης συχνές, αλλά δεν είναι όγκοι.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 32</p>"
+  },
+  {
+    "id": 1544,
+    "chapterId": 30,
+    "chapterTitle": "Κεφ. 33 — Χειρουργικές παθήσεις χοληφόρων",
+    "question": "Ποιο είναι το συνηθέστερο αίτιο της αιμοχολίας:",
+    "options": [
+      "Η πυλαία υπέρταση",
+      "Οι τραυματισμοί του ήπατος",
+      "Η εχινόκοκκος κύστη",
+      "Ο όγκος του ήπατος",
+      "Όλα τα παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Οι τραυματισμοί του ήπατος</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το συνηθέστερο αίτιο της αιμοχολίας είναι οι τραυματισμοί του ήπατος (σήμερα κυρίως ιατρογενείς).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η βελόνα ή ο καθετήρας (διαδερμική βιοψία, διαδερμική χολαγγειογραφία και παροχέτευση, TIPS, χολοκυστεκτομή) ή το αμβλύ τραύμα τραυματίζουν ταυτόχρονα έναν κλάδο της ηπατικής αρτηρίας και ένα χοληφόρο → σχηματίζεται ψευδοανεύρυσμα που σπάει στα χοληφόρα → αίμα στη χολή → αιμορραγία από το πεπτικό, κολικός και ίκτερος (τριάδα του Quincke), συχνά με καθυστέρηση ημερών ή εβδομάδων.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Οι όγκοι, η εχινόκοκκος κύστη και οι λοιμώξεις (Γ, Δ) είναι σπανιότερες αιτίες.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 32–33</p>"
+  },
+  {
+    "id": 1545,
+    "chapterId": 30,
+    "chapterTitle": "Κεφ. 33 — Χειρουργικές παθήσεις χοληφόρων",
+    "question": "Σε ποια από τις παρακάτω παθήσεις είναι θετικό το σημείο Murphy:",
+    "options": [
+      "Στις παθήσεις του ορθού",
+      "Στις παθήσεις του σπλήνα",
+      "Στις παθήσεις της σκωληκοειδούς απόφυσης",
+      "Στις παθήσεις της χοληδόχου κύστης",
+      "Στις παθήσεις του στομάχου"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Στις παθήσεις της χοληδόχου κύστης</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το σημείο Murphy είναι θετικό στις φλεγμονώδεις παθήσεις της χοληδόχου κύστης (οξεία χολοκυστίτιδα).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: ο εξεταστής πιέζει κάτω από το δεξιό πλευρικό τόξο, στη μεσοκλείδια γραμμή, και ζητά από τον ασθενή να εισπνεύσει βαθιά → το διάφραγμα κατεβαίνει και σπρώχνει το ήπαρ και τη φλεγμαίνουσα χοληδόχο κύστη προς το χέρι του εξεταστή → ο ερεθισμός του περιτοναίου προκαλεί οξύ πόνο → ο ασθενής σταματά απότομα την εισπνοή.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το υπερηχογραφικό σημείο Murphy (πόνος όταν το ηχοβολέα πιέζει πάνω στη χοληδόχο κύστη) είναι ακόμη πιο ειδικό. Στους ηλικιωμένους μπορεί να είναι αρνητικό.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 33</p>"
+  },
+  {
+    "id": 1546,
+    "chapterId": 28,
+    "chapterTitle": "Κεφ. 32 — Ήπαρ και πυλαία κυκλοφορία",
+    "question": "Ποιο σύμπτωμα συνοδεύει τον καρκίνο του ήπατος:",
+    "options": [
+      "Το άλγος",
+      "Η απώλεια βάρους",
+      "Ο ασκίτης",
+      "Ο ίκτερος",
+      "Όλα τα παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Όλα τα παραπάνω</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο καρκίνος του ήπατος μπορεί να συνοδεύεται από όλα τα αναφερόμενα συμπτώματα.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: (α) ο όγκος διατείνει την κάψα του Glisson → πόνος στο δεξιό υποχόνδριο (Α)· (β) ο καρκινικός καταβολισμός και η ανορεξία → απώλεια βάρους (Β)· (γ) η υποκείμενη κίρρωση, η θρόμβωση της πυλαίας από τον όγκο ή η περιτοναϊκή διασπορά → ασκίτης (Γ)· (δ) η καταστροφή του παρεγχύματος ή η πίεση των χοληφόρων → ίκτερος (Δ).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Συχνά όμως ο όγκος είναι ασυμπτωματικός και ανακαλύπτεται στην παρακολούθηση των κιρρωτικών με υπερηχογράφημα κάθε 6 μήνες. Μια αιφνίδια επιδείνωση ενός σταθερού κιρρωτικού πρέπει να θέτει υποψία ηπατοκυτταρικού καρκινώματος.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 32</p>"
+  },
+  {
+    "id": 1547,
+    "chapterId": 28,
+    "chapterTitle": "Κεφ. 32 — Ήπαρ και πυλαία κυκλοφορία",
+    "question": "Σε ασθενή με κιρσορραγία, αλλά σταθερό αιμοδυναμικά:",
+    "options": [
+      "Τοποθετούμε σωλήνα Sengstaken–Blakemore",
+      "Προβαίνουμε σε ενδοσκοπική σκληροθεραπεία ή απολίνωση των κιρσών",
+      "Χορηγούμε πιτρεσίνη",
+      "Προβαίνουμε σε επείγουσα χειρουργική επέμβαση",
+      "Κανένα από τα παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Προβαίνουμε σε ενδοσκοπική σκληροθεραπεία ή απολίνωση των κιρσών</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Σε ασθενή με κιρσορραγία που είναι αιμοδυναμικά σταθερός, προχωρούμε σε ενδοσκοπική απολίνωση (ή σκληροθεραπεία) των κιρσών.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η ενδοσκόπηση (μέσα σε 12 ώρες, κατά τις οδηγίες Baveno VII) επιβεβαιώνει την πηγή και ταυτόχρονα σταματά την αιμορραγία → οι ελαστικοί δακτύλιοι στραγγαλίζουν τον κιρσό → θρόμβωση και ουλοποίηση. Συνδυάζεται με αγγειοδραστικά φάρμακα (τερλιπρεσσίνη, σωματοστατίνη ή οκτρεοτίδη) που μειώνουν τη ροή στην πυλαία, με προφυλακτικά αντιβιοτικά και με συντηρητική μετάγγιση (αιμοσφαιρίνη στόχος 7–8 g/dl).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο σωλήνας Sengstaken–Blakemore (Α) είναι προσωρινό μέτρο στην ανεξέλεγκτη αιμορραγία, και η επείγουσα επέμβαση (Δ) έχει αντικατασταθεί από τη διασφαγιτιδική ενδοηπατική πυλαιοσυστηματική αναστόμωση (TIPS). Η πιτρεσίνη (Γ, βαζοπρεσσίνη) έχει αντικατασταθεί από την τερλιπρεσσίνη, λόγω ισχαιμικών παρενεργειών.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 32 · Baveno VII</p>"
+  },
+  {
+    "id": 1548,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 36 — Χειρουργικές παθήσεις ενδοκρινών αδένων",
+    "question": "Ποιο από τα παρακάτω αποτελεί σπάνιο σύμπτωμα και σημείο σε ασθενείς με ινσουλίνωμα:",
+    "options": [
+      "Απώλεια συνείδησης",
+      "Κοιλιακό άλγος",
+      "Σύγχυση",
+      "Αδυναμία και κόπωση",
+      "Βαθύ κώμα"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Κοιλιακό άλγος</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το κοιλιακό άλγος είναι σπάνιο σύμπτωμα στο ινσουλίνωμα.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: ο όγκος είναι συνήθως μικρός (κάτω από 2 cm) και καλοήθης → δεν πιέζει γειτονικά όργανα → δεν προκαλεί πόνο. Τα συμπτώματα προέρχονται από την υπογλυκαιμία: νευρογλυκοπενικά (σύγχυση, Γ· αδυναμία και κόπωση, Δ· απώλεια συνείδησης, Α· κώμα, Ε) και αδρενεργικά.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Επειδή τα νευροψυχιατρικά συμπτώματα κυριαρχούν, οι ασθενείς συχνά διαγιγνώσκονται αρχικά λανθασμένα με επιληψία ή ψυχιατρική νόσο.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 832–833</p>"
+  },
+  {
+    "id": 1549,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 36 — Χειρουργικές παθήσεις ενδοκρινών αδένων",
+    "question": "Ποιο το ποσοστό μετάστασης των κακοηθών ινσουλινωμάτων:",
+    "options": [
+      "5%",
+      "15%",
+      "25%",
+      "35%",
+      "45%"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">το ΑΠΘ δίνει 10%, που δεν υπάρχει ακριβώς στις επιλογές. Επιλέχθηκε η Β (15%), γιατί τα διεθνή συγγράμματα δίνουν 10–15% κακοήθη ινσουλινώματα.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">15%</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Περίπου 10–15% των ινσουλινωμάτων είναι κακοήθη, με μεταστάσεις (κατά το ΑΠΘ, 10% έχει μεταστάσεις κατά τη διάγνωση).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η κακοήθεια ορίζεται μόνο από την παρουσία μεταστάσεων (στο ήπαρ και στους περιπαγκρεατικούς λεμφαδένες) ή τη διήθηση γειτονικών οργάνων, γιατί η ιστολογική εικόνα δεν τη διακρίνει → οι κακοήθεις είναι συνήθως μεγαλύτεροι (πάνω από 3–4 cm) και με υψηλό δείκτη πολλαπλασιασμού Ki-67.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Από τις επιλογές, το 15% (Β) είναι πλησιέστερο στη συνήθη τιμή των συγγραμμάτων· το 5% (Α) είναι επίσης αποδεκτό όριο σε ορισμένα. Η πενταετής επιβίωση των κακοήθων είναι περίπου 50–60%.</p><div class=\"apth-cit\" style=\"background:#f8fafc;border:1px solid #cbd5e1;border-left:5px solid #64748b;border-radius:12px;padding:10px 14px;margin-top:10px;\"><div style=\"font-weight:800;color:#334155;font-size:0.95rem;margin-bottom:4px;\">📜 ΠΑΡΑΘΕΣΗ ΑΠΟ ΤΟ ΑΠΘ</div><p style=\"margin:0 0 4px 0;line-height:1.45;text-align:justify;font-size:10pt;color:#334155;font-style:italic;\">ΑΠΘ σ. 832: «Περίπου το 75% αυτών είναι καλοήθεις, 10% κακοήθεις με (...) νόσου και μπορεί να σχετίζεται με το σύνδρομο ΜΕΝ-1.»</p></div><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 832 · συγγράμματα</p>"
+  },
+  {
+    "id": 1550,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 35 — Χειρουργικές παθήσεις παγκρέατος",
+    "question": "Ασθενής με καρκίνο της κεφαλής του παγκρέατος συνήθως δεν έχει:",
+    "options": [
+      "Απώλεια βάρους",
+      "Επώδυνο ίκτερο",
+      "Συμπτώματα απόφραξης ανώτερου πεπτικού",
+      "Παγκρεατική στεατόρροια",
+      "Κανένα από τα παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Επώδυνο ίκτερο</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο ασθενής με καρκίνο της κεφαλής του παγκρέατος συνήθως δεν έχει επώδυνο ίκτερο· ο ίκτερος είναι συνήθως ανώδυνος.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: ο όγκος πιέζει προοδευτικά το ενδοπαγκρεατικό τμήμα του χοληδόχου, χωρίς φλεγμονή ή απότομη διάταση → ο ίκτερος εγκαθίσταται σταδιακά, με κνησμό, σκούρα ούρα και ακολικά κόπρανα, χωρίς κολικό. Ο πόνος εμφανίζεται αργά, από διήθηση του κοιλιακού πλέγματος.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η απώλεια βάρους (Α) είναι πολύ συχνή, η απόφραξη του δωδεκαδακτύλου (Γ) εμφανίζεται στο 10–20% στην προχωρημένη νόσο, και η στεατόρροια (Δ) από την απόφραξη του παγκρεατικού πόρου. Η ερώτηση μοιάζει με την ερώτηση 530.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 35</p>"
+  },
+  {
+    "id": 1551,
+    "chapterId": 28,
+    "chapterTitle": "Κεφ. 32 — Ήπαρ και πυλαία κυκλοφορία",
+    "question": "Στην κίρρωση του ήπατος η ταξινόμηση κατά Child–Pugh περιλαμβάνει:",
+    "options": [
+      "Τη χολερυθρίνη ορού",
+      "Το ασβέστιο ορού",
+      "Τον αριθμό των λευκών αιμοσφαιρίων",
+      "Όλα τα παραπάνω",
+      "Κανένα από τα παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Τη χολερυθρίνη ορού</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η ταξινόμηση Child–Pugh περιλαμβάνει τη χολερυθρίνη του ορού.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Τα πέντε στοιχεία και ο μηχανισμός τους: χολερυθρίνη (ικανότητα σύζευξης και απέκκρισης), λευκωματίνη (συνθετική λειτουργία), χρόνος προθρομβίνης ή INR (σύνθεση παραγόντων πήξης), ασκίτης και ηπατική εγκεφαλοπάθεια (πυλαία υπέρταση και αποτοξίνωση της αμμωνίας). Κάθε στοιχείο παίρνει 1–3 βαθμούς → τάξη Α (5–6), Β (7–9), Γ (10–15), που προβλέπει την επιβίωση και τον κίνδυνο μιας επέμβασης.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το ασβέστιο και τα λευκά αιμοσφαίρια (Β, Γ) δεν περιλαμβάνονται. Η αρχική ταξινόμηση Child–Turcotte είχε τη θρεπτική κατάσταση αντί για τον χρόνο προθρομβίνης.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 32</p>"
+  },
+  {
+    "id": 1552,
+    "chapterId": 28,
+    "chapterTitle": "Κεφ. 32 — Ήπαρ και πυλαία κυκλοφορία",
+    "question": "Ποιο από τα παρακάτω ισχύει για τη θρόμβωση της πυλαίας φλέβας:",
+    "options": [
+      "Συμβαίνει σε ασθενείς με θρομβοφιλία",
+      "Μπορεί να συμβεί μετά από βαριά οξεία σκωληκοειδίτιδα",
+      "Προκαλεί σπληνομεγαλία",
+      "Προκαλεί έμφρακτα λεπτού εντέρου",
+      "Όλα τα παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Όλα τα παραπάνω</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Όλα τα αναφερόμενα ισχύουν για τη θρόμβωση της πυλαίας φλέβας.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός (τριάδα Virchow): η θρομβοφιλία (Α, μεταλλάξεις JAK2 στα μυελοϋπερπλαστικά νοσήματα, παράγοντας V Leiden), η τοπική φλεγμονή στην κοιλιά (Β, πυλαιοφλεβίτιδα μετά από σκωληκοειδίτιδα, εκκολπωματίτιδα ή παγκρεατίτιδα), η κίρρωση με αργή ροή και οι όγκοι προκαλούν θρόμβο → (α) απόφραξη της πυλαίας → προηπατική πυλαία υπέρταση με σπληνομεγαλία (Γ) και κιρσούς· (β) αν ο θρόμβος επεκταθεί στην άνω μεσεντέριο φλέβα → φλεβική ισχαιμία και έμφρακτα του λεπτού εντέρου (Δ).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Στα παιδιά, συχνή αιτία είναι η ομφαλίτιδα ή ο καθετηριασμός της ομφαλικής φλέβας στη νεογνική ηλικία· η ηπατική λειτουργία παραμένει φυσιολογική.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 32</p>"
+  },
+  {
+    "id": 1553,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 35 — Χειρουργικές παθήσεις παγκρέατος",
+    "question": "Ποιο από τα παρακάτω ισχύει για τον καρκίνο του παγκρέατος:",
+    "options": [
+      "Συχνότερα αναπτύσσεται μετά την 5η δεκαετία",
+      "Είναι συχνότερο στους άνδρες",
+      "Σχετίζεται με το κάπνισμα",
+      "Όλα τα παραπάνω",
+      "Κανένα από τα παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Όλα τα παραπάνω</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Όλα τα αναφερόμενα ισχύουν για τον καρκίνο του παγκρέατος.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η καρκινογένεση περνά από πρόδρομες αλλοιώσεις (PanIN, Pancreatic Intraepithelial Neoplasia) με διαδοχικές μεταλλάξεις (KRAS, CDKN2A, TP53, SMAD4) → χρειάζονται δεκαετίες → η νόσος εμφανίζεται κυρίως μετά τα 60 (Α). Είναι ελαφρά συχνότερος στους άνδρες (Β). Το κάπνισμα (Γ) είναι ο σημαντικότερος περιβαλλοντικός παράγοντας κινδύνου, μέσω των νιτροζαμινών, και διπλασιάζει τον κίνδυνο.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Άλλοι παράγοντες: η χρόνια παγκρεατίτιδα, ο σακχαρώδης διαβήτης, η παχυσαρκία, το οικογενειακό ιστορικό και οι μεταλλάξεις BRCA2.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 35</p>"
+  },
+  {
+    "id": 1554,
+    "chapterId": 30,
+    "chapterTitle": "Κεφ. 33 — Χειρουργικές παθήσεις χοληφόρων",
+    "question": "Ποια είναι τα συνήθη αίτια αποφρακτικού ικτέρου:",
+    "options": [
+      "Αιμοχολία",
+      "Καρκίνος κεφαλής παγκρέατος",
+      "Λιθίαση χοληδόχου πόρου",
+      "Καρκίνος χοληδόχου πόρου",
+      "Τα Β, Γ και Δ"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Τα Β, Γ και Δ</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Συνήθη αίτια αποφρακτικού ικτέρου είναι ο καρκίνος της κεφαλής του παγκρέατος, η λιθίαση του χοληδόχου πόρου και ο καρκίνος του χοληδόχου πόρου.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: κάθε απόφραξη της ροής της χολής μετά το ηπατοκύτταρο → η συζευγμένη χολερυθρίνη που έχει ήδη σχηματιστεί παλινδρομεί στο αίμα → ίκτερος με σκούρα ούρα (η συζευγμένη είναι υδατοδιαλυτή) και ακολικά κόπρανα, και κνησμός από τα χολικά άλατα. Η λιθίαση δίνει συνήθως διαλείποντα, επώδυνο ίκτερο, ενώ οι όγκοι προοδευτικό, ανώδυνο.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η αιμοχολία (Α) μπορεί να προκαλέσει ίκτερο από θρόμβους στα χοληφόρα, αλλά είναι σπάνια.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 33</p>"
+  },
+  {
+    "id": 1555,
+    "chapterId": 30,
+    "chapterTitle": "Κεφ. 33 — Χειρουργικές παθήσεις χοληφόρων",
+    "question": "Σε οξεία διαπυητική χολαγγειίτιδα απαντούν όλα τα παρακάτω εκτός από ένα:",
+    "options": [
+      "Ίκτερος",
+      "Πυρετός και ρίγη",
+      "Shock",
+      "Αιμορραγική διάθεση",
+      "Διανοητική σύγχυση"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Αιμορραγική διάθεση</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η αιμορραγική διάθεση δεν είναι στοιχείο της οξείας διαπυητικής χολαγγειίτιδας.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός της κλινικής εικόνας: απόφραξη του χοληδόχου με επιμολυσμένη χολή → η αυξημένη πίεση στα χοληφόρα σπρώχνει τα μικρόβια και τις ενδοτοξίνες στο αίμα → πυρετός με ρίγη (Β) και ίκτερος (Α), με πόνο → τριάδα Charcot. Στη βαριά μορφή, η σήψη → υπόταση και shock (Γ) και διανοητική σύγχυση (Ε) → πεντάδα Reynolds, που απαιτεί επείγουσα αποσυμπίεση των χοληφόρων με ERCP.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η ερώτηση μοιάζει με την ερώτηση 527.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 33</p>"
+  },
+  {
+    "id": 1556,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 35 — Χειρουργικές παθήσεις παγκρέατος",
+    "question": "Οι ψευδοκύστεις του παγκρέατος παρατηρούνται συχνότερα:",
+    "options": [
+      "Σε όγκους παγκρέατος",
+      "Σε νεογνά",
+      "Μετά από ρήξη παγκρέατος",
+      "Μετά από οξεία παγκρεατίτιδα",
+      "Μετά από στένωση του σφιγκτήρα του Oddi"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Μετά από οξεία παγκρεατίτιδα</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Οι ψευδοκύστεις του παγκρέατος εμφανίζονται συχνότερα μετά από οξεία παγκρεατίτιδα (και σε έδαφος χρόνιας παγκρεατίτιδας).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η φλεγμονή προκαλεί ρήξη ενός κλάδου του παγκρεατικού πόρου → το παγκρεατικό υγρό διαφεύγει γύρω από το πάγκρεας → οξεία συλλογή παγκρεατικού υγρού → αν δεν απορροφηθεί, οι γειτονικοί ιστοί σχηματίζουν γύρω της ινώδες τοίχωμα χωρίς επιθήλιο → μετά από 4 εβδομάδες ονομάζεται ψευδοκύστη.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο τραυματισμός του παγκρέατος (Γ) είναι επίσης αιτία, ιδίως στα παιδιά, αλλά σπανιότερη. Οι όγκοι (Α) δίνουν κυστικά νεοπλάσματα, που πρέπει να διαφοροδιαγνωστούν, γιατί έχουν επιθήλιο και δυνητική κακοήθεια.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 35</p>"
+  },
+  {
+    "id": 1557,
+    "chapterId": 28,
+    "chapterTitle": "Κεφ. 32 — Ήπαρ και πυλαία κυκλοφορία",
+    "question": "Ποιο είναι το συνηθέστερο αίτιο αιμορραγίας από το ανώτερο πεπτικό σε ασθενή με κίρρωση του ήπατος;",
+    "options": [
+      "Η αιμορραγία κιρσών του οισοφάγου",
+      "Η οξεία διαβρωτική γαστρίτιδα",
+      "Η αιμορραγία έλκους δωδεκαδακτύλου",
+      "Το σύνδρομο Mallory-Weiss",
+      "Το έλκος του στομάχου"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η αιμορραγία κιρσών του οισοφάγου</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η συνηθέστερη αιτία αιμορραγίας από το ανώτερο πεπτικό σε ασθενή με κίρρωση είναι η αιμορραγία από κιρσούς του οισοφάγου (περίπου 60–70%).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η κίρρωση αυξάνει την αντίσταση στη ροή μέσα στο ήπαρ → πυλαία υπέρταση (κλίση πίεσης πάνω από 10 mmHg) → ανοίγουν οι πυλαιοσυστηματικές παράπλευρες → κιρσοί στον κάτω οισοφάγο → ρήξη όταν η πίεση ξεπεράσει τα 12 mmHg και το τοίχωμα λεπτύνει.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το πεπτικό έλκος (Γ, Ε) και η πυλαία υπερτασική γαστροπάθεια είναι οι επόμενες αιτίες. Γι&#x27; αυτό σε κάθε κιρρωτικό με αιμορραγία χορηγούνται αμέσως αγγειοδραστικά φάρμακα και αντιβιοτικά, πριν από την ενδοσκόπηση.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 32 · Baveno VII</p>"
+  },
+  {
+    "id": 1558,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 35 — Χειρουργικές παθήσεις παγκρέατος",
+    "question": "Σε άρρωστο 60 ετών με ιστορικό ικτέρου από δύο εβδομάδες, χωρίς ιστορικό πόνου στην κοιλιά και με διάταση της χοληδόχου κύστης εμφανή στους υπερήχους, ποια από τις παρακάτω διαγνώσεις είναι η πιο πιθανή:",
+    "options": [
+      "Απόφραξη του χοληδόχου πόρου από λίθο",
+      "Απόφραξη του χοληδόχου πόρου από παγκρεατίτιδα",
+      "Απόφραξη του χοληδόχου πόρου από καρκίνωμα της κεφαλής του παγκρέατος",
+      "Οξεία χολοκυστίτιδα",
+      "Αλκοολική παγκρεατίτιδα"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Απόφραξη του χοληδόχου πόρου από καρκίνωμα της κεφαλής του παγκρέατος</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η πιο πιθανή διάγνωση είναι απόφραξη του χοληδόχου από καρκίνωμα της κεφαλής του παγκρέατος.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός (νόμος του Courvoisier): ανώδυνος ίκτερος με διατεταμένη χοληδόχο κύστη δεν οφείλεται συνήθως σε λίθο, γιατί η κύστη στη χρόνια λιθίαση είναι ινωμένη και ρικνή και δεν διατείνεται → η διάταση δείχνει απόφραξη κάτω από την εκβολή του κυστικού πόρου, που εγκαταστάθηκε προοδευτικά, σε κύστη με φυσιολογικό τοίχωμα → τυπικά καρκίνος της κεφαλής του παγκρέατος ή περιληκυθικός όγκος.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο λίθος (Α) δίνει συνήθως κολικό και διαλείποντα ίκτερο, και η παγκρεατίτιδα (Β, Ε) έντονο πόνο. Το επόμενο βήμα είναι η αξονική τομογραφία παγκρέατος.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 35</p>"
+  },
+  {
+    "id": 1559,
+    "chapterId": 30,
+    "chapterTitle": "Κεφ. 33 — Χειρουργικές παθήσεις χοληφόρων",
+    "question": "Το καρκίνωμα της χοληδόχου κύστης:",
+    "options": [
+      "Σχεδόν πάντα εκδηλώνεται με ίκτερο",
+      "Σχετίζεται με τη χολολιθίαση",
+      "Έχει 5ετή επιβίωση 40-45%",
+      "Ανταποκρίνεται καλά στη χημειοθεραπεία",
+      "Κανένα από τα παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Σχετίζεται με τη χολολιθίαση</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το καρκίνωμα της χοληδόχου κύστης σχετίζεται με τη χολολιθίαση (σε περίπου 70–90%).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: ο λίθος ερεθίζει χρόνια τον βλεννογόνο → χρόνια φλεγμονή με επαναλαμβανόμενη βλάβη και αναγέννηση → μεταπλασία και δυσπλασία → καρκίνος. Ο κίνδυνος αυξάνεται με το μέγεθος των λίθων (πάνω από 3 cm) και την «πορσελάνινη» (ασβεστοποιημένη) χοληδόχο κύστη.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Δεν εκδηλώνεται σχεδόν πάντα με ίκτερο (Α)· ο ίκτερος σημαίνει διήθηση του χοληδόχου και προχωρημένη νόσο. Η πενταετής επιβίωση είναι συνολικά κάτω από 10–20% (Γ λάθος) και η απάντηση στη χημειοθεραπεία φτωχή (Δ λάθος).</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 33</p>"
+  },
+  {
+    "id": 1560,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 36 — Χειρουργικές παθήσεις ενδοκρινών αδένων",
+    "question": "Ποιο είναι λάθος στο Zollinger–Ellison:",
+    "options": [
+      "Υπάρχει γαστρική υπερέκκριση",
+      "Εκδηλώνεται με έλκος",
+      "Τα επίπεδα γαστρίνης του αίματος είναι χαμηλά",
+      "Οφείλεται σε όγκο των μη Β κυττάρων του παγκρέατος",
+      "Το Α και Δ"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Τα επίπεδα γαστρίνης του αίματος είναι χαμηλά</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Λάθος είναι ότι στο Zollinger–Ellison τα επίπεδα της γαστρίνης του αίματος είναι χαμηλά· είναι πολύ υψηλά.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: το γαστρίνωμα, όγκος των μη Β νησιδιακών κυττάρων (Δ) ή του δωδεκαδακτύλου, εκκρίνει γαστρίνη αυτόνομα → γαστρίνη νηστείας συνήθως πάνω από 1.000 pg/ml → συνεχής διέγερση των τοιχωματικών κυττάρων → γαστρική υπερέκκριση (Α) → πολλαπλά, υποτροπιάζοντα έλκη (Β) και διάρροια.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Στη φυσιολογική ρύθμιση, το οξύ αναστέλλει τη γαστρίνη· εδώ ο όγκος δεν υπακούει στη ρύθμιση, οπότε συνυπάρχουν υψηλή γαστρίνη και χαμηλό γαστρικό pH, ο χαρακτηριστικός συνδυασμός του γαστρινώματος.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 834</p>"
+  },
+  {
+    "id": 1561,
+    "chapterId": 31,
+    "chapterTitle": "Κεφ. 34 — Χειρουργικές παθήσεις σπληνός",
+    "question": "Η πιο συχνή κακοήθης νόσος του σπλήνα είναι:",
+    "options": [
+      "Η νόσος του Hodgkin",
+      "Το μη Hodgkin λέμφωμα",
+      "Το αιμαγγειοσάρκωμα",
+      "Το αδενοκαρκίνωμα",
+      "Κανένα από τα παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Το μη Hodgkin λέμφωμα</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η πιο συχνή κακοήθης νόσος του σπλήνα είναι το λέμφωμα, κυρίως το μη Hodgkin.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: ο σπλήνας είναι το μεγαλύτερο λεμφικό όργανο (λευκός πολφός) → τα λεμφώματα τον διηθούν συχνά στο πλαίσιο γενικευμένης νόσου → σπληνομεγαλία, υπερσπληνισμός. Τα πρωτοπαθή λεμφώματα του σπλήνα (π.χ. λέμφωμα της οριακής ζώνης) είναι σπάνια, και τότε η σπληνεκτομή είναι διαγνωστική και θεραπευτική.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η νόσος του Hodgkin (Α) προσβάλλει επίσης τον σπλήνα, αλλά σπανιότερα. Το αιμαγγειοσάρκωμα (Γ) είναι ο συχνότερος πρωτοπαθής μη λεμφικός κακοήθης όγκος του σπλήνα, αλλά πολύ σπάνιος.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 34</p>"
+  },
+  {
+    "id": 1562,
+    "chapterId": 30,
+    "chapterTitle": "Κεφ. 33 — Χειρουργικές παθήσεις χοληφόρων",
+    "question": "Αέρας στα χοληφόρα στην απλή ακτινογραφία φαίνεται στα παρακάτω εκτός από:",
+    "options": [
+      "Χολαγγειίτιδα από αεριογόνους οργανισμούς",
+      "Ειλεός από χολόλιθο",
+      "Διάτρηση έλκους δωδεκαδακτύλου",
+      "Χοληδοχοδωδεκαδακτυλοστομία",
+      "Ηπατικό απόστημα"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Ηπατικό απόστημα</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το ηπατικό απόστημα δεν δίνει αέρα στα χοληφόρα· όταν το απόστημα έχει αέρα (από αεριογόνα μικρόβια), αυτός βρίσκεται μέσα στην κοιλότητά του.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός της πνευμοχολίας στις άλλες καταστάσεις: αέρας μπαίνει στα χοληφόρα όταν παρακάμπτεται ο σφιγκτήρας του Oddi ή όταν παράγεται μέσα σε αυτά → χολοδιγεστικό συρίγγιο από λίθο (Β, ειλεός από χολόλιθο), χειρουργική χοληδοχοδωδεκαδακτυλοστομία (Δ), διάτρηση (διάβρωση) ενός οπίσθιου δωδεκαδακτυλικού έλκους στον χοληδόχο (Γ, χοληδοχοδωδεκαδακτυλικό συρίγγιο), ή χολαγγειίτιδα από αεριογόνα μικρόβια (Α).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο αέρας στα χοληφόρα φαίνεται στην απλή ακτινογραφία σαν διακλαδιζόμενες διαφάνειες κεντρικά στο ήπαρ, ενώ ο αέρας στην πυλαία είναι περιφερικός, κάτω από την κάψα.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 32–33</p>"
+  },
+  {
+    "id": 1563,
+    "chapterId": 31,
+    "chapterTitle": "Κεφ. 34 — Χειρουργικές παθήσεις σπληνός",
+    "question": "Σημειώστε την λάθος απάντηση. Μετά από σπληνεκτομή παρατηρείται:",
+    "options": [
+      "Ερυθροκυττάρωση",
+      "Θρομβοπενία",
+      "Θρομβοκυττάρωση",
+      "Καμία μεταβολή στα έμμορφα στοιχεία του αίματος",
+      "Το Α και Γ"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Θρομβοπενία</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Λάθος είναι ότι μετά από σπληνεκτομή παρατηρείται θρομβοπενία· αντίθετα, εμφανίζεται θρομβοκυττάρωση.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: ο σπλήνας φυσιολογικά κρατά περίπου το ένα τρίτο των αιμοπεταλίων και απομακρύνει τα γηρασμένα ερυθρά και αιμοπετάλια → μετά την αφαίρεσή του, τα αιμοπετάλια μένουν στην κυκλοφορία → θρομβοκυττάρωση (Γ) που κορυφώνεται 1–2 εβδομάδες μετά, μερικές φορές πάνω από 1.000.000/mm3 (κίνδυνος θρόμβωσης, π.χ. της πυλαίας). Επίσης μένουν στο αίμα παθολογικά ερυθρά (σωμάτια Howell–Jolly) και μπορεί να εμφανιστεί λευκοκυττάρωση και ήπια ερυθροκυττάρωση (Α).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η απάντηση Δ είναι επίσης λάθος, αλλά η κλασική απάντηση της ερώτησης είναι η θρομβοπενία, γιατί περιγράφει το αντίθετο από αυτό που συμβαίνει.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 34</p>"
+  },
+  {
+    "id": 1564,
+    "chapterId": 30,
+    "chapterTitle": "Κεφ. 33 — Χειρουργικές παθήσεις χοληφόρων",
+    "question": "Στην οξεία χολοκυστίτιδα υπάρχουν όλα τα παρακάτω εκτός από:",
+    "options": [
+      "Ηπατικό κολικό",
+      "Πυρετό",
+      "Αιμοχολία",
+      "Σημείο Murphy",
+      "Λευκοκυττάρωση"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Αιμοχολία</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η αιμοχολία δεν είναι εκδήλωση της οξείας χολοκυστίτιδας.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός της χολοκυστίτιδας: ενσφήνωση λίθου στον κυστικό πόρο → φλεγμονή της κύστης → κολικός που επιμένει (Α), πυρετός (Β), σημείο Murphy (Δ) και λευκοκυττάρωση (Ε).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η αιμοχολία είναι αιμορραγία μέσα στα χοληφόρα, συνήθως από τραύμα του ήπατος ή ιατρογενή βλάβη της ηπατικής αρτηρίας· σπάνια μπορεί να εμφανιστεί σε βαριά διαβρωτική χολοκυστίτιδα, αλλά δεν είναι στοιχείο της τυπικής εικόνας.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 33</p>"
+  },
+  {
+    "id": 1565,
+    "chapterId": 30,
+    "chapterTitle": "Κεφ. 33 — Χειρουργικές παθήσεις χοληφόρων",
+    "question": "Στην πεντάδα του Reynolds ανήκουν όλα τα παρακάτω εκτός από:",
+    "options": [
+      "Πόνο",
+      "Διαλείποντα αποφρακτικό ίκτερο",
+      "Πυρετό",
+      "Μέλαινα κένωση",
+      "Υπόταση"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Μέλαινα κένωση</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η μέλαινα κένωση δεν ανήκει στην πεντάδα του Reynolds.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός της πεντάδας: η απόφραξη του χοληδόχου (πόνος, Α· ίκτερος, Β) με επιμόλυνση της χολής → βακτηριαιμία (πυρετός, Γ) → σήψη με αγγειοδιαστολή και διαρροή των τριχοειδών → υπόταση (Ε) και διαταραχή της συνείδησης. Τα τρία πρώτα αποτελούν την τριάδα του Charcot.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η πεντάδα σημαίνει οξεία αποφρακτική πυώδη χολαγγειίτιδα με υψηλή θνητότητα, που χρειάζεται άμεση αποσυμπίεση των χοληφόρων (ERCP με σφιγκτηροτομή ή τοποθέτηση ενδοπρόθεσης).</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 33</p>"
+  },
+  {
+    "id": 1566,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 35 — Χειρουργικές παθήσεις παγκρέατος",
+    "question": "Η ινσουλίνη εκκρίνεται από:",
+    "options": [
+      "Τα Α2 κύτταρα του παγκρέατος",
+      "Τα Β κύτταρα του παγκρέατος",
+      "Τα D κύτταρα του παγκρέατος",
+      "Τα D1 κύτταρα του παγκρέατος",
+      "Από τα Α2 και Β κύτταρα του παγκρέατος"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Τα Β κύτταρα του παγκρέατος</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η ινσουλίνη εκκρίνεται από τα κύτταρα Β (β) των νησιδίων του Langerhans.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός της έκκρισης: η γλυκόζη μπαίνει στο κύτταρο Β μέσω του μεταφορέα GLUT2 → ο μεταβολισμός της αυξάνει το ATP → κλείνουν οι δίαυλοι καλίου που ευαισθητοποιούνται από το ATP → εκπόλωση της μεμβράνης → ανοίγουν οι δίαυλοι ασβεστίου → το ασβέστιο προκαλεί εξωκυττάρωση των κοκκίων ινσουλίνης. Τα κύτταρα Β είναι περίπου το 60–80% των νησιδιακών κυττάρων.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Τα κύτταρα Α (Α2) εκκρίνουν γλυκαγόνη, τα D σωματοστατίνη, και τα PP (F) το παγκρεατικό πολυπεπτίδιο. Τα D1 (Δ) έχουν συσχετιστεί με το VIP.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 35–36</p>"
+  },
+  {
+    "id": 1567,
+    "chapterId": 30,
+    "chapterTitle": "Κεφ. 33 — Χειρουργικές παθήσεις χοληφόρων",
+    "question": "Η νόσος Gilbert υποδηλώνει:",
+    "options": [
+      "Βλάβη στη μεταφορά της χολερυθρίνης",
+      "Βλάβη στην παραγωγή της χολερυθρίνης",
+      "Βλάβη στην απέκκριση της χολερυθρίνης",
+      "Βλάβη στη σύζευξη της χολερυθρίνης",
+      "Κανένα από τα παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Βλάβη στη σύζευξη της χολερυθρίνης</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η νόσος του Gilbert οφείλεται σε μειωμένη σύζευξη της χολερυθρίνης.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: γενετικός πολυμορφισμός του υποκινητή του γονιδίου UGT1A1 → μειωμένη δραστηριότητα (περίπου 30%) του ενζύμου UDP-γλυκουρονυλτρανσφεράση → η έμμεση (ασύζευκτη) χολερυθρίνη δεν συνδέεται αρκετά γρήγορα με το γλυκουρονικό οξύ → ήπια αύξηση της έμμεσης χολερυθρίνης (συνήθως κάτω από 3–4 mg/dl), που χειροτερεύει με τη νηστεία, το stress και τις λοιμώξεις.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Είναι καλοήθης και αφορά 5–10% του πληθυσμού. Στο σύνδρομο Crigler–Najjar η ανεπάρκεια του ίδιου ενζύμου είναι πλήρης ή σοβαρή, ενώ τα σύνδρομα Dubin–Johnson και Rotor αφορούν την απέκκριση (Γ).</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 33</p>"
+  },
+  {
+    "id": 1568,
+    "chapterId": 28,
+    "chapterTitle": "Κεφ. 32 — Ήπαρ και πυλαία κυκλοφορία",
+    "question": "Ασθενής ο οποίος στη δουλειά του ταξιδεύει σε ολόκληρο τον κόσμο προσέρχεται αιτιώμενος άλγος στο δεξιό άνω τεταρτημόριο της κοιλίας. Με την εξέταση βρίσκεται ηπατομεγαλία και θετικό test Casoni. Η πιο πιθανή διάγνωση είναι:",
+    "options": [
+      "Ηπατοκυτταρικό καρκίνωμα",
+      "Αμοιβαδικό απόστημα",
+      "Εχινόκοκκος κύστη",
+      "Κύστη χοληδόχου πόρου",
+      "Απόστημα ήπατος από μύκητες (Candida albicans)"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Εχινόκοκκος κύστη</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η πιο πιθανή διάγνωση είναι η εχινόκοκκος (υδατίδα) κύστη του ήπατος.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: ο άνθρωπος, ως τυχαίος διάμεσος ξενιστής, καταπίνει αυγά του Echinococcus granulosus από τα κόπρανα του σκύλου → η εξάκανθη μόρφη περνά από το έντερο στην πυλαία → παγιδεύεται κυρίως στο ήπαρ (περίπου 70%) → αναπτύσσεται αργά σε κύστη → ηπατομεγαλία και πόνος από τη διάταση της κάψας. Το test Casoni (ενδοδερμική έγχυση υδατιδικού υγρού) δείχνει ευαισθητοποίηση στο αντιγόνο.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το test Casoni είναι σήμερα εγκαταλελειμμένο (ψευδώς θετικά), και η διάγνωση γίνεται με υπερηχογράφημα (ταξινόμηση WHO, World Health Organization) και ορολογικές εξετάσεις. Το αμοιβαδικό απόστημα (Β) δίνει πυρετό και επώδυνη ηπατομεγαλία.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 32</p>"
+  },
+  {
+    "id": 1569,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 35 — Χειρουργικές παθήσεις παγκρέατος",
+    "question": "Ποια είναι η θεραπεία εκλογής του παγκρεατικού αποστήματος:",
+    "options": [
+      "Αντιβίωση",
+      "Εξωτερική παροχέτευση",
+      "Αναστόμωση με τη νήστιδα",
+      "Αναστόμωση με το στόμαχο",
+      "Καμία από τις παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Εξωτερική παροχέτευση</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η θεραπεία εκλογής του παγκρεατικού αποστήματος (μολυσμένης συλλογής) είναι η παροχέτευση, κλασικά εξωτερική.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: το απόστημα είναι περιχαρακωμένη συλλογή πύου χωρίς αιμάτωση στο εσωτερικό της → τα αντιβιοτικά (Α) δεν διεισδύουν επαρκώς → απαιτείται απομάκρυνση του πύου. Σήμερα, κατά τις οδηγίες IAP/APA, εφαρμόζεται η προσέγγιση «κατά βήματα»: πρώτα διαδερμική ή ενδοσκοπική παροχέτευση και, αν δεν επαρκεί, ελάχιστα επεμβατική νεκρεκτομή.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η εσωτερική αναστόμωση με τη νήστιδα ή τον στόμαχο (Γ, Δ) αφορά τις ώριμες, μη μολυσμένες ψευδοκύστεις (η ενδοσκοπική παροχέτευση στον στόμαχο χρησιμοποιείται όμως σήμερα και στις μολυσμένες περιχαρακωμένες νεκρώσεις).</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 35 · IAP/APA</p>"
+  },
+  {
+    "id": 1570,
+    "chapterId": 30,
+    "chapterTitle": "Κεφ. 33 — Χειρουργικές παθήσεις χοληφόρων",
+    "question": "Ένα χολοεντερικό συρίγγιο, πολύ συχνά, συνδέει τη χοληδόχο κύστη με:",
+    "options": [
+      "Το δωδεκαδάκτυλο",
+      "Τον ειλεό",
+      "Τη νήστιδα",
+      "Το στόμαχο",
+      "Το εγκάρσιο"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Το δωδεκαδάκτυλο</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το χολοεντερικό συρίγγιο συνδέει συνήθως τη χοληδόχο κύστη με το δωδεκαδάκτυλο (περίπου 70–80%).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: το δωδεκαδάκτυλο βρίσκεται ακριβώς δίπλα στον αυχένα της χοληδόχου κύστης → τα επαναλαμβανόμενα επεισόδια χολοκυστίτιδας κολλούν τα δύο όργανα → ένας μεγάλος λίθος πιέζει και νεκρώνει το κοινό τοίχωμα → δημιουργείται χολοκυστοδωδεκαδακτυλικό συρίγγιο, από το οποίο μπορεί να περάσει ο λίθος (χολολιθιασικός ειλεός).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ακολουθεί το χολοκυστοκολικό συρίγγιο με το εγκάρσιο κόλον (Ε) και, σπανιότερα, με τον στόμαχο (Δ).</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 33</p>"
+  },
+  {
+    "id": 1571,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 35 — Χειρουργικές παθήσεις παγκρέατος",
+    "question": "Ποιο είναι το συχνότερο εύρημα στην ψευδοκύστη του παγκρέατος:",
+    "options": [
+      "Το επιγαστρικό άλγος",
+      "Ο ίκτερος",
+      "Η δυσκοιλιότητα",
+      "Η επιγαστρική μάζα",
+      "Ο πυρετός"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Το επιγαστρικό άλγος</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το συχνότερο εύρημα στην ψευδοκύστη του παγκρέατος είναι το επιγαστρικό άλγος.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η κύστη διατείνεται από το υγρό που συνεχίζει να έρχεται από τον πόρο → πιέζει τους γύρω ιστούς και τα νευρικά πλέγματα → συνεχής πόνος στο επιγάστριο και τη ράχη, συχνά με επίμονη υπεραμυλασαιμία μετά από ένα επεισόδιο παγκρεατίτιδας. Η πίεση στον στόμαχο προκαλεί πρόωρο κορεσμό και εμέτους.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η ψηλαφητή επιγαστρική μάζα (Δ) υπάρχει μόνο σε μεγάλες κύστεις. Ο ίκτερος (Β) εμφανίζεται όταν η κύστη πιέσει τον χοληδόχο, και ο πυρετός (Ε) δείχνει επιμόλυνση.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 35</p>"
+  },
+  {
+    "id": 1572,
+    "chapterId": 28,
+    "chapterTitle": "Κεφ. 32 — Ήπαρ και πυλαία κυκλοφορία",
+    "question": "Πού εντοπίζεται πιο συχνά το αμοιβαδικό απόστημα:",
+    "options": [
+      "Στον πνεύμονα",
+      "Στον εγκέφαλο",
+      "Στον σπλήνα",
+      "Στο ήπαρ",
+      "Στην περιτοναϊκή κοιλότητα"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Στο ήπαρ</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το αμοιβαδικό απόστημα εντοπίζεται συχνότερα στο ήπαρ (κυρίως στον δεξιό λοβό).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η Entamoeba histolytica διαβρώνει τον βλεννογόνο του κόλου (αμοιβαδική κολίτιδα) → οι τροφοζωίτες μπαίνουν στις φλέβες του εντέρου → μεταφέρονται με την πυλαία στο ήπαρ → η ροή από την άνω μεσεντέριο προτιμά τον δεξιό λοβό → λύση των ηπατοκυττάρων → απόστημα με περιεχόμενο σαν «πάστα αντζούγιας». Συχνά δεν υπάρχει ιστορικό δυσεντερίας.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο πνεύμονας (Α) προσβάλλεται συνήθως από ρήξη του ηπατικού αποστήματος μέσω του διαφράγματος. Η θεραπεία είναι φαρμακευτική (μετρονιδαζόλη, μετά παρομομυκίνη για τις κύστεις του εντέρου)· η παροχέτευση χρειάζεται σπάνια.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 32</p>"
+  },
+  {
+    "id": 1573,
+    "chapterId": 30,
+    "chapterTitle": "Κεφ. 33 — Χειρουργικές παθήσεις χοληφόρων",
+    "question": "Η συμπτωματολογία της οξείας χολαγγειίτιδας είναι:",
+    "options": [
+      "Έμετοι, ρίγος, μεταβολική αλκάλωση",
+      "Έμετοι, πόνος, αιμοχολία",
+      "Πυρετός με ρίγος, πόνος, ίκτερος",
+      "Κανένα από τα παραπάνω",
+      "Όλα τα παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Πυρετός με ρίγος, πόνος, ίκτερος</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η συμπτωματολογία της οξείας χολαγγειίτιδας είναι πυρετός με ρίγος, πόνος και ίκτερος (τριάδα του Charcot).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: (α) απόφραξη του χοληδόχου (συνήθως από λίθο) → διάταση και πόνος στο δεξιό υποχόνδριο· (β) παλινδρόμηση της συζευγμένης χολερυθρίνης στο αίμα → ίκτερος· (γ) η στάσιμη χολή επιμολύνεται (κολοβακτηρίδιο, Klebsiella, εντερόκοκκος) και η υψηλή πίεση σπρώχνει τα μικρόβια στο αίμα → διαλείπων πυρετός με ρίγη.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η τριάδα υπάρχει σε περίπου 50–70% των ασθενών. Οι οδηγίες του Τόκιο (2018) χρησιμοποιούν συνδυασμό συστηματικής φλεγμονής, χολόστασης και απεικόνισης για τη διάγνωση.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 33</p>"
+  },
+  {
+    "id": 1574,
+    "chapterId": 30,
+    "chapterTitle": "Κεφ. 33 — Χειρουργικές παθήσεις χοληφόρων",
+    "question": "Οι επιπλοκές της χολολιθίασης είναι:",
+    "options": [
+      "Χολοκυστίτιδα",
+      "Συστροφή",
+      "Εμπύημα",
+      "Καρκίνωμα",
+      "Τα Α και Γ"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Τα Α και Γ</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Επιπλοκές της χολολιθίασης είναι η χολοκυστίτιδα και το εμπύημα.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: ο λίθος αποφράσσει τον κυστικό πόρο → οξεία χολοκυστίτιδα (Α) → αν η απόφραξη επιμένει και η χολή επιμολυνθεί → η κύστη γεμίζει με πύον (εμπύημα, Γ) → κίνδυνος γάγγραινας και διάτρησης.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το καρκίνωμα (Δ) σχετίζεται με τη χολολιθίαση, αλλά δεν θεωρείται άμεση επιπλοκή της. Η συστροφή της χοληδόχου κύστης (Β) είναι πολύ σπάνια και δεν οφείλεται στους λίθους, αλλά σε μακρύ μεσεντέριο της κύστης.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 33</p>"
+  },
+  {
+    "id": 1575,
+    "chapterId": 28,
+    "chapterTitle": "Κεφ. 32 — Ήπαρ και πυλαία κυκλοφορία",
+    "question": "Ποια η θεραπεία εκλογής της εχινοκόκκου κύστης του ήπατος:",
+    "options": [
+      "Φαρμακευτική",
+      "Κλειστή παροχέτευση",
+      "Χειρουργική εκτομή",
+      "Ανοσοθεραπεία",
+      "Μαρσιποποίηση"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Χειρουργική εκτομή</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η κλασική θεραπεία εκλογής της εχινόκοκκου κύστης του ήπατος είναι η χειρουργική εκτομή.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: ο σκοπός είναι η αφαίρεση όλου του ζωντανού παρασίτου (βλαστική μεμβράνη, θυγατρικές κύστεις) χωρίς να διασπαρεί το υδατιδικό υγρό → η ριζική επέμβαση (περικυστεκτομή ή ηπατεκτομή) έχει τη μικρότερη υποτροπή. Συντηρητικότερα, γίνεται μερική κυστεκτομή με έγχυση σκωληκοκτόνου (υπέρτονο αλατούχο) και παροχέτευση. Χορηγείται αλβενδαζόλη πριν και μετά την επέμβαση, για να μειωθεί ο κίνδυνος υποτροπής από διασπορά.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η διαδερμική μέθοδος PAIR (Puncture, Aspiration, Injection, Re-aspiration) είναι εναλλακτική σε κατάλληλες μονόχωρες κύστεις, και η φαρμακευτική θεραπεία (Α) μόνη αφορά τις μικρές κύστεις ή τους ανεγχείρητους ασθενείς. Η μαρσιποποίηση (Ε) έχει εγκαταλειφθεί.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 32</p>"
+  },
+  {
+    "id": 1576,
+    "chapterId": 30,
+    "chapterTitle": "Κεφ. 33 — Χειρουργικές παθήσεις χοληφόρων",
+    "question": "Η επόμενη διαγνωστική εξέταση σε έναν ασθενή όταν η υπερηχογραφία πιθανολογεί διάταση του κοινού χοληδόχου πόρου είναι:",
+    "options": [
+      "Η υπολογιστική τομογραφία (CT)",
+      "Ο σπινθηρογραφικός έλεγχος των χοληφόρων",
+      "Η ενδοσκοπική παλίνδρομη χολαγγειοπαγκρεατογραφία (ERCP)",
+      "Η ενδοφλέβια χολαγγειογραφία (IVC)",
+      "Η διαδερμική διηπατική χολαγγειογραφία (PTC)"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div class=\"diverge\" style=\"background:#fffbeb;border:1px solid #f59e0b;border-left:5px solid #f59e0b;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#92400e;font-size:1.0rem;margin-bottom:6px;\">⚖️ ΑΠΟΚΛΙΣΗ ΑΠΟΨΕΩΝ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">η κλασική απάντηση είναι η ERCP (Γ). Οι σύγχρονες οδηγίες της Ευρωπαϊκής Εταιρείας Γαστρεντερικής Ενδοσκόπησης (ESGE) και της Αμερικανικής (ASGE) βάζουν πρώτα τη μαγνητική χολαγγειοπαγκρεατογραφία (MRCP) ή τον ενδοσκοπικό υπέρηχο, που δεν δίνονται ως επιλογές, και κρατούν την ERCP για τη θεραπεία. Αν υπάρχει υποψία όγκου, πρώτη γίνεται η αξονική (Α).</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η ενδοσκοπική παλίνδρομη χολαγγειοπαγκρεατογραφία (ERCP)</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Κλασικά, η επόμενη εξέταση μετά από υπερηχογράφημα που δείχνει διάταση του χοληδόχου πόρου είναι η ενδοσκοπική παλίνδρομη χολαγγειοπαγκρεατογραφία (ERCP).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η ERCP σκιαγραφεί απευθείας τον χοληδόχο → δείχνει την αιτία της απόφραξης (λίθος, στένωση, όγκος του φύματος) και επιτρέπει ταυτόχρονα θεραπεία (σφιγκτηροτομή, αφαίρεση λίθων, ενδοπρόθεση) και λήψη βιοψίας.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η ERCP όμως έχει κίνδυνο παγκρεατίτιδας (3–5%), αιμορραγίας και διάτρησης. Γι&#x27; αυτό σήμερα, όταν η πιθανότητα λίθου είναι ενδιάμεση ή η αιτία άγνωστη, προηγείται η μαγνητική χολαγγειοπαγκρεατογραφία (MRCP) ή ο ενδοσκοπικός υπέρηχος, και η ERCP γίνεται μόνο για θεραπεία. Στην υποψία όγκου, η αξονική τομογραφία (Α) σταδιοποιεί.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η διαδερμική χολαγγειογραφία (Ε) γίνεται όταν η ERCP αποτύχει ή η απόφραξη είναι ψηλά, στην πύλη. Η ενδοφλέβια χολαγγειογραφία (Δ) έχει εγκαταλειφθεί.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η ερώτηση είναι ίδια με την ερώτηση 259.</p><div class=\"research\" style=\"background:#f5f3ff;border:1px solid #a78bfa;border-left:5px solid #7c3aed;border-radius:12px;padding:10px 14px;margin-top:10px;\"><div style=\"font-weight:800;color:#5b21b6;font-size:0.95rem;margin-bottom:4px;\">🔎 ΕΡΕΥΝΑ ΣΕ ΙΑΤΡΙΚΕΣ ΒΑΣΕΙΣ ΚΑΙ ΒΙΒΛΙΟΘΗΚΕΣ</div><p style=\"margin:0 0 6px 0;line-height:1.5;text-align:justify;font-size:11pt;color:#1e293b;\">Η οδηγία της ESGE (2019) συστήνει μετά τα αρχικά βήματα (ηπατική βιοχημεία, υπερηχογράφημα) ενδοσκοπικό υπέρηχο ή μαγνητική χολαγγειοπαγκρεατογραφία (MRCP) για τη διάγνωση, και κρατά την ERCP για τη θεραπεία. Επειδή αυτές οι εξετάσεις δεν δίνονται ως επιλογές, η ERCP (Γ) παραμένει η απάντηση.</p><ul style=\"margin:0;padding-left:18px;font-size:10pt;\"><li><a href=\"https://doi.org/10.1055/a-0862-0346\" target=\"_blank\" rel=\"noopener\">ESGE guideline 2019: Endoscopic management of common bile duct stones. Endoscopy 2019</a></li></ul></div><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 33 · οδηγίες ESGE/ASGE</p>"
+  },
+  {
+    "id": 1577,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 35 — Χειρουργικές παθήσεις παγκρέατος",
+    "question": "Το μεγαλύτερο αποτέλεσμα της παγκρεατικής ανεπάρκειας είναι η ελαττωμένη απορρόφηση:",
+    "options": [
+      "Του ασβεστίου",
+      "Των υδατανθράκων",
+      "Του λίπους",
+      "Των λιποδιαλυτών βιταμινών",
+      "Των πρωτεϊνών"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Του λίπους</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το κύριο αποτέλεσμα της εξωκρινούς παγκρεατικής ανεπάρκειας είναι η μειωμένη απορρόφηση του λίπους (στεατόρροια).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η λιπάση παράγεται σχεδόν αποκλειστικά από το πάγκρεας (η γλωσσική και η γαστρική λιπάση είναι ασήμαντες) και αδρανοποιείται εύκολα στο όξινο περιβάλλον → όταν η έκκρισή της πέσει κάτω από το 10% του φυσιολογικού, τα τριγλυκερίδια δεν διασπώνται → αποβάλλονται στα κόπρανα → ογκώδη, λιπαρά, δύσοσμα κόπρανα, και ελλείψεις των λιποδιαλυτών βιταμινών (Δ) ως δευτερογενής συνέπεια.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Οι πρωτεΐνες (Ε) και οι υδατάνθρακες (Β) πέπτονται εν μέρει από τα ένζυμα του στομάχου, του σιέλου και του εντέρου, γι&#x27; αυτό η δυσαπορρόφησή τους είναι μικρότερη. Θεραπεία: παγκρεατικά ένζυμα με τα γεύματα.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 35</p>"
+  },
+  {
+    "id": 1578,
+    "chapterId": 28,
+    "chapterTitle": "Κεφ. 32 — Ήπαρ και πυλαία κυκλοφορία",
+    "question": "Ποια η συχνότερη επιπλοκή της εχινοκόκκου κύστης του ήπατος:",
+    "options": [
+      "Ρήξη στα χοληφόρα",
+      "Αποστηματοποίηση της κύστης",
+      "Ρήξη προς τους βρόγχους",
+      "Αποτιτάνωση",
+      "Πυλαία υπέρταση"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Ρήξη στα χοληφόρα</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η συχνότερη επιπλοκή της εχινόκοκκου κύστης του ήπατος είναι η ρήξη στα χοληφόρα (σε περίπου 5–25%).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: καθώς η κύστη μεγαλώνει, πιέζει και διαβρώνει τα γειτονικά χοληφόρα → η υψηλότερη πίεση της κύστης σπρώχνει υλικό (θυγατρικές κύστεις, μεμβράνες) στον πόρο → απόφραξη του χοληδόχου → κολικός, ίκτερος και χολαγγειίτιδα. Η χολή που μπαίνει στην κύστη την επιμολύνει.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η επιμόλυνση και αποστηματοποίηση (Β) είναι επίσης συχνή και συχνά ακολουθεί την επικοινωνία με τα χοληφόρα. Η ρήξη προς τους βρόγχους (Γ) είναι σπανιότερη και η αποτιτάνωση (Δ) δείχνει νεκρή, ανενεργό κύστη.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 32</p>"
+  },
+  {
+    "id": 1579,
+    "chapterId": 28,
+    "chapterTitle": "Κεφ. 32 — Ήπαρ και πυλαία κυκλοφορία",
+    "question": "Σε ποια από τις παρακάτω περιπτώσεις πυλαίας υπέρτασης υπάρχει προκολποειδής ενδοηπατική απόφραξη:",
+    "options": [
+      "Σύνδρομο Budd-Chiari",
+      "Αιμοχρωμάτωση",
+      "Αλκοολική κίρρωση",
+      "Σχιστοσωμίαση",
+      "Καμία από τις παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Σχιστοσωμίαση</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η σχιστοσωμίαση προκαλεί προκολποειδή ενδοηπατική απόφραξη.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: τα αυγά του Schistosoma mansoni (ή japonicum) μεταφέρονται με την πυλαία στα τελικά πυλαία φλεβίδια, πριν από τα κολποειδή → εκεί σχηματίζονται κοκκιώματα και περιπυλαία ίνωση («ίνωση σε σχήμα πίπας», τύπου Symmers) → η αντίσταση στη ροή είναι πριν από τα κολποειδή → πυλαία υπέρταση με διατηρημένη ηπατική λειτουργία.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η αλκοολική κίρρωση και η αιμοχρωμάτωση (Β, Γ) προκαλούν κολποειδή και μετακολποειδή απόφραξη, και το σύνδρομο Budd–Chiari (Α) μεταηπατική (απόφραξη των ηπατικών φλεβών).</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 32</p>"
+  },
+  {
+    "id": 1580,
+    "chapterId": 30,
+    "chapterTitle": "Κεφ. 33 — Χειρουργικές παθήσεις χοληφόρων",
+    "question": "Ποιο είναι λάθος για τον καρκίνο της χοληδόχου κύστης:",
+    "options": [
+      "Συνοδεύεται από χολολιθίαση σε ποσοστό 70-80%",
+      "Είναι αδενοκαρκίνωμα",
+      "Είναι συχνότερο στις γυναίκες",
+      "Είναι σχετικά καλής πρόγνωσης",
+      "Επεκτείνεται κατά συνέχεια ιστού"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Είναι σχετικά καλής πρόγνωσης</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Λάθος είναι ότι ο καρκίνος της χοληδόχου κύστης έχει σχετικά καλή πρόγνωση· έχει πολύ κακή πρόγνωση.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: (α) τα συμπτώματα μοιάζουν με χολολιθίαση και εμφανίζονται αργά → (β) το λεπτό τοίχωμα της κύστης χωρίς μυϊκό χιτώνα στο ηπατικό χείλος (μόνο ένα στρώμα λείων μυϊκών ινών) επιτρέπει γρήγορη διήθηση του ήπατος, κατά συνέχεια ιστού (Ε), και λεμφογενή διασπορά → οι περισσότεροι διαγιγνώσκονται σε προχωρημένο στάδιο, με πενταετή επιβίωση κάτω από 10–20%.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Τα άλλα ισχύουν: συνοδεύεται από λίθους σε 70–80% (Α), είναι συνήθως αδενοκαρκίνωμα (Β) και είναι 2–3 φορές συχνότερος στις γυναίκες (Γ). Η εξαίρεση είναι ο τυχαίος όγκος Τ1 μετά από χολοκυστεκτομή, που έχει άριστη πρόγνωση.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 33</p>"
+  },
+  {
+    "id": 1581,
+    "chapterId": 28,
+    "chapterTitle": "Κεφ. 32 — Ήπαρ και πυλαία κυκλοφορία",
+    "question": "Ο πιο συχνός όγκος του ήπατος είναι:",
+    "options": [
+      "Το αδένωμα του ήπατος",
+      "Το αιμαγγειοενδοθηλίωμα",
+      "Το ηπατοκυτταρικό καρκίνωμα",
+      "Το συρραγγώδες αιμαγγείωμα",
+      "Η εστιακή οζώδης υπερπλασία"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Το συρραγγώδες αιμαγγείωμα</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Από τους αναφερόμενους, ο πιο συχνός όγκος του ήπατος είναι το σηραγγώδες αιμαγγείωμα.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: είναι συγγενής, καλοήθης αγγειακή δυσπλασία, παρούσα σε έως 20% του πληθυσμού → αναπτύσσεται ελάχιστα και συνήθως βρίσκεται τυχαία στο υπερηχογράφημα (ομοιογενώς υπερηχογενής βλάβη) → χρειάζεται θεραπεία μόνο όταν είναι γιγαντιαίο και συμπτωματικό.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Συνολικά, οι πιο συχνές κακοήθεις βλάβες του ήπατος είναι οι μεταστάσεις, που δεν δίνονται ως επιλογή. Η ερώτηση μοιάζει με την ερώτηση 543.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 32</p>"
+  },
+  {
+    "id": 1582,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 35 — Χειρουργικές παθήσεις παγκρέατος",
+    "question": "Που απαντάται συχνότερα ετερότοπος παγκρεατικός ιστός:",
+    "options": [
+      "Μείζον επίπλουν",
+      "Μεσεντέριο",
+      "Δωδεκαδάκτυλο",
+      "Ειλεός",
+      "Μεκέλεια απόφυση"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Δωδεκαδάκτυλο</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Από τις αναφερόμενες θέσεις, ετερότοπος παγκρεατικός ιστός απαντάται συχνότερα στο δωδεκαδάκτυλο.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: κατά την εμβρυική ανάπτυξη, μικρά τμήματα των παγκρεατικών εκφυμάτων αποσπώνται και μένουν στο τοίχωμα των γειτονικών τμημάτων του πρόσθιου εντέρου → συχνότερα στο άντρο του στομάχου και στο δωδεκαδάκτυλο, μετά στη νήστιδα και στην απόφυση Meckel (Ε) → σχηματίζουν υποβλεννογόνιο οζίδιο με χαρακτηριστική κεντρική ομφαλοποίηση.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το στομάχι, που θα ήταν η πρώτη θέση, δεν δίνεται ως επιλογή. Ο ετερότοπος ιστός μπορεί να φλεγμαίνει, να αιμορραγεί ή να προκαλέσει απόφραξη ή εγκολεασμό.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 35</p>"
+  },
+  {
+    "id": 1583,
+    "chapterId": 31,
+    "chapterTitle": "Κεφ. 34 — Χειρουργικές παθήσεις σπληνός",
+    "question": "Ποια από τις παρακάτω καταστάσεις αποτελεί αντένδειξη σπληνεκτομής:",
+    "options": [
+      "Δευτεροπαθής υπερσπληνισμός",
+      "Κληρονομική σφαιροκυττάρωση",
+      "Θαλασσαιμία",
+      "Πρωτοπαθής υπερσπληνισμός",
+      "Απόστημα σπλήνα"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">ο δευτεροπαθής υπερσπληνισμός δεν είναι απόλυτη αντένδειξη· σπάνια η σπληνεκτομή γίνεται όταν η κυτταροπενία είναι σοβαρή και η υποκείμενη νόσος δεν αντιμετωπίζεται. Είναι όμως η μόνη επιλογή όπου η σπληνεκτομή συνήθως δεν ενδείκνυται.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Δευτεροπαθής υπερσπληνισμός</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Από τις αναφερόμενες, αντένδειξη σπληνεκτομής είναι ο δευτεροπαθής υπερσπληνισμός (π.χ. από πυλαία υπέρταση).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: στον δευτεροπαθή υπερσπληνισμό ο σπλήνας μεγαλώνει από μια υποκείμενη νόσο (κίρρωση, θρόμβωση της πυλαίας) → η απομάκρυνσή του δεν θεραπεύει την αιτία → στην πυλαία υπέρταση, η σπληνεκτομή έχει μεγάλη αιμορραγία από τις παράπλευρες, προκαλεί θρόμβωση της πυλαίας και της σπληνικής φλέβας και καταστρέφει τις φλέβες που θα χρειάζονταν για μια σπληνονεφρική αναστόμωση → η αντιμετώπιση στρέφεται στην αιτία (TIPS, μεταμόσχευση).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η κληρονομική σφαιροκυττάρωση (Β), η θαλασσαιμία με αυξημένες ανάγκες μεταγγίσεων (Γ), ο πρωτοπαθής υπερσπληνισμός (Δ) και το απόστημα του σπλήνα (Ε) είναι ενδείξεις σπληνεκτομής.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 34</p>"
+  },
+  {
+    "id": 1584,
+    "chapterId": 28,
+    "chapterTitle": "Κεφ. 32 — Ήπαρ και πυλαία κυκλοφορία",
+    "question": "Τι υποδηλώνει η κεφαλή της μέδουσας:",
+    "options": [
+      "Εντερική πάρεση",
+      "Νόσο του παγκρέατος",
+      "Ηπατική εγκεφαλοπάθεια",
+      "Απόφραξη της πυλαίας",
+      "Κανένα από τα παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Απόφραξη της πυλαίας</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η κεφαλή της Μέδουσας υποδηλώνει απόφραξη της πυλαίας κυκλοφορίας (πυλαία υπέρταση).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: οι παραομφαλικές φλέβες, κατά μήκος του στρογγύλου συνδέσμου του ήπατος, επικοινωνούν με την αριστερή πυλαία → στην πυλαία υπέρταση επανασηραγγοποιούνται → το αίμα φεύγει από το πυλαίο σύστημα προς τις φλέβες του κοιλιακού τοιχώματος γύρω από τον ομφαλό → διατεταμένες, ελικοειδείς φλέβες που ακτινοβολούν από τον ομφαλό (όπως τα φίδια στο κεφάλι της Μέδουσας). Στην ακρόαση μπορεί να ακουστεί φλεβικό φύσημα (σύνδρομο Cruveilhier–Baumgarten).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η ερώτηση μοιάζει με την ερώτηση 525.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 32</p>"
+  },
+  {
+    "id": 1585,
+    "chapterId": 30,
+    "chapterTitle": "Κεφ. 33 — Χειρουργικές παθήσεις χοληφόρων",
+    "question": "Σε οξεία χολοκυστίτιδα ποιο κλινικό σημείο ανευρίσκεται:",
+    "options": [
+      "Το σημείο του ψοΐτη",
+      "Το σημείο του Murphy",
+      "Το σημείο McBurney",
+      "Το σημείο Rovsing",
+      "Το σημείο Kehr"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Το σημείο του Murphy</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Στην οξεία χολοκυστίτιδα βρίσκεται θετικό το σημείο του Murphy.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: στη βαθιά εισπνοή το διάφραγμα κατεβαίνει → η φλεγμαίνουσα χοληδόχος κύστη πιέζεται πάνω στο χέρι του εξεταστή κάτω από το δεξιό πλευρικό τόξο → ο ερεθισμός του περιτοναίου προκαλεί πόνο → απότομη διακοπή της εισπνοής.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Τα σημεία του ψοΐτη (Α), McBurney (Γ) και Rovsing (Δ) αφορούν τη σκωληκοειδίτιδα, και το σημείο Kehr (Ε, πόνος στον αριστερό ώμο) τη ρήξη του σπλήνα.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 33</p>"
+  },
+  {
+    "id": 1586,
+    "chapterId": 30,
+    "chapterTitle": "Κεφ. 33 — Χειρουργικές παθήσεις χοληφόρων",
+    "question": "Λευκή χολή έχουμε σε:",
+    "options": [
+      "Χολοκυστίτιδα",
+      "Αποφρακτικό ίκτερο από καρκίνο περιληκυθικό ή παγκρέατος",
+      "Ύδρωπα της χοληδόχου κύστης",
+      "Χολαγγειίτιδα",
+      "Καρκίνο των εξωηπατικών χοληφόρων"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">η Β είναι επίσης υποστηρίξιμη, γιατί η μακροχρόνια πλήρης απόφραξη του χοληδόχου από όγκο μπορεί να δώσει άχρωμη χολή στα χοληφόρα. Η κλασική απάντηση είναι ο ύδρωπας (Γ).</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Ύδρωπα της χοληδόχου κύστης</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Λευκή χολή βρίσκεται κλασικά στον ύδρωπα της χοληδόχου κύστης.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: ένας λίθος αποφράσσει μόνιμα τον κυστικό πόρο χωρίς επιμόλυνση → η χολή που έχει εγκλωβιστεί στην κύστη επαναρροφάται σταδιακά (οι χρωστικές και τα χολικά άλατα απορροφώνται από τον βλεννογόνο) → ο βλεννογόνος συνεχίζει να εκκρίνει βλέννη → η κύστη διατείνεται και γεμίζει με διαυγές, άχρωμο, βλεννώδες υγρό («λευκή χολή»).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Λευκή χολή μπορεί να βρεθεί και στα χοληφόρα σε μακροχρόνια πλήρη απόφραξη του χοληδόχου (π.χ. από καρκίνο, Β), όπου το ήπαρ έχει πάψει να απεκκρίνει χολερυθρίνη· είναι κακό προγνωστικό σημείο.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 33</p>"
+  },
+  {
+    "id": 1587,
+    "chapterId": 28,
+    "chapterTitle": "Κεφ. 32 — Ήπαρ και πυλαία κυκλοφορία",
+    "question": "Πίεση της πυλαίας φλέβας ανέρχεται επί πυλαίας υπέρτασης στα:",
+    "options": [
+      "10 cm ύδατος",
+      "20 cm ύδατος",
+      "10-20 cm ύδατος",
+      "20-30 cm ύδατος",
+      "40-45 cm ύδατος"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">20-30 cm ύδατος</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Στην πυλαία υπέρταση, η πίεση της πυλαίας φλέβας ανέρχεται συνήθως σε 20–30 cm ύδατος.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η φυσιολογική πίεση της πυλαίας είναι περίπου 5–10 mmHg (7–14 cm ύδατος) → ορίζεται πυλαία υπέρταση όταν η πίεση ξεπεράσει τα 20 cm ύδατος (ή η κλίση πίεσης πυλαίας-ηπατικών φλεβών τα 5 mmHg) → η πίεση που μετριέται στις επεμβάσεις στους κιρρωτικούς είναι συνήθως 20–30 cm ύδατος. Πάνω από 10 mmHg κλίση εμφανίζονται κιρσοί, και πάνω από 12 mmHg κίνδυνος ρήξης.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Τα 10–20 cm ύδατος (Γ) αντιστοιχούν σε φυσιολογικές ή ελαφρά αυξημένες τιμές. Σήμερα η πίεση μετριέται έμμεσα, με την κλίση πίεσης των ηπατικών φλεβών (σφηνωμένη μείον ελεύθερη).</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 32</p>"
+  },
+  {
+    "id": 1588,
+    "chapterId": 30,
+    "chapterTitle": "Κεφ. 33 — Χειρουργικές παθήσεις χοληφόρων",
+    "question": "Τι από τα παρακάτω δεν χαρακτηρίζει την οξεία πυώδη χολαγγειίτιδα:",
+    "options": [
+      "Ο πυρετός με ρίγος",
+      "Η καταπληξία",
+      "Η αιμορραγική διάθεση",
+      "Ο ίκτερος",
+      "Όλα τα παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η αιμορραγική διάθεση</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η αιμορραγική διάθεση δεν χαρακτηρίζει την οξεία πυώδη χολαγγειίτιδα.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός της εικόνας: απόφραξη του χοληδόχου με πύον υπό πίεση → βακτηριαιμία → πυρετός με ρίγος (Α), ίκτερος (Δ), και στη βαριά μορφή σηπτική καταπληξία (Β) και διαταραχή της συνείδησης (πεντάδα του Reynolds).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η ερώτηση μοιάζει με τις ερωτήσεις 527 και 555.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 33</p>"
+  },
+  {
+    "id": 1589,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 35 — Χειρουργικές παθήσεις παγκρέατος",
+    "question": "Ασθενής με χρόνια παγκρεατίτιδα έχει μέτριας έντασης πόνο που δεν χρειάζεται ναρκωτικά αναλγητικά. Ποια από τις παρακάτω μεθόδους θεραπείας είναι η πιο δόκιμη:",
+    "options": [
+      "Η εγχείρηση κατά Puestow",
+      "Η 95% παγκρεατεκτομή",
+      "Η περιφερική παγκρεατεκτομή με παροχέτευση του παγκρεατικού πόρου στο έντερο",
+      "Η συντηρητική θεραπεία",
+      "Η εγχείρηση κατά Duval"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η συντηρητική θεραπεία</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Σε ασθενή με χρόνια παγκρεατίτιδα και μέτριο πόνο που δεν χρειάζεται ναρκωτικά αναλγητικά, η πιο δόκιμη θεραπεία είναι η συντηρητική.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός της επιλογής: η επέμβαση στη χρόνια παγκρεατίτιδα γίνεται κυρίως για δυσίατο πόνο ή επιπλοκές (στένωση του χοληδόχου ή του δωδεκαδακτύλου, ψευδοκύστη, υποψία καρκίνου) → ο μέτριος, ελεγχόμενος πόνος αντιμετωπίζεται με διακοπή του αλκοόλ και του καπνίσματος, απλά αναλγητικά, παγκρεατικά ένζυμα, μικρά γεύματα χαμηλά σε λίπος και έλεγχο του διαβήτη. Με τα χρόνια, καθώς ο αδένας «καίγεται», ο πόνος μπορεί να υποχωρήσει.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η παγκρεατονηστιδική αναστόμωση κατά Puestow (Α) ενδείκνυται για δυσίατο πόνο με διατεταμένο πόρο (πάνω από 7 mm). Η 95% παγκρεατεκτομή (Β) έχει μεγάλη νοσηρότητα και διαβήτη. Η εγχείρηση Duval (Ε) είναι περιφερική παγκρεατεκτομή με παλίνδρομη παροχέτευση.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 35</p>"
+  },
+  {
+    "id": 1590,
+    "chapterId": 31,
+    "chapterTitle": "Κεφ. 34 — Χειρουργικές παθήσεις σπληνός",
+    "question": "Ποια είναι η συνηθέστερη αιτία δευτεροπαθούς υπερσπληνισμού:",
+    "options": [
+      "Η θρόμβωση της σπληνικής φλέβας",
+      "Το λέμφωμα",
+      "Η πυλαία υπέρταση",
+      "Η σαρκοείδωση",
+      "Το σύνδρομο Felty"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η πυλαία υπέρταση</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η συνηθέστερη αιτία δευτεροπαθούς υπερσπληνισμού είναι η πυλαία υπέρταση (κυρίως από κίρρωση).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η αυξημένη πίεση στην πυλαία μεταδίδεται στη σπληνική φλέβα → λιμνάζει το αίμα στον σπλήνα (συμφορητική σπληνομεγαλία) → υπερπλασία του ερυθρού πολφού και των μακροφάγων → αυξημένη κατακράτηση και καταστροφή των κυττάρων του αίματος → θρομβοπενία (η συχνότερη), λευκοπενία και αναιμία, με μυελό που αντιρροπεί.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η θρόμβωση της σπληνικής φλέβας (Α) προκαλεί αριστερή (σινιστρική) πυλαία υπέρταση, που είναι σπάνια. Τα λεμφώματα, η σαρκοείδωση και το σύνδρομο Felty (Β, Δ, Ε) είναι λιγότερο συχνές αιτίες.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 34</p>"
+  },
+  {
+    "id": 1591,
+    "chapterId": 30,
+    "chapterTitle": "Κεφ. 33 — Χειρουργικές παθήσεις χοληφόρων",
+    "question": "Ο αποφρακτικός ίκτερος οφείλεται:",
+    "options": [
+      "Σε αυξημένη αιμόλυση",
+      "Σε απόφραξη του χοληδόχου πόρου",
+      "Σε απόφραξη του κυστικού πόρου",
+      "Σε πνευμονική εμβολή",
+      "Κανένα από τα παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Σε απόφραξη του χοληδόχου πόρου</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο αποφρακτικός ίκτερος οφείλεται σε απόφραξη του χοληδόχου πόρου (ή γενικά των χοληφόρων μετά το ηπατοκύτταρο).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η συζευγμένη χολερυθρίνη σχηματίζεται κανονικά στο ήπαρ, αλλά δεν μπορεί να φτάσει στο έντερο → παλινδρομεί στο αίμα → αύξηση της άμεσης χολερυθρίνης, σκούρα ούρα, ακολικά κόπρανα, κνησμός από τα χολικά άλατα και αύξηση της αλκαλικής φωσφατάσης και της γ-GT.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η απόφραξη του κυστικού πόρου (Γ) δεν προκαλεί ίκτερο, γιατί η χολή του ήπατος συνεχίζει να περνά από τον χοληδόχο (εκτός από το σύνδρομο Mirizzi). Η αιμόλυση (Α) δίνει ίκτερο με έμμεση χολερυθρίνη.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 33</p>"
+  },
+  {
+    "id": 1592,
+    "chapterId": 30,
+    "chapterTitle": "Κεφ. 33 — Χειρουργικές παθήσεις χοληφόρων",
+    "question": "Η χολοκυστοκινίνη έχει όλες τις ακόλουθες δράσεις ΕΚΤΟΣ από το να:",
+    "options": [
+      "Αναστέλλει την κινητικότητα του εντέρου",
+      "Προκαλεί χάλαση του σφιγκτήρα του Oddi",
+      "Διεγείρει τη συσταλτικότητα της χοληδόχου κύστης",
+      "Διεγείρει την απελευθέρωση ινσουλίνης",
+      "Διεγείρει την έκκριση ενζύμων από τα κύτταρα των αδενοκυψελών του παγκρέατος"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Αναστέλλει την κινητικότητα του εντέρου</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η χολοκυστοκινίνη δεν αναστέλλει την κινητικότητα του εντέρου· αντίθετα, τη διεγείρει.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: τα λίπη και τα αμινοξέα στο δωδεκαδάκτυλο διεγείρουν τα κύτταρα I του βλεννογόνου → εκκρίνεται χολοκυστοκινίνη → προκαλεί σύσπαση της χοληδόχου κύστης (Γ) και χάλαση του σφιγκτήρα του Oddi (Β) → η χολή φτάνει στο έντερο για την πέψη των λιπών. Ταυτόχρονα διεγείρει την έκκριση ενζύμων από τα κυψελιδικά κύτταρα του παγκρέατος (Ε) και ενισχύει την απελευθέρωση ινσουλίνης (Δ).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η χολοκυστοκινίνη επιβραδύνει την κένωση του στομάχου (ώστε το λίπος να φτάνει σιγά στο έντερο) και προκαλεί κορεσμό μέσω του πνευμονογαστρικού, ενώ αυξάνει την κινητικότητα του λεπτού και του παχέος εντέρου (γαστροκολικό αντανακλαστικό).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η κλινική σημασία: η σπινθηρογραφία HIDA με χολοκυστοκινίνη μετρά το κλάσμα εξώθησης της χοληδόχου κύστης στη χολική δυσκινησία.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η ερώτηση είναι ίδια με την ερώτηση 247.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: Συγγράμματα (φυσιολογία) · ΑΠΘ Κεφ. 33</p>"
+  },
+  {
+    "id": 1593,
+    "chapterId": 30,
+    "chapterTitle": "Κεφ. 33 — Χειρουργικές παθήσεις χοληφόρων",
+    "question": "Ποιο από τα παρακάτω κλινικά σημεία μπορεί να είναι θετικό σε αποφρακτικό ίκτερο:",
+    "options": [
+      "Cullen",
+      "Courvoisier",
+      "Murphy",
+      "Charcot",
+      "Rovsing"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Courvoisier</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Στον αποφρακτικό ίκτερο μπορεί να είναι θετικό το σημείο του Courvoisier (ψηλαφητή, ανώδυνη, διατεταμένη χοληδόχος κύστη).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η απόφραξη του χοληδόχου κάτω από τον κυστικό πόρο από όγκο εγκαθίσταται προοδευτικά → η χολή συγκεντρώνεται και διατείνει τη χοληδόχο κύστη, που έχει φυσιολογικό, ενδοτικό τοίχωμα → ψηλαφάται κάτω από το δεξιό πλευρικό τόξο. Στη λιθίαση η κύστη είναι ινωμένη και δεν διατείνεται.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το σημείο Cullen (Α, περιομφαλική εκχύμωση) εμφανίζεται στην αιμορραγική παγκρεατίτιδα, το Murphy (Γ) στη χολοκυστίτιδα και το Rovsing (Ε) στη σκωληκοειδίτιδα. Ο Charcot (Δ) δεν είναι σημείο αλλά τριάδα της χολαγγειίτιδας.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 33, 35</p>"
+  },
+  {
+    "id": 1594,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 35 — Χειρουργικές παθήσεις παγκρέατος",
+    "question": "Ποιο από τα παρακάτω είναι λάθος σχετικά με τα κριτήρια βαρύτητας της οξείας παγκρεατίτιδας, κατά την έναρξη της νόσου:",
+    "options": [
+      "LDH > 350 IU/L",
+      "Ηλικία > 55",
+      "Λευκοκυττάρωση > 15.000/mm3",
+      "Επίπεδα γλυκόζης > 200 mg/dl",
+      "Επίπεδα αμυλάσης > 1.000 μονάδες"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Επίπεδα αμυλάσης &gt; 1.000 μονάδες</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Λάθος είναι ότι η αμυλάση πάνω από 1.000 μονάδες είναι κριτήριο βαρύτητας· η τιμή της αμυλάσης δεν σχετίζεται με τη βαρύτητα της οξείας παγκρεατίτιδας.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η αμυλάση αντανακλά τη διαφυγή του ενζύμου από το κυψελιδικό κύτταρο, όχι την έκταση της νέκρωσης ή τη συστηματική φλεγμονή → σε βαριά νεκρωτική παγκρεατίτιδα μπορεί και να είναι χαμηλή, γιατί έχει καταστραφεί το παρέγχυμα. Τα κριτήρια Ranson κατά την εισαγωγή αντανακλούν τη συστηματική απάντηση: ηλικία πάνω από 55 (Β), λευκά πάνω από 16.000 (Γ, η εκφώνηση γράφει 15.000), γλυκόζη πάνω από 200 mg/dl (Δ), LDH πάνω από 350 IU/L (Α) και AST πάνω από 250 IU/L.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Μετά από 48 ώρες προστίθενται: πτώση του αιματοκρίτη πάνω από 10%, αύξηση της ουρίας, ασβέστιο κάτω από 8 mg/dl, PaO2 κάτω από 60 mmHg, έλλειμμα βάσης πάνω από 4 και κατακράτηση υγρών πάνω από 6 L.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 780 · κριτήρια Ranson</p>"
+  },
+  {
+    "id": 1595,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 35 — Χειρουργικές παθήσεις παγκρέατος",
+    "question": "Ασθενής με ιστορικό οξείας παγκρεατίτιδας προ 5 εβδομάδων παρουσιάζει στην αξονική τομογραφία κοιλίας ψευδοκύστη μεγέθους 5 cm. Ποια είναι η αντιμετώπιση:",
+    "options": [
+      "Διαδερμική παρακέντηση",
+      "Εσωτερική παροχέτευση",
+      "Εκτομή κύστης",
+      "Παρακολούθηση",
+      "Κυστεογαστρική αναστόμωση"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Παρακολούθηση</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Σε ψευδοκύστη 5 cm, 5 εβδομάδες μετά από οξεία παγκρεατίτιδα, χωρίς συμπτώματα ή επιπλοκές, η αντιμετώπιση είναι η παρακολούθηση.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: πολλές ψευδοκύστεις, ιδίως κάτω από 6 cm και χωρίς επικοινωνία με στενωμένο πόρο, απορροφώνται αυτόματα όταν υποχωρήσει η φλεγμονή και επουλωθεί η ρήξη του πόρου → η παρέμβαση εκθέτει σε κινδύνους (αιμορραγία, λοίμωξη) χωρίς όφελος. Ο κλασικός «κανόνας 6 cm και 6 εβδομάδων» ορίζει πότε ήταν πιθανότερη η ανάγκη επέμβασης.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Σήμερα η ένδειξη παροχέτευσης δεν εξαρτάται από το μέγεθος αλλά από τα συμπτώματα (πόνος, απόφραξη του στομάχου ή των χοληφόρων) και τις επιπλοκές (λοίμωξη, αιμορραγία). Τότε προτιμάται η ενδοσκοπική εσωτερική παροχέτευση.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 35 · Atlanta 2012</p>"
+  },
+  {
+    "id": 1596,
+    "chapterId": 28,
+    "chapterTitle": "Κεφ. 32 — Ήπαρ και πυλαία κυκλοφορία",
+    "question": "Ποια είναι η συχνότερη απώτερη επιπλοκή των πυλαιοκοιλιακών αναστομώσεων:",
+    "options": [
+      "Η χρόνια παγκρεατίτιδα",
+      "Η εμφάνιση διαβήτη",
+      "Η μετεγχειρητική κήλη",
+      "Η εμφάνιση εγκεφαλοπάθειας",
+      "Σπληνομεγαλία"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η εμφάνιση εγκεφαλοπάθειας</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η συχνότερη απώτερη επιπλοκή των πυλαιοκοιλιακών αναστομώσεων είναι η ηπατική εγκεφαλοπάθεια (σε περίπου 20–40%).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η ολική πυλαιοσυστηματική αναστόμωση εκτρέπει όλο το αίμα του εντέρου από το ήπαρ → η αμμωνία και οι άλλες νευροτοξίνες που παράγονται από τη χλωρίδα του εντέρου δεν μεταβολίζονται στο ήπαρ → φτάνουν στον εγκέφαλο → εγκεφαλοπάθεια. Επιπλέον, το ήπαρ χάνει την πυλαία αιμάτωση και η λειτουργία του επιδεινώνεται.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Γι&#x27; αυτό αναπτύχθηκαν οι εκλεκτικές αναστομώσεις (περιφερική σπληνονεφρική κατά Warren), που αποσυμφορούν μόνο τους κιρσούς διατηρώντας τη ροή προς το ήπαρ, και σήμερα χρησιμοποιείται κυρίως η TIPS, που έχει τον ίδιο κίνδυνο εγκεφαλοπάθειας.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 32</p>"
+  },
+  {
+    "id": 1597,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 36 — Χειρουργικές παθήσεις ενδοκρινών αδένων",
+    "question": "Ποιο από τα παρακάτω δεν χαρακτηρίζει την τριάδα του Whipple:",
+    "options": [
+      "Η υπογλυκαιμία (σε ηρεμία ή κόπωση)",
+      "Η ανεύρεση του σακχάρου στον ορό σε τιμές < 50 mg/100 ml, σε νηστεία",
+      "Ο υπερινσουλινισμός",
+      "Η ανταπόκριση στη χορήγηση ινσουλίνης",
+      "Όλα τα παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η ανταπόκριση στη χορήγηση ινσουλίνης</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η ανταπόκριση στη χορήγηση ινσουλίνης δεν ανήκει στην τριάδα του Whipple· το τρίτο στοιχείο είναι η ανακούφιση με τη χορήγηση γλυκόζης.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός της τριάδας: (α) συμπτώματα υπογλυκαιμίας στη νηστεία ή την κόπωση (Α), (β) τεκμηριωμένη χαμηλή γλυκόζη του αίματος, κάτω από 50 mg/dl (Β), την ώρα των συμπτωμάτων, (γ) υποχώρηση των συμπτωμάτων όταν αυξηθεί η γλυκόζη → η τριάδα αποδεικνύει ότι τα συμπτώματα οφείλονται πράγματι σε υπογλυκαιμία.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο υπερινσουλινισμός (Γ) δεν είναι στοιχείο της τριάδας, αλλά το βιοχημικό εύρημα που την ακολουθεί (ινσουλίνη πάνω από 3 μU/ml με γλυκόζη κάτω από 55 mg/dl στη δοκιμασία νηστείας 72 ωρών)· η χορήγηση ινσουλίνης θα προκαλούσε, αντίθετα, χειρότερη υπογλυκαιμία.</p><div class=\"apth-cit\" style=\"background:#f8fafc;border:1px solid #cbd5e1;border-left:5px solid #64748b;border-radius:12px;padding:10px 14px;margin-top:10px;\"><div style=\"font-weight:800;color:#334155;font-size:0.95rem;margin-bottom:4px;\">📜 ΠΑΡΑΘΕΣΗ ΑΠΟ ΤΟ ΑΠΘ</div><p style=\"margin:0 0 4px 0;line-height:1.45;text-align:justify;font-size:10pt;color:#334155;font-style:italic;\">ΑΠΘ σ. 833: «Η κλασική διαγνωστική τριάδα (τριάδα του Whipple) που θέτει (...) 3) ανακούφιση των συμπτωμάτων με την ενδοφλέβια χορήγηση γλυκόζης.»</p></div><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 833</p>"
+  },
+  {
+    "id": 1598,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 35 — Χειρουργικές παθήσεις παγκρέατος",
+    "question": "Ποιος παράγων διεγείρει την έκκριση του παγκρέατος:",
+    "options": [
+      "Ο ερεθισμός των πνευμονογαστρικών",
+      "Η εκκριματίνη",
+      "Η γαστρίνη",
+      "Η παγκρεατοζυμίνη",
+      "Όλοι οι παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Όλοι οι παραπάνω</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Όλοι οι αναφερόμενοι παράγοντες διεγείρουν την έκκριση του παγκρέατος.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: (α) το πνευμονογαστρικό (Α), στην κεφαλική φάση, διεγείρει την έκκριση ενζύμων μέσω της ακετυλοχολίνης· (β) η εκκριματίνη (σεκρετίνη, Β), από το όξινο περιβάλλον του δωδεκαδακτύλου, διεγείρει την έκκριση νερού και διττανθρακικών· (γ) η παγκρεατοζυμίνη (Δ, η χολοκυστοκινίνη) διεγείρει την έκκριση ενζύμων από τα κυψελιδικά κύτταρα· (δ) η γαστρίνη (Γ), που μοιάζει δομικά με τη χολοκυστοκινίνη, έχει ασθενή ανάλογη δράση.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η σωματοστατίνη και το παγκρεατικό πολυπεπτίδιο, αντίθετα, αναστέλλουν την παγκρεατική έκκριση.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 35</p>"
+  },
+  {
+    "id": 1599,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 35 — Χειρουργικές παθήσεις παγκρέατος",
+    "question": "Σε ασθενή με οξεία παγκρεατίτιδα ποια επιπλοκή θα πιθανολογήσουμε ότι έχει συμβεί, μετά τη 2η εβδομάδα, εφόσον ο ασθενής εμφανίζει συνεχή υψηλό πυρετό και λευκοκυττάρωση:",
+    "options": [
+      "Νέκρωση του παγκρέατος",
+      "Αιμορραγία από το πάγκρεας",
+      "Απόστημα παγκρέατος",
+      "Περιτονίτιδα",
+      "Όλα τα παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Απόστημα παγκρέατος</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Υψηλός, συνεχής πυρετός με λευκοκυττάρωση μετά τη 2η εβδομάδα της οξείας παγκρεατίτιδας θέτει υποψία παγκρεατικού αποστήματος (μολυσμένης νέκρωσης ή συλλογής).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η πορεία της νόσου έχει δύο φάσεις → την πρώτη εβδομάδα ο πυρετός οφείλεται στη στείρα συστηματική φλεγμονή (απελευθέρωση κυτταροκινών) → μετά τη 2η–3η εβδομάδα, μικρόβια του εντέρου μετακινούνται (βακτηριακή μετατόπιση) και μολύνουν τη νεκρωμένη ή συλλεγμένη περιοχή → πύον → νέος πυρετός και σήψη.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η υποψία επιβεβαιώνεται με αξονική τομογραφία (φυσαλίδες αέρα στη συλλογή) ή παρακέντηση. Θεραπεία: αντιβιοτικά και παροχέτευση «κατά βήματα».</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 35 · Atlanta 2012</p>"
+  },
+  {
+    "id": 1600,
+    "chapterId": 30,
+    "chapterTitle": "Κεφ. 33 — Χειρουργικές παθήσεις χοληφόρων",
+    "question": "Ποιο από τα παρακάτω συμβάλλει καταλυτικά στη διαφορική διάγνωση μεταξύ ικτέρου από χολολιθίαση και ικτέρου από καρκίνο της κεφαλής του παγκρέατος:",
+    "options": [
+      "Η τιμή της χολερυθρίνης",
+      "Η λευκοκυττάρωση",
+      "Ο χαρακτήρας του ικτέρου (επώδυνος ή ανώδυνος)",
+      "Η γενική κατάσταση του ασθενούς",
+      "Κανένα από τα παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Ο χαρακτήρας του ικτέρου (επώδυνος ή ανώδυνος)</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο χαρακτήρας του ικτέρου (επώδυνος ή ανώδυνος) βοηθά καταλυτικά στη διάκριση του ικτέρου από λιθίαση και του ικτέρου από καρκίνο της κεφαλής του παγκρέατος.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: ο λίθος αποφράσσει απότομα και διαλείπουσα τον χοληδόχο → διάταση του πόρου → κολικός, συχνά με πυρετό (χολαγγειίτιδα), και ίκτερος που κυμαίνεται. Ο όγκος πιέζει τον πόρο σταδιακά → ο πόρος διατείνεται αργά χωρίς πόνο → ανώδυνος, προοδευτικός ίκτερος, συχνά με ψηλαφητή χοληδόχο κύστη (Courvoisier).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η τιμή της χολερυθρίνης (Α) είναι συνήθως υψηλότερη στον όγκο, αλλά οι τιμές αλληλοεπικαλύπτονται. Η διάγνωση επιβεβαιώνεται απεικονιστικά (υπερηχογράφημα, αξονική, MRCP).</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 33, 35</p>"
+  },
+  {
+    "id": 1601,
+    "chapterId": 28,
+    "chapterTitle": "Κεφ. 32 — Ήπαρ και πυλαία κυκλοφορία",
+    "question": "Σε ποια από τα παρακάτω νεοπλάσματα του ήπατος προδιαθεσικός παράγοντας δημιουργίας τους είναι η μακροχρόνια λήψη αντισυλληπτικών:",
+    "options": [
+      "Αδένωμα",
+      "Ηπατικό καρκίνωμα",
+      "Χολαγγειοκαρκίνωμα",
+      "Εστιακή οζώδης υπερπλασία",
+      "Αιμαγγείωμα"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Αδένωμα</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η μακροχρόνια λήψη αντισυλληπτικών είναι προδιαθεσικός παράγοντας για το ηπατικό αδένωμα.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: τα οιστρογόνα και τα αναβολικά στεροειδή διεγείρουν τον πολλαπλασιασμό των ηπατοκυττάρων → σε γυναίκες αναπαραγωγικής ηλικίας με χρήση αντισυλληπτικών για χρόνια ο κίνδυνος αυξάνεται 30–40 φορές → μονοκλωνικός όγκος ηπατοκυττάρων χωρίς χοληφόρα, με πολλά λεπτά αγγεία → κίνδυνος αυτόματης ρήξης με αιμορραγία (ιδίως πάνω από 5 cm και στην κύηση) και, σπάνια, κακοήθους εξαλλαγής (μεταλλάξεις β-κατενίνης).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η διακοπή των αντισυλληπτικών μπορεί να μικρύνει τον όγκο. Όταν ξεπερνά τα 5 cm, ή σε άνδρες, συστήνεται εκτομή. Η εστιακή οζώδης υπερπλασία (Δ) δεν σχετίζεται ουσιαστικά με τα αντισυλληπτικά.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 32</p>"
+  },
+  {
+    "id": 1602,
+    "chapterId": 28,
+    "chapterTitle": "Κεφ. 32 — Ήπαρ και πυλαία κυκλοφορία",
+    "question": "Σε μια ρήξη εχινόκοκκου κύστης του ήπατος στην ελεύθερη περιτοναϊκή κοιλότητα, ποια είναι η επιπλοκή που μπορεί άμεσα να αποβεί μοιραία για τη ζωή του ασθενούς:",
+    "options": [
+      "Η περιτονίτιδα",
+      "Η αιμορραγία",
+      "Η διασπορά της νόσου",
+      "Η αφυλακτική καταπληξία",
+      "Το χολοπεριτόναιο"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η αφυλακτική καταπληξία</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Στη ρήξη εχινόκοκκου κύστης στην περιτοναϊκή κοιλότητα, η επιπλοκή που μπορεί άμεσα να αποβεί μοιραία είναι η αναφυλακτική καταπληξία.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: το υδατιδικό υγρό περιέχει αντιγόνα του παρασίτου → ο ξενιστής έχει ήδη ευαισθητοποιηθεί (IgE στα σιτευτικά κύτταρα) → η ξαφνική έκθεση μεγάλης ποσότητας αντιγόνου στο περιτόναιο → μαζική αποκοκκίωση των σιτευτικών κυττάρων με ισταμίνη → αγγειοδιαστολή, διαφυγή υγρών και βρογχόσπασμος → καταπληξία μέσα σε λεπτά.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η διασπορά (Γ) προκαλεί αργότερα πολλαπλές περιτοναϊκές κύστεις, και το χολοπεριτόναιο (Ε) εμφανίζεται όταν η κύστη επικοινωνεί με τα χοληφόρα. Γι&#x27; αυτό στην επέμβαση το χειρουργικό πεδίο καλύπτεται με γάζες εμποτισμένες σε σκωληκοκτόνο διάλυμα και είναι έτοιμη η αντιμετώπιση της αναφυλαξίας.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 32</p>"
+  },
+  {
+    "id": 1603,
+    "chapterId": 28,
+    "chapterTitle": "Κεφ. 32 — Ήπαρ και πυλαία κυκλοφορία",
+    "question": "Ποιο είναι το ποσοστό της ροής αίματος στην πυλαία σε σχέση με το σύνολο της ολικής ηπατικής ροής:",
+    "options": [
+      "60-80%",
+      "20-30%",
+      "100%",
+      "10%",
+      "Κανένα από τα παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">60-80%</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η πυλαία φλέβα δίνει περίπου το 60–80% (συνήθως 75%) της ολικής ηπατικής ροής αίματος.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: το ήπαρ έχει διπλή αιμάτωση → η πυλαία φέρνει μεγάλο όγκο φλεβικού αίματος χαμηλής πίεσης από το έντερο, τον σπλήνα και το πάγκρεας (με θρεπτικά συστατικά και ορμόνες) → η ηπατική αρτηρία φέρνει το υπόλοιπο 20–30%, αλλά δίνει περίπου το μισό οξυγόνο. Όταν μειώνεται η πυλαία ροή, η ηπατική αρτηρία αυξάνει αντισταθμιστικά τη ροή της (αρτηριακή απάντηση της ηπατικής αρτηρίας, μέσω της αδενοσίνης).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Γι&#x27; αυτό η απολίνωση της πυλαίας προκαλεί ατροφία του αντίστοιχου λοβού και υπερτροφία του άλλου, κάτι που αξιοποιείται πριν από τις μεγάλες ηπατεκτομές (εμβολισμός της πυλαίας).</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 32</p>"
+  },
+  {
+    "id": 1604,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 35 — Χειρουργικές παθήσεις παγκρέατος",
+    "question": "Όλες οι παρακάτω τιμές αποτελούν κριτήρια κατά Ranson για την αξιολόγηση της βαρύτητας μιας οξείας παγκρεατίτιδας κατά τη διακομιδή του ασθενούς εκτός από:",
+    "options": [
+      "LDH > 350 IU/L",
+      "Σάκχαρο αίματος > 200 mg/dl",
+      "SGPT > 250 IU/L",
+      "Ασβέστιο ορού < 8 mg/dl",
+      "Λευκοκυττάρωση > 16.000/mm3"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">στα αρχικά κριτήρια Ranson ο δείκτης είναι η AST (SGOT) και όχι η ALT (SGPT)· με αυστηρή ανάγνωση και η Γ δεν είναι κριτήριο. Επιλέχθηκε η Δ, γιατί το ασβέστιο ανήκει σαφώς στα κριτήρια των 48 ωρών.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Ασβέστιο ορού &lt; 8 mg/dl</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το ασβέστιο του ορού κάτω από 8 mg/dl δεν είναι κριτήριο κατά την εισαγωγή· είναι κριτήριο των πρώτων 48 ωρών.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός των κριτηρίων: κατά την εισαγωγή εκτιμάται η αρχική συστηματική απάντηση: ηλικία πάνω από 55, λευκά πάνω από 16.000/mm3 (Ε), γλυκόζη πάνω από 200 mg/dl (Β), LDH πάνω από 350 IU/L (Α) και AST (SGOT) πάνω από 250 IU/L. Στις 48 ώρες εκτιμάται η εξέλιξη: η λιπόλυση γύρω από το πάγκρεας απελευθερώνει λιπαρά οξέα που δεσμεύουν το ασβέστιο σε σάπωνες → υπασβεστιαιμία, που δείχνει έκταση της νέκρωσης.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η επιλογή Γ γράφει SGPT (ALT) αντί για SGOT (AST), που είναι το αρχικό κριτήριο· πρόκειται για συνηθισμένο λάθος των τραπεζών, γι&#x27; αυτό η απάντηση με βάση το πνεύμα της ερώτησης είναι το ασβέστιο.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 780 · κριτήρια Ranson</p>"
+  },
+  {
+    "id": 1605,
+    "chapterId": 30,
+    "chapterTitle": "Κεφ. 33 — Χειρουργικές παθήσεις χοληφόρων",
+    "question": "Το σύνδρομο Mirizzi οφείλεται:",
+    "options": [
+      "Σε ενσφήνωση λίθου στον θύλακο του Hartmann",
+      "Σε εμπύημα της χοληδόχου κύστης",
+      "Σε πίεση του κοινού ηπατικού από λίθο που είναι ενσφηνωμένος στο θύλακο του Hartmann",
+      "Σε ενσφήνωση λίθου στην συμβολή των δύο ηπατικών πόρων",
+      "Σε κανένα από τα παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Σε πίεση του κοινού ηπατικού από λίθο που είναι ενσφηνωμένος στο θύλακο του Hartmann</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το σύνδρομο Mirizzi οφείλεται σε πίεση του κοινού ηπατικού πόρου από λίθο ενσφηνωμένο στον θύλακο του Hartmann ή στον κυστικό πόρο.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: ένας μεγάλος λίθος στον αυχένα της κύστης → η φλεγμονή και η εξωτερική πίεση στενεύουν τον παρακείμενο κοινό ηπατικό πόρο → αποφρακτικός ίκτερος χωρίς λίθο στον χοληδόχο (τύπος Ι). Με τον χρόνο ο λίθος μπορεί να διαβρώσει το τοίχωμα και να δημιουργήσει χολοκυστοχοληδοχικό συρίγγιο (τύποι ΙΙ–IV κατά Csendes).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η σημασία του είναι χειρουργική: η ανατομία είναι παραμορφωμένη και ο κίνδυνος τραυματισμού του χοληδόχου στη χολοκυστεκτομή μεγάλος. Η απλή ενσφήνωση λίθου στον θύλακο (Α) χωρίς πίεση του ηπατικού δεν είναι σύνδρομο Mirizzi.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 33</p>"
+  },
+  {
+    "id": 1606,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 36 — Χειρουργικές παθήσεις ενδοκρινών αδένων",
+    "question": "Ποια από τις παρακάτω ορμόνες ευθύνεται για την εμφάνιση του συνδρόμου Zollinger-Ellison:",
+    "options": [
+      "Η εκκριματίνη",
+      "Το παγκρεατικό πολυπεπτίδιο",
+      "Το αγγειοδραστικό πολυπεπτίδιο (VIP)",
+      "Το γαστρεντερικό πολυπεπτίδιο (GIP)",
+      "Καμία από τις παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Καμία από τις παραπάνω</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το σύνδρομο Zollinger–Ellison οφείλεται στη γαστρίνη, που δεν δίνεται στις επιλογές· άρα καμία από τις αναφερόμενες ορμόνες.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: το γαστρίνωμα εκκρίνει γαστρίνη αυτόνομα → υπερέκκριση οξέος → πολλαπλά έλκη και διάρροια.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το VIP (Γ) προκαλεί το σύνδρομο Verner–Morrison (παγκρεατική χολέρα), με υδαρή διάρροια και αχλωρυδρία, δηλαδή το αντίθετο από την υπερέκκριση οξέος. Η εκκριματίνη (Α) χρησιμοποιείται διαγνωστικά, γιατί προκαλεί παράδοξη αύξηση της γαστρίνης στο γαστρίνωμα.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 834</p>"
+  },
+  {
+    "id": 1607,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 35 — Χειρουργικές παθήσεις παγκρέατος",
+    "question": "Ασθενής με αποφρακτικό ίκτερο λόγω καρκίνο του παγκρέατος είναι δυνατό να έχει τα ακόλουθα εκτός από:",
+    "options": [
+      "Ψηλαφητή χοληδόχο κύστη",
+      "Άλγος κατά την έναρξη της νόσου",
+      "Πνευμονικές μεταστάσεις",
+      "Θρομβοφλεβίτιδα",
+      "Μάζα στην κεφαλή του παγκρέατος"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Άλγος κατά την έναρξη της νόσου</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο ασθενής με αποφρακτικό ίκτερο από καρκίνο του παγκρέατος δεν έχει συνήθως πόνο κατά την έναρξη της νόσου.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: ο όγκος της κεφαλής πιέζει σταδιακά τον χοληδόχο, χωρίς φλεγμονή → ανώδυνος ίκτερος, συχνά με ψηλαφητή χοληδόχο κύστη (Α). Ο πόνος, κυρίως στη ράχη, εμφανίζεται όταν ο όγκος διηθήσει το κοιλιακό πλέγμα και τους οπισθοπεριτοναϊκούς ιστούς.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Μπορεί να υπάρχουν πνευμονικές μεταστάσεις (Γ), μεταναστευτική θρομβοφλεβίτιδα (Δ, σημείο Trousseau) και μάζα (Ε). Η ερώτηση είναι ίδια με την ερώτηση 530.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 35</p>"
+  },
+  {
+    "id": 1608,
+    "chapterId": 28,
+    "chapterTitle": "Κεφ. 32 — Ήπαρ και πυλαία κυκλοφορία",
+    "question": "Η εκτομή των ηπατικών μεταστάσεων έχει ένδειξη σε ασθενείς με:",
+    "options": [
+      "Καρκίνο πνεύμονα",
+      "Καρκίνο προστάτη",
+      "Καρκίνο στομάχου",
+      "Καρκίνο παχέος εντέρου",
+      "Σε όλους τους παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Καρκίνο παχέος εντέρου</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η εκτομή ηπατικών μεταστάσεων ενδείκνυται κυρίως σε ασθενείς με καρκίνο του παχέος εντέρου.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: ο καρκίνος του παχέος εντέρου μεθίσταται μέσω της πυλαίας → συχνά το ήπαρ είναι η πρώτη και μοναδική θέση μεταστάσεων για αρκετό διάστημα (η νόσος είναι «περιορισμένη στο όργανο») → η ριζική εκτομή όλων των μεταστάσεων, συνήθως με περιεγχειρητική χημειοθεραπεία, δίνει πενταετή επιβίωση 40–50% και ίαση σε μέρος των ασθενών.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Σε άλλους όγκους (πνεύμονας, στόμαχος, πάγκρεας, Α, Γ) οι ηπατικές μεταστάσεις συνοδεύονται συνήθως από γενικευμένη νόσο, και η εκτομή δεν βελτιώνει την επιβίωση. Ενδείξεις υπάρχουν επίσης για τους νευροενδοκρινείς όγκους.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 32</p>"
+  },
+  {
+    "id": 1609,
+    "chapterId": 30,
+    "chapterTitle": "Κεφ. 33 — Χειρουργικές παθήσεις χοληφόρων",
+    "question": "Τι εννοούμε με τον όρο όγκοι του Klatskin:",
+    "options": [
+      "Τα ενδοηπατικά ή χολαγγειοκυτταρικού τύπου καρκινώματα",
+      "Τα καρκινώματα που εξορμώνται από τα εξωηπατικά χοληφόρα και διηθούν τον διχασμό του κοινού ηπατικού",
+      "Τα καρκινώματα της χοληδόχου κύστης που διηθούν τον χοληδόχο πόρο",
+      "Τα καρκινώματα που εξορμώνται από τα εξωηπατικά χοληφόρα και διηθούν τον χοληδόχο πόρο",
+      "Κανένα από τα παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Τα καρκινώματα που εξορμώνται από τα εξωηπατικά χοληφόρα και διηθούν τον διχασμό του κοινού ηπατικού</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Οι όγκοι του Klatskin είναι χολαγγειοκαρκινώματα των εξωηπατικών χοληφόρων που διηθούν τον διχασμό του κοινού ηπατικού πόρου (περιπυλαία χολαγγειοκαρκινώματα).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: ο όγκος αναπτύσσεται στη συμβολή του δεξιού και του αριστερού ηπατικού πόρου → αποφράσσει και τους δύο → ανώδυνος ίκτερος, με διάταση των ενδοηπατικών χοληφόρων και μη διατεταμένη χοληδόχο κύστη. Η επέκταση ταξινομείται κατά Bismuth–Corlette (τύποι Ι–IV).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Είναι η συχνότερη μορφή χολαγγειοκαρκινώματος (περίπου 60%). Η ριζική εκτομή απαιτεί συνήθως εκτομή του χοληφόρου μαζί με ηπατεκτομή και ηπατονηστιδική αναστόμωση. Τα ενδοηπατικά (Α) είναι διαφορετική κατηγορία.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 33</p>"
+  },
+  {
+    "id": 1610,
+    "chapterId": 30,
+    "chapterTitle": "Κεφ. 33 — Χειρουργικές παθήσεις χοληφόρων",
+    "question": "Η αλιθιασική χολοκυστίτιδα οφείλεται σε:",
+    "options": [
+      "Ατονία της χοληδόχου κύστης, λόγω ασιτίας ή παρατεταμένης παρεντερικής διατροφής",
+      "Συμπύκνωση και καθίζηση της χολής",
+      "Θρόμβωση των τοιχωματικών αγγείων της χοληδόχου κύστης",
+      "Συστηματικές παθήσεις (φυματίωση, σύφιλη, ακτινομύκωση)",
+      "Όλα τα παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Όλα τα παραπάνω</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η αλιθιασική χολοκυστίτιδα οφείλεται σε όλους τους αναφερόμενους μηχανισμούς.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: σε βαρέως πάσχοντες (σήψη, εγκαύματα, μεγάλες επεμβάσεις, μηχανικός αερισμός) η νηστεία και η παρεντερική διατροφή καταργούν το ερέθισμα της χολοκυστοκινίνης → η κύστη δεν αδειάζει (Α) → η χολή συμπυκνώνεται και σχηματίζει λάσπη (Β) → μαζί με την ισχαιμία του τοιχώματος από το shock, τα αγγειοσυσπαστικά και τη θρόμβωση των μικρών αγγείων (Γ) → φλεγμονή, γάγγραινα και διάτρηση. Σπανιότερα οφείλεται σε συστηματικές λοιμώξεις (Δ).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Έχει υψηλή θνητότητα. Θεραπεία είναι η επείγουσα διαδερμική χολοκυστοστομία ή η χολοκυστεκτομή, ανάλογα με την κατάσταση του ασθενούς.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 33</p>"
+  },
+  {
+    "id": 1611,
+    "chapterId": 30,
+    "chapterTitle": "Κεφ. 33 — Χειρουργικές παθήσεις χοληφόρων",
+    "question": "Ποιο είδος θεραπείας νομίζετε ότι μπορεί να εφαρμοστεί για ένα εναπομείναντα λίθο στον χοληδόχο πόρο σε ασθενή που προηγουμένως έχει υποβληθεί σε χολοκυστεκτομή και έρευνα του πόρου, αλλά ο σωλήνας Kehr έχει αφαιρεθεί:",
+    "options": [
+      "Χημική διάλυση του λίθου με τη χρήση μονοοκτανοειδούς",
+      "Μηχανική αφαίρεση του λίθου με την διεκβολή ειδικού μεταλλικού καθετήρα",
+      "Χορήγηση, διαμέσου της συστηματικής κυκλοφορίας, διαλύματος ηπαρίνης για 2 εβδομάδες",
+      "Αφαίρεση του λίθου, μετά από σφιγκτηροτομή, διαμέσου ERCP",
+      "Κανένα από τα παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Αφαίρεση του λίθου, μετά από σφιγκτηροτομή, διαμέσου ERCP</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Για εναπομείναντα λίθο του χοληδόχου, όταν ο σωλήνας Kehr έχει αφαιρεθεί, η θεραπεία είναι η ενδοσκοπική σφιγκτηροτομή με αφαίρεση του λίθου μέσω ERCP (Endoscopic Retrograde Cholangiopancreatography).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: χωρίς τον σωλήνα Τ δεν υπάρχει πια ο ώριμος δρόμος για εξαγωγή μέσω του τοιχώματος (μέθοδος Burhenne) → η πρόσβαση γίνεται από το δωδεκαδάκτυλο → η σφιγκτηροτομή ανοίγει τον σφιγκτήρα του Oddi → ο λίθος αφαιρείται με μπαλόνι ή καλάθι. Επιτυχία πάνω από 90%.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η χημική διάλυση με μονοοκτανοΐνη (Α) είναι αργή και αναξιόπιστη, και η μηχανική αφαίρεση με καθετήρα (Β) προϋποθέτει την οδό του σωλήνα Τ. Η ηπαρίνη (Γ) δεν διαλύει λίθους.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 33 · ESGE 2019</p>"
+  },
+  {
+    "id": 1612,
+    "chapterId": 28,
+    "chapterTitle": "Κεφ. 32 — Ήπαρ και πυλαία κυκλοφορία",
+    "question": "Ο χημειοεμβολισμός της ηπατικής αρτηρίας για τη θεραπεία του πρωτοπαθούς καρκινώματος του ήπατος επιτυγχάνεται με:",
+    "options": [
+      "Ενδοφλέβιο, δια της περιφερικής κυκλοφορίας, χορήγηση χημειοθεραπευτικών",
+      "Παρακέντηση της μηριαίας και καθετηριασμό της ηπατικής αρτηρίας",
+      "Κατευθυνόμενη, με την καθοδήγηση των υπερήχων ή του αξονικού τομογράφου, διαδερμική παρακέντηση της ηπατικής αρτηρίας",
+      "Χειρουργική προσπέλαση της ηπατικής αρτηρίας, παρασκευή και τοποθέτηση καθετήρα για τον χημειοεμβολισμό",
+      "Με κανένα από τα παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Παρακέντηση της μηριαίας και καθετηριασμό της ηπατικής αρτηρίας</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο χημειοεμβολισμός της ηπατικής αρτηρίας γίνεται με παρακέντηση της μηριαίας αρτηρίας και υπερεκλεκτικό καθετηριασμό του κλάδου της ηπατικής αρτηρίας που τροφοδοτεί τον όγκο.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: το ηπατοκυτταρικό καρκίνωμα αιματώνεται σχεδόν αποκλειστικά από την ηπατική αρτηρία, ενώ το φυσιολογικό ήπαρ κυρίως από την πυλαία → η έγχυση χημειοθεραπευτικού (δοξορουβικίνη) αναμεμιγμένου με λιπιοδόλη ή σε σφαιρίδια που απελευθερώνουν φάρμακο, και στη συνέχεια εμβολισμός → συγκεντρώνεται μεγάλη δόση στον όγκο και ταυτόχρονα προκαλείται ισχαιμική νέκρωσή του, ενώ το υπόλοιπο ήπαρ προστατεύεται από τη ροή της πυλαίας.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ενδείκνυται στο ενδιάμεσο στάδιο (BCLC B, Barcelona Clinic Liver Cancer), σε πολυεστιακή νόσο χωρίς αγγειακή διήθηση και με διατηρημένη ηπατική λειτουργία. Η ενδοφλέβια χορήγηση (Α) δεν συγκεντρώνει το φάρμακο στον όγκο.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 32</p>"
+  },
+  {
+    "id": 1613,
+    "chapterId": 28,
+    "chapterTitle": "Κεφ. 32 — Ήπαρ και πυλαία κυκλοφορία",
+    "question": "Σε ποιες από τις παρακάτω παθολογικές καταστάσεις που χαρακτηρίζονται από την ανάπτυξη πυλαίας υπέρτασης υπάρχει προκολποειδής ενδοηπατική απόφραξη:",
+    "options": [
+      "Σύνδρομο Budd–Chiari",
+      "Αλκοολική κίρρωση",
+      "Αιμοχρωμάτωση",
+      "Σχιστοσωμίαση",
+      "Σε καμία από τις παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Σχιστοσωμίαση</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η σχιστοσωμίαση είναι η κλασική αιτία προκολποειδούς ενδοηπατικής πυλαίας υπέρτασης.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: τα αυγά του παρασίτου εγκλωβίζονται στα τελικά πυλαία φλεβίδια → κοκκιωματώδης φλεγμονή και περιπυλαία ίνωση → αυξάνεται η αντίσταση πριν από τα κολποειδή → πυλαία υπέρταση με κιρσούς και σπληνομεγαλία, αλλά με καλή ηπατική λειτουργία.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η ερώτηση είναι ίδια με την ερώτηση 579.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 32</p>"
+  },
+  {
+    "id": 1614,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 35 — Χειρουργικές παθήσεις παγκρέατος",
+    "question": "Σε τραυματισμό της ουράς του παγκρέατος ποια είναι η θεραπεία εκλογής:",
+    "options": [
+      "Παροχέτευση",
+      "Απλή συρραφή",
+      "Εκτομή της ουράς του παγκρέατος και παροχέτευση",
+      "Γαστρεκτομή",
+      "Παγκρεατονηστιδική αναστόμωση"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Εκτομή της ουράς του παγκρέατος και παροχέτευση</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Στον τραυματισμό της ουράς του παγκρέατος με ρήξη του πόρου, η θεραπεία εκλογής είναι η εκτομή της ουράς (περιφερική παγκρεατεκτομή) με παροχέτευση.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η κρίσιμη παράμετρος στο τραύμα του παγκρέατος είναι η ακεραιότητα του κύριου παγκρεατικού πόρου → αν ο πόρος έχει κοπεί περιφερικά από τα μεσεντέρια αγγεία, η απλή συρραφή αφήνει το παγκρεατικό υγρό να διαφεύγει → συρίγγιο, ψευδοκύστη ή απόστημα. Η εκτομή του τμήματος περιφερικά από τη ρήξη αφαιρεί την πηγή της διαφυγής, και το κολόβωμα κλείνεται με ραφή ή συρραπτικό.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Όταν ο πόρος είναι ακέραιος (θλάση ή μικρή ρήξη), αρκεί η παροχέτευση (Α). Ο σπλήνας διατηρείται όταν είναι δυνατό, κυρίως στα παιδιά.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 13, 35</p>"
+  },
+  {
+    "id": 1615,
+    "chapterId": 30,
+    "chapterTitle": "Κεφ. 33 — Χειρουργικές παθήσεις χοληφόρων",
+    "question": "Ποιες είναι οι εκδηλώσεις της νόσου Crohn στο ήπαρ:",
+    "options": [
+      "Αγγειίτιδα",
+      "Λιθίαση",
+      "Σκληρυντική χολαγγειίτιδα",
+      "Αιμοχολία",
+      "Αμυλοείδωση"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Σκληρυντική χολαγγειίτιδα</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η ηπατοχολική εκδήλωση της φλεγμονώδους νόσου του εντέρου είναι η πρωτοπαθής σκληρυντική χολαγγειίτιδα.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: πιθανώς η αυξημένη διαπερατότητα του φλεγμαίνοντος εντέρου επιτρέπει σε βακτηριακά προϊόντα να φτάνουν στο ήπαρ μέσω της πυλαίας, και λεμφοκύτταρα που ενεργοποιούνται στο έντερο μεταναστεύουν στα χοληφόρα (κοινά μόρια προσκόλλησης) → χρόνια φλεγμονή και ίνωση των ενδο- και εξωηπατικών χοληφόρων → πολλαπλές στενώσεις («κομπολόι») → χολόσταση, κίρρωση, και αυξημένος κίνδυνος χολαγγειοκαρκινώματος.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Είναι πολύ συχνότερη στην ελκώδη κολίτιδα (περίπου 70–80% των ασθενών με σκληρυντική χολαγγειίτιδα έχουν φλεγμονώδη νόσο του εντέρου), αλλά εμφανίζεται και στη νόσο του Crohn του κόλου. Η χολολιθίαση (Β) είναι επίσης συχνή στον Crohn του ειλεού, αλλά αφορά τη χοληδόχο κύστη.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 27, 33</p>"
+  },
+  {
+    "id": 1616,
+    "chapterId": 31,
+    "chapterTitle": "Κεφ. 34 — Χειρουργικές παθήσεις σπληνός",
+    "question": "Ποια η συχνότερη αιτία αυτόματης ρήξης του σπλήνα:",
+    "options": [
+      "Η λοιμώδης μονοπυρήνωση",
+      "Η συμφορητική σπληνομεγαλία",
+      "Η ελονοσία",
+      "Η λευχαιμία",
+      "Το λέμφωμα"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div class=\"diverge\" style=\"background:#fffbeb;border:1px solid #f59e0b;border-left:5px solid #f59e0b;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#92400e;font-size:1.0rem;margin-bottom:6px;\">⚖️ ΑΠΟΚΛΙΣΗ ΑΠΟΨΕΩΝ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Τα συγγράμματα δίνουν τη λοιμώδη μονοπυρήνωση (Α). Στη μεγάλη συστηματική ανασκόπηση οι νεοπλασματικές αιτίες ως σύνολο (λευχαιμίες, λεμφώματα) ήταν η συχνότερη ομάδα, ενώ η μονοπυρήνωση ήταν η συχνότερη μεμονωμένη λοίμωξη.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η λοιμώδης μονοπυρήνωση</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Κλασικά, η συχνότερη αιτία αυτόματης (ατραυματικής) ρήξης του σπλήνα είναι η λοιμώδης μονοπυρήνωση.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: ο ιός Epstein–Barr προκαλεί διήθηση του σπλήνα από λεμφοκύτταρα → γρήγορη διόγκωση → η κάψα και οι δοκίδες λεπταίνουν και διηθούνται → ο εύθρυπτος σπλήνας σπάει με ελάχιστη πίεση (βήχας, σφίξιμο, ψηλάφηση), συνήθως τη 2η–3η εβδομάδα της νόσου. Γι&#x27; αυτό συστήνεται αποφυγή αθλημάτων επαφής για 3–4 εβδομάδες.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Στις συστηματικές ανασκοπήσεις, οι αιματολογικές κακοήθειες (λευχαιμία, λέμφωμα, Δ, Ε) ως ομάδα είναι εξίσου ή περισσότερο συχνές, και η ελονοσία (Γ) είναι η πρώτη αιτία στις ενδημικές περιοχές. Από τις λοιμώξεις, η μονοπυρήνωση είναι η συχνότερη στις δυτικές χώρες.</p><div class=\"research\" style=\"background:#f5f3ff;border:1px solid #a78bfa;border-left:5px solid #7c3aed;border-radius:12px;padding:10px 14px;margin-top:10px;\"><div style=\"font-weight:800;color:#5b21b6;font-size:0.95rem;margin-bottom:4px;\">🔎 ΕΡΕΥΝΑ ΣΕ ΙΑΤΡΙΚΕΣ ΒΑΣΕΙΣ ΚΑΙ ΒΙΒΛΙΟΘΗΚΕΣ</div><p style=\"margin:0 0 6px 0;line-height:1.5;text-align:justify;font-size:11pt;color:#1e293b;\">Στη συστηματική ανασκόπηση 845 ασθενών με ατραυματική ρήξη σπλήνα (Br J Surg 2009), οι αιτίες ήταν νεοπλασματικές σε περίπου 30% (κυρίως αιματολογικές κακοήθειες), λοιμώδεις σε περίπου 27% (με πρώτη τη λοιμώδη μονοπυρήνωση και την ελονοσία), φλεγμονώδεις σε 20% και ιδιοπαθείς σε 7%. Καμία μεμονωμένη αιματολογική νόσος δεν ξεπερνούσε τη μονοπυρήνωση, γι&#x27; αυτό η Α κρατήθηκε.</p><ul style=\"margin:0;padding-left:18px;font-size:10pt;\"><li><a href=\"https://pubmed.ncbi.nlm.nih.gov/19787754/\" target=\"_blank\" rel=\"noopener\">Renzulli και συν. Systematic review of atraumatic splenic rupture. Br J Surg 2009</a></li></ul></div><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 34 · ανασκοπήσεις</p>"
+  },
+  {
+    "id": 1617,
+    "chapterId": 27,
+    "chapterTitle": "Κεφ. 31 — Κήλες",
+    "question": "Η πιο συχνή κήλη στις γυναίκες είναι:",
+    "options": [
+      "Η λοξή βουβωνοκήλη",
+      "Η μηροκήλη",
+      "Η επιγαστρική κήλη",
+      "Η ευθεία βουβωνοκήλη",
+      "Η κήλη του Spiegel"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η λοξή βουβωνοκήλη</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η πιο συχνή κήλη στις γυναίκες είναι η λοξή (έξω) βουβωνοκήλη.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: στις γυναίκες ο βουβωνικός πόρος περιέχει τον στρογγύλο σύνδεσμο της μήτρας και ένα υπόλειμμα της κολπικής απόφυσης του περιτοναίου (πόρος του Nuck) → η μη σύγκλειση της απόφυσης δίνει λοξή κήλη. Επειδή οι βουβωνοκήλες είναι συνολικά πολύ συχνότερες από τις μηροκήλες, ακόμα και στις γυναίκες η λοξή βουβωνοκήλη είναι η συχνότερη.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η μηροκήλη (Β) είναι πολύ συχνότερη στις γυναίκες από ό,τι στους άνδρες (περίπου 4:1), λόγω της ευρύτερης πυέλου, αλλά παραμένει λιγότερο συχνή από τη βουβωνοκήλη· είναι όμως η κήλη με τον μεγαλύτερο κίνδυνο περίσφιγξης.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 673–677 · HerniaSurge</p>"
+  },
+  {
+    "id": 1618,
+    "chapterId": 27,
+    "chapterTitle": "Κεφ. 31 — Κήλες",
+    "question": "Η πιο συχνή κήλη είναι:",
+    "options": [
+      "Η ομφαλοκήλη",
+      "Η βουβωνοκήλη",
+      "Η μετεγχειρητική κήλη",
+      "Η μηροκήλη στις γυναίκες",
+      "Η επιγαστρική κήλη"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η βουβωνοκήλη</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η πιο συχνή κήλη είναι η βουβωνοκήλη (περίπου 75% όλων των κηλών του κοιλιακού τοιχώματος).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η βουβωνική χώρα έχει ένα φυσιολογικό ασθενές σημείο, το μυοπεκτινικό στόμιο του Fruchaud, που καλύπτεται μόνο από την εγκάρσια περιτονία → από εκεί περνούν ο σπερματικός τόνος (λοξή κήλη, από ανοιχτή κολπική απόφυση) και το έδαφος του βουβωνικού πόρου (ευθεία κήλη, από εξασθένηση της περιτονίας με την ηλικία και τις διαταραχές του κολλαγόνου). Ο κίνδυνος στη διάρκεια της ζωής είναι περίπου 27% στους άνδρες και 3% στις γυναίκες.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ακολουθούν η ομφαλοκήλη και η μετεγχειρητική κήλη (Α, Γ).</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 673</p>"
+  },
+  {
+    "id": 1619,
+    "chapterId": 27,
+    "chapterTitle": "Κεφ. 31 — Κήλες",
+    "question": "Ένα κοίλο σπλάχνο αποτελεί τμήμα του τοιχώματος του κηλικού σάκου σε:",
+    "options": [
+      "Κήλη δίκην παντελονίου",
+      "Ολισθαίνουσα κήλη",
+      "Ευθεία βουβωνοκήλη",
+      "Κήλη του Richter",
+      "Κήλη του Littre"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Ολισθαίνουσα κήλη</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Στην ολισθαίνουσα κήλη ένα κοίλο σπλάχνο αποτελεί τμήμα του τοιχώματος του κηλικού σάκου.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: ένα οπισθοπεριτοναϊκό ή μερικώς περιτοναϊκό όργανο (σιγμοειδές αριστερά, τυφλό δεξιά, κύστη) γλιστρά μέσα από το στόμιο της κήλης μαζί με το περιτόναιο που το καλύπτει → το ίδιο το όργανο σχηματίζει μέρος του τοιχώματος του σάκου. Η σημασία είναι χειρουργική: αν ο χειρουργός ανοίξει τον σάκο χωρίς να το αναγνωρίσει, μπορεί να τραυματίσει το έντερο ή την κύστη.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Στην κήλη του Richter (Δ) μόνο ένα μέρος του τοιχώματος του εντέρου βρίσκεται μέσα στον σάκο, και στην κήλη του Littré (Ε) το περιεχόμενο είναι η απόφυση Meckel. Η κήλη «σε σχήμα παντελονιού» (Α) είναι συνδυασμός λοξής και ευθείας κήλης.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 673</p>"
+  },
+  {
+    "id": 1620,
+    "chapterId": 27,
+    "chapterTitle": "Κεφ. 31 — Κήλες",
+    "question": "Όλοι οι κατωτέρω παράγοντες επηρεάζουν την εμφάνιση μετεγχειρητικής κοιλιοκήλης εκτός:",
+    "options": [
+      "Η διαπύηση του τραύματος",
+      "Η τεχνική συρραφής",
+      "Η μη χορήγηση αντιβιοτικών",
+      "Η μη επαρκής χορήγηση υγρών και ηλεκτρολυτών",
+      "Η υπολευκωματιναιμία"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η μη επαρκής χορήγηση υγρών και ηλεκτρολυτών</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η ανεπαρκής χορήγηση υγρών και ηλεκτρολυτών δεν επηρεάζει την εμφάνιση μετεγχειρητικής κοιλιοκήλης.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός των παραγόντων κινδύνου: η μετεγχειρητική κήλη προκύπτει όταν η περιτονία δεν επουλώνεται και διαχωρίζεται → (α) η διαπύηση του τραύματος (Α, ο ισχυρότερος παράγοντας) καταστρέφει το κολλαγόνο, (β) η τεχνική συρραφής (Β, η συνεχής ραφή με μικρά βήματα και αναλογία μήκους ράμματος προς τραύμα 4:1 μειώνει τον κίνδυνο), (γ) η υπολευκωματιναιμία (Ε) και ο υποσιτισμός μειώνουν τη σύνθεση του κολλαγόνου, και (δ) η μη χορήγηση προφυλακτικών αντιβιοτικών (Γ) αυξάνει τις λοιμώξεις του τραύματος.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Άλλοι παράγοντες είναι η παχυσαρκία, το κάπνισμα, τα κορτικοειδή, η αυξημένη ενδοκοιλιακή πίεση (βήχας, ασκίτης) και η μέση τομή.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 31</p>"
+  },
+  {
+    "id": 1621,
+    "chapterId": 27,
+    "chapterTitle": "Κεφ. 31 — Κήλες",
+    "question": "Όταν το περιεχόμενο σάκου σε βουβωνοκήλη είναι η απόφυση του Meckel, πώς ονομάζεται:",
+    "options": [
+      "Κατ’ επολίσθηση",
+      "Εξόμφαλος",
+      "Spiegel",
+      "Littré",
+      "Κήλη του Richter"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Littré</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η κήλη που περιέχει την απόφυση του Meckel ονομάζεται κήλη του Littré.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η απόφυση, ως τυφλή προβολή του ειλεού, μπορεί να μπει στον σάκο μιας βουβωνοκήλης (περίπου 50%), μηροκήλης (20%) ή ομφαλοκήλης → αν περισφιχθεί, νεκρώνεται χωρίς πάντα πλήρη απόφραξη του εντέρου (όπως η κήλη του Richter).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η κήλη του Amyand περιέχει τη σκωληκοειδή σε βουβωνοκήλη, και του de Garengeot τη σκωληκοειδή σε μηροκήλη.</p><div class=\"apth-cit\" style=\"background:#f8fafc;border:1px solid #cbd5e1;border-left:5px solid #64748b;border-radius:12px;padding:10px 14px;margin-top:10px;\"><div style=\"font-weight:800;color:#334155;font-size:0.95rem;margin-bottom:4px;\">📜 ΠΑΡΑΘΕΣΗ ΑΠΟ ΤΟ ΑΠΘ</div><p style=\"margin:0 0 4px 0;line-height:1.45;text-align:justify;font-size:10pt;color:#334155;font-style:italic;\">ΑΠΘ σ. 677: «Κήλη του Littré. Ονομάζεται η κήλη της οποίας περιεχόμενο είναι η απόφυση του Meckel. Συνηθέστερα εμφανίζεται σε βουβωνοκήλες (50%) και ακολούθως σε μηροκήλες (20%).»</p></div><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 677</p>"
+  },
+  {
+    "id": 1622,
+    "chapterId": 27,
+    "chapterTitle": "Κεφ. 31 — Κήλες",
+    "question": "Η αιτία πρόκλησης νευρικού πόνου από πλαστική για αποκατάσταση βουβωνοκήλης, είναι η κάκωση του:",
+    "options": [
+      "Λαγονοϋπογαστρίου νεύρου",
+      "Λαγονοβουβωνικού νεύρου",
+      "Μηρογεννητικού νεύρου",
+      "Όλα τα παραπάνω",
+      "Κανένα από τα παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Όλα τα παραπάνω</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο χρόνιος νευρικός πόνος μετά από πλαστική βουβωνοκήλης οφείλεται σε κάκωση ενός από τα τρία νεύρα της περιοχής: λαγονοϋπογάστριο, λαγονοβουβωνικό ή γεννητικό κλάδο του μηρογεννητικού.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: τα νεύρα περνούν μέσα στο χειρουργικό πεδίο (το λαγονοβουβωνικό πάνω στον σπερματικό τόνο, το λαγονοϋπογάστριο κάτω από την απονεύρωση του έξω λοξού, ο γεννητικός κλάδος μέσα στον τόνο) → τραυματίζονται από διατομή, παγίδευση σε ράμμα, ή ίνωση γύρω από το πλέγμα → χρόνιος νευροπαθητικός πόνος (περίπου 10% των ασθενών, σοβαρός σε 1–3%), με αιμωδίες στην κατανομή του νεύρου.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Οι οδηγίες HerniaSurge συστήνουν αναγνώριση και προστασία των νεύρων στην ανοικτή τεχνική. Στη λαπαροσκοπική τεχνική κινδυνεύουν και ο έξω δερματικός νεύρος του μηρού και ο μηριαίος κλάδος του μηρογεννητικού.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 31 · HerniaSurge</p>"
+  },
+  {
+    "id": 1623,
+    "chapterId": 27,
+    "chapterTitle": "Κεφ. 31 — Κήλες",
+    "question": "Ποια είναι η ανατομική θέση της μηροκήλης:",
+    "options": [
+      "Μηριαίος δακτύλιος",
+      "Ομφαλικός δακτύλιος",
+      "Έσω στόμιο βουβωνικού πόρου",
+      "Τρήμα του Winslow",
+      "Μηριαίο τρίγωνο"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Μηριαίος δακτύλιος</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η μηροκήλη βγαίνει από τον μηριαίο δακτύλιο, προς τον μηριαίο πόρο.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ανατομία και μηχανισμός: ο μηριαίος δακτύλιος ορίζεται μπροστά από τον βουβωνικό σύνδεσμο, πίσω από τον κτενιαίο σύνδεσμο (Cooper), έσω από τον βουβωνοβουβωνικό (λακουναρικό) σύνδεσμο και έξω από τη μηριαία φλέβα → είναι στενός και άκαμπτος → το περιτόναιο προβάλλει από εκεί κάτω από τον βουβωνικό σύνδεσμο → ο κηλικός σάκος βγαίνει στη μηριαία χώρα, έσω από τη μηριαία φλέβα. Λόγω του στενού και άκαμπτου δακτυλίου, ο κίνδυνος περίσφιγξης είναι μεγάλος.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το μηριαίο τρίγωνο (Ε) είναι η περιοχή όπου εμφανίζεται η διόγκωση, όχι το στόμιο. Το έσω στόμιο του βουβωνικού πόρου (Γ) είναι το στόμιο της λοξής βουβωνοκήλης.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 31</p>"
+  },
+  {
+    "id": 1624,
+    "chapterId": 27,
+    "chapterTitle": "Κεφ. 31 — Κήλες",
+    "question": "Πώς ονομάζεται η κήλη στην οποία η περίσφιγξη του εντέρου που αποτελεί περιεχόμενο του κηλικού σάκου αφορά μόνο σε μέρος του τοιχώματός του:",
+    "options": [
+      "Κήλη του Littre",
+      "Κήλη του Petit",
+      "Κήλη του Richter",
+      "Κήλη του Spiegel",
+      "Κήλη του Bochdalek"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Κήλη του Richter</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η κήλη στην οποία περισφίγγεται μόνο μέρος του τοιχώματος του εντέρου ονομάζεται κήλη του Richter.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: ένα μικρό, στενό στόμιο (συχνά μηροκήλη ή τομή τροκάρ) παγιδεύει μόνο το αντιμεσεντέριο χείλος του εντέρου → ο αυλός μένει ανοικτός → δεν υπάρχουν τα συμπτώματα της απόφραξης → αλλά το παγιδευμένο τμήμα ισχαιμεί και νεκρώνεται → διάτρηση και περιτονίτιδα, συχνά με καθυστερημένη διάγνωση.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η κήλη του Spiegel (Δ) βγαίνει κατά μήκος της μηνοειδούς γραμμής, του Petit (Β) από το κάτω οσφυϊκό τρίγωνο, και του Bochdalek (Ε) είναι η συγγενής οπισθοπλάγια διαφραγματοκήλη.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ σ. 673</p>"
+  },
+  {
+    "id": 1625,
+    "chapterId": 27,
+    "chapterTitle": "Κεφ. 31 — Κήλες",
+    "question": "Ποια από τις παρακάτω είναι η συχνότερη επιπλοκή μίας κοιλιοκήλης:",
+    "options": [
+      "Εγκολεασμός",
+      "Περίσφιγξη",
+      "Συστροφή",
+      "Παραλυτικός ειλεός",
+      "Καμία από τις παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Περίσφιγξη</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η συχνότερη επιπλοκή μιας κοιλιοκήλης είναι η περίσφιγξη (αδυναμία ανάταξης).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: το περιεχόμενο (επίπλουν ή έντερο) μπαίνει στον σάκο από ένα στόμιο με ινώδη, άκαμπτα χείλη → οίδημα και συμφύσεις μέσα στον σάκο → δεν επανέρχεται στην κοιλιά → αν συμπιεστούν τα αγγεία, ακολουθεί στραγγαλισμός με ισχαιμία. Οι κήλες με στενό στόμιο έχουν μεγαλύτερο κίνδυνο από αυτές με ευρύ.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο εγκολεασμός και η συστροφή (Α, Γ) είναι σπάνιες επιπλοκές μέσα σε κήλη.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 31</p>"
+  },
+  {
+    "id": 1626,
+    "chapterId": 27,
+    "chapterTitle": "Κεφ. 31 — Κήλες",
+    "question": "Ανάμεσα στις πιθανές επιπλοκές της αποκατάστασης της ομφαλοκήλης σε έναν κιρρωτικό ασθενή με έντονο ασκίτη συγκαταλέγονται όλες οι ακόλουθες, ΕΚΤΟΣ από:",
+    "options": [
+      "Την ηπατική εγκεφαλοπάθεια",
+      "Τη διαρροή του ασκιτικού υγρού",
+      "Τη νέκρωση του κοιλιακού τοιχώματος",
+      "Την κιρσορραγία",
+      "Τη λοίμωξη του τραύματος"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Την κιρσορραγία</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Από τις αναφερόμενες, η κιρσορραγία είναι η λιγότερο αναμενόμενη επιπλοκή της αποκατάστασης ομφαλοκήλης σε κιρρωτικό με ασκίτη.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός των επιπλοκών: ο ασκίτης αυξάνει την πίεση στη ραφή → διαφυγή του ασκιτικού υγρού από το τραύμα (Β) και υποτροπή· η λεπτή, ισχαιμική επιδερμίδα πάνω από τη μεγάλη κήλη → νέκρωση (Γ)· η διαφυγή του υγρού και η κακή επούλωση → λοίμωξη του τραύματος (Ε) και αυτόματη βακτηριακή περιτονίτιδα· το stress της επέμβασης, η αναισθησία και οι λοιμώξεις → απορρύθμιση του ήπατος με εγκεφαλοπάθεια (Α).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η κιρσορραγία οφείλεται στην πυλαία υπέρταση και δεν σχετίζεται άμεσα με την αποκατάσταση της κήλης. Για την ασφάλεια της επέμβασης, ο ασκίτης ελέγχεται πρώτα με διουρητικά, παρακεντήσεις ή TIPS.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 31 · συγγράμματα</p>"
+  },
+  {
+    "id": 1627,
+    "chapterId": 16,
+    "chapterTitle": "Κεφ. 19 — Παθήσεις μαστού",
+    "question": "Ποιο από τα παρακάτω κλινικά ευρήματα ΔΕΝ διακρίνει τον φλεγμονώδη καρκίνο του μαστού:",
+    "options": [
+      "Υπάρχει ερύθημα και αύξηση της θερμοκρασίας",
+      "Υπάρχει οίδημα δέρματος",
+      "Υπάρχει δέρμα δίκην φλοιού πορτοκαλιού",
+      "Διαδράμει ταχέως",
+      "Απαντάται συχνά στους άνδρες"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Απαντάται συχνά στους άνδρες</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο φλεγμονώδης καρκίνος του μαστού δεν απαντάται συχνά στους άνδρες.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός της κλινικής εικόνας: τα καρκινικά κύτταρα διηθούν και αποφράσσουν τα λεμφαγγεία του χορίου (καρκινικά έμβολα) → η λέμφος λιμνάζει → οίδημα του δέρματος (Β) με εικόνα «φλοιού πορτοκαλιού» (Γ, οι θύλακοι των τριχών μένουν δεμένοι στο βάθος) → ερύθημα και θερμότητα (Α) που καταλαμβάνουν τουλάχιστον το ένα τρίτο του μαστού → ταχεία εξέλιξη μέσα σε εβδομάδες (Δ). Είναι στάδιο Τ4d, με κακή πρόγνωση.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Συγχέεται με μαστίτιδα, γι&#x27; αυτό κάθε «μαστίτιδα» που δεν υποχωρεί με αντιβιοτικά σε 1–2 εβδομάδες βιοψιάζεται. Ο καρκίνος του μαστού στους άνδρες είναι σπάνιος (περίπου 1%), και η φλεγμονώδης μορφή ακόμα σπανιότερη.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 19</p>"
+  },
+  {
+    "id": 1628,
+    "chapterId": 16,
+    "chapterTitle": "Κεφ. 19 — Παθήσεις μαστού",
+    "question": "Ποιο από τα παρακάτω ΔΕΝ χαρακτηρίζει τον τοπικά προχωρημένο καρκίνο του μαστού:",
+    "options": [
+      "Υπάρχουν μεγάλοι (> 2,5 cm) μασχαλιαίοι λεμφαδένες (Ν2)",
+      "Ο όγκος είναι μικρότερος των 5 cm",
+      "Ο όγκος είναι καθηλωμένος στο δέρμα του μαστού",
+      "Υπάρχει οίδημα βραχίονος",
+      "Υπάρχει εξέλκωση του μαστού"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Ο όγκος είναι μικρότερος των 5 cm</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο όγκος μικρότερος από 5 cm δεν χαρακτηρίζει από μόνος του τον τοπικά προχωρημένο καρκίνο του μαστού.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός του ορισμού: ο τοπικά προχωρημένος καρκίνος (στάδιο ΙΙΙ) ορίζεται από την έκταση της νόσου στον μαστό και τις λεμφαδενικές περιοχές, χωρίς απομακρυσμένες μεταστάσεις → όγκος πάνω από 5 cm (Τ3) με θετικούς λεμφαδένες, διήθηση του θωρακικού τοιχώματος ή του δέρματος (Τ4: καθήλωση στο δέρμα, Γ· εξέλκωση, Ε· οίδημα), ή καθηλωμένοι, συρρέοντες μασχαλιαίοι λεμφαδένες (Ν2, Α), υποκλείδιοι ή υπερκλείδιοι (Ν3). Το οίδημα του βραχίονα (Δ) δείχνει απόφραξη της λεμφικής παροχέτευσης της μασχάλης.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο τοπικά προχωρημένος καρκίνος αντιμετωπίζεται πρώτα με νεοεπικουρική χημειοθεραπεία και μετά με χειρουργική και ακτινοθεραπεία.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 19 · AJCC</p>"
+  },
+  {
+    "id": 1629,
+    "chapterId": 16,
+    "chapterTitle": "Κεφ. 19 — Παθήσεις μαστού",
+    "question": "Σε ποια από τις ακόλουθες παθήσεις του μαστού απαιτείται σχεδόν πάντοτε η εκτέλεση βιοψίας για διάγνωση:",
+    "options": [
+      "Σκληρυντική αδένωση",
+      "Μαστίτιδα πλασματοκυττάρων",
+      "Ενδοπορικό θήλωμα",
+      "Νέκρωση λίπους",
+      "Όλα τα παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Όλα τα παραπάνω</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Όλες οι αναφερόμενες καλοήθεις παθήσεις του μαστού χρειάζονται σχεδόν πάντα βιοψία για τη διάγνωση.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: καθεμία μιμείται κλινικά ή απεικονιστικά τον καρκίνο → η σκληρυντική αδένωση (Α) δίνει σκληρή μάζα και μικροαποτιτανώσεις· η μαστίτιδα από πλασματοκύτταρα (Β) δίνει εισολκή της θηλής και σκληρία· το ενδοπορικό θήλωμα (Γ) δίνει αιματηρή έκκριση από τη θηλή, που πρέπει να διαφοροδιαγνωστεί από το ενδοπορικό καρκίνωμα· η νέκρωση του λίπους (Δ), συχνά μετά από τραύμα ή επέμβαση, δίνει σκληρή, ακανόνιστη μάζα με εισολκή και αποτιτανώσεις.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Επειδή η κλινική και απεικονιστική εικόνα δεν αρκεί για να αποκλειστεί η κακοήθεια, η ιστολογική εξέταση (συνήθως με βιοψία με βελόνα κόπτουσας αιχμής) είναι απαραίτητη.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 19</p>"
+  },
+  {
+    "id": 1630,
+    "chapterId": 16,
+    "chapterTitle": "Κεφ. 19 — Παθήσεις μαστού",
+    "question": "Σχετικά με τον καρκίνο του μαστού ποιο από τα παρακάτω δεν ισχύει:",
+    "options": [
+      "Η επίπτωση της νόσου αυξάνει ακόμη και μετά την ηλικία των 50 ετών",
+      "Το 1ο στάδιο χαρακτηρίζεται από όγκο με μέγεθος < 2 cm και με αρνητικούς τους λεμφαδένες στην μασχάλη",
+      "Έντονα θετικό c-erbB-2 αποτελεί δυσμενή προγνωστικό παράγοντα",
+      "Η παρουσία μικροεπασβεστώσεων σε ακτινοσκιερό μόρφωμα, στη μαστογραφία, παρατηρείται μόνο στο καρκίνωμα των πόρων και όχι των λοβίων",
+      "Το λοβιακό καρκίνωμα in situ έχει σαφείς κλινικούς και μαστογραφικούς χαρακτήρες"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Το λοβιακό καρκίνωμα in situ έχει σαφείς κλινικούς και μαστογραφικούς χαρακτήρες</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Δεν ισχύει ότι το λοβιακό καρκίνωμα in situ έχει σαφείς κλινικούς και μαστογραφικούς χαρακτήρες.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: τα κύτταρα της λοβιακής νεοπλασίας χάνουν την Ε-καδερίνη (E-cadherin), αλλά μένουν μέσα στους λοβούς χωρίς να σχηματίζουν μάζα ή νέκρωση → δεν ψηλαφάται και συνήθως δεν δίνει μικροαποτιτανώσεις → βρίσκεται τυχαία σε βιοψίες που έγιναν για άλλο λόγο. Είναι δείκτης αυξημένου κινδύνου (και στους δύο μαστούς) και όχι άμεσος πρόδρομος του καρκίνου.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Οι άλλες προτάσεις ισχύουν κατά κανόνα: η επίπτωση αυξάνει με την ηλικία (Α), το στάδιο Ι είναι Τ1 (έως 2 cm) χωρίς λεμφαδένες (Β), η υπερέκφραση του HER2 (c-erbB-2, Human Epidermal growth factor Receptor 2) είναι δυσμενής χωρίς θεραπεία (Γ), και οι μικροαποτιτανώσεις χαρακτηρίζουν κυρίως το πορογενές καρκίνωμα (Δ, αν και η λέξη «μόνο» είναι υπερβολή).</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 19</p>"
+  },
+  {
+    "id": 1631,
+    "chapterId": 16,
+    "chapterTitle": "Κεφ. 19 — Παθήσεις μαστού",
+    "question": "Το στάδιο Τ1 στην TNM σταδιοποίηση των όγκων σημαίνει:",
+    "options": [
+      "Όγκο με διάμετρο μέχρι 2 cm",
+      "Όγκο με διάμετρο μέχρι 1 cm και θετικούς επιχώριους λεμφαδένες",
+      "Όγκο με διάμετρο μέχρι 4 cm",
+      "Όγκο με διάμετρο μεγαλύτερη των 5 cm",
+      "Όγκο με διάμετρο μέχρι 1 cm και μεταστάσεις σε απομακρυσμένο όργανο"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Όγκο με διάμετρο μέχρι 2 cm</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Στη σταδιοποίηση TNM του μαστού, Τ1 σημαίνει όγκο με διάμετρο έως 2 cm.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός του συστήματος: το Τ περιγράφει μόνο τον πρωτοπαθή όγκο (μέγεθος και διήθηση), το Ν τους λεμφαδένες και το Μ τις απομακρυσμένες μεταστάσεις, ανεξάρτητα μεταξύ τους → οι επιλογές Β και Ε μπερδεύουν τις κατηγορίες. Για τον μαστό: Τ1 έως 2 cm (με υποκατηγορίες a, b, c), Τ2 πάνω από 2 έως 5 cm, Τ3 πάνω από 5 cm, Τ4 διήθηση του θωρακικού τοιχώματος ή του δέρματος, ανεξάρτητα από το μέγεθος.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η 8η έκδοση της AJCC (American Joint Committee on Cancer) προσθέτει στο ανατομικό στάδιο τον βαθμό κακοήθειας, τους ορμονικούς υποδοχείς και τον HER2 (προγνωστικό στάδιο).</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: AJCC 8η έκδ. · ΑΠΘ Κεφ. 19</p>"
+  },
+  {
+    "id": 1632,
+    "chapterId": 16,
+    "chapterTitle": "Κεφ. 19 — Παθήσεις μαστού",
+    "question": "Σε ποιο από τα παρακάτω είδη καρκίνου του μαστού απαιτείται βιοψία και του άλλου μαστού διεγχειρητικά και στη συνέχεια, μετεγχειρητικά, στενή παρακολούθηση του απομείναντος μαστού:",
+    "options": [
+      "Το πορογενές καρκίνωμα",
+      "Το φυλλοειδές κυστεοσάρκωμα",
+      "Το λοβιακό καρκίνωμα",
+      "Το καρκίνωμα in situ",
+      "Το μυελοειδές καρκίνωμα"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Το λοβιακό καρκίνωμα</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Στο λοβιακό καρκίνωμα παρακολουθείται στενά (και κλασικά βιοψιαζόταν) και ο άλλος μαστός.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η απώλεια της Ε-καδερίνης στη λοβιακή νεοπλασία είναι «πεδίο» βλάβης σε όλο τον αδενικό ιστό → πολυεστιακή (πάνω από 70%) και συχνά αμφοτερόπλευρη νόσος (περίπου 30% στο λοβιακό in situ, 5–10% αμφοτερόπλευρο διηθητικό λοβιακό). Επιπλέον το διηθητικό λοβιακό διηθεί σε «σειρά» (Indian file) χωρίς να σχηματίζει μάζα → υποεκτιμάται στη μαστογραφία.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Γι&#x27; αυτό στους ασθενείς με λοβιακό καρκίνωμα χρειάζεται μαγνητική τομογραφία και των δύο μαστών και στενή παρακολούθηση. Η «τυφλή» βιοψία του άλλου μαστού είναι πλέον παρωχημένη πρακτική.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 19</p>"
+  },
+  {
+    "id": 1633,
+    "chapterId": 16,
+    "chapterTitle": "Κεφ. 19 — Παθήσεις μαστού",
+    "question": "Το φυλλοειδές κυστεοσάρκωμα του μαστού είναι όγκος:",
+    "options": [
+      "Που η πιθανότητα κακοήθειας εξαρτάται από το μέγεθός του",
+      "Που η πιθανότητα κακοήθειας εξαρτάται από την ηλικία εμφάνισης",
+      "Που η πιθανότητα εξαλλαγής είναι ανύπαρκτη γιατί πρόκειται για αμάρτωμα",
+      "Καλοήθης με δυνητική εξαλλαγή",
+      "Κανένα από τα παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Καλοήθης με δυνητική εξαλλαγή</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο φυλλοειδής όγκος (κυστεοσάρκωμα) θεωρείται κλασικά καλοήθης όγκος με δυνητική κακοήθη εξαλλαγή.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: είναι ινοεπιθηλιακός όγκος με υπερκυτταρικό στρώμα που προβάλλει μέσα σε κυστικούς χώρους σαν «φύλλα» → ανάλογα με την κυτταροβρίθεια, την ατυπία, τις μιτώσεις και τα όρια του στρώματος χαρακτηρίζεται καλοήθης (περίπου 60–75%), οριακός ή κακοήθης → οι κακοήθεις δίνουν αιματογενείς μεταστάσεις (στους πνεύμονες), σπάνια λεμφαδενικές. Ακόμα και οι καλοήθεις υποτροπιάζουν τοπικά αν δεν αφαιρεθούν με ελεύθερα όρια.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η κακοήθεια δεν εξαρτάται από το μέγεθος (Α) ή την ηλικία (Β), αλλά από την ιστολογική εικόνα του στρώματος. Δεν είναι αμάρτωμα (Γ).</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 19</p>"
+  },
+  {
+    "id": 1634,
+    "chapterId": 16,
+    "chapterTitle": "Κεφ. 19 — Παθήσεις μαστού",
+    "question": "Μία λεία, ελαστικής υφής αλλοίωση διαμέτρου 3 cm αφαιρείται από το μαστό μιας 35χρονης γυναίκας, με την προεγχειρητική διάγνωση του ινοαδενώματος. Ιστολογικά, η αλλοίωση αυτή αποδεικνύεται ένας φυλλοειδής όγκος. Η κατάλληλη αντιμετώπιση είναι:",
+    "options": [
+      "Μόνο παρακολούθηση",
+      "Επανεκτομή της περιοχής με όριο 1 cm",
+      "Ολική (απλή) μαστεκτομή",
+      "Ολική μαστεκτομή με μασχαλιαίο λεμφαδενικό καθαρισμό",
+      "Θεραπεία ταμοξιφένης"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Επανεκτομή της περιοχής με όριο 1 cm</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Όταν ένας όγκος που αφαιρέθηκε ως ινοαδένωμα αποδειχθεί φυλλοειδής όγκος, η κατάλληλη αντιμετώπιση είναι η επανεκτομή της περιοχής με όριο περίπου 1 cm.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: ο φυλλοειδής όγκος έχει «φύλλα» στρώματος που προβάλλουν μικροσκοπικά πέρα από το φαινομενικό όριο του όγκου → η απλή εκπυρήνιση, όπως γίνεται στο ινοαδένωμα, αφήνει υπολείμματα → τοπική υποτροπή σε έως 20–40%. Η ευρεία τοπική εκτομή με ελεύθερο όριο μειώνει την υποτροπή.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η παρακολούθηση μόνο (Α) έχει υψηλή υποτροπή. Η μαστεκτομή (Γ) γίνεται μόνο όταν ο όγκος είναι πολύ μεγάλος σε σχέση με τον μαστό ή υποτροπιάζει. Ο μασχαλιαίος καθαρισμός (Δ) δεν χρειάζεται, γιατί σπάνια μεθίσταται λεμφογενώς, και η ταμοξιφένη (Ε) δεν έχει θέση.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 19</p>"
+  },
+  {
+    "id": 1635,
+    "chapterId": 16,
+    "chapterTitle": "Κεφ. 19 — Παθήσεις μαστού",
+    "question": "Όλα τα κατωτέρω θεωρούνται παράγοντες κινδύνου εμφάνισης καρκίνου του μαστού εκτός από:",
+    "options": [
+      "Πρώιμη εμμηνόπαυση",
+      "Πρώιμη εμμηναρχή",
+      "Οικογενειακό ιστορικό",
+      "Προηγηθείσα ακτινοβολία",
+      "Γέννηση του πρώτου παιδιού μετά το 30ο έτος"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Πρώιμη εμμηνόπαυση</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η πρώιμη εμμηνόπαυση δεν είναι παράγοντας κινδύνου για καρκίνο του μαστού· αντίθετα, μειώνει τον κίνδυνο.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: ο κίνδυνος εξαρτάται από τη συνολική διάρκεια της έκθεσης του αδενικού επιθηλίου σε κυκλικά οιστρογόνα και προγεστερόνη → κάθε κύκλος διεγείρει τον πολλαπλασιασμό των κυττάρων και αυξάνει την πιθανότητα μεταλλάξεων → η πρώιμη εμμηναρχή (Β) αυξάνει, ενώ η πρώιμη εμμηνόπαυση μειώνει τα χρόνια έκθεσης. Η πρώτη κύηση μετά τα 30 (Ε) αφήνει περισσότερο χρόνο με αδιαφοροποίητα κύτταρα, που είναι πιο ευάλωτα.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το οικογενειακό ιστορικό (Γ, ιδίως μεταλλάξεις BRCA1 και BRCA2) και η ακτινοβολία στον θώρακα σε νεαρή ηλικία (Δ, π.χ. για λέμφωμα Hodgkin) είναι ισχυροί παράγοντες κινδύνου.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 19</p>"
+  },
+  {
+    "id": 1636,
+    "chapterId": 16,
+    "chapterTitle": "Κεφ. 19 — Παθήσεις μαστού",
+    "question": "Ποιος από τους παρακάτω παράγοντες ΔΕΝ ελαττώνει τον κίνδυνο εμφάνισης καρκίνου του μαστού στη γυναίκα:",
+    "options": [
+      "Η καθυστερημένη έμμηνος ρύση",
+      "Η πρώιμη εμμηνόπαυση",
+      "Τα οιστρογόνα",
+      "Η πολυτοκία",
+      "Ο τοκετός σε μικρή ηλικία"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Τα οιστρογόνα</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Τα οιστρογόνα δεν ελαττώνουν τον κίνδυνο καρκίνου του μαστού· η ορμονική θεραπεία υποκατάστασης, ιδίως ο συνδυασμός οιστρογόνων με προγεσταγόνο, τον αυξάνει.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: τα οιστρογόνα συνδέονται στους υποδοχείς οιστρογόνων του επιθηλίου των πόρων → διεγείρουν τον πολλαπλασιασμό → περισσότερες κυτταρικές διαιρέσεις, περισσότερες ευκαιρίες για μεταλλάξεις και ανάπτυξη κλώνων που εξαρτώνται από τις ορμόνες.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Οι άλλοι παράγοντες μειώνουν την έκθεση ή διαφοροποιούν τον αδένα: η καθυστερημένη εμμηναρχή (Α), η πρώιμη εμμηνόπαυση (Β), η πολυτοκία (Δ) και ο τοκετός σε μικρή ηλικία (Ε) (η πλήρης διαφοροποίηση των λοβίων στην κύηση τα κάνει λιγότερο ευάλωτα).</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 19</p>"
+  },
+  {
+    "id": 1637,
+    "chapterId": 16,
+    "chapterTitle": "Κεφ. 19 — Παθήσεις μαστού",
+    "question": "Η οξεία μαστίτιδα εμφανίζεται συχνά:",
+    "options": [
+      "Κατά τη γαλουχία",
+      "Κατά την κύηση",
+      "Κατά την ήβη",
+      "Κατά την εμμηνόπαυση",
+      "Σε όλα τα παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Κατά τη γαλουχία</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η οξεία μαστίτιδα εμφανίζεται συχνότερα κατά τη γαλουχία (μαστίτιδα της λοχείας).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: (α) ραγάδες στη θηλή από τον θηλασμό → είσοδος μικροβίων του δέρματος και του στόματος του βρέφους (κυρίως Staphylococcus aureus)· (β) λίμναση του γάλακτος από ατελή κένωση του μαστού → το γάλα είναι καλό θρεπτικό υλικό → λοίμωξη του αδενικού ιστού → ερυθρός, θερμός, επώδυνος μαστός με πυρετό, που μπορεί να εξελιχθεί σε απόστημα.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η θεραπεία περιλαμβάνει συνέχιση της κένωσης του μαστού (θηλασμός ή άντληση), αντιβιοτικά και, όταν σχηματιστεί απόστημα, παροχέτευση με βελόνα υπό υπερηχογραφική καθοδήγηση.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 19</p>"
+  },
+  {
+    "id": 1638,
+    "chapterId": 16,
+    "chapterTitle": "Κεφ. 19 — Παθήσεις μαστού",
+    "question": "Ποιος ιστολογικός τύπος του καρκίνου του μαστού έχει καλύτερη πρόγνωση:",
+    "options": [
+      "Μυελοειδής",
+      "Διηθητικός πορογενής",
+      "Φλεγμονώδης",
+      "Κολλοειδής (βλεννώδης)",
+      "Νόσος του Paget"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Κολλοειδής (βλεννώδης)</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Από τους αναφερόμενους, την καλύτερη πρόγνωση έχει ο κολλοειδής (βλεννώδης) καρκίνος του μαστού.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: τα καρκινικά κύτταρα εκκρίνουν άφθονη εξωκυττάρια βλέννη και «επιπλέουν» σε λίμνες βλέννης → ο όγκος έχει σχετικά λίγα κύτταρα, αναπτύσσεται αργά, είναι συνήθως θετικός σε ορμονικούς υποδοχείς και αρνητικός σε HER2 και σπάνια δίνει λεμφαδενικές μεταστάσεις → πενταετής επιβίωση πάνω από 90%. Εμφανίζεται συνήθως σε ηλικιωμένες.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μυελοειδής (Α) έχει επίσης σχετικά καλή πρόγνωση, παρότι είναι υψηλού βαθμού. Ο φλεγμονώδης (Γ) έχει τη χειρότερη πρόγνωση. Η νόσος Paget (Ε) εξαρτάται από τον υποκείμενο όγκο.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 19</p>"
+  },
+  {
+    "id": 1639,
+    "chapterId": 16,
+    "chapterTitle": "Κεφ. 19 — Παθήσεις μαστού",
+    "question": "Η θεραπεία εκλογής του καλοήθους φυλλοειδούς όγκου είναι:",
+    "options": [
+      "Τοπική εκτομή",
+      "Ολική μαστεκτομή",
+      "Ριζική μαστεκτομή",
+      "Υποδόρια μαστεκτομή",
+      "Κανένα από τα παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Τοπική εκτομή</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η θεραπεία εκλογής του καλοήθους φυλλοειδούς όγκου είναι η ευρεία τοπική εκτομή με ελεύθερα όρια (περίπου 1 cm).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: ο όγκος υποτροπιάζει τοπικά όταν μείνουν υπολείμματα του στρώματος του, αλλά δεν μεθίσταται → αρκεί η πλήρης τοπική αφαίρεση → διατηρείται ο μαστός.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η ολική μαστεκτομή (Β) γίνεται μόνο σε πολύ μεγάλους όγκους ή υποτροπές, και η ριζική μαστεκτομή (Γ) δεν έχει θέση, γιατί δεν χρειάζεται μασχαλιαίος καθαρισμός.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 19</p>"
+  },
+  {
+    "id": 1640,
+    "chapterId": 16,
+    "chapterTitle": "Κεφ. 19 — Παθήσεις μαστού",
+    "question": "Σε ποιες από τις παρακάτω παθήσεις δεν παρατηρείται η γυναικομαστία:",
+    "options": [
+      "Υποθυρεοειδισμός",
+      "Όγκος των όρχεων",
+      "Κίρρωση του ήπατος",
+      "Νόσος του Addison",
+      "Όλα τα παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Νόσος του Addison</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η νόσος του Addison δεν συνοδεύεται από γυναικομαστία.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός της γυναικομαστίας: αυξημένη αναλογία οιστρογόνων προς ανδρογόνα στον μαστό του άνδρα → πολλαπλασιασμός των πόρων και του στρώματος. Στην κίρρωση (Γ) το ήπαρ δεν μεταβολίζει τα οιστρογόνα και αυξάνεται η αρωματοποίηση των ανδρογόνων. Οι όγκοι των όρχεων (Β) εκκρίνουν οιστρογόνα ή χοριακή γοναδοτροπίνη. Στον υποθυρεοειδισμό (Α) η αυξημένη θυρεοτροπίνη-εκλυτική ορμόνη αυξάνει την προλακτίνη (σπάνια αιτία· συχνότερα ο υπερθυρεοειδισμός).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Στη νόσο του Addison τα ανδρογόνα των επινεφριδίων μειώνονται, αλλά οι όρχεις συνεχίζουν να παράγουν τεστοστερόνη, οπότε η ισορροπία δεν μετατοπίζεται ουσιαστικά.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 19</p>"
+  },
+  {
+    "id": 1641,
+    "chapterId": 16,
+    "chapterTitle": "Κεφ. 19 — Παθήσεις μαστού",
+    "question": "Στο καρκίνωμα Paget του μαστού το χαρακτηριστικό εύρημα είναι:",
+    "options": [
+      "Εισολκή της θηλής",
+      "Διάβρωση της θηλής",
+      "Ερυθρότητα του δέρματος",
+      "Έκκριση θηλής",
+      "Οίδημα δέρματος θηλής"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Διάβρωση της θηλής</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το χαρακτηριστικό εύρημα της νόσου του Paget του μαστού είναι η διάβρωση (εκζεματοειδής αλλοίωση) της θηλής.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: καρκινικά κύτταρα από ένα υποκείμενο πορογενές καρκίνωμα (in situ ή διηθητικό, σε περίπου 90%) μεταναστεύουν μέσα από τους γαλακτοφόρους πόρους στην επιδερμίδα της θηλής → μεγάλα κύτταρα με άφθονο ανοιχτόχρωμο κυτταρόπλασμα (κύτταρα Paget) διηθούν την επιδερμίδα → διαβρώσεις, εφελκίδες, υγρότητα και κνησμός, που ξεκινούν από τη θηλή και επεκτείνονται στη θηλαία άλω.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Συγχέεται με έκζεμα, που όμως ξεκινά συνήθως από την άλω και είναι αμφοτερόπλευρο. Κάθε «έκζεμα» της θηλής που δεν υποχωρεί με τη θεραπεία βιοψιάζεται.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 19</p>"
+  },
+  {
+    "id": 1642,
+    "chapterId": 16,
+    "chapterTitle": "Κεφ. 19 — Παθήσεις μαστού",
+    "question": "Σε καρκίνο του μαστού ποια είναι η συνηθέστερη και αρχική εκδήλωση:",
+    "options": [
+      "Ο πόνος",
+      "Η εκροή αίματος από τη θηλή",
+      "Η γαλακτόρροια",
+      "Η διόγκωση",
+      "Εισολκή δέρματος"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η διόγκωση</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η συνηθέστερη αρχική εκδήλωση του καρκίνου του μαστού είναι η διόγκωση (ανώδυνο, σκληρό ογκίδιο).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: ο όγκος σχηματίζει μάζα που προκαλεί δεσμοπλαστική αντίδραση (σκληρό, ινώδες στρώμα) → ψηλαφάται ως σκληρό, ακανόνιστο ογκίδιο, συχνά καθηλωμένο, συνήθως στο άνω έξω τεταρτημόριο (εκεί υπάρχει ο περισσότερος αδενικός ιστός). Σήμερα πολλοί όγκοι ανακαλύπτονται πριν ψηλαφηθούν, με τη μαστογραφία.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο πόνος (Α) είναι ασυνήθης (κάτω από 10%). Η αιματηρή έκκριση (Β) οφείλεται συχνότερα σε ενδοπορικό θήλωμα. Η εισολκή του δέρματος (Ε, από έλξη των συνδέσμων του Cooper) είναι όψιμο σημείο.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 19</p>"
+  },
+  {
+    "id": 1643,
+    "chapterId": 16,
+    "chapterTitle": "Κεφ. 19 — Παθήσεις μαστού",
+    "question": "Μεταξύ των φαρμάκων, τα οποία μπορεί να προκαλέσουν γυναικομαστία συμπεριλαμβάνουν όλα τα ακόλουθα ΕΚΤΟΣ από:",
+    "options": [
+      "Τη σιμετιδίνη",
+      "Τη διαζεπάμη",
+      "Τη φουροσεμίδη",
+      "Την ταμοξιφένη",
+      "Τη βεραπαμίλη"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Την ταμοξιφένη</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η ταμοξιφένη δεν προκαλεί γυναικομαστία· αντίθετα, χρησιμοποιείται για τη θεραπεία και την πρόληψή της.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: είναι εκλεκτικός ρυθμιστής των υποδοχέων οιστρογόνων → στον μαστό λειτουργεί ως ανταγωνιστής → εμποδίζει τη δράση των οιστρογόνων στο επιθήλιο των πόρων → γι&#x27; αυτό χορηγείται σε άνδρες με επώδυνη γυναικομαστία ή πριν από αντιανδρογόνα στον καρκίνο του προστάτη.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Τα φάρμακα που προκαλούν γυναικομαστία δρουν μειώνοντας τα ανδρογόνα ή αυξάνοντας τα οιστρογόνα ή την προλακτίνη: σιμετιδίνη (Α, ανταγωνιστής των υποδοχέων ανδρογόνων), διαζεπάμη (Β), φουροσεμίδη (Γ), βεραπαμίλη (Ε), σπιρονολακτόνη, διγοξίνη, αντιψυχωσικά.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 19</p>"
+  },
+  {
+    "id": 1644,
+    "chapterId": 16,
+    "chapterTitle": "Κεφ. 19 — Παθήσεις μαστού",
+    "question": "Ποιο από τα παρακάτω ΔΕΝ χαρακτηρίζει τον τοπικά προχωρημένο καρκίνο του μαστού:",
+    "options": [
+      "Ο όγκος είναι μεγαλύτερος των 5 cm",
+      "Ο όγκος είναι καθηλωμένος στο δέρμα του μαστού",
+      "Υπάρχουν μικροί μασχαλιαίοι λεμφαδένες (< 2,5 cm)",
+      "Υπάρχει οίδημα του δέρματος",
+      "Υπάρχει οίδημα βραχίονος"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Υπάρχουν μικροί μασχαλιαίοι λεμφαδένες (&lt; 2,5 cm)</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Οι μικροί (κάτω από 2,5 cm), κινητοί μασχαλιαίοι λεμφαδένες δεν χαρακτηρίζουν τον τοπικά προχωρημένο καρκίνο του μαστού.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: τοπικά προχωρημένη θεωρείται η νόσος που ξεπερνά τις δυνατότητες της αρχικής χειρουργικής θεραπείας → όγκος πάνω από 5 cm (Α), διήθηση του δέρματος (Β) με οίδημα (Δ), εξέλκωση ή όζους, καθήλωση στο θωρακικό τοίχωμα, και μεγάλοι, καθηλωμένοι ή συρρέοντες μασχαλιαίοι λεμφαδένες (Ν2), ή διήθηση των υποκλείδιων και υπερκλείδιων. Το οίδημα του βραχίονα (Ε) δείχνει αποφρακτική λεμφαδενική νόσο.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Οι μικροί, κινητοί λεμφαδένες αντιστοιχούν σε Ν1, που μπορεί να υπάρχει και σε στάδιο ΙΙ. Η ερώτηση είναι ίδια με την ερώτηση 628, με διαφορετικές επιλογές.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 19 · AJCC</p>"
+  },
+  {
+    "id": 1645,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 36 — Χειρουργικές παθήσεις ενδοκρινών αδένων",
+    "question": "Η πιο συχνή αιτία του συνδρόμου Cushing είναι:",
+    "options": [
+      "Το αδένωμα των επινεφριδίων",
+      "Το καρκίνωμα των επινεφριδίων",
+      "Το αδένωμα της υπόφυσης",
+      "Η έκτοπη παραγωγή ACTH",
+      "Η οζώδης υπερπλασία του φλοιού των επινεφριδίων"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Το αδένωμα της υπόφυσης</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η πιο συχνή αιτία ενδογενούς συνδρόμου Cushing είναι το αδένωμα της υπόφυσης (νόσος Cushing, περίπου 70%).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: ένα μικροαδένωμα των κορτικοτρόφων κυττάρων της πρόσθιας υπόφυσης εκκρίνει ACTH (Adrenocorticotropic Hormone) με μειωμένη ευαισθησία στην αρνητική παλίνδρομη ρύθμιση από την κορτιζόλη → υπερπλασία και των δύο επινεφριδίων → υπερκορτιζολαιμία. Στη δοκιμασία καταστολής με υψηλή δόση δεξαμεθαζόνης η κορτιζόλη μειώνεται, ενώ στην έκτοπη ACTH όχι.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ακολουθούν τα αδενώματα των επινεφριδίων (Α, περίπου 10–15%, με χαμηλή ACTH), η έκτοπη παραγωγή ACTH (Δ, περίπου 10–15%) και το καρκίνωμα των επινεφριδίων (Β). Συνολικά, η συχνότερη αιτία συνδρόμου Cushing είναι η χορήγηση κορτικοειδών (ιατρογενές).</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 36</p>"
+  },
+  {
+    "id": 1646,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 36 — Χειρουργικές παθήσεις ενδοκρινών αδένων",
+    "question": "Ποιος από τους παρακάτω ιστολογικούς τύπους καρκινώματος του θυρεοειδούς θεωρείται ως ο καλοηθέστερος:",
+    "options": [
+      "Ο θηλώδης",
+      "Ο θυλακιώδης",
+      "Ο μυελοειδής",
+      "Ο αναπλαστικός",
+      "Ο μικτός"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Ο θηλώδης</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο πιο καλοήθης τύπος καρκινώματος του θυρεοειδούς είναι το θηλώδες καρκίνωμα.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: είναι καλά διαφοροποιημένος όγκος των θυλακικών κυττάρων (συχνά με μεταλλάξεις BRAF ή αναδιατάξεις RET/PTC) → διατηρεί την πρόσληψη ιωδίου και την εξάρτηση από την TSH (Thyroid-Stimulating Hormone) → θεραπεύεται με θυρεοειδεκτομή, ραδιενεργό ιώδιο και καταστολή της TSH. Παρότι δίνει συχνά μεταστάσεις στους τραχηλικούς λεμφαδένες, αναπτύσσεται αργά → δεκαετής επιβίωση πάνω από 90–95%.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ακολουθούν το θυλακιώδες (Β), που δίνει αιματογενείς μεταστάσεις, το μυελοειδές (Γ) και τέλος το αναπλαστικό (Δ), που είναι από τους πιο επιθετικούς όγκους του ανθρώπου (επιβίωση μήνες).</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 36</p>"
+  },
+  {
+    "id": 1647,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 36 — Χειρουργικές παθήσεις ενδοκρινών αδένων",
+    "question": "Σημαντικό κλινικό γνώρισμα της θυρεοειδίτιδας Hashimoto είναι:",
+    "options": [
+      "Ο υπερθυρεοειδισμός",
+      "Η βρογχοκήλη",
+      "Η ξηρή κερατοεπιπεφυκίτιδα",
+      "Οι αρθραλγίες",
+      "Ο εξόφθαλμος"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η βρογχοκήλη</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Σημαντικό κλινικό γνώρισμα της θυρεοειδίτιδας Hashimoto είναι η βρογχοκήλη.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: αυτοάνοση διήθηση του θυρεοειδούς από λεμφοκύτταρα (με αντισώματα κατά της θυρεοειδικής υπεροξειδάσης και της θυρεοσφαιρίνης) → σχηματισμός λεμφικών ζιζανίων και ίνωση → ο αδένας διογκώνεται διάχυτα, γίνεται σκληρός, ελαστικός, ανώδυνος. Με την καταστροφή των θυλακίων πέφτει η παραγωγή ορμονών → η αύξηση της TSH ενισχύει περαιτέρω τη διόγκωση.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η τελική κατάσταση είναι ο υποθυρεοειδισμός· ο υπερθυρεοειδισμός (Α) εμφανίζεται μόνο παροδικά στην αρχή (hashitoxicosis). Ο εξόφθαλμος (Ε) χαρακτηρίζει τη νόσο Graves.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 36</p>"
+  },
+  {
+    "id": 1648,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 36 — Χειρουργικές παθήσεις ενδοκρινών αδένων",
+    "question": "Η θυρεοειδίτιδα Hashimoto:",
+    "options": [
+      "Είναι η πιο κοινή θυρεοειδίτιδα",
+      "Παρουσιάζεται με βρογχοκήλη",
+      "Ο αδένας δυνατόν να έχει πόνο ή ευαισθησία",
+      "Όλα τα παραπάνω είναι σωστά",
+      "Όλα τα παραπάνω είναι λάθος"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Όλα τα παραπάνω είναι σωστά</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Όλα τα αναφερόμενα ισχύουν για τη θυρεοειδίτιδα Hashimoto.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Είναι η πιο κοινή θυρεοειδίτιδα (Α) και η συχνότερη αιτία υποθυρεοειδισμού στις περιοχές με επαρκές ιώδιο. Ο μηχανισμός: η λεμφοκυτταρική διήθηση και η ίνωση διογκώνουν τον αδένα → βρογχοκήλη (Β). Σπανιότερα, σε ταχεία ανάπτυξη ή σε εξάρσεις της φλεγμονής, ο αδένας μπορεί να είναι ευαίσθητος ή επώδυνος (Γ, «επώδυνη» μορφή).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Όταν ένας όζος μεγαλώνει γρήγορα σε έδαφος Hashimoto, αποκλείεται λέμφωμα του θυρεοειδούς, που σχεδόν πάντα εμφανίζεται σε αυτή τη νόσο.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 36</p>"
+  },
+  {
+    "id": 1649,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 36 — Χειρουργικές παθήσεις ενδοκρινών αδένων",
+    "question": "Ποιο από τα παρακάτω στοιχεία δεν παρατηρείται στον υπερπαραθυρεοειδισμό:",
+    "options": [
+      "Το σημείο Chvostek",
+      "Η νεφρολιθίαση",
+      "Η αύξηση του ασβεστίου του αίματος",
+      "Η διαταραχή του φωσφόρου του αίματος",
+      "Η οστεοπόρωση"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Το σημείο Chvostek</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το σημείο Chvostek δεν παρατηρείται στον υπερπαραθυρεοειδισμό· είναι σημείο υπασβεστιαιμίας.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: στην υπασβεστιαιμία (π.χ. μετά από παραθυρεοειδεκτομή) μειώνεται το ασβέστιο που σταθεροποιεί τη μεμβράνη των νεύρων → ο ουδός εκπόλωσης πέφτει → υπερδιεγερσιμότητα → η ελαφριά επίκρουση του προσωπικού νεύρου μπροστά από το αυτί προκαλεί σύσπαση των μυών του προσώπου (Chvostek)· το σημείο Trousseau είναι ο καρπιαίος σπασμός με το περιχειρίδιο.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Στον υπερπαραθυρεοειδισμό η παραθορμόνη αυξάνει το ασβέστιο (Γ) και μειώνει τον φώσφορο (Δ, φωσφατουρία), κινητοποιεί το ασβέστιο από τα οστά (Ε, οστεοπόρωση) και αυξάνει την απέκκρισή του στα ούρα (Β, νεφρολιθίαση).</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 36</p>"
+  },
+  {
+    "id": 1650,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 36 — Χειρουργικές παθήσεις ενδοκρινών αδένων",
+    "question": "Ποιο από τα παρακάτω είναι το πιο χαρακτηριστικό σύμπτωμα της παγκρεατικής χολέρας:",
+    "options": [
+      "Αυξημένο ασβέστιο ορού",
+      "Αυξημένη θυρεοκαλσιτονίνη ορού",
+      "Σοβαρή διάρροια",
+      "Κοιλιακό άλγος σε έδαφος πεπτικού έλκους",
+      "Ιδιόμορφη κατασκευή του σώματος"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Σοβαρή διάρροια</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το πιο χαρακτηριστικό σύμπτωμα της παγκρεατικής χολέρας (βίπωμα) είναι η σοβαρή υδαρής διάρροια.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: το VIP του όγκου αυξάνει το κυκλικό AMP στα εντεροκύτταρα → έκκριση χλωρίου και νερού → διάρροια πάνω από 3 L την ημέρα («όγκος σαν τσάι»), που επιμένει στη νηστεία → υποκαλιαιμία, αφυδάτωση και μεταβολική οξέωση από απώλεια διττανθρακικών.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η υπερασβεστιαιμία (Α) μπορεί να συνυπάρχει σε μέρος των ασθενών, και η αυξημένη καλσιτονίνη (Β) χαρακτηρίζει το μυελοειδές καρκίνωμα. Το πεπτικό έλκος (Δ) χαρακτηρίζει το γαστρίνωμα.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 36</p>"
+  },
+  {
+    "id": 1651,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 36 — Χειρουργικές παθήσεις ενδοκρινών αδένων",
+    "question": "Ποιο εργαστηριακό εύρημα συνηγορεί υπέρ της ύπαρξης φαιοχρωμοκυτώματος:",
+    "options": [
+      "Αυξημένη απέκκριση 3-μεθοξυ-4-υδροξυμανδελικού οξέος στα ούρα",
+      "Αυξημένη απέκκριση 17-κετοστεροειδών στα ούρα",
+      "Αυξημένη απέκκριση γοναδοτροπινών στα ούρα",
+      "Θετική αντίδραση σεροτονίνης στα ούρα",
+      "Ύπαρξη 17-υδροξυκορτικοστεροειδών στα ούρα"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Αυξημένη απέκκριση 3-μεθοξυ-4-υδροξυμανδελικού οξέος στα ούρα</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Υπέρ του φαιοχρωμοκυτώματος συνηγορεί η αυξημένη απέκκριση του 3-μεθοξυ-4-υδροξυμανδελικού οξέος (βανιλυλομανδελικού οξέος, VMA) στα ούρα.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: ο όγκος των χρωμιόφιλων κυττάρων του μυελού των επινεφριδίων παράγει κατεχολαμίνες (αδρεναλίνη, νοραδρεναλίνη) → αυτές μεταβολίζονται από τα ένζυμα COMT (κατεχολο-Ο-μεθυλοτρανσφεράση) και MAO (μονοαμινοξειδάση) σε μετανεφρίνες και τελικά σε VMA → αποβάλλονται στα ούρα. Σήμερα η πιο ευαίσθητη εξέταση είναι οι ελεύθερες μετανεφρίνες του πλάσματος ή οι κλασματοποιημένες μετανεφρίνες στα ούρα 24ώρου, γιατί ο όγκος μεταβολίζει τις κατεχολαμίνες συνεχώς μέσα του.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Τα 17-κετοστεροειδή (Β) αφορούν τα ανδρογόνα του φλοιού, τα 17-υδροξυκορτικοστεροειδή (Ε) την κορτιζόλη και η σεροτονίνη (Δ) το καρκινοειδές.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 36</p>"
+  },
+  {
+    "id": 1652,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 36 — Χειρουργικές παθήσεις ενδοκρινών αδένων",
+    "question": "Ποιος από τους παρακάτω κακοήθεις όγκους παράγει συχνότερα έκτοπη ACTH και προκαλεί σύνδρομο Cushing:",
+    "options": [
+      "Ο επιθηλιακός όγκος του θύμου αδένα",
+      "Το φαιοχρωμοκύτωμα",
+      "Το μικροκυτταρικό ή αναπλαστικό καρκίνωμα του πνεύμονα (βρόγχου)",
+      "Το μυελοειδές καρκίνωμα του θυρεοειδούς αδένα",
+      "Το καρκινοειδές του ΓΕΣ"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Το μικροκυτταρικό ή αναπλαστικό καρκίνωμα του πνεύμονα (βρόγχου)</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Τον έκτοπο ACTH και το σύνδρομο Cushing προκαλεί συχνότερα το μικροκυτταρικό καρκίνωμα του πνεύμονα.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: τα νευροενδοκρινή κύτταρα του όγκου εκφράζουν το γονίδιο της προοπιομελανοκορτίνης (POMC) και την επεξεργάζονται σε ACTH χωρίς ρύθμιση από την κορτιζόλη → πολύ υψηλή ACTH και κορτιζόλη → γρήγορη εμφάνιση υποκαλιαιμικής αλκάλωσης, μυϊκής αδυναμίας, υπέρτασης, υπεργλυκαιμίας και μελάγχρωσης, συνήθως πριν αναπτυχθεί ο κλασικός σωματότυπος του Cushing.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Άλλες πηγές έκτοπης ACTH είναι τα καρκινοειδή των βρόγχων και του θύμου (Α, Ε), το μυελοειδές καρκίνωμα του θυρεοειδούς (Δ) και το φαιοχρωμοκύτωμα (Β), αλλά πιο σπάνια.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 36</p>"
+  },
+  {
+    "id": 1653,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 36 — Χειρουργικές παθήσεις ενδοκρινών αδένων",
+    "question": "Ποιο από τα παρακάτω χαρακτηρίζει την πολλαπλή ενδοκρινική νεοπλασία τύπου I (MEN-I):",
+    "options": [
+      "Ο υπερθυρεοειδισμός, οι νησιδιακοί όγκοι του παγκρέατος, τα αδενώματα της πρόσθιας υπόφυσης",
+      "Ο υπερπαραθυρεοειδισμός, οι νησιδιακοί όγκοι του παγκρέατος, τα αδενώματα της οπίσθιας υπόφυσης",
+      "Ο υπερπαραθυρεοειδισμός, οι νησιδιακοί όγκοι του παγκρέατος, τα αδενώματα της πρόσθιας υπόφυσης",
+      "Ο υπερθυρεοειδισμός, το γαστροδωδεκαδακτυλικό έλκος, ο όγκος του επινεφριδίου",
+      "Ο υπερπαραθυρεοειδισμός, ο όγκος επινεφριδίου, το έλκος"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Ο υπερπαραθυρεοειδισμός, οι νησιδιακοί όγκοι του παγκρέατος, τα αδενώματα της πρόσθιας υπόφυσης</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η πολλαπλή ενδοκρινική νεοπλασία τύπου Ι (MEN-I) περιλαμβάνει υπερπαραθυρεοειδισμό, νησιδιακούς όγκους του παγκρέατος και αδενώματα της πρόσθιας υπόφυσης (τα «3 Π»).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: αυτοσωματική επικρατής μετάλλαξη του γονιδίου MEN1, που κωδικοποιεί την πρωτεΐνη μενίνη (ογκοκατασταλτική) → μετά τη «δεύτερη βλάβη» στο φυσιολογικό αλληλόμορφο, αναπτύσσονται όγκοι σε πολλά ενδοκρινή όργανα → υπερπλασία και των τεσσάρων παραθυρεοειδών (στο 90%, συνήθως το πρώτο εύρημα), γαστρινώματα και ινσουλινώματα, προλακτινώματα.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Στο MEN-II εμφανίζονται μυελοειδές καρκίνωμα του θυρεοειδούς και φαιοχρωμοκύτωμα, από μετάλλαξη του ογκογονιδίου RET. Η οπίσθια υπόφυση (Β) δεν προσβάλλεται.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 36</p>"
+  },
+  {
+    "id": 1654,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 36 — Χειρουργικές παθήσεις ενδοκρινών αδένων",
+    "question": "Ποια ορμόνη μπορεί να χρησιμοποιηθεί στη θεραπεία του γαστρινώματος:",
+    "options": [
+      "Η γαστρίνη",
+      "Τα οιστρογόνα",
+      "Τα παράγωγα της σωματοστατίνης",
+      "Η τεστοστερόνη",
+      "Όλα τα παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Τα παράγωγα της σωματοστατίνης</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Στη θεραπεία του γαστρινώματος μπορούν να χρησιμοποιηθούν τα ανάλογα της σωματοστατίνης (οκτρεοτίδη, λανρεοτίδη).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: οι νευροενδοκρινείς όγκοι εκφράζουν υποδοχείς σωματοστατίνης (τύπου 2 και 5) → η σύνδεση του αναλόγου αναστέλλει την έκκριση γαστρίνης από τον όγκο και επιβραδύνει τον πολλαπλασιασμό του → χρησιμοποιούνται στη μεταστατική νόσο. Οι ίδιοι υποδοχείς αξιοποιούνται και διαγνωστικά, με PET με γάλλιο-68 DOTATATE.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Για τον έλεγχο της έκκρισης οξέος, πρώτη επιλογή παραμένουν οι αναστολείς της αντλίας πρωτονίων, ενώ η ριζική θεραπεία είναι η εκτομή του όγκου.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 36</p>"
+  },
+  {
+    "id": 1655,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 36 — Χειρουργικές παθήσεις ενδοκρινών αδένων",
+    "question": "Η χρόνια επινεφριδική ανεπάρκεια χαρακτηρίζεται από:",
+    "options": [
+      "Υποθερμία",
+      "Υπέρταση",
+      "Υποκαλιαιμία",
+      "Υπονατριαιμία",
+      "Υπεργλυκαιμία"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Υπονατριαιμία</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η χρόνια επινεφριδική ανεπάρκεια (νόσος του Addison) χαρακτηρίζεται από υπονατριαιμία.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η καταστροφή του φλοιού των επινεφριδίων (συνήθως αυτοάνοση) → (α) έλλειψη αλδοστερόνης → απώλεια νατρίου και κατακράτηση καλίου στον νεφρό → υπονατριαιμία, υπερκαλιαιμία (όχι υποκαλιαιμία, Γ), υπογκαιμία και υπόταση (όχι υπέρταση, Β)· (β) έλλειψη κορτιζόλης → υπογλυκαιμία (όχι υπεργλυκαιμία, Ε) και αύξηση της ACTH → μελάγχρωση του δέρματος και των βλεννογόνων.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η οξεία επινεφριδική κρίση (π.χ. σε επέμβαση χωρίς κάλυψη με υδροκορτιζόνη) απειλεί τη ζωή με shock· γι&#x27; αυτό οι ασθενείς που λαμβάνουν κορτικοειδή χρειάζονται αυξημένη δόση περιεγχειρητικά.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 36</p>"
+  },
+  {
+    "id": 1656,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 36 — Χειρουργικές παθήσεις ενδοκρινών αδένων",
+    "question": "Η συνηθέστερη αιτία υποτροπής του υπερθυρεοειδισμού μετά από την χρήση, για θεραπεία, αντιθυρεοειδικών φαρμάκων είναι:",
+    "options": [
+      "Ανεπαρκής δόση",
+      "Μικρή διάρκεια της νόσου σε έναν μικρό αδένα",
+      "Τοξική αντίδραση",
+      "Αυξημένη αγγείωση του αδένα",
+      "Παροδική υποχώρηση (ύφεση)"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Παροδική υποχώρηση (ύφεση)</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η συνηθέστερη αιτία υποτροπής του υπερθυρεοειδισμού μετά από θεραπεία με αντιθυρεοειδικά φάρμακα είναι ότι η ύφεση ήταν παροδική.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: τα αντιθυρεοειδικά (θειαμαζόλη, προπυλθειουρακίλη) αναστέλλουν τη σύνθεση των ορμονών, αλλά δεν εξαλείφουν την αιτία της νόσου Graves, τα διεγερτικά αντισώματα κατά του υποδοχέα της TSH (TRAb) → αν μετά από 12–18 μήνες θεραπείας τα αντισώματα παραμένουν, μετά τη διακοπή ο αδένας διεγείρεται ξανά → υποτροπή σε περίπου 50%, συνήθως τον πρώτο χρόνο.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο κίνδυνος υποτροπής είναι μεγαλύτερος σε μεγάλη βρογχοκήλη, υψηλούς τίτλους αντισωμάτων, καπνιστές και νέους άνδρες. Μετά από υποτροπή προτιμάται η οριστική θεραπεία: ραδιενεργό ιώδιο ή ολική θυρεοειδεκτομή.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 36</p>"
+  },
+  {
+    "id": 1657,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 36 — Χειρουργικές παθήσεις ενδοκρινών αδένων",
+    "question": "Η προτεινόμενη θεραπεία του υπερπαραθυρεοειδισμού είναι:",
+    "options": [
+      "Η εγχείρηση",
+      "Ακτινοβολία",
+      "Αντιυπερπαραθυρεοειδικά φάρμακα",
+      "Δίαιτα υψηλή σε ασβέστιο",
+      "Χορήγηση ραδιοϊσοτόπων"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Η εγχείρηση</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η θεραπεία του πρωτοπαθούς υπερπαραθυρεοειδισμού είναι χειρουργική (παραθυρεοειδεκτομή).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η αιτία είναι συνήθως ένα μονήρες αδένωμα (85%) → η αφαίρεσή του (εστιασμένη επέμβαση μετά από εντόπιση με υπερηχογράφημα και σπινθηρογράφημα sestamibi, με διεγχειρητική μέτρηση της παραθορμόνης) θεραπεύει πάνω από το 95% των ασθενών → διορθώνεται το ασβέστιο και προλαμβάνονται οι επιπλοκές (οστεοπόρωση, λίθοι, νεφρική βλάβη).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ενδείκνυται σε όλους τους συμπτωματικούς και στους ασυμπτωματικούς με ασβέστιο πάνω από 1 mg/dl από το ανώτερο φυσιολογικό, οστεοπόρωση, νεφρολιθίαση, μειωμένη νεφρική λειτουργία ή ηλικία κάτω από 50. Τα φάρμακα (Γ, σινακαλσέτη) χρησιμοποιούνται μόνο όταν η επέμβαση αντενδείκνυται, και η δίαιτα υψηλή σε ασβέστιο (Δ) δεν έχει θέση.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 36</p>"
+  },
+  {
+    "id": 1658,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 36 — Χειρουργικές παθήσεις ενδοκρινών αδένων",
+    "question": "Από τα επόμενα ένα αποτελεί ένδειξη κακοήθειας για έναν όζο του θυρεοειδούς:",
+    "options": [
+      "Δυσφαγία",
+      "Κυστική εκφύλιση ως υπερηχογραφικό εύρημα",
+      "Παρεκτόπιση της τραχείας",
+      "Σύνδρομο Horner",
+      "Θυρεοτοξίκωση"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Σύνδρομο Horner</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Από τα αναφερόμενα, ένδειξη κακοήθειας για όζο του θυρεοειδούς είναι το σύνδρομο Horner.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: το σύνδρομο Horner (μύση, πτώση του βλεφάρου, ενόφθαλμος, ανιδρωσία) οφείλεται σε βλάβη της συμπαθητικής αλυσίδας του τραχήλου → ένας όζος του θυρεοειδούς που την προσβάλλει έχει διηθήσει τους ιστούς έξω από τον αδένα → σημείο κακοήθους διήθησης. Το ίδιο ισχύει για τη βράγχος φωνής από παράλυση του παλίνδρομου λαρυγγικού και για τους διογκωμένους τραχηλικούς λεμφαδένες.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η δυσφαγία και η παρεκτόπιση της τραχείας (Α, Γ) προκαλούνται και από μεγάλες καλοήθεις βρογχοκήλες με πίεση. Η κυστική εκφύλιση (Β) είναι συνήθως καλοήθης, και η θυρεοτοξίκωση (Ε) δείχνει λειτουργικό («θερμό») όζο, που σπάνια είναι κακοήθης.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 36 · ATA 2015</p>"
+  },
+  {
+    "id": 1659,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 36 — Χειρουργικές παθήσεις ενδοκρινών αδένων",
+    "question": "Τα βήματα στη σύνθεση της θυρεοειδικής ορμόνης περιλαμβάνουν όλα τα ακόλουθα ΕΚΤΟΣ από:",
+    "options": [
+      "Τη σύζευξη των ιωδοτυροσινών",
+      "Τη λήψη ιωδιούχου καλίου",
+      "Τον δεσμό του ιωδίου με υπολείμματα τυροσίνης",
+      "Την οξείδωση ιωδιδίου σε ιώδιο",
+      "Τη δέσμευση ιωδίου μέσα στα θυλακικά κύτταρα"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Τη λήψη ιωδιούχου καλίου</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η λήψη ιωδιούχου καλίου δεν είναι βήμα της σύνθεσης των θυρεοειδικών ορμονών.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός της σύνθεσης: (α) δέσμευση του ιωδιδίου από το αίμα στο θυλακικό κύτταρο με τον μεταφορέα νατρίου-ιωδίου (Ε, «παγίδευση»)· (β) οξείδωση του ιωδιδίου σε ιώδιο από τη θυρεοειδική υπεροξειδάση (Δ)· (γ) οργανοποίηση, δηλαδή σύνδεση του ιωδίου με τα υπολείμματα τυροσίνης της θυρεοσφαιρίνης (Γ), σε μονο- και διιωδοτυροσίνη· (δ) σύζευξη των ιωδοτυροσινών (Α) σε Τ3 και Τ4· (ε) αποθήκευση στο κολλοειδές και απελευθέρωση με πρωτεόλυση.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το ιωδιούχο κάλιο είναι πηγή ιωδίου (ή φάρμακο, σε υψηλές δόσεις, που αναστέλλει προσωρινά την απελευθέρωση των ορμονών: φαινόμενο Wolff–Chaikoff, που αξιοποιείται προεγχειρητικά στη νόσο Graves).</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 36</p>"
+  },
+  {
+    "id": 1660,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 36 — Χειρουργικές παθήσεις ενδοκρινών αδένων",
+    "question": "Στον υπερπαραθυρεοειδισμό ποια από τις κατωτέρω ορμόνες υπερεκκρίνεται:",
+    "options": [
+      "Προλακτίνη",
+      "Αυξητική ορμόνη",
+      "Καλσιτονίνη",
+      "Παραθορμόνη",
+      "Θυροξίνη"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Παραθορμόνη</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Στον υπερπαραθυρεοειδισμό υπερεκκρίνεται η παραθορμόνη.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός της δράσης της: (α) στα οστά διεγείρει έμμεσα τους οστεοκλάστες (μέσω RANKL των οστεοβλαστών) → απελευθέρωση ασβεστίου· (β) στον νεφρό αυξάνει την επαναρρόφηση του ασβεστίου στο άπω εσπειραμένο σωληνάριο, μειώνει την επαναρρόφηση του φωσφόρου και ενεργοποιεί την 1α-υδροξυλάση → καλσιτριόλη· (γ) η καλσιτριόλη αυξάνει την απορρόφηση του ασβεστίου στο έντερο → υπερασβεστιαιμία και υποφωσφαταιμία.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η καλσιτονίνη (Γ), από τα κύτταρα C του θυρεοειδούς, έχει την αντίθετη, ασθενή δράση και αυξάνεται στο μυελοειδές καρκίνωμα.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 36</p>"
+  },
+  {
+    "id": 1661,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 36 — Χειρουργικές παθήσεις ενδοκρινών αδένων",
+    "question": "Σε κάκωση των κάτω λαρυγγικών νεύρων ισχύουν όλα εκτός από ένα:",
+    "options": [
+      "Κόπωση φωνής και βράγχος",
+      "Αμφοτερόπλευρη παράλυση φωνητικών χορδών",
+      "Ανάγκη επείγουσας τραχειοτομίας",
+      "Επηρεάζει τη βατότητα του αεραγωγού",
+      "Συμβαίνει μετά από θυρεοειδεκτομή"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Κόπωση φωνής και βράγχος</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Στην αμφοτερόπλευρη κάκωση των κάτω λαρυγγικών (παλίνδρομων) νεύρων δεν είναι κύριο εύρημα η κόπωση της φωνής με βράγχος· το κύριο πρόβλημα είναι ο αεραγωγός.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: τα παλίνδρομα λαρυγγικά νεύρα νευρώνουν όλους τους ενδογενείς μυς του λάρυγγα εκτός από τον κρικοθυρεοειδή, και κυρίως τον οπίσθιο κρικοαρυταινοειδή, τον μόνο μυ που απάγει (ανοίγει) τις φωνητικές χορδές → με αμφοτερόπλευρη βλάβη οι χορδές μένουν στη μέση ή παράμεση θέση (Β) → η φωνή μπορεί να είναι σχεδόν φυσιολογική, αλλά η σχισμή της γλωττίδας είναι στενή → εισπνευστικός συριγμός και απόφραξη του αεραγωγού (Δ) → επείγουσα διασωλήνωση ή τραχειοτομή (Γ). Συμβαίνει κυρίως μετά από ολική θυρεοειδεκτομή (Ε).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η κόπωση της φωνής και η αδυναμία υψηλών τόνων είναι σημείο βλάβης του έξω κλάδου του άνω λαρυγγικού νεύρου, και το βράγχος της ετερόπλευρης βλάβης του παλίνδρομου.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 36</p>"
+  },
+  {
+    "id": 1662,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 36 — Χειρουργικές παθήσεις ενδοκρινών αδένων",
+    "question": "Το θηλώδες καρκίνωμα του θυρεοειδούς:",
+    "options": [
+      "Αποτελεί τη συχνότερη μορφή καρκίνου του θυρεοειδούς",
+      "Συχνά η πρώτη εκδήλωση είναι απομακρυσμένες μεταστάσεις",
+      "Δίνει σπανιότερα μεταστάσεις στους τραχηλικούς λεμφαδένες από το θυλακιώδες καρκίνωμα",
+      "Έχει 5ετή επιβίωση 60-70%",
+      "Όλα τα παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Αποτελεί τη συχνότερη μορφή καρκίνου του θυρεοειδούς</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το θηλώδες καρκίνωμα είναι η συχνότερη μορφή καρκίνου του θυρεοειδούς (περίπου 80–85%).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η έκθεση σε ακτινοβολία (Τσερνομπίλ, ακτινοθεραπεία στον τράχηλο στην παιδική ηλικία) και οι μεταλλάξεις BRAF V600E και RET/PTC → διαφοροποιημένος όγκος των θυλακικών κυττάρων, με χαρακτηριστικούς πυρήνες («Orphan Annie», εγκολεάσεις) και ψαμμώδη σωμάτια → διασπορά κυρίως λεμφογενώς στους τραχηλικούς λεμφαδένες (συχνά η πρώτη εκδήλωση, όχι οι απομακρυσμένες μεταστάσεις, Β), περισσότερο από το θυλακιώδες (Γ λάθος).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η πενταετής επιβίωση είναι πάνω από 95% (Δ λάθος). Η αύξηση της συχνότητάς του τις τελευταίες δεκαετίες οφείλεται κυρίως στην ανίχνευση μικρών όγκων με το υπερηχογράφημα.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 36</p>"
+  },
+  {
+    "id": 1663,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 36 — Χειρουργικές παθήσεις ενδοκρινών αδένων",
+    "question": "Ποιο από τα παρακάτω χαρακτηρίζει το γλουκαγόνωμα:",
+    "options": [
+      "Νεκρωτικό μεταναστευτικό ερύθημα",
+      "Διαβήτης",
+      "Αναιμία",
+      "Όλα τα παραπάνω",
+      "Κανένα από τα παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Όλα τα παραπάνω</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το γλουκαγόνωμα χαρακτηρίζεται από νεκρωτικό μεταναστευτικό ερύθημα, διαβήτη και αναιμία.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η υπερβολική γλουκαγόνη από τον όγκο των κυττάρων Α → (α) γλυκογονόλυση και γλυκονεογένεση → υπεργλυκαιμία, ήπιος διαβήτης (Β)· (β) έντονος καταβολισμός των αμινοξέων για τη γλυκονεογένεση → υποαμινοξαιμία, απώλεια βάρους και αναιμία (Γ)· (γ) η έλλειψη αμινοξέων και ψευδαργύρου στο δέρμα → νεκρωτικό μεταναστευτικό ερύθημα (Α), με ερυθηματώδεις πλάκες με φυσαλίδες που μετακινούνται, κυρίως στο περίνεο και στα κάτω άκρα.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Συνοδεύεται επίσης από θρομβοεμβολικά επεισόδια και κατάθλιψη (σύνδρομο «4D»: dermatitis, diabetes, DVT, depression). Είναι συνήθως μεγάλος και κακοήθης κατά τη διάγνωση.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 36</p>"
+  },
+  {
+    "id": 1664,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 36 — Χειρουργικές παθήσεις ενδοκρινών αδένων",
+    "question": "Η καλύτερη μέθοδος εντόπισης των παραθυρεοειδών είναι:",
+    "options": [
+      "Το σπινθηρογράφημα MIBI",
+      "Το σπινθηρογράφημα με I-131",
+      "Το υπερηχογράφημα του τραχήλου",
+      "Η αξονική τομογραφία του τραχήλου",
+      "Η μαγνητική τομογραφία του τραχήλου"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Το σπινθηρογράφημα MIBI</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η καλύτερη μέθοδος εντόπισης του υπερλειτουργικού παραθυρεοειδούς (αδενώματος) είναι το σπινθηρογράφημα με τεχνήτιο-99m sestamibi (MIBI), συνήθως σε συνδυασμό με υπερηχογράφημα.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: το sestamibi είναι λιπόφιλο κατιόν που συγκεντρώνεται στα μιτοχόνδρια → τα αδενώματα έχουν πολλά οξύφιλα κύτταρα πλούσια σε μιτοχόνδρια → κρατούν το ραδιοφάρμακο περισσότερο χρόνο από τον θυρεοειδή → στις όψιμες λήψεις (2–3 ωρών) το αδένωμα «μένει» φωτεινό. Η τομογραφική λήψη (SPECT/CT) δίνει ακριβή ανατομική θέση, και εντοπίζει και έκτοπα αδενώματα στο μεσοθωράκιο.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το υπερηχογράφημα (Γ) είναι φθηνό και χρήσιμο, αλλά αδυνατεί στα έκτοπα αδενώματα. Το I-131 (Β) απεικονίζει τον θυρεοειδή και όχι τους παραθυρεοειδείς. Νεότερη μέθοδος είναι η τετραδιάστατη αξονική και το PET με χολίνη.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 36</p>"
+  },
+  {
+    "id": 1665,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 36 — Χειρουργικές παθήσεις ενδοκρινών αδένων",
+    "question": "Ο πρωτοπαθής υπερπαραθυρεοειδισμός στο μεγαλύτερο ποσοστό των περιπτώσεων οφείλεται σε:",
+    "options": [
+      "Καρκίνωμα των παραθυρεοειδών",
+      "Αδένωμα των παραθυρεοειδών",
+      "Υπερπλασία των παραθυρεοειδών",
+      "Πολλαπλή ενδοκρινοπάθεια",
+      "Υποθυρεοειδισμό"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Αδένωμα των παραθυρεοειδών</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο πρωτοπαθής υπερπαραθυρεοειδισμός οφείλεται στο μεγαλύτερο ποσοστό σε αδένωμα των παραθυρεοειδών (μονήρες, περίπου 85%).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: μια κλωνική μετάλλαξη (π.χ. στο γονίδιο MEN1 ή στην κυκλίνη D1, PRAD1) σε ένα κύτταρο του παραθυρεοειδούς → ο κλώνος αναπτύσσεται και μετατοπίζεται το «σημείο ρύθμισης» του αισθητήρα ασβεστίου → η παραθορμόνη εκκρίνεται ακόμα και με υψηλό ασβέστιο. Οι άλλοι τρεις αδένες καταστέλλονται.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η υπερπλασία και των τεσσάρων αδένων (Γ) ευθύνεται για περίπου 10–15% (συχνά σε MEN, Δ), τα διπλά αδενώματα για 2–5%, και το καρκίνωμα (Α) για κάτω από 1%.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 36</p>"
+  },
+  {
+    "id": 1666,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 36 — Χειρουργικές παθήσεις ενδοκρινών αδένων",
+    "question": "Ένας ψυχρός όζος στον θυρεοειδή αδένα μπορεί να είναι όλα τα κατωτέρω εκτός από:",
+    "options": [
+      "Κύστη",
+      "Καρκίνωμα",
+      "Τοξικό αδένωμα",
+      "Αδένωμα",
+      "Αιμάτωμα"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Τοξικό αδένωμα</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ένας ψυχρός όζος του θυρεοειδούς δεν μπορεί να είναι τοξικό αδένωμα· το τοξικό αδένωμα είναι θερμός όζος.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: στο σπινθηρογράφημα, ο όζος που προσλαμβάνει το ραδιοϊσότοπο περισσότερο από τον υπόλοιπο αδένα («θερμός») λειτουργεί αυτόνομα, συνήθως από μετάλλαξη του υποδοχέα της TSH που τον ενεργοποιεί μόνιμα → παράγει ορμόνες ανεξάρτητα από την TSH → καταστέλλει τον υπόλοιπο αδένα. Ο «ψυχρός» όζος δεν προσλαμβάνει, επειδή δεν έχει λειτουργικά θυλακικά κύτταρα: κύστη (Α), αιμάτωμα (Ε), μη λειτουργικό αδένωμα (Δ) ή καρκίνωμα (Β, περίπου 10–15% των ψυχρών όζων).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Γι&#x27; αυτό οι θερμοί όζοι σπάνια χρειάζονται βιοψία, ενώ οι ψυχροί αξιολογούνται με υπερηχογράφημα και βιοψία με λεπτή βελόνα.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 36</p>"
+  },
+  {
+    "id": 1667,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 36 — Χειρουργικές παθήσεις ενδοκρινών αδένων",
+    "question": "Η πιο συχνή αιτία του συνδρόμου του Cushing είναι:",
+    "options": [
+      "Το αδένωμα των επινεφριδίων",
+      "Το αδένωμα της υποφύσεως",
+      "Η έκτοπη παραγωγή ACTH",
+      "Η οζώδης υπερπλασία του φλοιού των επινεφριδίων",
+      "Το καρκίνωμα των επινεφριδίων"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Το αδένωμα της υποφύσεως</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η πιο συχνή αιτία ενδογενούς συνδρόμου Cushing είναι το αδένωμα της υπόφυσης (νόσος Cushing, περίπου 70%).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: το μικροαδένωμα των κορτικοτρόφων κυττάρων εκκρίνει ACTH χωρίς πλήρη καταστολή από την κορτιζόλη → υπερπλασία και των δύο επινεφριδίων → υπερκορτιζολαιμία με κεντρική παχυσαρκία, ραβδώσεις, υπέρταση και διαβήτη. Η υψηλή δόση δεξαμεθαζόνης καταστέλλει μερικώς την κορτιζόλη, και ο καθετηριασμός των λιθοειδών κόλπων επιβεβαιώνει την υποφυσιακή πηγή.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ακολουθούν το αδένωμα των επινεφριδίων (Α), η έκτοπη παραγωγή ACTH (Γ) και, σπάνια, το καρκίνωμα (Ε) και η οζώδης υπερπλασία (Δ). Συνολικά, η πιο συχνή αιτία είναι η χορήγηση κορτικοειδών. Η ερώτηση είναι ίδια με την ερώτηση 645, με διαφορετική σειρά επιλογών.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 36</p>"
+  },
+  {
+    "id": 1668,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 36 — Χειρουργικές παθήσεις ενδοκρινών αδένων",
+    "question": "Η διαφορική διάγνωση της χρόνιας λεμφοκυτταρικής θυρεοειδίτιδας αφορά:",
+    "options": [
+      "Στην οξεία θυρεοειδίτιδα",
+      "Στη θυρεοειδίτιδα Riedel",
+      "Στην οζώδη βρογχοκήλη",
+      "Στο καρκίνωμα του θυρεοειδούς",
+      "Το Γ και Δ είναι σωστά"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Το Γ και Δ είναι σωστά</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η διαφορική διάγνωση της χρόνιας λεμφοκυτταρικής θυρεοειδίτιδας (Hashimoto) αφορά κυρίως την οζώδη βρογχοκήλη και το καρκίνωμα του θυρεοειδούς.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η νόσος Hashimoto προκαλεί διάχυτη ή οζώδη, σκληρή διόγκωση του αδένα → μοιάζει με πολυοζώδη βρογχοκήλη (Γ) → ένας κυρίαρχος όζος μπορεί να είναι καρκίνωμα (Δ, θηλώδες) ή λέμφωμα, που αναπτύσσεται σχεδόν αποκλειστικά σε έδαφος Hashimoto. Η διάγνωση στηρίζεται στα αντισώματα (anti-TPO) και στη βιοψία με λεπτή βελόνα.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η οξεία θυρεοειδίτιδα (Α) είναι πυώδης λοίμωξη με πυρετό και πόνο, ενώ η θυρεοειδίτιδα Riedel (Β) είναι σπάνια ινωτική νόσος που κάνει τον αδένα ξυλώδη.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 36</p>"
+  },
+  {
+    "id": 1669,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 36 — Χειρουργικές παθήσεις ενδοκρινών αδένων",
+    "question": "Όλα τα παρακάτω μπορούν να ανευρεθούν στο MEN τύπου ΙΙ εκτός:",
+    "options": [
+      "Υψηλές τιμές καλσιτονίνης",
+      "Υψηλές τιμές κατεχολαμινών",
+      "Υψηλές τιμές ασβεστίου στον ορό",
+      "Χαμηλές τιμές φωσφόρου στον ορό",
+      "Υψηλές τιμές Τ4"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Υψηλές τιμές Τ4</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Στο MEN τύπου ΙΙ δεν περιμένουμε υψηλές τιμές Τ4.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η μετάλλαξη του RET (ΙΙΑ) → (α) μυελοειδές καρκίνωμα από τα κύτταρα C → υψηλή καλσιτονίνη (Α)· (β) φαιοχρωμοκύτωμα → υψηλές κατεχολαμίνες (Β)· (γ) υπερπαραθυρεοειδισμός (στον τύπο ΙΙΑ) → υψηλό ασβέστιο (Γ) και χαμηλός φώσφορος (Δ). Τα θυλακικά κύτταρα του θυρεοειδούς, που παράγουν την Τ4, δεν προσβάλλονται, οπότε η θυρεοειδική λειτουργία είναι φυσιολογική.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Στον τύπο ΙΙΒ δεν υπάρχει υπερπαραθυρεοειδισμός, αλλά νευρώματα των βλεννογόνων και σωματότυπος Marfan. Στους φορείς της μετάλλαξης γίνεται προφυλακτική ολική θυρεοειδεκτομή στην παιδική ηλικία.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 36</p>"
+  },
+  {
+    "id": 1670,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 36 — Χειρουργικές παθήσεις ενδοκρινών αδένων",
+    "question": "Ασθενής γυναίκα, 45 ετών, με οζώδη βρογχοκήλη, ασυμπτωματική, αρχικά θεραπεύεται με:",
+    "options": [
+      "Ραδιενεργό ιώδιο",
+      "Προπυλθειουρακίλη",
+      "Υφολική θυρεοειδεκτομή",
+      "Χορήγηση θυροξίνης",
+      "Απλή παρακολούθηση"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div class=\"diverge\" style=\"background:#fffbeb;border:1px solid #f59e0b;border-left:5px solid #f59e0b;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#92400e;font-size:1.0rem;margin-bottom:6px;\">⚖️ ΑΠΟΚΛΙΣΗ ΑΠΟΨΕΩΝ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Παλαιότερα συγγράμματα δίνουν ως αρχική θεραπεία τη χορήγηση θυροξίνης (Δ), για καταστολή της TSH. Οι οδηγίες της ATA (2015) δεν συστήνουν πια την κατασταλτική θεραπεία για τους καλοήθεις όζους· συστήνουν παρακολούθηση (Ε).</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Απλή παρακολούθηση</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ασυμπτωματική γυναίκα με οζώδη βρογχοκήλη, με φυσιολογική λειτουργία και χωρίς ύποπτους όζους, αντιμετωπίζεται αρχικά με απλή παρακολούθηση.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός της απόφασης: η καλοήθης οζώδης βρογχοκήλη μεγαλώνει πολύ αργά και συνήθως δεν προκαλεί συμπτώματα → μετά από TSH και υπερηχογράφημα (και βιοψία με λεπτή βελόνα στους όζους με ύποπτα χαρακτηριστικά ή μέγεθος) → παρακολούθηση με υπερηχογράφημα. Η επέμβαση γίνεται για συμπτώματα πίεσης, υποψία κακοήθειας, υπερθυρεοειδισμό ή αισθητικούς λόγους.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η κατασταλτική θεραπεία με θυροξίνη (Δ) ήταν η παλαιότερη αρχική θεραπεία· δεν συστήνεται πια, γιατί μικραίνει ελάχιστα τους όζους και προκαλεί οστεοπόρωση και κολπική μαρμαρυγή. Το ραδιενεργό ιώδιο και τα αντιθυρεοειδικά (Α, Β) αφορούν την τοξική βρογχοκήλη.</p><div class=\"research\" style=\"background:#f5f3ff;border:1px solid #a78bfa;border-left:5px solid #7c3aed;border-radius:12px;padding:10px 14px;margin-top:10px;\"><div style=\"font-weight:800;color:#5b21b6;font-size:0.95rem;margin-bottom:4px;\">🔎 ΕΡΕΥΝΑ ΣΕ ΙΑΤΡΙΚΕΣ ΒΑΣΕΙΣ ΚΑΙ ΒΙΒΛΙΟΘΗΚΕΣ</div><p style=\"margin:0 0 6px 0;line-height:1.5;text-align:justify;font-size:11pt;color:#1e293b;\">Οι οδηγίες της ATA (American Thyroid Association, 2015) δεν συστήνουν κατασταλτική θεραπεία με θυροξίνη για καλοήθεις όζους σε περιοχές με επαρκές ιώδιο, λόγω μικρού οφέλους και κινδύνων (κολπική μαρμαρυγή, οστική απώλεια). Συστήνουν παρακολούθηση με υπερηχογράφημα σε διαστήματα ανάλογα με τα υπερηχογραφικά χαρακτηριστικά και επέμβαση μόνο για συμπτώματα ή υποψία κακοήθειας.</p><ul style=\"margin:0;padding-left:18px;font-size:10pt;\"><li><a href=\"https://doi.org/10.1089/thy.2015.0020\" target=\"_blank\" rel=\"noopener\">2015 ATA Management Guidelines for Thyroid Nodules and Differentiated Thyroid Cancer. Thyroid 2016</a></li></ul></div><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 36 · ATA 2015</p>"
+  },
+  {
+    "id": 1671,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 36 — Χειρουργικές παθήσεις ενδοκρινών αδένων",
+    "question": "Η υπερασβεστιαιμία σε πρωτοπαθή υπερπαραθυρεοειδισμό θα πρέπει να διαφοροδιαγνωστεί από αυτήν που συμβαίνει σε:",
+    "options": [
+      "Κακοήθη νεοπλάσματα με οστικές μεταστάσεις",
+      "Υπερβιταμίνωση Α και D",
+      "Πρόσληψη θειαζιδικών διουρητικών",
+      "Νόσος του Paget",
+      "Όλα τα παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Όλα τα παραπάνω</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η υπερασβεστιαιμία του πρωτοπαθούς υπερπαραθυρεοειδισμού πρέπει να διαφοροδιαγνωστεί από όλες τις αναφερόμενες καταστάσεις.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός της καθεμίας: (α) οι κακοήθεις όγκοι (Α) αυξάνουν το ασβέστιο με οστεολυτικές μεταστάσεις ή με το πεπτίδιο που μοιάζει με την παραθορμόνη (PTHrP)· (β) η υπερβιταμίνωση D (Β) αυξάνει την απορρόφηση στο έντερο, και η υπερβιταμίνωση Α την οστική απορρόφηση· (γ) οι θειαζίδες (Γ) αυξάνουν την επαναρρόφηση ασβεστίου στο άπω σωληνάριο· (δ) η νόσος του Paget των οστών (Δ) με ακινητοποίηση αυξάνει την οστική απορρόφηση.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η διάκριση γίνεται με την παραθορμόνη: στον υπερπαραθυρεοειδισμό είναι υψηλή ή «απρόσφορα φυσιολογική», ενώ στις άλλες αιτίες είναι κατεσταλμένη. Η κακοήθεια και ο υπερπαραθυρεοειδισμός είναι μαζί πάνω από το 90% των υπερασβεστιαιμιών.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 36</p>"
+  },
+  {
+    "id": 1672,
+    "chapterId": 32,
+    "chapterTitle": "Κεφ. 35 — Χειρουργικές παθήσεις παγκρέατος",
+    "question": "Η δράση της σωματοστατίνης προκαλεί όλα τα παρακάτω εκτός:",
+    "options": [
+      "Ελάττωση της έκκρισης του γαστρικού υγρού",
+      "Αύξηση της κινητικότητας του εντέρου",
+      "Αύξηση της γλυκόζης του αίματος",
+      "Ελάττωση των εντερικών εκκρίσεων",
+      "Ελάττωση της έκκρισης της εξωγενούς μοίρας του παγκρέατος"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Αύξηση της κινητικότητας του εντέρου</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η σωματοστατίνη δεν αυξάνει την κινητικότητα του εντέρου· τη μειώνει.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η σωματοστατίνη (από τα κύτταρα D) είναι γενικός αναστολέας του γαστρεντερικού συστήματος → αναστέλλει την έκκριση σχεδόν όλων των ορμονών του εντέρου (γαστρίνη, σεκρετίνη, χολοκυστοκινίνη, VIP, μοτιλίνη) → μειώνει την έκκριση γαστρικού υγρού (Α), των εντερικών εκκρίσεων (Δ) και της εξωκρινούς μοίρας του παγκρέατος (Ε), επιβραδύνει την κένωση του στομάχου και την κινητικότητα, και μειώνει τη ροή του σπλαγχνικού αίματος (γι&#x27; αυτό χορηγείται στην κιρσορραγία). Αναστέλλει επίσης την ινσουλίνη και τη γλυκαγόνη → η καθαρή επίδραση μπορεί να είναι ήπια υπεργλυκαιμία (Γ).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Τα ανάλογά της χρησιμοποιούνται στα παγκρεατικά συρίγγια, στους νευροενδοκρινείς όγκους και στην κιρσορραγία.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 35–36</p>"
+  },
+  {
+    "id": 1673,
+    "chapterId": 23,
+    "chapterTitle": "Κεφ. 27 — Χειρουργικές παθήσεις λεπτού εντέρου",
+    "question": "Σε ποια από τις παρακάτω παθολογικές καταστάσεις μπορεί να διαπιστωθεί η παρουσία έκτοπου γαστρικού βλεννογόνου:",
+    "options": [
+      "Στο εκκόλπωμα τύπου Zenker",
+      "Σε εκκόλπωμα της νήστιδας",
+      "Σε επιφρενικό εκκόλπωμα",
+      "Στην απόφυση Meckel",
+      "Σε καμία από τις παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Στην απόφυση Meckel</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Έκτοπος γαστρικός βλεννογόνος μπορεί να βρεθεί στην απόφυση του Meckel (σε περίπου 50–60% των συμπτωματικών).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: ο ομφαλομεσεντέριος πόρος διατηρεί πολυδύναμα κύτταρα του πρόσθιου εντέρου → διαφοροποιούνται σε γαστρικό (συχνότερα) ή παγκρεατικό ιστό → ο γαστρικός βλεννογόνος εκκρίνει οξύ → έλκος στον παρακείμενο βλεννογόνο του ειλεού → αιμορραγία. Το σπινθηρογράφημα με τεχνήτιο-99m υπερτεχνητικό ανιχνεύει τον έκτοπο γαστρικό βλεννογόνο.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Τα εκκολπώματα του οισοφάγου και της νήστιδας (Α, Β, Γ) είναι επίκτητα εκκολπώματα εξ ώσεως ή έλξεως, χωρίς έκτοπο ιστό.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 27</p>"
+  },
+  {
+    "id": 1674,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 36 — Χειρουργικές παθήσεις ενδοκρινών αδένων",
+    "question": "Ο πρωτοπαθής υπεραλδοστερονισμός χαρακτηρίζεται από:",
+    "options": [
+      "Υπερκαλιαιμία",
+      "Υπονατριαιμία",
+      "Υποκαλιαιμία",
+      "Υπασβεστιαιμία",
+      "Κανένα από τα παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Υποκαλιαιμία</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο πρωτοπαθής υπεραλδοστερονισμός (σύνδρομο Conn) χαρακτηρίζεται από υποκαλιαιμία.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η αυτόνομη έκκριση αλδοστερόνης (από αδένωμα ή αμφοτερόπλευρη υπερπλασία) → στο αθροιστικό σωληνάριο αυξάνει την επαναρρόφηση νατρίου μέσω των διαύλων ENaC → και ανταλλάσσει νάτριο με κάλιο και υδρογόνο → απώλεια καλίου (υποκαλιαιμία, μυϊκή αδυναμία) και μεταβολική αλκάλωση, με υπέρταση από την κατακράτηση νατρίου. Το νάτριο είναι συνήθως φυσιολογικό ή ελαφρά αυξημένο («διαφυγή» από την αλδοστερόνη), όχι χαμηλό (Β).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η διάγνωση: αυξημένος λόγος αλδοστερόνης προς ρενίνη, επιβεβαίωση με δοκιμασία καταστολής και καθετηριασμός των επινεφριδικών φλεβών για να βρεθεί η πλευρά. Το μονόπλευρο αδένωμα θεραπεύεται με λαπαροσκοπική επινεφριδεκτομή.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 36</p>"
+  },
+  {
+    "id": 1675,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 36 — Χειρουργικές παθήσεις ενδοκρινών αδένων",
+    "question": "Η καλύτερη αντιμετώπιση του μυελοειδούς καρκίνου του θυρεοειδούς είναι:",
+    "options": [
+      "Ολική θυρεοειδεκτομή",
+      "Υφολική θυρεοειδεκτομή",
+      "Βιοψία και ακτινοθεραπεία",
+      "Χορήγηση I-131",
+      "Τραχειοστομία και ακτινοθεραπεία"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Ολική θυρεοειδεκτομή</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η καλύτερη αντιμετώπιση του μυελοειδούς καρκίνου του θυρεοειδούς είναι η ολική θυρεοειδεκτομή (με κεντρικό λεμφαδενικό καθαρισμό του τραχήλου).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: ο όγκος προέρχεται από τα κύτταρα C (παραθυλακικά), που δεν προσλαμβάνουν ιώδιο και δεν εξαρτώνται από την TSH → το ραδιενεργό ιώδιο (Δ) και η καταστολή της TSH δεν έχουν αποτέλεσμα → η χειρουργική είναι η μόνη θεραπεία που θεραπεύει. Είναι συχνά πολυεστιακός και αμφοτερόπλευρος (ιδίως στις κληρονομικές μορφές) και δίνει νωρίς μεταστάσεις στους λεμφαδένες → γι&#x27; αυτό χρειάζεται ολική θυρεοειδεκτομή και καθαρισμός των λεμφαδένων.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Πριν από την επέμβαση αποκλείεται φαιοχρωμοκύτωμα (MEN-II). Η καλσιτονίνη και το CEA χρησιμοποιούνται για την παρακολούθηση. Η υφολική θυρεοειδεκτομή (Β) είναι ανεπαρκής.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 36</p>"
+  },
+  {
+    "id": 1676,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 36 — Χειρουργικές παθήσεις ενδοκρινών αδένων",
+    "question": "Ο πρωτοπαθής υπερπαραθυρεοειδισμός συνοδεύεται από όλες τις παρακάτω βιοχημικές διαταραχές εκτός από μία:",
+    "options": [
+      "Υπερασβεστιαιμία",
+      "Υποχλωραιμία",
+      "Υποφωσφαταιμία",
+      "Υπερασβεστιουρία",
+      "Υπερφωσφατουρία"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Υποχλωραιμία</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο πρωτοπαθής υπερπαραθυρεοειδισμός δεν συνοδεύεται από υποχλωραιμία· αντίθετα, συνοδεύεται από υπερχλωραιμία.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η παραθορμόνη μειώνει την επαναρρόφηση των διττανθρακικών στο εγγύς σωληνάριο → χάνονται διττανθρακικά και το χλώριο κατακρατείται για ηλεκτρική ουδετερότητα → υπερχλωραιμική μεταβολική οξέωση. Λόγος χλωρίου προς φωσφόρο πάνω από 33 είναι κλασικό εύρημα. Επίσης μειώνει την επαναρρόφηση του φωσφόρου → υποφωσφαταιμία (Γ) και υπερφωσφατουρία (Ε).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η υπερασβεστιαιμία (Α) και η υπερασβεστιουρία (Δ, γιατί το διηθούμενο φορτίο ασβεστίου ξεπερνά την αυξημένη επαναρρόφηση) είναι τυπικά.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 36</p>"
+  },
+  {
+    "id": 1677,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 36 — Χειρουργικές παθήσεις ενδοκρινών αδένων",
+    "question": "Οι ασθενείς με αυτοάνοσο θυρεοειδίτιδα (Hashimoto) είναι συνήθως:",
+    "options": [
+      "Άρρενες",
+      "Με εμφανή βρογχοκήλη",
+      "Με σοβαρού βαθμού υπερθυρεοειδισμό",
+      "Κανένα από τα παραπάνω",
+      "Όλα τα παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Με εμφανή βρογχοκήλη</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Οι ασθενείς με θυρεοειδίτιδα Hashimoto έχουν συνήθως εμφανή βρογχοκήλη.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η αυτοάνοση λεμφοκυτταρική διήθηση με λεμφοζίδια, η ίνωση και η διέγερση από την αυξημένη TSH → διάχυτα διογκωμένος, σκληρός, ανώδυνος αδένας.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Είναι πολύ συχνότερη στις γυναίκες (περίπου 10:1, όχι στους άρρενες, Α), και οδηγεί σε υποθυρεοειδισμό, όχι σε σοβαρό υπερθυρεοειδισμό (Γ). Στην προχωρημένη, ατροφική μορφή ο αδένας μπορεί να είναι μικρός.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 36</p>"
+  },
+  {
+    "id": 1678,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 36 — Χειρουργικές παθήσεις ενδοκρινών αδένων",
+    "question": "Ασθενής με πυρετό, άλγος στην περιοχή του θυρεοειδούς και σημεία υπερθυρεοειδισμού είναι πιθανότερο να πάσχει από:",
+    "options": [
+      "Νόσο του Graves",
+      "Πολυοζώδη βρογχοκήλη",
+      "Αδένωμα του θυρεοειδούς",
+      "Θυρεοειδίτιδα του de Quervain",
+      "Θυρεοειδίτιδα του Hashimoto"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Θυρεοειδίτιδα του de Quervain</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ασθενής με πυρετό, πόνο στον θυρεοειδή και σημεία υπερθυρεοειδισμού πάσχει πιθανότατα από υποξεία θυρεοειδίτιδα (de Quervain).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: μετά από ίωση του ανώτερου αναπνευστικού, κοκκιωματώδης φλεγμονή του θυρεοειδούς → καταστροφή των θυλακίων → οι αποθηκευμένες ορμόνες απελευθερώνονται στο αίμα → παροδική θυρεοτοξίκωση (όχι υπερπαραγωγή), με πόνο που αντανακλά στο αυτί και την κάτω γνάθο, πυρετό και πολύ υψηλή ταχύτητα καθίζησης. Η πρόσληψη ραδιενεργού ιωδίου είναι πολύ χαμηλή (στη διαφορά από τη νόσο Graves).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ακολουθεί φάση υποθυρεοειδισμού και τελικά αποκατάσταση. Θεραπεία: αντιφλεγμονώδη ή κορτικοειδή και β-αναστολείς· όχι αντιθυρεοειδικά, γιατί η σύνθεση δεν είναι αυξημένη.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 36</p>"
+  },
+  {
+    "id": 1679,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 36 — Χειρουργικές παθήσεις ενδοκρινών αδένων",
+    "question": "Η τετανία που δυνατόν να παρουσιάσει ένας ασθενής μετά από θυρεοειδεκτομή οφείλεται σε:",
+    "options": [
+      "Υποκαλιαιμία",
+      "Καρδιογενές Shock",
+      "Εγκεφαλική υποξία",
+      "Θυρεοειδική κρίση",
+      "Υπασβεστιαιμία"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Υπασβεστιαιμία</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η τετανία μετά από θυρεοειδεκτομή οφείλεται σε υπασβεστιαιμία.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: (α) τραυματισμός, αφαίρεση ή ισχαιμία των παραθυρεοειδών κατά την επέμβαση (παροδικός υποπαραθυρεοειδισμός σε περίπου 10–30%, μόνιμος σε 1–3%)· (β) στον βαρύ υπερθυρεοειδισμό, το «σύνδρομο των πεινασμένων οστών», όπου τα οστά προσλαμβάνουν μαζικά ασβέστιο → πέφτει το ιονισμένο ασβέστιο → υπερδιεγερσιμότητα νεύρων και μυών → αιμωδίες γύρω από το στόμα και τα δάκτυλα, σημεία Chvostek και Trousseau, καρπιαίος σπασμός, λαρυγγόσπασμος.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Αντιμετώπιση: γλυκονικό ασβέστιο ενδοφλέβια στη συμπτωματική υπασβεστιαιμία, και ασβέστιο με καλσιτριόλη από το στόμα. Η μέτρηση της παραθορμόνης την πρώτη μετεγχειρητική ημέρα προβλέπει ποιοι θα χρειαστούν θεραπεία.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 36</p>"
+  },
+  {
+    "id": 1680,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 36 — Χειρουργικές παθήσεις ενδοκρινών αδένων",
+    "question": "Η λεμφογενής διασπορά αποτελεί πρωτογενή παράγοντα εξάπλωσης του καρκίνου σε όλες τις παρακάτω περιπτώσεις εκτός από:",
+    "options": [
+      "Αδενοκαρκίνωμα μαστού",
+      "Αδενοκαρκίνωμα παχέος εντέρου",
+      "Επιδερμοειδές καρκίνωμα του φάρυγγα",
+      "Θυλακιώδες καρκίνωμα του θυρεοειδούς",
+      "Κακόηθες μελάνωμα"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Θυλακιώδες καρκίνωμα του θυρεοειδούς</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το θυλακιώδες καρκίνωμα του θυρεοειδούς δεν εξαπλώνεται κυρίως λεμφογενώς· εξαπλώνεται κυρίως αιματογενώς.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η κακοήθεια του θυλακιώδους ορίζεται από τη διήθηση της κάψας και των αγγείων → τα καρκινικά κύτταρα μπαίνουν στις φλέβες → μεταστάσεις στα οστά (οστεολυτικές) και στους πνεύμονες, ενώ οι λεμφαδενικές μεταστάσεις είναι σπάνιες (κάτω από 10%). Γι&#x27; αυτό η βιοψία με λεπτή βελόνα δεν μπορεί να διακρίνει το θυλακιώδες αδένωμα από το καρκίνωμα· χρειάζεται ιστολογική εξέταση της κάψας.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Αντίθετα, το αδενοκαρκίνωμα του μαστού (Α), του παχέος εντέρου (Β), το πλακώδες του φάρυγγα (Γ) και το μελάνωμα (Ε) εξαπλώνονται πρωτογενώς στους λεμφαδένες· γι&#x27; αυτό χρησιμοποιείται η βιοψία του λεμφαδένα φρουρού.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 36</p>"
+  },
+  {
+    "id": 1681,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 36 — Χειρουργικές παθήσεις ενδοκρινών αδένων",
+    "question": "Ο πρωτοπαθής υπερπαραθυρεοειδισμός οφείλεται:",
+    "options": [
+      "Σε μονήρες αδένωμα του παραθυρεοειδούς",
+      "Σε υπερπλασία των αδένων",
+      "Σε καρκίνωμα του παραθυρεοειδούς",
+      "Όλα τα παραπάνω",
+      "Τα Α και Γ"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Όλα τα παραπάνω</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο πρωτοπαθής υπερπαραθυρεοειδισμός μπορεί να οφείλεται σε μονήρες αδένωμα, σε υπερπλασία των αδένων ή σε καρκίνωμα.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: κάθε κλωνική ή πολυκλωνική αύξηση του παραθυρεοειδικού ιστού με μετατόπιση του «σημείου ρύθμισης» του αισθητήρα ασβεστίου → υπερέκκριση παραθορμόνης. Το μονήρες αδένωμα (Α) είναι περίπου 85%, η υπερπλασία και των τεσσάρων αδένων (Β) περίπου 10–15% (σχεδόν πάντα στο MEN) και το καρκίνωμα (Γ) κάτω από 1%, με πολύ υψηλό ασβέστιο (πάνω από 14 mg/dl) και ψηλαφητή μάζα.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η διάκριση έχει χειρουργική σημασία: στο αδένωμα αρκεί η εστιασμένη αφαίρεσή του, ενώ στην υπερπλασία χρειάζεται αφαίρεση τριών και μισού αδένων ή ολική με αυτομεταμόσχευση.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 36</p>"
+  },
+  {
+    "id": 1682,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 36 — Χειρουργικές παθήσεις ενδοκρινών αδένων",
+    "question": "Η υπερπαραγωγή παραθορμόνης συνοδεύεται από όλα εκτός:",
+    "options": [
+      "Οστεοπόρωση",
+      "Νεφρολιθίαση",
+      "Παγκρεατίτιδα και πεπτικό έλκος",
+      "Εναποθέσεις ασβεστίου στον εγκέφαλο",
+      "Νεφρασβέστωση"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Εναποθέσεις ασβεστίου στον εγκέφαλο</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Οι εναποθέσεις ασβεστίου στον εγκέφαλο δεν συνοδεύουν την υπερπαραγωγή παραθορμόνης· είναι εύρημα του υποπαραθυρεοειδισμού.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: στον υποπαραθυρεοειδισμό ο φώσφορος αυξάνεται → το γινόμενο ασβεστίου-φωσφόρου στους ιστούς ευνοεί την καθίζηση → ασβεστώσεις στα βασικά γάγγλια. Στον υπερπαραθυρεοειδισμό: η κινητοποίηση του ασβεστίου από τα οστά → οστεοπόρωση και ινοκυστική οστεΐτιδα (Α)· η υπερασβεστιουρία → νεφρολιθίαση (Β) και νεφρασβέστωση (Ε)· το ασβέστιο διεγείρει την έκκριση γαστρίνης και την πρόωρη ενεργοποίηση του θρυψινογόνου → πεπτικό έλκος και παγκρεατίτιδα (Γ).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η κλασική φράση για τα συμπτώματα: «πέτρες, οστά, κοιλιακοί πόνοι και ψυχικές διαταραχές» (stones, bones, groans and psychic moans).</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 36</p>"
+  },
+  {
+    "id": 1683,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 36 — Χειρουργικές παθήσεις ενδοκρινών αδένων",
+    "question": "Η αντιμετώπιση της υπερασβεστιαιμικής κρίσης περιλαμβάνει όλα εκτός:",
+    "options": [
+      "Ενυδάτωση",
+      "Διόρθωση της υποκαλιαιμίας και της υπονατριαιμίας",
+      "Φουροσεμίδη",
+      "Κορτικοειδή σε υπερβιταμίνωση D και σαρκοείδωση",
+      "Θειαζίδες"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Θειαζίδες</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Οι θειαζίδες δεν χρησιμοποιούνται στην υπερασβεστιαιμική κρίση· αντίθετα, αυξάνουν το ασβέστιο.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: οι θειαζίδες αναστέλλουν τον συμμεταφορέα νατρίου-χλωρίου στο άπω σωληνάριο → η χαμηλή ενδοκυττάρια συγκέντρωση νατρίου αυξάνει την επαναρρόφηση ασβεστίου → μειώνεται η απέκκριση ασβεστίου. Η θεραπεία της κρίσης στηρίζεται: (α) στην ενυδάτωση με φυσιολογικό ορό (Α), γιατί η υπερασβεστιαιμία προκαλεί νεφρογενή άποιο διαβήτη και αφυδάτωση· (β) στη διόρθωση των ηλεκτρολυτών (Β)· (γ) στη φουροσεμίδη μετά την ενυδάτωση (Γ), που αυξάνει την απέκκριση ασβεστίου στην αγκύλη του Henle· (δ) στα διφωσφονικά, την καλσιτονίνη και, σε υπερβιταμίνωση D ή σαρκοείδωση, στα κορτικοειδή (Δ), που μειώνουν την παραγωγή καλσιτριόλης.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Σε σοβαρή νεφρική ανεπάρκεια χρειάζεται αιμοκάθαρση. Στον υπερπαραθυρεοειδισμό, η οριστική θεραπεία μετά τη σταθεροποίηση είναι η παραθυρεοειδεκτομή.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 36</p>"
+  },
+  {
+    "id": 1684,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 36 — Χειρουργικές παθήσεις ενδοκρινών αδένων",
+    "question": "Εντόπιση του αδενώματος του παραθυρεοειδούς δυνατόν να γίνει:",
+    "options": [
+      "Με υπερηχογράφημα",
+      "Με σπινθηρογράφημα Sestamibi",
+      "Με ψηφιακή αφαιρετική αγγειογραφία",
+      "Με μαγνητική τομογραφία",
+      "Όλα τα παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Όλα τα παραπάνω</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η εντόπιση αδενώματος του παραθυρεοειδούς μπορεί να γίνει με όλες τις αναφερόμενες μεθόδους.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός της καθεμίας: το υπερηχογράφημα (Α) δείχνει υποηχογενή όζο πίσω από τον θυρεοειδή, με χαρακτηριστικό αγγείο που μπαίνει από τον πόλο· το σπινθηρογράφημα sestamibi (Β) δείχνει την παράταση της πρόσληψης στα πλούσια σε μιτοχόνδρια κύτταρα του αδενώματος· η μαγνητική τομογραφία (Δ) δίνει ανατομική πληροφορία, χρήσιμη στα έκτοπα και στις επανεπεμβάσεις· η ψηφιακή αφαιρετική αγγειογραφία με εκλεκτική φλεβική δειγματοληψία για παραθορμόνη (Γ) χρησιμοποιείται όταν οι μη επεμβατικές εξετάσεις αποτύχουν.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η εντόπιση δεν θέτει τη διάγνωση (αυτή είναι βιοχημική), αλλά επιτρέπει την ελάχιστα επεμβατική εστιασμένη παραθυρεοειδεκτομή.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 36</p>"
+  },
+  {
+    "id": 1685,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 36 — Χειρουργικές παθήσεις ενδοκρινών αδένων",
+    "question": "Για την επιτυχή θεραπεία αδενώματος του παραθυρεοειδούς ισχύουν όλα εκτός:",
+    "options": [
+      "Πτώση του ασβεστίου του πλάσματος στα φυσιολογικά επίπεδα ή κάτω του φυσιολογικού",
+      "Σε μεγάλες οστικές απώλειες δυνατόν να αναπτυχθεί τετανία",
+      "Σε περίπτωση τετανίας χορηγείται καλσιτριόλη",
+      "Σε περίπτωση τετανίας δεν χορηγείται γλυκονικό ασβέστιο",
+      "Σε μερικές περιπτώσεις απαιτείται προσδιορισμός του μαγνησίου του πλάσματος"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Σε περίπτωση τετανίας δεν χορηγείται γλυκονικό ασβέστιο</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Λάθος είναι ότι στην τετανία μετά από αφαίρεση του αδενώματος δεν χορηγείται γλυκονικό ασβέστιο· αντίθετα, είναι η θεραπεία της οξείας συμπτωματικής υπασβεστιαιμίας.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: μετά την αφαίρεση του αδενώματος, οι υπόλοιποι αδένες είναι κατεσταλμένοι → το ασβέστιο πέφτει στα φυσιολογικά ή χαμηλότερα (Α). Όταν υπάρχει μεγάλη οστική νόσος, τα «πεινασμένα οστά» προσλαμβάνουν μαζικά ασβέστιο και φωσφόρο → σοβαρή υπασβεστιαιμία με τετανία (Β). Το ενδοφλέβιο γλυκονικό ασβέστιο διορθώνει γρήγορα τα συμπτώματα, και η καλσιτριόλη (Γ) αυξάνει την απορρόφηση από το έντερο.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το μαγνήσιο (Ε) μετριέται γιατί η υπομαγνησιαιμία εμποδίζει την έκκριση και τη δράση της παραθορμόνης, οπότε η υπασβεστιαιμία δεν διορθώνεται αν δεν διορθωθεί πρώτα το μαγνήσιο.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 36</p>"
+  },
+  {
+    "id": 1686,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 36 — Χειρουργικές παθήσεις ενδοκρινών αδένων",
+    "question": "Η φυσική ιστορία του μη αντιμετωπιζόμενου υπερπαραθυρεοειδισμού περιλαμβάνει:",
+    "options": [
+      "Θάνατο από καρδιαγγειακή νόσο",
+      "Θάνατο από κακοήθη νόσο",
+      "Υπερτροφική καρδιομυοπάθεια",
+      "Όλα τα παραπάνω",
+      "Κανένα από τα παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Όλα τα παραπάνω</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η φυσική ιστορία του μη αντιμετωπιζόμενου υπερπαραθυρεοειδισμού έχει συσχετιστεί με όλα τα αναφερόμενα.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η χρόνια υπερασβεστιαιμία και η υψηλή παραθορμόνη → αγγειακές ασβεστώσεις, αρτηριακή υπέρταση και υπερτροφία της αριστερής κοιλίας (Γ) → αυξημένη καρδιαγγειακή θνητότητα (Α). Σε επιδημιολογικές μελέτες έχει επίσης βρεθεί αυξημένη θνητότητα από κακοήθεις νόσους (Β) στους ασθενείς με υπερπαραθυρεοειδισμό.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Μέρος αυτών των αλλαγών (π.χ. η υπερτροφία της αριστερής κοιλίας) βελτιώνεται μετά από επιτυχή παραθυρεοειδεκτομή· τα δεδομένα για τη μείωση της θνητότητας στους ασυμπτωματικούς είναι λιγότερο σαφή.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 36 · συγγράμματα</p>"
+  },
+  {
+    "id": 1687,
+    "chapterId": 16,
+    "chapterTitle": "Κεφ. 19 — Παθήσεις μαστού",
+    "question": "Οριστική διάγνωση καρκινώματος του μαστού επιτυγχάνεται με:",
+    "options": [
+      "Ανοικτή βιοψία",
+      "Βιοψία με λεπτή βελόνα",
+      "Βιοψία tru-cut",
+      "Όλα τα παραπάνω",
+      "Κανένα από τα παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">η βιοψία με βελόνα κόπτουσας αιχμής (Γ) δίνει επίσης ιστολογική, οριστική διάγνωση και είναι σήμερα η μέθοδος εκλογής. Η Α προτιμάται ως η κλασική απάντηση, γιατί η ανοικτή βιοψία δεν έχει τον κίνδυνο του δειγματοληπτικού σφάλματος.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Ανοικτή βιοψία</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η οριστική (ιστολογική) διάγνωση του καρκινώματος του μαστού επιτυγχάνεται με βιοψία που εξετάζει ιστό, κλασικά με ανοικτή (χειρουργική) βιοψία.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η διάγνωση του καρκίνου απαιτεί να φανεί η διήθηση του στρώματος πέρα από τη βασική μεμβράνη → αυτό χρειάζεται τεμάχιο ιστού με διατηρημένη αρχιτεκτονική → η ανοικτή βιοψία δίνει όλο τον όγκο. Η βιοψία με λεπτή βελόνα (Β) δίνει μόνο κύτταρα (κυτταρολογία) → δεν ξεχωρίζει το in situ από το διηθητικό καρκίνωμα, και έχει ψευδώς αρνητικά.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Σήμερα η βιοψία με βελόνα κόπτουσας αιχμής (Γ, tru-cut) υπό απεικονιστική καθοδήγηση είναι η μέθοδος εκλογής: δίνει ιστό, επιτρέπει τον προσδιορισμό των υποδοχέων και του HER2 πριν από τη θεραπεία, και αποφεύγει την ανοικτή επέμβαση.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 19</p>"
+  },
+  {
+    "id": 1688,
+    "chapterId": 16,
+    "chapterTitle": "Κεφ. 19 — Παθήσεις μαστού",
+    "question": "Σχετικά με το τοπικά προχωρημένο καρκίνωμα του μαστού δεν ισχύει:",
+    "options": [
+      "Συνοδεύεται από διογκωμένους ψηλαφητούς μασχαλιαίους λεμφαδένες",
+      "Συχνότερα είναι επώδυνος",
+      "Αλλοιώνει το υπερκείμενο δέρμα",
+      "Είναι ακίνητος κατά την ψηλάφηση",
+      "Έχει εξέλκωση"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Συχνότερα είναι επώδυνος</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Δεν ισχύει ότι ο τοπικά προχωρημένος καρκίνος του μαστού είναι συχνότερα επώδυνος· συνήθως είναι ανώδυνος.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: ο καρκίνος του μαστού δεν διατείνει μια κάψα ούτε προκαλεί φλεγμονή → ακόμα και μεγάλος όγκος συνήθως δεν πονά → γι&#x27; αυτό πολλές γυναίκες καθυστερούν να ζητήσουν βοήθεια. Τα σημεία της τοπικά προχωρημένης νόσου είναι διογκωμένοι μασχαλιαίοι λεμφαδένες (Α), αλλοιώσεις του δέρματος (Γ: οίδημα, φλοιός πορτοκαλιού, όζοι), καθήλωση του όγκου (Δ) και εξέλκωση (Ε).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο πόνος εμφανίζεται όταν ο όγκος διηθήσει το θωρακικό τοίχωμα ή τα νεύρα, ή στη φλεγμονώδη μορφή.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 19</p>"
+  },
+  {
+    "id": 1689,
+    "chapterId": 16,
+    "chapterTitle": "Κεφ. 19 — Παθήσεις μαστού",
+    "question": "Στη διαφορική διάγνωση του καρκίνου του μαστού περιλαμβάνεται:",
+    "options": [
+      "Η ινοκυστική νόσος",
+      "Το ινοαδένωμα",
+      "Η νέκρωση του λίπους",
+      "Το απόστημα του μαστού",
+      "Όλα τα παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Όλα τα παραπάνω</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Στη διαφορική διάγνωση του καρκίνου του μαστού περιλαμβάνονται όλες οι αναφερόμενες καταστάσεις.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: καθεμία δίνει ψηλαφητή μάζα ή αλλοίωση στη μαστογραφία που μπορεί να μοιάζει με καρκίνο → η ινοκυστική νόσος (Α) δίνει οζώσεις και κύστεις, το ινοαδένωμα (Β) λεία, κινητή μάζα στις νέες γυναίκες, η νέκρωση του λίπους (Γ) σκληρή, ακανόνιστη μάζα με εισολκή και αποτιτανώσεις, και το απόστημα (Δ) φλεγμονώδη μάζα, που πρέπει να ξεχωρίσει από τον φλεγμονώδη καρκίνο.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η διάγνωση γίνεται με την «τριπλή εκτίμηση»: κλινική εξέταση, απεικόνιση (μαστογραφία, υπερηχογράφημα) και ιστολογική εξέταση με βιοψία με βελόνα.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 19</p>"
+  },
+  {
+    "id": 1690,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 36 — Χειρουργικές παθήσεις ενδοκρινών αδένων",
+    "question": "Σε ποια από τις παρακάτω παθήσεις του θυρεοειδούς η βιοψία δια λεπτής βελόνης αποτυγχάνει να καθορίσει ή να διαφοροδιαγνώσει τον ιστολογικό τύπο της υποκείμενης νόσου:",
+    "options": [
+      "Στο θηλώδες καρκίνωμα",
+      "Στο θυλακιώδες καρκίνωμα",
+      "Στο αναπλαστικό καρκίνωμα",
+      "Στη θυρεοειδίτιδα Hashimoto",
+      "Σε όλα τα παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Β</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Στο θυλακιώδες καρκίνωμα</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η βιοψία με λεπτή βελόνα δεν μπορεί να διακρίνει το θυλακιώδες καρκίνωμα από το θυλακιώδες αδένωμα.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: τα κύτταρα του θυλακιώδους καρκινώματος και του αδενώματος είναι κυτταρολογικά ίδια → η κακοήθεια ορίζεται μόνο από τη διήθηση της κάψας ή των αγγείων → αυτή φαίνεται μόνο στην ιστολογική εξέταση ολόκληρου του όζου. Γι&#x27; αυτό η κυτταρολογία δίνει «θυλακιώδες νεόπλασμα» (κατηγορία IV κατά Bethesda), με κίνδυνο κακοήθειας περίπου 25–40%, και χρειάζεται λοβεκτομή για διάγνωση ή μοριακό έλεγχο.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το θηλώδες (Α) διαγιγνώσκεται κυτταρολογικά από τα χαρακτηριστικά των πυρήνων, το αναπλαστικό (Γ) από την έντονη ατυπία, και η θυρεοειδίτιδα Hashimoto (Δ) από τα λεμφοκύτταρα και τα κύτταρα Hürthle.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 36 · ATA 2015</p>"
+  },
+  {
+    "id": 1691,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 36 — Χειρουργικές παθήσεις ενδοκρινών αδένων",
+    "question": "Σε νόσο του Hashimoto ποια είναι η θεραπεία εκλογής:",
+    "options": [
+      "Υφολική θυρεοειδεκτομή",
+      "Εξωτερική ακτινοβολία",
+      "Χορήγηση θυρεοειδικής ορμόνης",
+      "Ραδιενεργό ιώδιο",
+      "Καμία από τις παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Χορήγηση θυρεοειδικής ορμόνης</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η θεραπεία εκλογής της νόσου Hashimoto είναι η χορήγηση θυρεοειδικής ορμόνης (λεβοθυροξίνης).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η αυτοάνοση καταστροφή του αδένα οδηγεί σε υποθυρεοειδισμό → η θυροξίνη αναπληρώνει την ορμόνη που λείπει → η TSH επανέρχεται στα φυσιολογικά → μειώνεται και η διέγερση για διόγκωση του αδένα, οπότε η βρογχοκήλη συχνά μικραίνει.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η θυρεοειδεκτομή (Α) γίνεται μόνο για συμπτώματα πίεσης, μεγάλη βρογχοκήλη ή υποψία κακοήθειας. Το ραδιενεργό ιώδιο (Δ) και η ακτινοβολία (Β) δεν έχουν θέση.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 36</p>"
+  },
+  {
+    "id": 1692,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 36 — Χειρουργικές παθήσεις ενδοκρινών αδένων",
+    "question": "Το τοξικό αδένωμα του θυρεοειδούς αδένα είναι:",
+    "options": [
+      "Ψυχρός όζος",
+      "Ψυχρός όζος και αυτόνομος",
+      "Απλό ογκίδιο του αδένα",
+      "Δυσπλασία",
+      "Θερμός όζος αυτόνομος"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Θερμός όζος αυτόνομος</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το τοξικό αδένωμα του θυρεοειδούς είναι αυτόνομος θερμός όζος.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: μια σωματική μετάλλαξη που ενεργοποιεί μόνιμα τον υποδοχέα της TSH (ή την πρωτεΐνη Gs) → τα κύτταρα του όζου πολλαπλασιάζονται και παράγουν ορμόνες χωρίς να χρειάζονται TSH (αυτόνομα) → θυρεοτοξίκωση → η TSH καταστέλλεται → ο υπόλοιπος αδένας «σβήνει» στο σπινθηρογράφημα, ενώ ο όζος προσλαμβάνει έντονα (θερμός).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Συνήθως ξεπερνά τα 3 cm όταν προκαλεί υπερθυρεοειδισμό. Θεραπεία: ραδιενεργό ιώδιο ή λοβεκτομή. Ο ψυχρός όζος (Α, Β) δεν λειτουργεί.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 36</p>"
+  },
+  {
+    "id": 1693,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 36 — Χειρουργικές παθήσεις ενδοκρινών αδένων",
+    "question": "Ποια είναι η αρχική θεραπεία σε ασθενή 50 ετών με ασυμπτωματική διάχυτη πολυοζώδη βρογχοκήλη:",
+    "options": [
+      "Χορήγηση ραδιενεργού ιωδίου",
+      "Χορήγηση προπυλθειουρακίλης",
+      "Παρακολούθηση",
+      "Υφολική θυρεοειδεκτομή",
+      "Χορήγηση κατασταλτικής δόσης θυρεοειδικής ορμόνης"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Γ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Παρακολούθηση</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Σε ασθενή 50 ετών με ασυμπτωματική, ευθυρεοειδική διάχυτη πολυοζώδη βρογχοκήλη, η αρχική αντιμετώπιση είναι η παρακολούθηση.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός της απόφασης: η πολυοζώδης βρογχοκήλη μεγαλώνει αργά → μετά από TSH, υπερηχογράφημα και βιοψία των ύποπτων όζων, χωρίς συμπτώματα πίεσης, υπερθυρεοειδισμό ή υποψία κακοήθειας δεν χρειάζεται θεραπεία → παρακολούθηση με υπερηχογράφημα.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η κατασταλτική θυροξίνη (Ε) δεν συστήνεται πια, λόγω μικρού οφέλους και κινδύνων στους μεγαλύτερους ασθενείς (κολπική μαρμαρυγή, οστεοπόρωση). Η υφολική θυρεοειδεκτομή (Δ) έχει αντικατασταθεί από την ολική, όταν χρειάζεται επέμβαση. Η ερώτηση μοιάζει με την ερώτηση 670.</p><div class=\"research\" style=\"background:#f5f3ff;border:1px solid #a78bfa;border-left:5px solid #7c3aed;border-radius:12px;padding:10px 14px;margin-top:10px;\"><div style=\"font-weight:800;color:#5b21b6;font-size:0.95rem;margin-bottom:4px;\">🔎 ΕΡΕΥΝΑ ΣΕ ΙΑΤΡΙΚΕΣ ΒΑΣΕΙΣ ΚΑΙ ΒΙΒΛΙΟΘΗΚΕΣ</div><p style=\"margin:0 0 6px 0;line-height:1.5;text-align:justify;font-size:11pt;color:#1e293b;\">Οι οδηγίες της ATA (2015) συστήνουν παρακολούθηση για τις καλοήθεις, ασυμπτωματικές οζώδεις βρογχοκήλες και δεν συστήνουν κατασταλτική θεραπεία με θυροξίνη σε περιοχές με επαρκές ιώδιο. Η Γ συμφωνεί με τις οδηγίες.</p><ul style=\"margin:0;padding-left:18px;font-size:10pt;\"><li><a href=\"https://doi.org/10.1089/thy.2015.0020\" target=\"_blank\" rel=\"noopener\">2015 ATA Management Guidelines for Thyroid Nodules and Differentiated Thyroid Cancer. Thyroid 2016</a></li></ul></div><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 36 · ATA 2015</p>"
+  },
+  {
+    "id": 1694,
+    "chapterId": 33,
+    "chapterTitle": "Κεφ. 36 — Χειρουργικές παθήσεις ενδοκρινών αδένων",
+    "question": "Ποια από τις κατωτέρω παθήσεις του θυρεοειδούς δεν χαρακτηρίζεται από υπερέκκριση ορμονών:",
+    "options": [
+      "Νόσος των Graves–Basedow",
+      "Τοξικό αδένωμα",
+      "Νόσος του Plummer",
+      "Μυελοειδές καρκίνωμα του θυρεοειδούς",
+      "Θυρεοειδίτιδα Hashimoto"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Θυρεοειδίτιδα Hashimoto</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η θυρεοειδίτιδα Hashimoto δεν χαρακτηρίζεται από υπερέκκριση ορμονών· οδηγεί σε υποθυρεοειδισμό.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η αυτοάνοση καταστροφή των θυλακίων μειώνει την παραγωγή Τ3 και Τ4. Στις άλλες παθήσεις υπάρχει υπερέκκριση: στη νόσο Graves–Basedow (Α) διεγερτικά αντισώματα ενεργοποιούν τον υποδοχέα της TSH· στο τοξικό αδένωμα και στη νόσο του Plummer (τοξική πολυοζώδη βρογχοκήλη, Β, Γ) αυτόνομοι όζοι παράγουν ορμόνες· στο μυελοειδές καρκίνωμα (Δ) τα κύτταρα C υπερεκκρίνουν καλσιτονίνη (και CEA).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Στην αρχή της νόσου Hashimoto μπορεί να υπάρξει παροδική θυρεοτοξίκωση (hashitoxicosis), από απελευθέρωση αποθηκευμένων ορμονών και όχι από υπερπαραγωγή.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 36</p>"
+  },
+  {
+    "id": 1695,
+    "chapterId": 35,
+    "chapterTitle": "Κεφ. 37–38 — Αγγειοχειρουργική (αρτηρίες, φλέβες, λεμφαγγεία)",
+    "question": "Ασθενής 65 ετών με μακρό ιστορικό κολπικής μαρμαρυγής παρουσιάζεται με αιφνίδιο κοιλιακό πόνο. Μετά την είσοδο του πόνου έκανε εμετό μία φορά και είχε μία μεγάλη κένωση. Στη συνέχεια αναφέρει αναστολή αποβολής αερίων. Στη φυσική εξέταση η κοιλιά βρίσκεται με μέτριο μετεωρισμό και διάχυτη ευαισθησία αν και απουσιάζουν σημεία περιτοναϊσμού. Πριν 10 έτη είχε υποβληθεί σε κοιλιακή υστερεκτομή. Ποια είναι η πιο πιθανή διάγνωση:",
+    "options": [
+      "Οξεία χολοκυστίτιδα",
+      "Διάτρηση δωδεκαδακτυλικού έλκους",
+      "Οξεία εκκολπωματίτιδα",
+      "Οξεία ισχαιμία από εμβολή μεσεντερίου",
+      "Απόφραξη λεπτού εντέρου δευτεροπαθής από συμφύσεις"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Οξεία ισχαιμία από εμβολή μεσεντερίου</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η πιο πιθανή διάγνωση είναι η οξεία μεσεντέριος ισχαιμία από εμβολή της άνω μεσεντερίου αρτηρίας.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: στην κολπική μαρμαρυγή σχηματίζεται θρόμβος στο ωτίο του αριστερού κόλπου → αποσπάται → η άνω μεσεντέριος αρτηρία φεύγει από την αορτή σε οξεία γωνία, με ροή παράλληλη προς την αορτή → ο έμβολος σφηνώνεται λίγο μετά την έκφυση της μέσης κολικής → αιφνίδια ισχαιμία του λεπτού εντέρου → έντονος σπασμός και κινητικότητα (έμετος, άμεση «εκκένωση» του εντέρου) → πόνος δυσανάλογος με την κλινική εξέταση (μαλακή κοιλιά χωρίς περιτοναϊσμό στην αρχή) → αργότερα παραλυτικός ειλεός, νέκρωση και περιτονίτιδα. Συνοδεύεται από λευκοκυττάρωση και αυξημένο γαλακτικό.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η διάγνωση γίνεται επειγόντως με αξονική αγγειογραφία, και η θεραπεία είναι η εμβολεκτομή (ανοικτή ή ενδαγγειακή) με εκτίμηση της βιωσιμότητας του εντέρου. Η απόφραξη από συμφύσεις (Ε) δεν θα εξηγούσε τον πόνο χωρίς ευρήματα με το ιστορικό της αρρυθμίας.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 24, 37–38</p>"
+  },
+  {
+    "id": 1696,
+    "chapterId": 35,
+    "chapterTitle": "Κεφ. 37–38 — Αγγειοχειρουργική (αρτηρίες, φλέβες, λεμφαγγεία)",
+    "question": "Όλοι οι παρακάτω αποτελούν παράγοντες αυξημένου κινδύνου πνευμονικής εμβολής σε χειρουργημένους ασθενείς εκτός από ένα:",
+    "options": [
+      "Επιπολής θρομβοφλεβίτιδα",
+      "Θεραπεία με οιστρογόνα",
+      "Παχυσαρκία",
+      "Εγκυμοσύνη",
+      "Εν τω βάθει φλεβική θρόμβωση προ έτους"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div class=\"diverge\" style=\"background:#eff6ff;border:1px solid #60a5fa;border-left:5px solid #3b82f6;border-radius:12px;padding:12px 16px;margin-bottom:14px;\"><div style=\"font-weight:800;color:#1e40af;font-size:1.0rem;margin-bottom:6px;\">ℹ️ ΣΗΜΕΙΩΣΗ</div><p style=\"margin:0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">νεότερες μελέτες δείχνουν ότι η επιπολής θρομβοφλεβίτιδα συνοδεύεται συχνά από αφανή εν τω βάθει θρόμβωση, άρα δεν είναι εντελώς αθώα. Παραμένει όμως ο πιο αδύναμος από τους αναφερόμενους παράγοντες.</p></div><!--/diverge--><div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Α</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Επιπολής θρομβοφλεβίτιδα</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Από τους αναφερόμενους, η επιπολής θρομβοφλεβίτιδα είναι ο πιο αδύναμος παράγοντας κινδύνου πνευμονικής εμβολής (κλασικά θεωρείται ότι δεν αυξάνει σημαντικά τον κίνδυνο).</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: ο θρόμβος στις επιπολής φλέβες προσκολλάται στο φλεγμαίνον τοίχωμα και σπάνια αποσπάται, γιατί οι επιπολής φλέβες είναι μικρές και η ροή χαμηλή. Κινδυνεύει όταν επεκτείνεται κοντά στη σαφηνομηριαία συμβολή (μέσα σε 3 cm), οπότε μπορεί να περάσει στο εν τω βάθει σύστημα.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Τα οιστρογόνα (Β, αύξηση των παραγόντων πήξης), η παχυσαρκία (Γ), η εγκυμοσύνη (Δ, υπερπηκτικότητα και πίεση των λαγόνιων φλεβών) και κυρίως η προηγούμενη εν τω βάθει φλεβοθρόμβωση (Ε, κατεστραμμένες βαλβίδες και υπερπηκτικότητα) είναι ισχυροί παράγοντες κινδύνου στις κλίμακες Caprini.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 38 · Caprini</p>"
+  },
+  {
+    "id": 1697,
+    "chapterId": 35,
+    "chapterTitle": "Κεφ. 37–38 — Αγγειοχειρουργική (αρτηρίες, φλέβες, λεμφαγγεία)",
+    "question": "Μία κύρια διαφορά μεταξύ των συγγενών και των επίκτητων αρτηριοφλεβικών επικοινωνιών είναι:",
+    "options": [
+      "Οι προσβαλλόμενες περιοχές",
+      "Η αιμοδυναμική πίεση που ασκείται",
+      "Ο χαρακτήρας των φυσημάτων",
+      "Τα ποσοστά της χειρουργικής ίασης",
+      "Η απουσία σφύζουσας μάζας στις συγγενείς αλλοιώσεις"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Τα ποσοστά της χειρουργικής ίασης</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Η κύρια διαφορά συγγενών και επίκτητων αρτηριοφλεβικών επικοινωνιών είναι τα ποσοστά της χειρουργικής ίασης.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η επίκτητη επικοινωνία (μετά από τραύμα ή ιατρογενή βλάβη) είναι συνήθως μία, με σαφή θέση → η απολίνωση ή η ενδαγγειακή σύγκλειση την θεραπεύει πλήρως. Η συγγενής δυσπλασία αποτελείται από πολλαπλές μικρές επικοινωνίες που διηθούν μαλακά μόρια, μύες και οστά → η απολίνωση των τροφοφόρων αρτηριών οδηγεί στην ανάπτυξη νέων παράπλευρων → υποτροπή → η πλήρης εκτομή είναι συχνά αδύνατη· θεραπεία είναι ο επαναλαμβανόμενος εμβολισμός, με στόχο τον έλεγχο και όχι την ίαση.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Οι αιμοδυναμικές συνέπειες (Β, αύξηση της καρδιακής παροχής) και το συνεχές φύσημα (Γ) υπάρχουν και στις δύο, ανάλογα με το μέγεθος της ροής.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 37</p>"
+  },
+  {
+    "id": 1698,
+    "chapterId": 35,
+    "chapterTitle": "Κεφ. 37–38 — Αγγειοχειρουργική (αρτηρίες, φλέβες, λεμφαγγεία)",
+    "question": "Παράγοντες κινδύνου για εν τω βάθει φλεβοθρόμβωση είναι όλα εκτός από:",
+    "options": [
+      "Προχωρημένη ηλικία",
+      "Κακοήθεια",
+      "Έλλειψη αντιθρομβίνης ΙΙΙ",
+      "Κάπνισμα",
+      "Αντισυλληπτική αγωγή"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Κάπνισμα</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Από τα αναφερόμενα, το κάπνισμα δεν θεωρείται κλασικός παράγοντας κινδύνου για εν τω βάθει φλεβοθρόμβωση.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός (τριάδα Virchow): η φλεβοθρόμβωση οφείλεται σε στάση της ροής, βλάβη του ενδοθηλίου και υπερπηκτικότητα → η προχωρημένη ηλικία (Α, ακινησία και αυξημένοι παράγοντες πήξης), η κακοήθεια (Β, παράγοντας ιστού και βλεννίνες από τον όγκο), η έλλειψη αντιθρομβίνης ΙΙΙ (Γ, κληρονομική θρομβοφιλία) και τα αντισυλληπτικά (Ε, αύξηση των παραγόντων πήξης από τα οιστρογόνα) δρουν σε αυτά τα σημεία.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το κάπνισμα είναι ισχυρός παράγοντας για την αρτηριακή αθηροσκλήρωση. Η συσχέτισή του με τη φλεβική θρόμβωση είναι ασθενής και ενισχύεται κυρίως όταν συνδυάζεται με αντισυλληπτικά.</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 38</p>"
+  },
+  {
+    "id": 1699,
+    "chapterId": 35,
+    "chapterTitle": "Κεφ. 37–38 — Αγγειοχειρουργική (αρτηρίες, φλέβες, λεμφαγγεία)",
+    "question": "Ποια από τις παρακάτω προτάσεις είναι λάθος:",
+    "options": [
+      "Ο φυσιολογικός αρτηριακός (ποδοβραχιόνιος) δείκτης είναι > 0,9",
+      "Ο αρτηριακός (ποδοβραχιόνιος) δείκτης είναι μεταξύ 0,6 και 0,8 σε ασθενείς με διαλείπουσα χωλότητα",
+      "Ο αρτηριακός (ποδοβραχιόνιος) δείκτης είναι < 0,5 σε ασθενείς με πόνο ηρεμίας",
+      "Ασθενείς με κρίσιμη ισχαιμία του κάτω άκρου έχουν συστολική πίεση < 50 mmHg",
+      "Οι αρτηριακοί δείκτες είναι ιδιαίτερα ακριβείς σε διαβητικούς"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Ε</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Οι αρτηριακοί δείκτες είναι ιδιαίτερα ακριβείς σε διαβητικούς</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Λάθος είναι ότι οι αρτηριακοί δείκτες είναι ιδιαίτερα ακριβείς στους διαβητικούς· αντίθετα, συχνά είναι ψευδώς υψηλοί.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: στον διαβήτη (και στη χρόνια νεφρική νόσο) αναπτύσσεται ασβέστωση του μέσου χιτώνα των αρτηριών (σκλήρυνση Mönckeberg) → οι αρτηρίες της κνήμης δεν συμπιέζονται από το περιχειρίδιο → η μετρούμενη πίεση στο σφυρό είναι ψευδώς υψηλή → ο ποδοβραχιόνιος δείκτης μπορεί να είναι πάνω από 1,3 ακόμα και σε σοβαρή ισχαιμία. Σε αυτούς χρησιμοποιείται ο δείκτης στο μεγάλο δάκτυλο (δακτυλοβραχιόνιος δείκτης) ή η διαδερμική τάση οξυγόνου.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Οι υπόλοιπες τιμές ισχύουν: φυσιολογικός δείκτης πάνω από 0,9 (Α), διαλείπουσα χωλότητα περίπου 0,5–0,9 (Β), πόνος ηρεμίας κάτω από 0,4–0,5 (Γ), κρίσιμη ισχαιμία με πίεση στο σφυρό κάτω από 50 mmHg (Δ).</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 37</p>"
+  },
+  {
+    "id": 1700,
+    "chapterId": 8,
+    "chapterTitle": "Κεφ. 10 — Χειρουργικές λοιμώξεις και χρήση αντιβιοτικών",
+    "question": "Σε γάγγραινα, κατά την τομή του δέρματος εξέρχεται:",
+    "options": [
+      "Πύον",
+      "Αίμα",
+      "Λέμφος",
+      "Σκοτεινόχρωμο (ιχορώδες) υγρό",
+      "Κανένα από τα παραπάνω"
+    ],
+    "correctAnswer": 0,
+    "bookAnswerLetter": "Α",
+    "explanation": "<div style=\"background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:10px 14px;margin-bottom:12px;\"><div style=\"font-weight:800;color:#065f46;margin-bottom:4px;\">🎯 ΣΩΣΤΗ ΑΠΑΝΤΗΣΗ: Δ</div><p style=\"margin:0;line-height:1.5;font-size:12pt;color:#1e293b;\">Σκοτεινόχρωμο (ιχορώδες) υγρό</p></div><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Στη γάγγραινα (υγρή ή αεριογόνο), κατά την τομή του δέρματος εξέρχεται σκοτεινόχρωμο, δύσοσμο (ιχωρώδες) υγρό.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Ο μηχανισμός: η ισχαιμία ή οι τοξίνες των κλωστηριδίων (η α-τοξίνη του Clostridium perfringens, μια λεκιθινάση) καταστρέφουν τις κυτταρικές μεμβράνες και τα αγγεία → αιμόλυση και λύση των ιστών → το υγρό που βγαίνει είναι λεπτόρρευστο, καφεκόκκινο («νερό που έπλυνε κρέας»), με φυσαλίδες αερίου και δυσοσμία, χωρίς πραγματικό πύον, γιατί οι τοξίνες καταστρέφουν και τα λευκά αιμοσφαίρια.</p><p style=\"margin:0 0 8px 0;line-height:1.5;text-align:justify;font-size:12pt;color:#1e293b;\">Το πύον (Α) χαρακτηρίζει τα αποστήματα και την κυτταρίτιδα από πυογόνα, όπου τα ουδετερόφιλα συγκεντρώνονται. Η αντιμετώπιση της αεριογόνου γάγγραινας είναι επείγουσα ευρεία χειρουργική εκτομή με αντιβιοτικά (πενικιλλίνη με κλινδαμυκίνη).</p><p style=\"margin:6px 0 0 0;font-size:10pt;color:#475569;\">📖 Πηγή: ΑΠΘ Κεφ. 10 · συγγράμματα</p>"
   }
 ];
