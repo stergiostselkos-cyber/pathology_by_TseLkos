@@ -18,8 +18,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-  <link rel="stylesheet" href="pathology_mcq.css?v=20261114.btncheck">
-  <link rel="stylesheet" href="image_zoom_viewer.css">
+  <link rel="stylesheet" href="pathology_mcq.css?v=20261225.v2">
+  <link rel="stylesheet" href="image_zoom_viewer.css?v=20261225.v2">
   <!-- MathJax for LaTeX Rendering -->
   <script>
     window.MathJax = {
@@ -189,24 +189,8 @@
         </button>
       </div>
 
-      <!-- Instant Feedback Box -->
-      <div class="feedback-box" id="feedbackBox">
-        <div class="feedback-icon" id="feedbackIcon">
-          <i class="fa-solid fa-circle-check"></i>
-        </div>
-        <div class="feedback-content">
-          <h4 id="feedbackTitle">Σωστή Απάντηση!</h4>
-          <p id="feedbackText">Επιλέξατε τη σωστή απάντηση.</p>
-        </div>
-      </div>
-
-      <!-- Navigation Toolbar (TOP: at normal height right below options & feedback) -->
-      <div class="card-nav-bar nav-top">
-        <button class="nav-btn btn-nav-first" id="firstBtn" title="Μετάβαση στην 1η ερώτηση">
-          <i class="fa-solid fa-backward-step"></i>
-          <span>Αρχή</span>
-        </button>
-
+      <!-- Top Navigation Toolbar (always right below question/options) -->
+      <div class="card-nav-bar nav-top" style="margin-bottom: 14px;">
         <button class="nav-btn btn-nav-prev" id="prevBtn">
           <i class="fa-solid fa-arrow-left"></i>
           <span>Προηγούμενη</span>
@@ -227,11 +211,17 @@
           <span>Επόμενη</span>
           <i class="fa-solid fa-arrow-right"></i>
         </button>
+      </div>
 
-        <button class="nav-btn btn-nav-last" id="lastBtn" title="Μετάβαση στην τελευταία ερώτηση">
-          <span>Τέλος</span>
-          <i class="fa-solid fa-forward-step"></i>
-        </button>
+      <!-- Instant Feedback Box -->
+      <div class="feedback-box" id="feedbackBox">
+        <div class="feedback-icon" id="feedbackIcon">
+          <i class="fa-solid fa-circle-check"></i>
+        </div>
+        <div class="feedback-content">
+          <h4 id="feedbackTitle">Σωστή Απάντηση!</h4>
+          <p id="feedbackText">Επιλέξατε τη σωστή απάντηση.</p>
+        </div>
       </div>
 
       <!-- Full Rich Explanation Panel (Guaranteed display of analytical text) -->
@@ -245,13 +235,8 @@
         </div>
       </div>
 
-      <!-- Navigation Toolbar (BOTTOM: at the end of the analysis after reading) -->
-      <div class="card-nav-bar nav-bottom" id="bottomNavBar">
-        <button class="nav-btn btn-nav-first" id="firstBtnBottom" title="Μετάβαση στην 1η ερώτηση">
-          <i class="fa-solid fa-backward-step"></i>
-          <span>Αρχή</span>
-        </button>
-
+      <!-- Sticky Bottom Navigation Toolbar (fixed at bottom of card/viewport) -->
+      <div class="card-nav-bar nav-bottom-sticky" id="bottomNavBar">
         <button class="nav-btn btn-nav-prev" id="prevBtnBottom">
           <i class="fa-solid fa-arrow-left"></i>
           <span>Προηγούμενη</span>
@@ -262,7 +247,7 @@
             <i class="fa-solid fa-shuffle"></i>
             <span>Τυχαία</span>
           </button>
-          <button class="nav-btn btn-nav-top-scroll" onclick="window.scrollToQuestionTop()" title="Επιστροφή στην κορυφή της ερώτησης">
+          <button class="nav-btn" onclick="window.scrollToQuestionTop()" title="Επιστροφή στην κορυφή της ερώτησης">
             <i class="fa-solid fa-arrow-up"></i>
             <span>Κορυφή</span>
           </button>
@@ -271,11 +256,6 @@
         <button class="nav-btn btn-nav-next" id="nextBtnBottom">
           <span>Επόμενη</span>
           <i class="fa-solid fa-arrow-right"></i>
-        </button>
-
-        <button class="nav-btn btn-nav-last" id="lastBtnBottom" title="Μετάβαση στην τελευταία ερώτηση">
-          <span>Τέλος</span>
-          <i class="fa-solid fa-forward-step"></i>
         </button>
       </div>
     </article>

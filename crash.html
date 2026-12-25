@@ -338,6 +338,421 @@
             .pin-box { width: 40px; height: 48px; font-size: 1.25rem; }
             .page-wrap { gap: 10px; }
         }
+
+        /* Fallback link below the test */
+        .fallback-entry-btn {
+            margin-top: 6px;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(255, 255, 255, 0.88);
+            backdrop-filter: blur(8px);
+            border: 2px solid #94a3b8;
+            color: #1e293b;
+            padding: 10px 22px;
+            border-radius: 999px;
+            font-family: inherit;
+            font-size: 0.92rem;
+            font-weight: 800;
+            cursor: pointer !important;
+            box-shadow: 0 6px 18px rgba(15, 23, 42, 0.1);
+            transition: all 0.2s ease;
+        }
+        .fallback-entry-btn:hover {
+            background: #0284c7;
+            border-color: #0284c7;
+            color: #ffffff;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 24px rgba(2, 132, 199, 0.28);
+        }
+
+        /* Modern 3-Step Boy & Contract Modal */
+        .pact-backdrop {
+            position: fixed;
+            inset: 0;
+            background: rgba(15, 23, 42, 0.78);
+            backdrop-filter: blur(10px);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 16px;
+            z-index: 60;
+            overflow-y: auto;
+        }
+        .pact-backdrop.open { display: flex; }
+        .pact-card {
+            width: 100%;
+            max-width: 920px;
+            background: #ffffff;
+            border-radius: 26px;
+            overflow: hidden;
+            box-shadow: 0 32px 80px rgba(0, 0, 0, 0.45);
+            position: relative;
+            animation: pactPop 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+            user-select: text;
+            -webkit-user-select: text;
+        }
+        .pact-scene-stage {
+            position: relative;
+            width: 100%;
+            background: linear-gradient(180deg, #e0f2fe 0%, #fef3c7 100%);
+            padding-top: 14px;
+            overflow: visible;
+        }
+        .pact-scene-img {
+            width: 100%;
+            display: block;
+            aspect-ratio: 16 / 9;
+            object-fit: cover;
+            margin-top: 12px;
+        }
+        .big-speech-cloud {
+            position: relative;
+            margin: 0 auto;
+            width: min(92%, 680px);
+            background: #ffffff;
+            border: 3.5px solid #0f172a;
+            border-radius: 28px;
+            padding: 14px 22px;
+            box-shadow: 0 10px 26px rgba(15, 23, 42, 0.16), 5px 5px 0 #0f172a;
+            z-index: 5;
+            text-align: center;
+            animation: cloudPop 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        @keyframes cloudPop {
+            from { opacity: 0; transform: translateY(-10px) scale(0.95); }
+            to { opacity: 1; transform: translateY(0) scale(1); }
+        }
+        .big-speech-cloud::before {
+            content: '';
+            position: absolute;
+            bottom: -22px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 0;
+            height: 0;
+            border-left: 15px solid transparent;
+            border-right: 15px solid transparent;
+            border-top: 22px solid #0f172a;
+        }
+        .big-speech-cloud::after {
+            content: '';
+            position: absolute;
+            bottom: -16px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 0;
+            height: 0;
+            border-left: 11px solid transparent;
+            border-right: 11px solid transparent;
+            border-top: 18px solid #ffffff;
+        }
+        .cloud-tag {
+            display: inline-block;
+            background: #0284c7;
+            color: #ffffff;
+            font-size: 0.72rem;
+            font-weight: 900;
+            padding: 3px 10px;
+            border-radius: 999px;
+            margin-bottom: 6px;
+            letter-spacing: 0.4px;
+        }
+        .cloud-tag.gold { background: #d97706; }
+        .cloud-text {
+            font-size: clamp(0.88rem, 1.55vw, 1.04rem);
+            line-height: 1.5;
+            color: #0f172a;
+            font-weight: 700;
+        }
+        .cloud-text strong { color: #0369a1; }
+        @media (max-width: 600px) {
+            .big-speech-cloud {
+                position: relative;
+                top: auto;
+                left: auto;
+                transform: none;
+                width: calc(100% - 24px);
+                margin: 12px auto 0;
+            }
+            .big-speech-cloud::before, .big-speech-cloud::after { display: none; }
+        }
+        @keyframes pactPop {
+            from { opacity: 0; transform: scale(0.94) translateY(14px); }
+            to { opacity: 1; transform: scale(1) translateY(0); }
+        }
+        .pact-close {
+            position: absolute;
+            top: 14px;
+            right: 14px;
+            z-index: 10;
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            border: none;
+            background: rgba(15, 23, 42, 0.65);
+            color: #ffffff;
+            font-size: 1.2rem;
+            font-weight: 900;
+            cursor: pointer !important;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .pact-close:hover { background: #ef4444; }
+
+        .pact-room-hero {
+            position: relative;
+            padding: 28px 28px 22px;
+            background: linear-gradient(135deg, rgba(15, 23, 42, 0.82), rgba(3, 105, 161, 0.78)),
+                        url('assets/images/happy_study_room.jpg') center/cover no-repeat;
+            color: #ffffff;
+            display: grid;
+            grid-template-columns: 200px 1fr;
+            gap: 22px;
+            align-items: center;
+        }
+        @media (max-width: 680px) {
+            .pact-room-hero { grid-template-columns: 1fr; text-align: center; }
+        }
+        .boy-portrait {
+            width: 190px;
+            height: 190px;
+            margin: 0 auto;
+            border-radius: 22px;
+            background: rgba(255, 255, 255, 0.94);
+            border: 3px solid #38bdf8;
+            box-shadow: 0 14px 32px rgba(0, 0, 0, 0.35);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            animation: boyFloat 3s ease-in-out infinite;
+        }
+        @keyframes boyFloat {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-5px); }
+        }
+        .pact-step-tag {
+            display: inline-block;
+            background: rgba(56, 189, 248, 0.22);
+            border: 1px solid #7dd3fc;
+            color: #e0f2fe;
+            font-size: 0.75rem;
+            font-weight: 800;
+            padding: 4px 12px;
+            border-radius: 999px;
+            margin-bottom: 10px;
+            letter-spacing: 0.5px;
+        }
+        .pact-hero-title {
+            font-size: clamp(1.28rem, 2.4vw, 1.7rem);
+            font-weight: 900;
+            line-height: 1.25;
+            margin-bottom: 10px;
+        }
+        .pact-hero-title span { color: #fde047; }
+        .pact-hero-copy {
+            font-size: 1rem;
+            line-height: 1.65;
+            color: #e2e8f0;
+            font-weight: 600;
+        }
+        .pact-body {
+            padding: 22px 28px 26px;
+            background: #f8fafc;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+        .pact-btn {
+            background: linear-gradient(135deg, #0284c7, #2563eb);
+            color: #ffffff;
+            border: none;
+            border-radius: 14px;
+            padding: 13px 26px;
+            font-family: inherit;
+            font-size: 1rem;
+            font-weight: 800;
+            cursor: pointer !important;
+            box-shadow: 0 8px 22px rgba(2, 132, 199, 0.3);
+            transition: transform 0.15s ease;
+        }
+        .pact-btn:hover { transform: translateY(-2px); }
+        .pact-btn.green {
+            background: linear-gradient(135deg, #10b981, #059669);
+            box-shadow: 0 8px 22px rgba(16, 185, 129, 0.3);
+        }
+        .pact-btn.ghost {
+            background: #e2e8f0;
+            color: #334155;
+            box-shadow: none;
+        }
+
+        /* Page 3: Big Contract Paper handed by the Boy */
+        .contract-giver-bar {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            background: linear-gradient(135deg, #e0f2fe 0%, #fef3c7 100%);
+            padding: 14px 24px;
+            border-bottom: 2px solid #bae6fd;
+        }
+        .contract-giver-head {
+            width: 82px;
+            height: 82px;
+            border-radius: 50%;
+            overflow: hidden;
+            border: 3px solid #0284c7;
+            box-shadow: 0 6px 16px rgba(2, 132, 199, 0.28);
+            background: #e0f2fe;
+            flex-shrink: 0;
+        }
+        .contract-giver-thumb {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: 50% 24%;
+            transform: scale(2.8);
+            transform-origin: 50% 24%;
+        }
+        .contract-giver-speech {
+            background: #ffffff;
+            border: 2px solid #0f172a;
+            border-radius: 16px;
+            padding: 8px 14px;
+            font-size: 0.9rem;
+            font-weight: 800;
+            color: #0f172a;
+            box-shadow: 3px 3px 0 #0f172a;
+        }
+        .contract-paper {
+            padding: 28px 32px;
+            background: linear-gradient(180deg, #fffef8 0%, #fefce8 100%);
+            border: 2px solid #e2e8f0;
+            border-top: 6px solid #d97706;
+            margin: 18px 22px 22px;
+            border-radius: 18px;
+            box-shadow: 0 16px 40px rgba(15, 23, 42, 0.12), 0 0 0 1px rgba(217, 119, 6, 0.15);
+            position: relative;
+        }
+        .contract-seal {
+            position: absolute;
+            top: 16px;
+            right: 20px;
+            width: 68px;
+            height: 68px;
+            border-radius: 50%;
+            border: 3px dashed #d97706;
+            background: rgba(254, 243, 199, 0.85);
+            color: #b45309;
+            font-size: 0.68rem;
+            font-weight: 900;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            transform: rotate(12deg);
+            pointer-events: none;
+        }
+        .contract-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 12px;
+            border-bottom: 2px dashed #cbd5e1;
+            padding-bottom: 14px;
+            margin-bottom: 16px;
+            flex-wrap: wrap;
+        }
+        .contract-title {
+            font-size: 1.25rem;
+            font-weight: 900;
+            color: #0f172a;
+        }
+        .contract-meta {
+            font-size: 0.8rem;
+            font-weight: 700;
+            color: #475569;
+            background: #f1f5f9;
+            padding: 6px 12px;
+            border-radius: 8px;
+        }
+        .contract-terms {
+            background: #f0f9ff;
+            border: 1.5px solid #bae6fd;
+            border-left: 5px solid #0284c7;
+            border-radius: 12px;
+            padding: 14px 18px;
+            font-size: 0.95rem;
+            line-height: 1.65;
+            color: #1e293b;
+            font-weight: 600;
+            margin-bottom: 16px;
+        }
+        .contract-fields {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+            margin-bottom: 16px;
+        }
+        @media (max-width: 640px) { .contract-fields { grid-template-columns: 1fr; } }
+        .field-label {
+            display: block;
+            font-size: 0.8rem;
+            font-weight: 800;
+            color: #334155;
+            margin-bottom: 6px;
+        }
+        .pact-input {
+            width: 100%;
+            padding: 11px 14px;
+            border: 2px solid #cbd5e1;
+            border-radius: 10px;
+            font-family: inherit;
+            font-size: 0.95rem;
+            font-weight: 700;
+            color: #0f172a;
+            outline: none;
+        }
+        .pact-input:focus { border-color: #0284c7; }
+        .sig-wrap {
+            border: 2px dashed #94a3b8;
+            border-radius: 12px;
+            background: #ffffff;
+            position: relative;
+            overflow: hidden;
+        }
+        #sigPad {
+            width: 100%;
+            height: 110px;
+            display: block;
+            cursor: crosshair !important;
+            touch-action: none;
+        }
+        .sig-clear {
+            position: absolute;
+            top: 6px;
+            right: 6px;
+            background: #f1f5f9;
+            border: 1px solid #cbd5e1;
+            color: #475569;
+            font-size: 0.72rem;
+            font-weight: 800;
+            padding: 3px 8px;
+            border-radius: 6px;
+            cursor: pointer !important;
+        }
+        .email-footer-note {
+            margin-top: 12px;
+            font-size: 0.8rem;
+            color: #64748b;
+            font-weight: 700;
+            text-align: center;
+        }
+        .pact-page { display: none; }
+        .pact-page.active { display: block; }
     </style>
 </head>
 <body>
@@ -354,7 +769,7 @@
         </div>
 
         <div class="scene-frame" id="sceneFrame">
-            <img src="assets/images/happy_study_room.jpg" alt="Χαρούμενο ανακατεμένο δωμάτιο" class="scene-bg">
+            <img src="assets/images/luxury_boy_scene2.jpg" alt="Το αγόρι στο πολυτελές δωμάτιο μελέτης" class="scene-bg">
 
             <!-- Dark mode overlay when negatoscope switch is flipped -->
             <div class="dark-overlay"></div>
@@ -539,6 +954,10 @@
         <button class="reopen-lock-btn" id="reopenLockBtn" type="button" onclick="openLockModal()">
             🔓 Άνοιγμα λουκέτου κωδικού (6 ψηφία)
         </button>
+
+        <button class="fallback-entry-btn" type="button" onclick="openPactModal()">
+            🤷‍♂️ Δεν τα κατάφερες να το λύσεις; Μπες από εδώ!
+        </button>
     </div>
 
     <!-- Patient chart zoom modal (just for reading convenience) -->
@@ -582,6 +1001,102 @@
         </div>
     </div>
 
+    <!-- 3-Step Boy & Contract Modal (Fallback Entry) -->
+    <div class="pact-backdrop" id="pactModal" onclick="if(event.target===this) closePactModal()">
+        <div class="pact-card">
+            <button class="pact-close" type="button" onclick="closePactModal()" title="Κλείσιμο">×</button>
+
+            <!-- PAGE 1: Κατάμουτρα μέσα στο πολυτελές δωμάτιο με μεγάλο συννεφάκι πάνω από το κεφάλι -->
+            <div class="pact-page active" id="pactPage1">
+                <div class="pact-scene-stage">
+                    <div class="big-speech-cloud">
+                        <div class="cloud-tag">ΒΗΜΑ 1 / 3 • ΚΑΤΑΜΟΥΤΡΑ</div>
+                        <p class="cloud-text">
+                            «<strong>Τσάμπα περάσατε την Παθολογία!</strong> Κανένας δεν έκανε το τεστ εισόδου μόνος του!<br>
+                            Κι όμως, εγώ κόπηκα ενώ εσείς περάσατε… 😅<br>
+                            <strong>Ελπίζω να μην γίνετε τέτοιοι γιατροί της τύχης!</strong>»
+                        </p>
+                    </div>
+                    <img class="pact-scene-img" src="assets/images/modern_boy_scene1.jpg" alt="Το αγόρι στο μοντέρνο φοιτητικό δωμάτιο">
+                </div>
+                <div class="pact-body">
+                    <span style="font-size:0.86rem; font-weight:700; color:#64748b;">Μέσα από το πολυτελές δωμάτιο μελέτης…</span>
+                    <button class="pact-btn" type="button" onclick="showPactPage(2)">Συνέχεια →</button>
+                </div>
+            </div>
+
+            <!-- PAGE 2: Καλοπιάσμα μέσα στο πολυτελές δωμάτιο με μεγάλο συννεφάκι -->
+            <div class="pact-page" id="pactPage2">
+                <div class="pact-scene-stage">
+                    <div class="big-speech-cloud" style="border-color:#059669;">
+                        <div class="cloud-tag gold">ΒΗΜΑ 2 / 3 • ΚΑΛΟΠΙΑΣΜΑ</div>
+                        <p class="cloud-text">
+                            «Εντάξει, πλάκα κάνω… ξέρω ότι είστε δυνατοί και θα λιώσετε στο διάβασμα! 💙<br>
+                            Επειδή έχω μεγάλη καρδιά, <strong>σας ανοίγω την πόρτα με το χρυσό κλειδί</strong>…<br>
+                            αρκεί να υπογράψουμε ένα μικρό συμφωνητικό!»
+                        </p>
+                    </div>
+                    <img class="pact-scene-img" src="assets/images/modern_boy_scene2.jpg" alt="Το αγόρι στο χαρούμενο μοντέρνο σαλόνι μελέτης">
+                </div>
+                <div class="pact-body">
+                    <button class="pact-btn ghost" type="button" onclick="showPactPage(1)">← Πίσω</button>
+                    <button class="pact-btn green" type="button" onclick="showPactPage(3)">📜 Πάμε στο Συμφωνητικό →</button>
+                </div>
+            </div>
+
+            <!-- PAGE 3: Μεγάλο Χαρτί Συμφωνητικού που δίνει το παιδί + Υπογραφή + Ημερομηνία/Ώρα + Email -->
+            <div class="pact-page" id="pactPage3" style="background:#f1f5f9;">
+                <div class="contract-giver-bar">
+                    <div class="contract-giver-head">
+                        <img class="contract-giver-thumb" src="assets/images/luxury_boy_scene2.jpg" alt="Το αγόρι γελάει πονηρά">
+                    </div>
+                    <div class="contract-giver-speech">
+                        😏 «Χεχε… ορίστε το χαρτί! Γράψε όνομα, βάλε υπογραφή και είσαι μέσα!» ✍️
+                    </div>
+                </div>
+                <div class="contract-paper">
+                    <div class="contract-seal">VIP<br>ΣΥΜΦΩΝΙΑ<br>ΓΙΑΤΡΩΝ</div>
+                    <div class="contract-header" style="padding-right: 76px;">
+                        <div>
+                            <div class="contract-title">📜 ΣΥΜΦΩΝΗΤΙΚΟ ΤΙΜΗΣ ΜΕΛΛΟΝΤΙΚΟΥ ΓΙΑΤΡΟΥ</div>
+                            <div style="font-size:0.82rem; color:#64748b; font-weight:700; margin-top:2px;">Παθολογία Quiz By TseLkos • Ειδική Άδεια Εισόδου</div>
+                        </div>
+                        <div class="contract-meta" id="contractDateTime">📅 Φόρτωση ημερομηνίας…</div>
+                    </div>
+
+                    <div class="contract-terms">
+                        Ο/Η υπογράφων/ουσα δηλώνω υπεύθυνα ότι, επειδή μου δόθηκε πρόσβαση στην πλατφόρμα χωρίς να λύσω το τεστ, όταν με το καλό γίνω <strong>καλός/ή γιατρός</strong>, θα παρέχω στον Στέργιο <strong>όλες τις ιατρικές πράξεις ΔΩΡΕΑΝ</strong> — και θα φροντίσω να τον αναλάβουν <strong>οι καλύτεροι Πλαστικοί Χειρουργοί</strong>! ✨🩺
+                    </div>
+
+                    <div class="contract-fields">
+                        <div>
+                            <label class="field-label" for="pactName">Ονοματεπώνυμο Γιατρού (υποχρεωτικό):</label>
+                            <input class="pact-input" id="pactName" type="text" placeholder="π.χ. Μαρία Παπαδοπούλου">
+                        </div>
+                        <div>
+                            <label class="field-label">Ψηφιακή Υπογραφή (υπογράψτε μέσα στο πλαίσιο):</label>
+                            <div class="sig-wrap">
+                                <canvas id="sigPad" width="340" height="110"></canvas>
+                                <button class="sig-clear" type="button" onclick="clearSig()">Καθαρισμός</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="pactError" style="color:#dc2626; font-size:0.85rem; font-weight:800; margin-bottom:10px; display:none;"></div>
+
+                    <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap;">
+                        <button class="pact-btn ghost" type="button" onclick="showPactPage(2)">← Πίσω</button>
+                        <button class="pact-btn green" type="button" onclick="submitPactAndEnter()">✉️ Αποστολή στο Email &amp; Είσοδος</button>
+                    </div>
+
+                    <div class="email-footer-note">
+                        Αποστολή συμφωνητικού στο email: <a href="mailto:stergiostselkos@gmail.com" style="color:#0284c7;">stergiostselkos@gmail.com</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
     <script>
         // Obfuscated verification (no plain-text code in source)
         const TARGET_HASH = 0x77d017dd;
@@ -595,12 +1110,17 @@
             return h;
         }
 
-        // If user already unlocked earlier, let them straight in
+        // If user already unlocked within the last 14 days, let them straight in; otherwise require re-entry/re-signing
+        const TWO_WEEKS_MS = 14 * 24 * 60 * 60 * 1000;
         (function checkExistingAccess() {
             const saved = localStorage.getItem('pathologia_access_granted');
-            if (saved && fnv1a(saved) === TARGET_HASH) {
+            const ts = parseInt(localStorage.getItem('pathologia_access_ts') || '0', 10);
+            if (saved && ts && (Date.now() - ts <= TWO_WEEKS_MS) && fnv1a(saved) === TARGET_HASH) {
                 window.location.replace('index.html');
+                return;
             }
+            localStorage.removeItem('pathologia_access_granted');
+            localStorage.removeItem('pathologia_access_ts');
         })();
 
         // Coordinate-based click detection (zero DOM hotzone elements -> cursor & inspect reveal nothing)
@@ -725,6 +1245,7 @@
                 fb.className = 'pin-feedback ok';
                 fb.textContent = '🎉 Μπράβο γιατρέ! Η πλατφόρμα ανοίγει…';
                 localStorage.setItem('pathologia_access_granted', code);
+                localStorage.setItem('pathologia_access_ts', String(Date.now()));
                 launchConfetti();
                 setTimeout(() => {
                     window.location.href = 'index.html';
@@ -792,6 +1313,127 @@
                 requestAnimationFrame(tick);
             }
             tick();
+        }
+
+        // === 3-Step Boy & Contract Modal Logic ===
+        let sigHasStroke = false;
+        let sigCtx = null;
+        let sigDrawing = false;
+
+        function openPactModal() {
+            document.getElementById('pactModal').classList.add('open');
+            showPactPage(1);
+            updateContractDate();
+            initSigPad();
+        }
+
+        function closePactModal() {
+            document.getElementById('pactModal').classList.remove('open');
+        }
+
+        function showPactPage(n) {
+            document.querySelectorAll('.pact-page').forEach(p => p.classList.remove('active'));
+            document.getElementById('pactPage' + n).classList.add('active');
+            if (n === 3) {
+                updateContractDate();
+                setTimeout(initSigPad, 50);
+            }
+        }
+
+        function updateContractDate() {
+            const now = new Date();
+            const dtStr = now.toLocaleDateString('el-GR') + ' • ' + now.toLocaleTimeString('el-GR', { hour: '2-digit', minute: '2-digit' });
+            const el = document.getElementById('contractDateTime');
+            if (el) el.textContent = '📅 ' + dtStr;
+        }
+
+        function initSigPad() {
+            const canvas = document.getElementById('sigPad');
+            if (!canvas || canvas.dataset.ready) return;
+            canvas.dataset.ready = '1';
+            sigCtx = canvas.getContext('2d');
+            sigCtx.strokeStyle = '#0f172a';
+            sigCtx.lineWidth = 2.5;
+            sigCtx.lineCap = 'round';
+
+            function getPos(e) {
+                const rect = canvas.getBoundingClientRect();
+                const clientX = e.touches ? e.touches[0].clientX : e.clientX;
+                const clientY = e.touches ? e.touches[0].clientY : e.clientY;
+                return {
+                    x: (clientX - rect.left) * (canvas.width / rect.width),
+                    y: (clientY - rect.top) * (canvas.height / rect.height)
+                };
+            }
+
+            function start(e) {
+                e.preventDefault();
+                sigDrawing = true;
+                sigHasStroke = true;
+                const p = getPos(e);
+                sigCtx.beginPath();
+                sigCtx.moveTo(p.x, p.y);
+            }
+            function move(e) {
+                if (!sigDrawing) return;
+                e.preventDefault();
+                const p = getPos(e);
+                sigCtx.lineTo(p.x, p.y);
+                sigCtx.stroke();
+            }
+            function end() { sigDrawing = false; }
+
+            canvas.addEventListener('mousedown', start);
+            canvas.addEventListener('mousemove', move);
+            window.addEventListener('mouseup', end);
+            canvas.addEventListener('touchstart', start, { passive: false });
+            canvas.addEventListener('touchmove', move, { passive: false });
+            window.addEventListener('touchend', end);
+        }
+
+        function clearSig() {
+            const canvas = document.getElementById('sigPad');
+            if (sigCtx && canvas) {
+                sigCtx.clearRect(0, 0, canvas.width, canvas.height);
+                sigHasStroke = false;
+            }
+        }
+
+        function submitPactAndEnter() {
+            const nameVal = (document.getElementById('pactName').value || '').trim();
+            const errEl = document.getElementById('pactError');
+            if (!nameVal) {
+                errEl.style.display = 'block';
+                errEl.textContent = '⚠️ Γράψτε πρώτα το Ονοματεπώνυμό σας!';
+                return;
+            }
+            if (!sigHasStroke) {
+                errEl.style.display = 'block';
+                errEl.textContent = '⚠️ Βάλτε την υπογραφή σας μέσα στο πλαίσιο!';
+                return;
+            }
+            errEl.style.display = 'none';
+
+            const now = new Date();
+            const dtStr = now.toLocaleDateString('el-GR') + ' ' + now.toLocaleTimeString('el-GR', { hour: '2-digit', minute: '2-digit' });
+            const subject = encodeURIComponent('Συμφωνητικό Τιμής Μελλοντικού Γιατρού — ' + nameVal);
+            const body = encodeURIComponent(
+                'Ονοματεπώνυμο: ' + nameVal + '\n' +
+                'Ημερομηνία & Ώρα: ' + dtStr + '\n\n' +
+                'Δηλώνω υπεύθυνα ότι όταν με το καλό γίνω καλός/ή γιατρός, θα παρέχω στον Στέργιο όλες τις ιατρικές πράξεις ΔΩΡΕΑΝ και θα φροντίσω να τον προσέχουν οι καλύτεροι Πλαστικοί Χειρουργοί!\n\n' +
+                '(Υπογεγραμμένο ψηφιακά από την είσοδο της Παθολογίας)'
+            );
+
+            // Open mail client to send to stergiostselkos@gmail.com
+            window.location.href = 'mailto:stergiostselkos@gmail.com?subject=' + subject + '&body=' + body;
+
+            // Grant access for 14 days & redirect to index.html
+            localStorage.setItem('pathologia_access_granted', '888888');
+            localStorage.setItem('pathologia_access_ts', String(Date.now()));
+            launchConfetti();
+            setTimeout(() => {
+                window.location.href = 'index.html';
+            }, 1400);
         }
     </script>
 </body>

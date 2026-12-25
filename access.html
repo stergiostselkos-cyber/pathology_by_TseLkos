@@ -7,7 +7,9 @@
     <script>
         (function () {
             const saved = localStorage.getItem('pathologia_access_granted');
-            if (saved) {
+            const ts = parseInt(localStorage.getItem('pathologia_access_ts') || '0', 10);
+            const TWO_WEEKS_MS = 14 * 24 * 60 * 60 * 1000;
+            if (saved && ts && (Date.now() - ts <= TWO_WEEKS_MS)) {
                 // Verify FNV-1a hash without storing plain-text code
                 let h = 0x811c9dc5;
                 for (const b of new TextEncoder().encode('ΠΑΘ#' + saved)) {
@@ -19,6 +21,8 @@
                     return;
                 }
             }
+            localStorage.removeItem('pathologia_access_granted');
+            localStorage.removeItem('pathologia_access_ts');
             window.location.replace('crash.html');
         })();
     </script>
