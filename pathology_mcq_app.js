@@ -237,8 +237,18 @@
       allQuestions = (typeof window !== 'undefined' && Array.isArray(window.questionsBank1Data)) ? window.questionsBank1Data :
                      (typeof questionsBank1Data !== 'undefined' && Array.isArray(questionsBank1Data)) ? questionsBank1Data : [];
     } else if (currentBank === 'larnaka') {
-      allQuestions = (typeof window !== 'undefined' && Array.isArray(window.larnakaAllQuestions)) ? window.larnakaAllQuestions :
-                     (typeof larnakaAllQuestions !== 'undefined' && Array.isArray(larnakaAllQuestions)) ? larnakaAllQuestions : [];
+      const rawLarnaka = (typeof window !== 'undefined' && Array.isArray(window.larnakaAllQuestions)) ? window.larnakaAllQuestions :
+                         (typeof larnakaAllQuestions !== 'undefined' && Array.isArray(larnakaAllQuestions)) ? larnakaAllQuestions : [];
+      const byId = new Map();
+      const noId = [];
+      rawLarnaka.forEach(q => {
+        if (q && q.id !== undefined && q.id !== null) {
+          byId.set(String(q.id), q);
+        } else if (q) {
+          noId.push(q);
+        }
+      });
+      allQuestions = [...byId.values(), ...noId].sort((a, b) => (Number(a.id) || 0) - (Number(b.id) || 0));
     } else if (currentBank === 'doatap') {
       allQuestions = (typeof window !== 'undefined' && Array.isArray(window.pathologiaDoatap)) ? window.pathologiaDoatap :
                      (typeof pathologiaDoatap !== 'undefined' && Array.isArray(pathologiaDoatap)) ? pathologiaDoatap : [];
@@ -337,7 +347,7 @@
       opt.value = q._uid || q.id;
       let preview = getCleanQuestionTitle(q.question).replace(/\s+/g, ' ').trim();
       if (preview.length > 70) preview = preview.substring(0, 68) + '...';
-      const dispNum = (currentBank === 'larnaka') ? q._globalIndex : (q.id || q._globalIndex);
+      const dispNum = q.id || q._globalIndex;
       opt.textContent = `Ερ. #${dispNum}: ${preview}`;
       questionSelect.appendChild(opt);
     });
@@ -677,7 +687,7 @@
     if (qTypeBadge) {
       qTypeBadge.style.display = 'none';
     }
-    const displayId = (currentBank === 'larnaka') ? `${q._globalIndex} / ${allQuestions.length}` : `#${q.id || q._globalIndex}`;
+    const displayId = `#${q.id || q._globalIndex}`;
     qNumberBadge.textContent = `Ερώτηση ${displayId} (α/α: ${currentIndex + 1} / ${totalInFilter})`;
     qChapterBadge.textContent = getQuestionChapter(q);
 
