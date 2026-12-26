@@ -2,7 +2,7 @@
 var larnakaPart2Questions = [
   {
     "id": 391,
-    "sequence": 410,
+    "sequence": 391,
     "chapter": "ΚΕΦΑΛΑΙΟ 3ο, ΛΟΙΜΩΔΗ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -35,7 +35,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 392,
-    "sequence": 411,
+    "sequence": 392,
     "chapter": "ΚΕΦΑΛΑΙΟ 3ο, ΛΟΙΜΩΔΗ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -67,7 +67,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 393,
-    "sequence": 412,
+    "sequence": 393,
     "chapter": "ΚΕΦΑΛΑΙΟ 3ο, ΛΟΙΜΩΔΗ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -99,7 +99,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 394,
-    "sequence": 413,
+    "sequence": 394,
     "chapter": "ΚΕΦΑΛΑΙΟ 3ο, ΛΟΙΜΩΔΗ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -131,7 +131,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 395,
-    "sequence": 414,
+    "sequence": 395,
     "chapter": "ΚΕΦΑΛΑΙΟ 3ο, ΛΟΙΜΩΔΗ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -163,7 +163,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 396,
-    "sequence": 415,
+    "sequence": 396,
     "chapter": "ΚΕΦΑΛΑΙΟ 3ο, ΛΟΙΜΩΔΗ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -195,7 +195,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 397,
-    "sequence": 416,
+    "sequence": 397,
     "chapter": "ΚΕΦΑΛΑΙΟ 3ο, ΛΟΙΜΩΔΗ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -227,7 +227,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 398,
-    "sequence": 417,
+    "sequence": 398,
     "chapter": "ΚΕΦΑΛΑΙΟ 3ο, ΛΟΙΜΩΔΗ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -259,7 +259,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 399,
-    "sequence": 418,
+    "sequence": 399,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -292,7 +292,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 400,
-    "sequence": 419,
+    "sequence": 400,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -324,7 +324,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 401,
-    "sequence": 420,
+    "sequence": 401,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -356,7 +356,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 402,
-    "sequence": 421,
+    "sequence": 402,
     "chapter": "ΚΕΦΑΛΑΙΟ 5ο, ΠΑΘΗΣΕΙΣ ΤΗΣ ΚΑΡΔΙΑΣ ΚΑΙ ΤΩΝ ΑΓΓΕΙΩΝ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -383,7 +383,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 403,
-    "sequence": 422,
+    "sequence": 403,
     "chapter": "ΚΕΦΑΛΑΙΟ 5ο, ΠΑΘΗΣΕΙΣ ΤΗΣ ΚΑΡΔΙΑΣ ΚΑΙ ΤΩΝ ΑΓΓΕΙΩΝ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -411,7 +411,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 404,
-    "sequence": 423,
+    "sequence": 404,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -439,7 +439,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 405,
-    "sequence": 424,
+    "sequence": 405,
     "chapter": "ΚΕΦΑΛΑΙΟ 3ο, ΛΟΙΜΩΔΗ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -467,7 +467,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 406,
-    "sequence": 425,
+    "sequence": 406,
     "chapter": "ΚΕΦΑΛΑΙΟ 3ο, ΛΟΙΜΩΔΗ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -495,7 +495,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 407,
-    "sequence": 426,
+    "sequence": 407,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -523,7 +523,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 408,
-    "sequence": 427,
+    "sequence": 408,
     "chapter": "ΚΕΦΑΛΑΙΟ 3ο, ΛΟΙΜΩΔΗ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -551,7 +551,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 409,
-    "sequence": 428,
+    "sequence": 409,
     "chapter": "ΚΕΦΑΛΑΙΟ 7οα, ΗΛΕΚΤΡΟΛΥΤΕΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -579,7 +579,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 410,
-    "sequence": 429,
+    "sequence": 410,
     "chapter": "ΚΕΦΑΛΑΙΟ 8ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΠΕΠΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -607,7 +607,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 411,
-    "sequence": 430,
+    "sequence": 411,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -635,7 +635,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 412,
-    "sequence": 431,
+    "sequence": 412,
     "chapter": "ΚΕΦΑΛΑΙΟ 3ο, ΛΟΙΜΩΔΗ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -663,7 +663,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 413,
-    "sequence": 432,
+    "sequence": 413,
     "chapter": "ΚΕΦΑΛΑΙΟ 3ο, ΛΟΙΜΩΔΗ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -691,7 +691,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 414,
-    "sequence": 433,
+    "sequence": 414,
     "chapter": "ΚΕΦΑΛΑΙΟ 5ο, ΠΑΘΗΣΕΙΣ ΤΗΣ ΚΑΡΔΙΑΣ ΚΑΙ ΤΩΝ ΑΓΓΕΙΩΝ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -719,7 +719,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 415,
-    "sequence": 434,
+    "sequence": 415,
     "chapter": "ΚΕΦΑΛΑΙΟ 3ο, ΛΟΙΜΩΔΗ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -747,7 +747,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 416,
-    "sequence": 435,
+    "sequence": 416,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -775,7 +775,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 417,
-    "sequence": 436,
+    "sequence": 417,
     "chapter": "ΚΕΦΑΛΑΙΟ 8ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΠΕΠΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -803,7 +803,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 418,
-    "sequence": 437,
+    "sequence": 418,
     "chapter": "ΚΕΦΑΛΑΙΟ 8ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΠΕΠΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -832,7 +832,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 419,
-    "sequence": 438,
+    "sequence": 419,
     "chapter": "ΚΕΦΑΛΑΙΟ 5ο, ΠΑΘΗΣΕΙΣ ΤΗΣ ΚΑΡΔΙΑΣ ΚΑΙ ΤΩΝ ΑΓΓΕΙΩΝ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -860,7 +860,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 420,
-    "sequence": 439,
+    "sequence": 420,
     "chapter": "ΚΕΦΑΛΑΙΟ 5ο, ΠΑΘΗΣΕΙΣ ΤΗΣ ΚΑΡΔΙΑΣ ΚΑΙ ΤΩΝ ΑΓΓΕΙΩΝ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -888,7 +888,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 421,
-    "sequence": 440,
+    "sequence": 421,
     "chapter": "ΚΕΦΑΛΑΙΟ 3ο, ΛΟΙΜΩΔΗ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -917,7 +917,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 422,
-    "sequence": 441,
+    "sequence": 422,
     "chapter": "ΚΕΦΑΛΑΙΟ 11ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΜΥΟΣΚΕΛΕΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -945,7 +945,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 423,
-    "sequence": 442,
+    "sequence": 423,
     "chapter": "ΚΕΦΑΛΑΙΟ 8ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΠΕΠΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -974,7 +974,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 424,
-    "sequence": 443,
+    "sequence": 424,
     "chapter": "ΚΕΦΑΛΑΙΟ 8ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΠΕΠΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -1003,7 +1003,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 425,
-    "sequence": 444,
+    "sequence": 425,
     "chapter": "ΚΕΦΑΛΑΙΟ 5ο, ΠΑΘΗΣΕΙΣ ΤΗΣ ΚΑΡΔΙΑΣ ΚΑΙ ΤΩΝ ΑΓΓΕΙΩΝ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -1031,7 +1031,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 426,
-    "sequence": 445,
+    "sequence": 426,
     "chapter": "ΚΕΦΑΛΑΙΟ 10ο, ΠΑΘΗΣΕΙΣ ΤΩΝ ΕΝΔΟΚΡΙΝΩΝ ΑΔΕΝΩΝ – ΣΑΚΧΑΡΩΔΗΣ ΔΙΑΒΗΤΗΣ – ΔΥΣΛΙΠΙΔΑΙΜΙΕΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -1061,7 +1061,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 427,
-    "sequence": 446,
+    "sequence": 427,
     "chapter": "ΚΕΦΑΛΑΙΟ 7οβ, ΟΞΕΟΒΑΣΙΚΗ ΙΣΟΡΡΟΠΙΑ - ΠΑΘΗΣΕΙΣ ΤΩΝ ΝΕΦΡΩΝ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -1089,7 +1089,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 428,
-    "sequence": 447,
+    "sequence": 428,
     "chapter": "ΚΕΦΑΛΑΙΟ 11ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΜΥΟΣΚΕΛΕΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -1119,7 +1119,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 429,
-    "sequence": 448,
+    "sequence": 429,
     "chapter": "ΚΕΦΑΛΑΙΟ 3ο, ΛΟΙΜΩΔΗ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -1148,7 +1148,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 430,
-    "sequence": 449,
+    "sequence": 430,
     "chapter": "ΚΕΦΑΛΑΙΟ 10ο, ΠΑΘΗΣΕΙΣ ΤΩΝ ΕΝΔΟΚΡΙΝΩΝ ΑΔΕΝΩΝ – ΣΑΚΧΑΡΩΔΗΣ ΔΙΑΒΗΤΗΣ – ΔΥΣΛΙΠΙΔΑΙΜΙΕΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -1177,7 +1177,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 431,
-    "sequence": 450,
+    "sequence": 431,
     "chapter": "ΚΕΦΑΛΑΙΟ 3ο, ΛΟΙΜΩΔΗ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -1206,7 +1206,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 432,
-    "sequence": 451,
+    "sequence": 432,
     "chapter": "ΚΕΦΑΛΑΙΟ 3ο, ΛΟΙΜΩΔΗ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -1235,7 +1235,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 433,
-    "sequence": 452,
+    "sequence": 433,
     "chapter": "ΚΕΦΑΛΑΙΟ 10ο, ΠΑΘΗΣΕΙΣ ΤΩΝ ΕΝΔΟΚΡΙΝΩΝ ΑΔΕΝΩΝ – ΣΑΚΧΑΡΩΔΗΣ ΔΙΑΒΗΤΗΣ – ΔΥΣΛΙΠΙΔΑΙΜΙΕΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -1264,7 +1264,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 434,
-    "sequence": 453,
+    "sequence": 434,
     "chapter": "ΚΕΦΑΛΑΙΟ 3ο, ΛΟΙΜΩΔΗ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -1293,7 +1293,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 435,
-    "sequence": 454,
+    "sequence": 435,
     "chapter": "ΚΕΦΑΛΑΙΟ 6ο, ΑΡΤΗΡΙΑΚΗ ΥΠΕΡΤΑΣΗ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -1323,7 +1323,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 436,
-    "sequence": 455,
+    "sequence": 436,
     "chapter": "ΚΕΦΑΛΑΙΟ 6ο, ΑΡΤΗΡΙΑΚΗ ΥΠΕΡΤΑΣΗ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -1353,7 +1353,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 437,
-    "sequence": 456,
+    "sequence": 437,
     "chapter": "ΚΕΦΑΛΑΙΟ 7οβ, ΟΞΕΟΒΑΣΙΚΗ ΙΣΟΡΡΟΠΙΑ - ΠΑΘΗΣΕΙΣ ΤΩΝ ΝΕΦΡΩΝ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -1383,7 +1383,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 438,
-    "sequence": 457,
+    "sequence": 438,
     "chapter": "ΚΕΦΑΛΑΙΟ 7οβ, ΟΞΕΟΒΑΣΙΚΗ ΙΣΟΡΡΟΠΙΑ - ΠΑΘΗΣΕΙΣ ΤΩΝ ΝΕΦΡΩΝ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -1413,7 +1413,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 439,
-    "sequence": 458,
+    "sequence": 439,
     "chapter": "ΚΕΦΑΛΑΙΟ 7οβ, ΟΞΕΟΒΑΣΙΚΗ ΙΣΟΡΡΟΠΙΑ - ΠΑΘΗΣΕΙΣ ΤΩΝ ΝΕΦΡΩΝ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -1443,7 +1443,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 440,
-    "sequence": 459,
+    "sequence": 440,
     "chapter": "ΚΕΦΑΛΑΙΟ 7οβ, ΟΞΕΟΒΑΣΙΚΗ ΙΣΟΡΡΟΠΙΑ - ΠΑΘΗΣΕΙΣ ΤΩΝ ΝΕΦΡΩΝ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -1473,7 +1473,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 441,
-    "sequence": 460,
+    "sequence": 441,
     "chapter": "ΚΕΦΑΛΑΙΟ 7οβ, ΟΞΕΟΒΑΣΙΚΗ ΙΣΟΡΡΟΠΙΑ - ΠΑΘΗΣΕΙΣ ΤΩΝ ΝΕΦΡΩΝ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -1503,7 +1503,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 442,
-    "sequence": 461,
+    "sequence": 442,
     "chapter": "ΚΕΦΑΛΑΙΟ 8ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΠΕΠΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -1532,7 +1532,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 443,
-    "sequence": 462,
+    "sequence": 443,
     "chapter": "ΚΕΦΑΛΑΙΟ 8ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΠΕΠΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -1562,7 +1562,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 444,
-    "sequence": 463,
+    "sequence": 444,
     "chapter": "ΚΕΦΑΛΑΙΟ 3ο, ΛΟΙΜΩΔΗ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -1592,7 +1592,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 445,
-    "sequence": 464,
+    "sequence": 445,
     "chapter": "ΚΕΦΑΛΑΙΟ 8ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΠΕΠΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -1622,7 +1622,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 446,
-    "sequence": 465,
+    "sequence": 446,
     "chapter": "ΚΕΦΑΛΑΙΟ 8ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΠΕΠΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -1652,7 +1652,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 447,
-    "sequence": 466,
+    "sequence": 447,
     "chapter": "ΚΕΦΑΛΑΙΟ 8ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΠΕΠΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -1686,7 +1686,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 448,
-    "sequence": 467,
+    "sequence": 448,
     "chapter": "ΚΕΦΑΛΑΙΟ 8ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΠΕΠΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -1720,7 +1720,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 449,
-    "sequence": 468,
+    "sequence": 449,
     "chapter": "ΚΕΦΑΛΑΙΟ 11ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΜΥΟΣΚΕΛΕΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -1751,7 +1751,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 450,
-    "sequence": 469,
+    "sequence": 450,
     "chapter": "ΚΕΦΑΛΑΙΟ 4ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΝΑΠΝΕΥΣΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -1783,7 +1783,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 451,
-    "sequence": 470,
+    "sequence": 451,
     "chapter": "ΚΕΦΑΛΑΙΟ 11ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΜΥΟΣΚΕΛΕΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -1815,7 +1815,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 452,
-    "sequence": 471,
+    "sequence": 452,
     "chapter": "ΚΕΦΑΛΑΙΟ 11ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΜΥΟΣΚΕΛΕΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -1847,7 +1847,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 453,
-    "sequence": 472,
+    "sequence": 453,
     "chapter": "ΚΕΦΑΛΑΙΟ 4ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΝΑΠΝΕΥΣΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -1879,7 +1879,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 454,
-    "sequence": 473,
+    "sequence": 454,
     "chapter": "ΚΕΦΑΛΑΙΟ 3ο, ΛΟΙΜΩΔΗ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -1911,7 +1911,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 455,
-    "sequence": 474,
+    "sequence": 455,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -1943,7 +1943,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 456,
-    "sequence": 475,
+    "sequence": 456,
     "chapter": "ΚΕΦΑΛΑΙΟ 5ο, ΠΑΘΗΣΕΙΣ ΤΗΣ ΚΑΡΔΙΑΣ ΚΑΙ ΤΩΝ ΑΓΓΕΙΩΝ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -1975,7 +1975,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 457,
-    "sequence": 476,
+    "sequence": 457,
     "chapter": "ΚΕΦΑΛΑΙΟ 7οα, ΗΛΕΚΤΡΟΛΥΤΕΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -2046,7 +2046,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 458,
-    "sequence": 477,
+    "sequence": 458,
     "chapter": "ΚΕΦΑΛΑΙΟ 4ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΝΑΠΝΕΥΣΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -2117,7 +2117,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 459,
-    "sequence": 478,
+    "sequence": 459,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -2194,7 +2194,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 460,
-    "sequence": 479,
+    "sequence": 460,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -2271,7 +2271,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 461,
-    "sequence": 480,
+    "sequence": 461,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -2342,7 +2342,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 462,
-    "sequence": 481,
+    "sequence": 462,
     "chapter": "ΚΕΝΤΡΙΚΟ ΝΕΥΡΙΚΟ ΣΥΣΤΗΜΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -2413,7 +2413,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 463,
-    "sequence": 482,
+    "sequence": 463,
     "chapter": "ΚΕΦΑΛΑΙΟ 4ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΝΑΠΝΕΥΣΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -2484,7 +2484,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 464,
-    "sequence": 483,
+    "sequence": 464,
     "chapter": "ΚΕΦΑΛΑΙΟ 5ο, ΠΑΘΗΣΕΙΣ ΤΗΣ ΚΑΡΔΙΑΣ ΚΑΙ ΤΩΝ ΑΓΓΕΙΩΝ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -2561,7 +2561,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 465,
-    "sequence": 484,
+    "sequence": 465,
     "chapter": "ΚΕΝΤΡΙΚΟ ΝΕΥΡΙΚΟ ΣΥΣΤΗΜΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -2632,7 +2632,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 466,
-    "sequence": 485,
+    "sequence": 466,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -2703,7 +2703,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 467,
-    "sequence": 486,
+    "sequence": 467,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -2774,7 +2774,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 468,
-    "sequence": 487,
+    "sequence": 468,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -2845,7 +2845,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 469,
-    "sequence": 488,
+    "sequence": 469,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -2916,7 +2916,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 470,
-    "sequence": 489,
+    "sequence": 470,
     "chapter": "ΚΕΦΑΛΑΙΟ 5ο, ΠΑΘΗΣΕΙΣ ΤΗΣ ΚΑΡΔΙΑΣ ΚΑΙ ΤΩΝ ΑΓΓΕΙΩΝ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -2987,7 +2987,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 471,
-    "sequence": 490,
+    "sequence": 471,
     "chapter": "ΚΕΦΑΛΑΙΟ 5ο, ΠΑΘΗΣΕΙΣ ΤΗΣ ΚΑΡΔΙΑΣ ΚΑΙ ΤΩΝ ΑΓΓΕΙΩΝ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -3058,7 +3058,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 472,
-    "sequence": 491,
+    "sequence": 472,
     "chapter": "ΚΕΦΑΛΑΙΟ 3ο, ΛΟΙΜΩΔΗ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -3129,7 +3129,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 473,
-    "sequence": 492,
+    "sequence": 473,
     "chapter": "ΚΕΦΑΛΑΙΟ 7οβ, ΟΞΕΟΒΑΣΙΚΗ ΙΣΟΡΡΟΠΙΑ - ΠΑΘΗΣΕΙΣ ΤΩΝ ΝΕΦΡΩΝ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -3212,7 +3212,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 474,
-    "sequence": 493,
+    "sequence": 474,
     "chapter": "ΚΕΦΑΛΑΙΟ 10ο, ΠΑΘΗΣΕΙΣ ΤΩΝ ΕΝΔΟΚΡΙΝΩΝ ΑΔΕΝΩΝ – ΣΑΚΧΑΡΩΔΗΣ ΔΙΑΒΗΤΗΣ – ΔΥΣΛΙΠΙΔΑΙΜΙΕΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -3289,7 +3289,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 475,
-    "sequence": 494,
+    "sequence": 475,
     "chapter": "ΚΕΦΑΛΑΙΟ 11ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΜΥΟΣΚΕΛΕΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -3378,7 +3378,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 476,
-    "sequence": 495,
+    "sequence": 476,
     "chapter": "ΚΕΦΑΛΑΙΟ 2ο, ΔΙΑΤΑΡΑΧΕΣ ΤΟΥ ΑΝΟΣΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ - ΑΛΛΕΡΓΙΚΑ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -3461,7 +3461,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 477,
-    "sequence": 496,
+    "sequence": 477,
     "chapter": "ΚΕΦΑΛΑΙΟ 2ο, ΔΙΑΤΑΡΑΧΕΣ ΤΟΥ ΑΝΟΣΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ - ΑΛΛΕΡΓΙΚΑ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -3538,7 +3538,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 478,
-    "sequence": 497,
+    "sequence": 478,
     "chapter": "ΚΕΦΑΛΑΙΟ 10ο, ΠΑΘΗΣΕΙΣ ΤΩΝ ΕΝΔΟΚΡΙΝΩΝ ΑΔΕΝΩΝ – ΣΑΚΧΑΡΩΔΗΣ ΔΙΑΒΗΤΗΣ – ΔΥΣΛΙΠΙΔΑΙΜΙΕΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -3621,7 +3621,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 479,
-    "sequence": 498,
+    "sequence": 479,
     "chapter": "ΚΕΦΑΛΑΙΟ 2ο, ΔΙΑΤΑΡΑΧΕΣ ΤΟΥ ΑΝΟΣΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ - ΑΛΛΕΡΓΙΚΑ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -3716,7 +3716,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 480,
-    "sequence": 499,
+    "sequence": 480,
     "chapter": "ΚΕΦΑΛΑΙΟ 10ο, ΠΑΘΗΣΕΙΣ ΤΩΝ ΕΝΔΟΚΡΙΝΩΝ ΑΔΕΝΩΝ – ΣΑΚΧΑΡΩΔΗΣ ΔΙΑΒΗΤΗΣ – ΔΥΣΛΙΠΙΔΑΙΜΙΕΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -3787,7 +3787,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 481,
-    "sequence": 500,
+    "sequence": 481,
     "chapter": "ΚΕΦΑΛΑΙΟ 7οβ, ΟΞΕΟΒΑΣΙΚΗ ΙΣΟΡΡΟΠΙΑ - ΠΑΘΗΣΕΙΣ ΤΩΝ ΝΕΦΡΩΝ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -3870,7 +3870,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 482,
-    "sequence": 501,
+    "sequence": 482,
     "chapter": "ΚΕΦΑΛΑΙΟ 8ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΠΕΠΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -3947,7 +3947,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 483,
-    "sequence": 502,
+    "sequence": 483,
     "chapter": "ΚΕΦΑΛΑΙΟ 8ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΠΕΠΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -4036,7 +4036,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 485,
-    "sequence": 503,
+    "sequence": 485,
     "chapter": "ΚΕΦΑΛΑΙΟ 8ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΠΕΠΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -4119,7 +4119,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 486,
-    "sequence": 504,
+    "sequence": 486,
     "chapter": "ΚΕΦΑΛΑΙΟ 8ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΠΕΠΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -4202,7 +4202,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 487,
-    "sequence": 505,
+    "sequence": 487,
     "chapter": "ΚΕΦΑΛΑΙΟ 8ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΠΕΠΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -4279,7 +4279,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 488,
-    "sequence": 506,
+    "sequence": 488,
     "chapter": "ΚΕΦΑΛΑΙΟ 8ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΠΕΠΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -4368,7 +4368,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 489,
-    "sequence": 507,
+    "sequence": 489,
     "chapter": "ΚΕΦΑΛΑΙΟ 8ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΠΕΠΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -4451,7 +4451,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 490,
-    "sequence": 508,
+    "sequence": 490,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -4540,7 +4540,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 491,
-    "sequence": 509,
+    "sequence": 491,
     "chapter": "ΚΕΦΑΛΑΙΟ 8ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΠΕΠΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -4623,7 +4623,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 492,
-    "sequence": 510,
+    "sequence": 492,
     "chapter": "ΚΕΦΑΛΑΙΟ 8ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΠΕΠΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -4700,7 +4700,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 493,
-    "sequence": 511,
+    "sequence": 493,
     "chapter": "ΚΕΦΑΛΑΙΟ 11ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΜΥΟΣΚΕΛΕΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -4783,7 +4783,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 494,
-    "sequence": 512,
+    "sequence": 494,
     "chapter": "ΚΕΦΑΛΑΙΟ 8ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΠΕΠΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -4860,7 +4860,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 495,
-    "sequence": 513,
+    "sequence": 495,
     "chapter": "ΚΕΦΑΛΑΙΟ 10ο, ΠΑΘΗΣΕΙΣ ΤΩΝ ΕΝΔΟΚΡΙΝΩΝ ΑΔΕΝΩΝ – ΣΑΚΧΑΡΩΔΗΣ ΔΙΑΒΗΤΗΣ – ΔΥΣΛΙΠΙΔΑΙΜΙΕΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -4937,7 +4937,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 496,
-    "sequence": 514,
+    "sequence": 496,
     "chapter": "ΚΕΦΑΛΑΙΟ 8ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΠΕΠΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -5020,7 +5020,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 497,
-    "sequence": 515,
+    "sequence": 497,
     "chapter": "ΚΕΦΑΛΑΙΟ 8ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΠΕΠΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -5091,7 +5091,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 498,
-    "sequence": 516,
+    "sequence": 498,
     "chapter": "ΚΕΦΑΛΑΙΟ 11ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΜΥΟΣΚΕΛΕΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -5180,7 +5180,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 499,
-    "sequence": 517,
+    "sequence": 499,
     "chapter": "ΚΕΦΑΛΑΙΟ 11ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΜΥΟΣΚΕΛΕΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -5263,7 +5263,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 500,
-    "sequence": 518,
+    "sequence": 500,
     "chapter": "ΚΕΦΑΛΑΙΟ 11ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΜΥΟΣΚΕΛΕΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -5340,7 +5340,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 501,
-    "sequence": 519,
+    "sequence": 501,
     "chapter": "ΚΕΦΑΛΑΙΟ 5ο, ΠΑΘΗΣΕΙΣ ΤΗΣ ΚΑΡΔΙΑΣ ΚΑΙ ΤΩΝ ΑΓΓΕΙΩΝ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -5423,7 +5423,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 502,
-    "sequence": 520,
+    "sequence": 502,
     "chapter": "ΚΕΦΑΛΑΙΟ 11ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΜΥΟΣΚΕΛΕΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -5512,7 +5512,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 503,
-    "sequence": 521,
+    "sequence": 503,
     "chapter": "ΚΕΦΑΛΑΙΟ 8ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΠΕΠΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -5595,7 +5595,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 504,
-    "sequence": 522,
+    "sequence": 504,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -5678,7 +5678,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 505,
-    "sequence": 523,
+    "sequence": 505,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -5761,7 +5761,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 506,
-    "sequence": 524,
+    "sequence": 506,
     "chapter": "ΚΕΦΑΛΑΙΟ 10ο, ΠΑΘΗΣΕΙΣ ΤΩΝ ΕΝΔΟΚΡΙΝΩΝ ΑΔΕΝΩΝ – ΣΑΚΧΑΡΩΔΗΣ ΔΙΑΒΗΤΗΣ – ΔΥΣΛΙΠΙΔΑΙΜΙΕΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -5782,7 +5782,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 507,
-    "sequence": 525,
+    "sequence": 507,
     "chapter": "ΚΕΦΑΛΑΙΟ 11ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΜΥΟΣΚΕΛΕΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -5803,7 +5803,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 508,
-    "sequence": 526,
+    "sequence": 508,
     "chapter": "ΚΕΦΑΛΑΙΟ 7οβ, ΟΞΕΟΒΑΣΙΚΗ ΙΣΟΡΡΟΠΙΑ - ΠΑΘΗΣΕΙΣ ΤΩΝ ΝΕΦΡΩΝ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -5824,7 +5824,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 509,
-    "sequence": 527,
+    "sequence": 509,
     "chapter": "ΚΕΦΑΛΑΙΟ 7οβ, ΟΞΕΟΒΑΣΙΚΗ ΙΣΟΡΡΟΠΙΑ - ΠΑΘΗΣΕΙΣ ΤΩΝ ΝΕΦΡΩΝ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -5845,7 +5845,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 510,
-    "sequence": 528,
+    "sequence": 510,
     "chapter": "ΚΕΦΑΛΑΙΟ 7οβ, ΟΞΕΟΒΑΣΙΚΗ ΙΣΟΡΡΟΠΙΑ - ΠΑΘΗΣΕΙΣ ΤΩΝ ΝΕΦΡΩΝ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -5866,7 +5866,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 511,
-    "sequence": 529,
+    "sequence": 511,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -5887,7 +5887,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 512,
-    "sequence": 530,
+    "sequence": 512,
     "chapter": "ΚΕΦΑΛΑΙΟ 8ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΠΕΠΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -5908,7 +5908,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 513,
-    "sequence": 531,
+    "sequence": 513,
     "chapter": "ΚΕΦΑΛΑΙΟ 8ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΠΕΠΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -5929,7 +5929,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 514,
-    "sequence": 532,
+    "sequence": 514,
     "chapter": "ΚΕΦΑΛΑΙΟ 8ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΠΕΠΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -5950,7 +5950,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 515,
-    "sequence": 533,
+    "sequence": 515,
     "chapter": "ΚΕΦΑΛΑΙΟ 4ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΝΑΠΝΕΥΣΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -5971,7 +5971,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 516,
-    "sequence": 534,
+    "sequence": 516,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -5992,7 +5992,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 517,
-    "sequence": 535,
+    "sequence": 517,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -6013,7 +6013,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 518,
-    "sequence": 536,
+    "sequence": 518,
     "chapter": "ΚΕΦΑΛΑΙΟ 3ο, ΛΟΙΜΩΔΗ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -6034,7 +6034,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 519,
-    "sequence": 537,
+    "sequence": 519,
     "chapter": "ΚΕΦΑΛΑΙΟ 11ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΜΥΟΣΚΕΛΕΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -6055,7 +6055,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 520,
-    "sequence": 538,
+    "sequence": 520,
     "chapter": "ΚΕΦΑΛΑΙΟ 2ο, ΔΙΑΤΑΡΑΧΕΣ ΤΟΥ ΑΝΟΣΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ - ΑΛΛΕΡΓΙΚΑ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -6076,7 +6076,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 521,
-    "sequence": 539,
+    "sequence": 521,
     "chapter": "ΚΕΦΑΛΑΙΟ 2ο, ΔΙΑΤΑΡΑΧΕΣ ΤΟΥ ΑΝΟΣΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ - ΑΛΛΕΡΓΙΚΑ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -6097,7 +6097,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 522,
-    "sequence": 540,
+    "sequence": 522,
     "chapter": "ΚΕΦΑΛΑΙΟ 2ο, ΔΙΑΤΑΡΑΧΕΣ ΤΟΥ ΑΝΟΣΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ - ΑΛΛΕΡΓΙΚΑ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -6118,7 +6118,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 523,
-    "sequence": 541,
+    "sequence": 523,
     "chapter": "ΚΕΦΑΛΑΙΟ 2ο, ΔΙΑΤΑΡΑΧΕΣ ΤΟΥ ΑΝΟΣΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ - ΑΛΛΕΡΓΙΚΑ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -6139,7 +6139,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 524,
-    "sequence": 542,
+    "sequence": 524,
     "chapter": "ΚΕΦΑΛΑΙΟ 5ο, ΠΑΘΗΣΕΙΣ ΤΗΣ ΚΑΡΔΙΑΣ ΚΑΙ ΤΩΝ ΑΓΓΕΙΩΝ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -6160,7 +6160,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 525,
-    "sequence": 543,
+    "sequence": 525,
     "chapter": "ΚΕΦΑΛΑΙΟ 5ο, ΠΑΘΗΣΕΙΣ ΤΗΣ ΚΑΡΔΙΑΣ ΚΑΙ ΤΩΝ ΑΓΓΕΙΩΝ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -6181,7 +6181,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 526,
-    "sequence": 544,
+    "sequence": 526,
     "chapter": "ΚΕΦΑΛΑΙΟ 5ο, ΠΑΘΗΣΕΙΣ ΤΗΣ ΚΑΡΔΙΑΣ ΚΑΙ ΤΩΝ ΑΓΓΕΙΩΝ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -6202,7 +6202,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 527,
-    "sequence": 545,
+    "sequence": 527,
     "chapter": "ΚΕΦΑΛΑΙΟ 8ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΠΕΠΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -6223,7 +6223,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 528,
-    "sequence": 546,
+    "sequence": 528,
     "chapter": "ΚΕΦΑΛΑΙΟ 8ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΠΕΠΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -6244,7 +6244,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 529,
-    "sequence": 547,
+    "sequence": 529,
     "chapter": "ΚΕΦΑΛΑΙΟ 8ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΠΕΠΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -6265,7 +6265,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 530,
-    "sequence": 548,
+    "sequence": 530,
     "chapter": "ΚΕΦΑΛΑΙΟ 8ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΠΕΠΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -6286,7 +6286,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 531,
-    "sequence": 549,
+    "sequence": 531,
     "chapter": "ΚΕΦΑΛΑΙΟ 8ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΠΕΠΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -6307,7 +6307,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 532,
-    "sequence": 550,
+    "sequence": 532,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -6328,7 +6328,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 533,
-    "sequence": 551,
+    "sequence": 533,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -6349,7 +6349,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 534,
-    "sequence": 552,
+    "sequence": 534,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -6370,7 +6370,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 535,
-    "sequence": 553,
+    "sequence": 535,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -6391,7 +6391,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 536,
-    "sequence": 554,
+    "sequence": 536,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -6412,7 +6412,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 537,
-    "sequence": 555,
+    "sequence": 537,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -6433,7 +6433,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 538,
-    "sequence": 556,
+    "sequence": 538,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -6454,7 +6454,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 539,
-    "sequence": 557,
+    "sequence": 539,
     "chapter": "ΚΕΦΑΛΑΙΟ 3ο, ΛΟΙΜΩΔΗ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -6475,7 +6475,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 540,
-    "sequence": 558,
+    "sequence": 540,
     "chapter": "ΚΕΦΑΛΑΙΟ 3ο, ΛΟΙΜΩΔΗ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -6496,7 +6496,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 541,
-    "sequence": 559,
+    "sequence": 541,
     "chapter": "ΚΕΦΑΛΑΙΟ 10ο, ΠΑΘΗΣΕΙΣ ΤΩΝ ΕΝΔΟΚΡΙΝΩΝ ΑΔΕΝΩΝ – ΣΑΚΧΑΡΩΔΗΣ ΔΙΑΒΗΤΗΣ – ΔΥΣΛΙΠΙΔΑΙΜΙΕΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -6517,7 +6517,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 542,
-    "sequence": 560,
+    "sequence": 542,
     "chapter": "ΚΕΦΑΛΑΙΟ 10ο, ΠΑΘΗΣΕΙΣ ΤΩΝ ΕΝΔΟΚΡΙΝΩΝ ΑΔΕΝΩΝ – ΣΑΚΧΑΡΩΔΗΣ ΔΙΑΒΗΤΗΣ – ΔΥΣΛΙΠΙΔΑΙΜΙΕΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -6538,7 +6538,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 543,
-    "sequence": 561,
+    "sequence": 543,
     "chapter": "ΚΕΦΑΛΑΙΟ 7οβ, ΟΞΕΟΒΑΣΙΚΗ ΙΣΟΡΡΟΠΙΑ - ΠΑΘΗΣΕΙΣ ΤΩΝ ΝΕΦΡΩΝ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -6559,7 +6559,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 544,
-    "sequence": 562,
+    "sequence": 544,
     "chapter": "ΚΕΦΑΛΑΙΟ 10ο, ΠΑΘΗΣΕΙΣ ΤΩΝ ΕΝΔΟΚΡΙΝΩΝ ΑΔΕΝΩΝ – ΣΑΚΧΑΡΩΔΗΣ ΔΙΑΒΗΤΗΣ – ΔΥΣΛΙΠΙΔΑΙΜΙΕΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -6580,7 +6580,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 545,
-    "sequence": 563,
+    "sequence": 545,
     "chapter": "ΚΕΦΑΛΑΙΟ 11ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΜΥΟΣΚΕΛΕΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -6601,7 +6601,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 546,
-    "sequence": 564,
+    "sequence": 546,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -6622,7 +6622,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 547,
-    "sequence": 565,
+    "sequence": 547,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -6643,7 +6643,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 548,
-    "sequence": 566,
+    "sequence": 548,
     "chapter": "ΚΕΦΑΛΑΙΟ 7οα, ΗΛΕΚΤΡΟΛΥΤΕΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -6664,7 +6664,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 549,
-    "sequence": 567,
+    "sequence": 549,
     "chapter": "ΚΕΦΑΛΑΙΟ 7οα, ΗΛΕΚΤΡΟΛΥΤΕΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -6686,7 +6686,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 550,
-    "sequence": 568,
+    "sequence": 550,
     "chapter": "ΚΕΦΑΛΑΙΟ 7οα, ΗΛΕΚΤΡΟΛΥΤΕΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -6708,7 +6708,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 551,
-    "sequence": 569,
+    "sequence": 551,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -6729,7 +6729,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 552,
-    "sequence": 570,
+    "sequence": 552,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -6750,7 +6750,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 553,
-    "sequence": 571,
+    "sequence": 553,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -6771,7 +6771,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 554,
-    "sequence": 572,
+    "sequence": 554,
     "chapter": "ΚΕΦΑΛΑΙΟ 8ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΠΕΠΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -6792,7 +6792,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 556,
-    "sequence": 573,
+    "sequence": 556,
     "chapter": "ΚΕΦΑΛΑΙΟ 2ο, ΔΙΑΤΑΡΑΧΕΣ ΤΟΥ ΑΝΟΣΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ - ΑΛΛΕΡΓΙΚΑ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -6813,7 +6813,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 557,
-    "sequence": 574,
+    "sequence": 557,
     "chapter": "ΚΕΦΑΛΑΙΟ 7οβ, ΟΞΕΟΒΑΣΙΚΗ ΙΣΟΡΡΟΠΙΑ - ΠΑΘΗΣΕΙΣ ΤΩΝ ΝΕΦΡΩΝ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -6834,7 +6834,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 558,
-    "sequence": 575,
+    "sequence": 558,
     "chapter": "ΚΕΦΑΛΑΙΟ 7οα, ΗΛΕΚΤΡΟΛΥΤΕΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -6855,7 +6855,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 559,
-    "sequence": 576,
+    "sequence": 559,
     "chapter": "ΚΕΦΑΛΑΙΟ 7οα, ΗΛΕΚΤΡΟΛΥΤΕΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -6876,7 +6876,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 560,
-    "sequence": 577,
+    "sequence": 560,
     "chapter": "ΚΕΦΑΛΑΙΟ 10ο, ΠΑΘΗΣΕΙΣ ΤΩΝ ΕΝΔΟΚΡΙΝΩΝ ΑΔΕΝΩΝ – ΣΑΚΧΑΡΩΔΗΣ ΔΙΑΒΗΤΗΣ – ΔΥΣΛΙΠΙΔΑΙΜΙΕΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -6897,7 +6897,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 561,
-    "sequence": 578,
+    "sequence": 561,
     "chapter": "ΚΕΦΑΛΑΙΟ 7οβ, ΟΞΕΟΒΑΣΙΚΗ ΙΣΟΡΡΟΠΙΑ - ΠΑΘΗΣΕΙΣ ΤΩΝ ΝΕΦΡΩΝ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -6918,7 +6918,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 562,
-    "sequence": 579,
+    "sequence": 562,
     "chapter": "ΚΕΦΑΛΑΙΟ 7οβ, ΟΞΕΟΒΑΣΙΚΗ ΙΣΟΡΡΟΠΙΑ - ΠΑΘΗΣΕΙΣ ΤΩΝ ΝΕΦΡΩΝ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -6939,7 +6939,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 563,
-    "sequence": 580,
+    "sequence": 563,
     "chapter": "ΚΕΦΑΛΑΙΟ 7οβ, ΟΞΕΟΒΑΣΙΚΗ ΙΣΟΡΡΟΠΙΑ - ΠΑΘΗΣΕΙΣ ΤΩΝ ΝΕΦΡΩΝ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -6960,7 +6960,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 564,
-    "sequence": 581,
+    "sequence": 564,
     "chapter": "ΚΕΦΑΛΑΙΟ 7οβ, ΟΞΕΟΒΑΣΙΚΗ ΙΣΟΡΡΟΠΙΑ - ΠΑΘΗΣΕΙΣ ΤΩΝ ΝΕΦΡΩΝ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -6981,7 +6981,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 565,
-    "sequence": 582,
+    "sequence": 565,
     "chapter": "ΚΕΦΑΛΑΙΟ 6ο, ΑΡΤΗΡΙΑΚΗ ΥΠΕΡΤΑΣΗ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -7002,7 +7002,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 567,
-    "sequence": 583,
+    "sequence": 567,
     "chapter": "ΚΕΦΑΛΑΙΟ 2ο, ΔΙΑΤΑΡΑΧΕΣ ΤΟΥ ΑΝΟΣΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ - ΑΛΛΕΡΓΙΚΑ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -7023,7 +7023,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 568,
-    "sequence": 584,
+    "sequence": 568,
     "chapter": "ΚΕΦΑΛΑΙΟ 5ο, ΠΑΘΗΣΕΙΣ ΤΗΣ ΚΑΡΔΙΑΣ ΚΑΙ ΤΩΝ ΑΓΓΕΙΩΝ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -7044,7 +7044,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 569,
-    "sequence": 585,
+    "sequence": 569,
     "chapter": "ΚΕΦΑΛΑΙΟ 5ο, ΠΑΘΗΣΕΙΣ ΤΗΣ ΚΑΡΔΙΑΣ ΚΑΙ ΤΩΝ ΑΓΓΕΙΩΝ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -7065,7 +7065,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 570,
-    "sequence": 586,
+    "sequence": 570,
     "chapter": "ΚΕΝΤΡΙΚΟ ΝΕΥΡΙΚΟ ΣΥΣΤΗΜΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -7086,7 +7086,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 571,
-    "sequence": 587,
+    "sequence": 571,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -7107,7 +7107,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 572,
-    "sequence": 588,
+    "sequence": 572,
     "chapter": "ΚΕΦΑΛΑΙΟ 2ο, ΔΙΑΤΑΡΑΧΕΣ ΤΟΥ ΑΝΟΣΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ - ΑΛΛΕΡΓΙΚΑ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -7128,7 +7128,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 573,
-    "sequence": 589,
+    "sequence": 573,
     "chapter": "ΚΕΦΑΛΑΙΟ 7οα, ΗΛΕΚΤΡΟΛΥΤΕΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -7149,7 +7149,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 574,
-    "sequence": 590,
+    "sequence": 574,
     "chapter": "ΚΕΦΑΛΑΙΟ 7οα, ΗΛΕΚΤΡΟΛΥΤΕΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -7170,7 +7170,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 575,
-    "sequence": 591,
+    "sequence": 575,
     "chapter": "ΚΕΦΑΛΑΙΟ 5ο, ΠΑΘΗΣΕΙΣ ΤΗΣ ΚΑΡΔΙΑΣ ΚΑΙ ΤΩΝ ΑΓΓΕΙΩΝ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -7191,7 +7191,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 576,
-    "sequence": 592,
+    "sequence": 576,
     "chapter": "ΚΕΦΑΛΑΙΟ 11ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΜΥΟΣΚΕΛΕΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -7212,7 +7212,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 577,
-    "sequence": 593,
+    "sequence": 577,
     "chapter": "ΚΕΦΑΛΑΙΟ 11ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΜΥΟΣΚΕΛΕΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -7233,7 +7233,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 578,
-    "sequence": 594,
+    "sequence": 578,
     "chapter": "ΚΕΦΑΛΑΙΟ 4ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΝΑΠΝΕΥΣΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -7254,7 +7254,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 579,
-    "sequence": 595,
+    "sequence": 579,
     "chapter": "ΚΕΦΑΛΑΙΟ 4ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΝΑΠΝΕΥΣΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -7275,7 +7275,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 580,
-    "sequence": 596,
+    "sequence": 580,
     "chapter": "ΚΕΦΑΛΑΙΟ 11ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΜΥΟΣΚΕΛΕΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -7296,7 +7296,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 581,
-    "sequence": 597,
+    "sequence": 581,
     "chapter": "ΚΕΦΑΛΑΙΟ 11ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΜΥΟΣΚΕΛΕΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -7317,7 +7317,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 582,
-    "sequence": 598,
+    "sequence": 582,
     "chapter": "ΚΕΦΑΛΑΙΟ 11ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΜΥΟΣΚΕΛΕΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -7338,7 +7338,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 583,
-    "sequence": 599,
+    "sequence": 583,
     "chapter": "ΚΕΦΑΛΑΙΟ 3ο, ΛΟΙΜΩΔΗ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -7359,7 +7359,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 584,
-    "sequence": 600,
+    "sequence": 584,
     "chapter": "ΚΕΦΑΛΑΙΟ 11ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΜΥΟΣΚΕΛΕΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -7380,7 +7380,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 585,
-    "sequence": 601,
+    "sequence": 585,
     "chapter": "ΚΕΦΑΛΑΙΟ 3ο, ΛΟΙΜΩΔΗ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -7401,7 +7401,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 586,
-    "sequence": 602,
+    "sequence": 586,
     "chapter": "ΚΕΦΑΛΑΙΟ 8ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΠΕΠΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -7422,7 +7422,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 587,
-    "sequence": 603,
+    "sequence": 587,
     "chapter": "ΚΕΝΤΡΙΚΟ ΝΕΥΡΙΚΟ ΣΥΣΤΗΜΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -7443,7 +7443,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 588,
-    "sequence": 604,
+    "sequence": 588,
     "chapter": "ΚΕΦΑΛΑΙΟ 8ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΠΕΠΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -7464,7 +7464,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 589,
-    "sequence": 605,
+    "sequence": 589,
     "chapter": "ΚΕΦΑΛΑΙΟ 3ο, ΛΟΙΜΩΔΗ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -7485,7 +7485,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 590,
-    "sequence": 606,
+    "sequence": 590,
     "chapter": "ΚΕΦΑΛΑΙΟ 3ο, ΛΟΙΜΩΔΗ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -7506,7 +7506,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 592,
-    "sequence": 607,
+    "sequence": 592,
     "chapter": "ΚΕΦΑΛΑΙΟ 3ο, ΛΟΙΜΩΔΗ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -7527,7 +7527,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 593,
-    "sequence": 608,
+    "sequence": 593,
     "chapter": "ΚΕΦΑΛΑΙΟ 3ο, ΛΟΙΜΩΔΗ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -7548,7 +7548,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 594,
-    "sequence": 609,
+    "sequence": 594,
     "chapter": "ΚΕΦΑΛΑΙΟ 3ο, ΛΟΙΜΩΔΗ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -7569,7 +7569,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 595,
-    "sequence": 610,
+    "sequence": 595,
     "chapter": "ΚΕΦΑΛΑΙΟ 3ο, ΛΟΙΜΩΔΗ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -7590,7 +7590,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 596,
-    "sequence": 611,
+    "sequence": 596,
     "chapter": "ΚΕΦΑΛΑΙΟ 3ο, ΛΟΙΜΩΔΗ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -7611,7 +7611,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 597,
-    "sequence": 612,
+    "sequence": 597,
     "chapter": "ΚΕΦΑΛΑΙΟ 3ο, ΛΟΙΜΩΔΗ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -7632,7 +7632,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 598,
-    "sequence": 613,
+    "sequence": 598,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -7653,7 +7653,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 599,
-    "sequence": 614,
+    "sequence": 599,
     "chapter": "ΚΕΦΑΛΑΙΟ 3ο, ΛΟΙΜΩΔΗ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -7674,7 +7674,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 600,
-    "sequence": 615,
+    "sequence": 600,
     "chapter": "ΚΕΦΑΛΑΙΟ 3ο, ΛΟΙΜΩΔΗ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -7695,7 +7695,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 601,
-    "sequence": 616,
+    "sequence": 601,
     "chapter": "ΚΕΦΑΛΑΙΟ 3ο, ΛΟΙΜΩΔΗ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -7716,7 +7716,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 602,
-    "sequence": 617,
+    "sequence": 602,
     "chapter": "ΚΕΦΑΛΑΙΟ 3ο, ΛΟΙΜΩΔΗ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -7737,7 +7737,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 603,
-    "sequence": 618,
+    "sequence": 603,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -7758,7 +7758,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 604,
-    "sequence": 619,
+    "sequence": 604,
     "chapter": "ΚΕΦΑΛΑΙΟ 2ο, ΔΙΑΤΑΡΑΧΕΣ ΤΟΥ ΑΝΟΣΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ - ΑΛΛΕΡΓΙΚΑ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -7792,7 +7792,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 605,
-    "sequence": 620,
+    "sequence": 605,
     "chapter": "ΚΕΦΑΛΑΙΟ 11ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΜΥΟΣΚΕΛΕΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -7826,7 +7826,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 606,
-    "sequence": 621,
+    "sequence": 606,
     "chapter": "ΚΕΦΑΛΑΙΟ 11ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΜΥΟΣΚΕΛΕΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -7860,7 +7860,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 607,
-    "sequence": 622,
+    "sequence": 607,
     "chapter": "ΚΕΦΑΛΑΙΟ 11ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΜΥΟΣΚΕΛΕΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -7893,8 +7893,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 11ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΜΥΟΣΚΕΛΕΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ"
   },
   {
-    "id": 608,
-    "sequence": 623,
+    "id": 610,
+    "sequence": 610,
     "chapter": "ΚΕΦΑΛΑΙΟ 7οβ, ΟΞΕΟΒΑΣΙΚΗ ΙΣΟΡΡΟΠΙΑ - ΠΑΘΗΣΕΙΣ ΤΩΝ ΝΕΦΡΩΝ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -7928,7 +7928,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 609,
-    "sequence": 624,
+    "sequence": 609,
     "chapter": "ΚΕΦΑΛΑΙΟ 11ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΜΥΟΣΚΕΛΕΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -7973,7 +7973,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 610,
-    "sequence": 625,
+    "sequence": 610,
     "chapter": "ΚΕΦΑΛΑΙΟ 7οβ, ΟΞΕΟΒΑΣΙΚΗ ΙΣΟΡΡΟΠΙΑ - ΠΑΘΗΣΕΙΣ ΤΩΝ ΝΕΦΡΩΝ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -8017,7 +8017,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 611,
-    "sequence": 626,
+    "sequence": 611,
     "chapter": "ΚΕΦΑΛΑΙΟ 11ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΜΥΟΣΚΕΛΕΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -8060,7 +8060,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 612,
-    "sequence": 627,
+    "sequence": 612,
     "chapter": "ΚΕΦΑΛΑΙΟ 4ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΝΑΠΝΕΥΣΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -8104,7 +8104,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 613,
-    "sequence": 628,
+    "sequence": 613,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -8145,7 +8145,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 614,
-    "sequence": 629,
+    "sequence": 614,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -8186,7 +8186,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 615,
-    "sequence": 630,
+    "sequence": 615,
     "chapter": "ΚΕΦΑΛΑΙΟ 4ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΝΑΠΝΕΥΣΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -8228,7 +8228,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 616,
-    "sequence": 631,
+    "sequence": 616,
     "chapter": "ΚΕΦΑΛΑΙΟ 7οβ, ΟΞΕΟΒΑΣΙΚΗ ΙΣΟΡΡΟΠΙΑ - ΠΑΘΗΣΕΙΣ ΤΩΝ ΝΕΦΡΩΝ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -8271,7 +8271,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 617,
-    "sequence": 632,
+    "sequence": 617,
     "chapter": "ΚΕΦΑΛΑΙΟ 3ο, ΛΟΙΜΩΔΗ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -8315,7 +8315,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 618,
-    "sequence": 633,
+    "sequence": 618,
     "chapter": "ΚΕΦΑΛΑΙΟ 3ο, ΛΟΙΜΩΔΗ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -8359,7 +8359,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 619,
-    "sequence": 634,
+    "sequence": 619,
     "chapter": "ΚΕΦΑΛΑΙΟ 10ο, ΠΑΘΗΣΕΙΣ ΤΩΝ ΕΝΔΟΚΡΙΝΩΝ ΑΔΕΝΩΝ – ΣΑΚΧΑΡΩΔΗΣ ΔΙΑΒΗΤΗΣ – ΔΥΣΛΙΠΙΔΑΙΜΙΕΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -8404,7 +8404,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 620,
-    "sequence": 635,
+    "sequence": 620,
     "chapter": "ΚΕΦΑΛΑΙΟ 3ο, ΛΟΙΜΩΔΗ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -8448,7 +8448,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 621,
-    "sequence": 636,
+    "sequence": 621,
     "chapter": "ΚΕΦΑΛΑΙΟ 10ο, ΠΑΘΗΣΕΙΣ ΤΩΝ ΕΝΔΟΚΡΙΝΩΝ ΑΔΕΝΩΝ – ΣΑΚΧΑΡΩΔΗΣ ΔΙΑΒΗΤΗΣ – ΔΥΣΛΙΠΙΔΑΙΜΙΕΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -8492,7 +8492,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 622,
-    "sequence": 637,
+    "sequence": 622,
     "chapter": "ΚΕΦΑΛΑΙΟ 3ο, ΛΟΙΜΩΔΗ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -8531,7 +8531,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 623,
-    "sequence": 638,
+    "sequence": 623,
     "chapter": "ΚΕΦΑΛΑΙΟ 8ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΠΕΠΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -8573,7 +8573,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 624,
-    "sequence": 639,
+    "sequence": 624,
     "chapter": "ΚΕΦΑΛΑΙΟ 3ο, ΛΟΙΜΩΔΗ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -8612,7 +8612,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 625,
-    "sequence": 640,
+    "sequence": 625,
     "chapter": "ΚΕΦΑΛΑΙΟ 8ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΠΕΠΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -8650,7 +8650,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 626,
-    "sequence": 641,
+    "sequence": 626,
     "chapter": "ΚΕΦΑΛΑΙΟ 7οβ, ΟΞΕΟΒΑΣΙΚΗ ΙΣΟΡΡΟΠΙΑ - ΠΑΘΗΣΕΙΣ ΤΩΝ ΝΕΦΡΩΝ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -8687,7 +8687,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 627,
-    "sequence": 642,
+    "sequence": 627,
     "chapter": "ΚΕΦΑΛΑΙΟ 7οβ, ΟΞΕΟΒΑΣΙΚΗ ΙΣΟΡΡΟΠΙΑ - ΠΑΘΗΣΕΙΣ ΤΩΝ ΝΕΦΡΩΝ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -8724,7 +8724,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 628,
-    "sequence": 643,
+    "sequence": 628,
     "chapter": "ΚΕΦΑΛΑΙΟ 3ο, ΛΟΙΜΩΔΗ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -8764,7 +8764,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 629,
-    "sequence": 644,
+    "sequence": 629,
     "chapter": "ΚΕΦΑΛΑΙΟ 3ο, ΛΟΙΜΩΔΗ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -8802,7 +8802,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 630,
-    "sequence": 645,
+    "sequence": 630,
     "chapter": "ΚΕΦΑΛΑΙΟ 8ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΠΕΠΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -8842,7 +8842,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 631,
-    "sequence": 646,
+    "sequence": 631,
     "chapter": "ΚΕΦΑΛΑΙΟ 3ο, ΛΟΙΜΩΔΗ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -8883,7 +8883,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 632,
-    "sequence": 647,
+    "sequence": 632,
     "chapter": "ΚΕΦΑΛΑΙΟ 3ο, ΛΟΙΜΩΔΗ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -8922,7 +8922,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 633,
-    "sequence": 648,
+    "sequence": 633,
     "chapter": "ΚΕΦΑΛΑΙΟ 3ο, ΛΟΙΜΩΔΗ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -8963,7 +8963,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 634,
-    "sequence": 649,
+    "sequence": 634,
     "chapter": "ΚΕΦΑΛΑΙΟ 3ο, ΛΟΙΜΩΔΗ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -9003,7 +9003,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 635,
-    "sequence": 650,
+    "sequence": 635,
     "chapter": "ΚΕΦΑΛΑΙΟ 3ο, ΛΟΙΜΩΔΗ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -9043,7 +9043,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 636,
-    "sequence": 651,
+    "sequence": 636,
     "chapter": "ΚΕΦΑΛΑΙΟ 3ο, ΛΟΙΜΩΔΗ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -9084,7 +9084,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 638,
-    "sequence": 652,
+    "sequence": 638,
     "chapter": "ΚΕΦΑΛΑΙΟ 2ο, ΔΙΑΤΑΡΑΧΕΣ ΤΟΥ ΑΝΟΣΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ - ΑΛΛΕΡΓΙΚΑ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -9125,7 +9125,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 639,
-    "sequence": 653,
+    "sequence": 639,
     "chapter": "ΚΕΦΑΛΑΙΟ 2ο, ΔΙΑΤΑΡΑΧΕΣ ΤΟΥ ΑΝΟΣΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ - ΑΛΛΕΡΓΙΚΑ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -9167,7 +9167,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 640,
-    "sequence": 654,
+    "sequence": 640,
     "chapter": "ΚΕΦΑΛΑΙΟ 8ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΠΕΠΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -9208,7 +9208,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 641,
-    "sequence": 655,
+    "sequence": 641,
     "chapter": "ΚΕΦΑΛΑΙΟ 5ο, ΠΑΘΗΣΕΙΣ ΤΗΣ ΚΑΡΔΙΑΣ ΚΑΙ ΤΩΝ ΑΓΓΕΙΩΝ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -9250,7 +9250,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 642,
-    "sequence": 656,
+    "sequence": 642,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -9292,7 +9292,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 643,
-    "sequence": 657,
+    "sequence": 643,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -9333,7 +9333,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 644,
-    "sequence": 658,
+    "sequence": 644,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -9363,7 +9363,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 645,
-    "sequence": 659,
+    "sequence": 645,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -9403,7 +9403,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 646,
-    "sequence": 660,
+    "sequence": 646,
     "chapter": "ΚΕΦΑΛΑΙΟ 10ο, ΠΑΘΗΣΕΙΣ ΤΩΝ ΕΝΔΟΚΡΙΝΩΝ ΑΔΕΝΩΝ – ΣΑΚΧΑΡΩΔΗΣ ΔΙΑΒΗΤΗΣ – ΔΥΣΛΙΠΙΔΑΙΜΙΕΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -9444,7 +9444,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 647,
-    "sequence": 661,
+    "sequence": 647,
     "chapter": "ΚΕΦΑΛΑΙΟ 10ο, ΠΑΘΗΣΕΙΣ ΤΩΝ ΕΝΔΟΚΡΙΝΩΝ ΑΔΕΝΩΝ – ΣΑΚΧΑΡΩΔΗΣ ΔΙΑΒΗΤΗΣ – ΔΥΣΛΙΠΙΔΑΙΜΙΕΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -9486,7 +9486,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 648,
-    "sequence": 662,
+    "sequence": 648,
     "chapter": "ΚΕΦΑΛΑΙΟ 10ο, ΠΑΘΗΣΕΙΣ ΤΩΝ ΕΝΔΟΚΡΙΝΩΝ ΑΔΕΝΩΝ – ΣΑΚΧΑΡΩΔΗΣ ΔΙΑΒΗΤΗΣ – ΔΥΣΛΙΠΙΔΑΙΜΙΕΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -9528,7 +9528,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 649,
-    "sequence": 663,
+    "sequence": 649,
     "chapter": "ΚΕΦΑΛΑΙΟ 7οβ, ΟΞΕΟΒΑΣΙΚΗ ΙΣΟΡΡΟΠΙΑ - ΠΑΘΗΣΕΙΣ ΤΩΝ ΝΕΦΡΩΝ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -9568,7 +9568,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 650,
-    "sequence": 664,
+    "sequence": 650,
     "chapter": "ΚΕΦΑΛΑΙΟ 11ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΜΥΟΣΚΕΛΕΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -9609,7 +9609,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 651,
-    "sequence": 665,
+    "sequence": 651,
     "chapter": "ΚΕΦΑΛΑΙΟ 8ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΠΕΠΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -9648,7 +9648,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 652,
-    "sequence": 666,
+    "sequence": 652,
     "chapter": "ΚΕΝΤΡΙΚΟ ΝΕΥΡΙΚΟ ΣΥΣΤΗΜΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -9688,7 +9688,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 653,
-    "sequence": 667,
+    "sequence": 653,
     "chapter": "ΚΕΦΑΛΑΙΟ 10ο, ΠΑΘΗΣΕΙΣ ΤΩΝ ΕΝΔΟΚΡΙΝΩΝ ΑΔΕΝΩΝ – ΣΑΚΧΑΡΩΔΗΣ ΔΙΑΒΗΤΗΣ – ΔΥΣΛΙΠΙΔΑΙΜΙΕΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -9727,7 +9727,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 654,
-    "sequence": 668,
+    "sequence": 654,
     "chapter": "ΚΕΦΑΛΑΙΟ 11ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΜΥΟΣΚΕΛΕΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -9766,7 +9766,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 656,
-    "sequence": 669,
+    "sequence": 656,
     "chapter": "ΚΕΝΤΡΙΚΟ ΝΕΥΡΙΚΟ ΣΥΣΤΗΜΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -9804,7 +9804,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 657,
-    "sequence": 670,
+    "sequence": 657,
     "chapter": "ΚΕΦΑΛΑΙΟ 11ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΜΥΟΣΚΕΛΕΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -9842,7 +9842,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 658,
-    "sequence": 671,
+    "sequence": 658,
     "chapter": "ΚΕΦΑΛΑΙΟ 3ο, ΛΟΙΜΩΔΗ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -9880,7 +9880,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 659,
-    "sequence": 672,
+    "sequence": 659,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -9917,7 +9917,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 660,
-    "sequence": 673,
+    "sequence": 660,
     "chapter": "ΚΕΦΑΛΑΙΟ 11ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΜΥΟΣΚΕΛΕΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -9954,7 +9954,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 661,
-    "sequence": 674,
+    "sequence": 661,
     "chapter": "ΚΕΦΑΛΑΙΟ 10ο, ΠΑΘΗΣΕΙΣ ΤΩΝ ΕΝΔΟΚΡΙΝΩΝ ΑΔΕΝΩΝ – ΣΑΚΧΑΡΩΔΗΣ ΔΙΑΒΗΤΗΣ – ΔΥΣΛΙΠΙΔΑΙΜΙΕΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -9990,7 +9990,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 662,
-    "sequence": 675,
+    "sequence": 662,
     "chapter": "ΚΕΦΑΛΑΙΟ 10ο, ΠΑΘΗΣΕΙΣ ΤΩΝ ΕΝΔΟΚΡΙΝΩΝ ΑΔΕΝΩΝ – ΣΑΚΧΑΡΩΔΗΣ ΔΙΑΒΗΤΗΣ – ΔΥΣΛΙΠΙΔΑΙΜΙΕΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -10019,7 +10019,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 663,
-    "sequence": 676,
+    "sequence": 663,
     "chapter": "ΚΕΦΑΛΑΙΟ 7οβ, ΟΞΕΟΒΑΣΙΚΗ ΙΣΟΡΡΟΠΙΑ - ΠΑΘΗΣΕΙΣ ΤΩΝ ΝΕΦΡΩΝ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -10056,7 +10056,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 664,
-    "sequence": 677,
+    "sequence": 664,
     "chapter": "ΚΕΦΑΛΑΙΟ 7οβ, ΟΞΕΟΒΑΣΙΚΗ ΙΣΟΡΡΟΠΙΑ - ΠΑΘΗΣΕΙΣ ΤΩΝ ΝΕΦΡΩΝ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -10092,7 +10092,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 665,
-    "sequence": 678,
+    "sequence": 665,
     "chapter": "ΚΕΦΑΛΑΙΟ 7οβ, ΟΞΕΟΒΑΣΙΚΗ ΙΣΟΡΡΟΠΙΑ - ΠΑΘΗΣΕΙΣ ΤΩΝ ΝΕΦΡΩΝ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -10128,7 +10128,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 666,
-    "sequence": 679,
+    "sequence": 666,
     "chapter": "ΚΕΦΑΛΑΙΟ 5ο, ΠΑΘΗΣΕΙΣ ΤΗΣ ΚΑΡΔΙΑΣ ΚΑΙ ΤΩΝ ΑΓΓΕΙΩΝ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -10170,7 +10170,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 667,
-    "sequence": 680,
+    "sequence": 667,
     "chapter": "ΚΕΦΑΛΑΙΟ 5ο, ΠΑΘΗΣΕΙΣ ΤΗΣ ΚΑΡΔΙΑΣ ΚΑΙ ΤΩΝ ΑΓΓΕΙΩΝ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -10210,8 +10210,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 5ο, ΠΑΘΗΣΕΙΣ ΤΗΣ ΚΑΡΔΙΑΣ ΚΑΙ ΤΩΝ ΑΓΓΕΙΩΝ"
   },
   {
-    "id": 668,
-    "sequence": 681,
+    "id": 293,
+    "sequence": 293,
     "chapter": "ΚΕΦΑΛΑΙΟ 4ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΝΑΠΝΕΥΣΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -10252,7 +10252,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 669,
-    "sequence": 682,
+    "sequence": 669,
     "chapter": "ΚΕΦΑΛΑΙΟ 5ο, ΠΑΘΗΣΕΙΣ ΤΗΣ ΚΑΡΔΙΑΣ ΚΑΙ ΤΩΝ ΑΓΓΕΙΩΝ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -10294,7 +10294,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 670,
-    "sequence": 683,
+    "sequence": 670,
     "chapter": "ΚΕΦΑΛΑΙΟ 8ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΠΕΠΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -10336,7 +10336,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 671,
-    "sequence": 684,
+    "sequence": 671,
     "chapter": "ΚΕΦΑΛΑΙΟ 8ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΠΕΠΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -10380,7 +10380,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 672,
-    "sequence": 685,
+    "sequence": 672,
     "chapter": "ΚΕΦΑΛΑΙΟ 8ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΠΕΠΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -10424,7 +10424,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 673,
-    "sequence": 686,
+    "sequence": 673,
     "chapter": "ΚΕΦΑΛΑΙΟ 3ο, ΛΟΙΜΩΔΗ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -10465,7 +10465,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 674,
-    "sequence": 687,
+    "sequence": 674,
     "chapter": "ΚΕΦΑΛΑΙΟ 11ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΜΥΟΣΚΕΛΕΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -10506,7 +10506,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 675,
-    "sequence": 688,
+    "sequence": 675,
     "chapter": "ΚΕΦΑΛΑΙΟ 2ο, ΔΙΑΤΑΡΑΧΕΣ ΤΟΥ ΑΝΟΣΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ - ΑΛΛΕΡΓΙΚΑ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -10548,7 +10548,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 676,
-    "sequence": 689,
+    "sequence": 676,
     "chapter": "ΚΕΦΑΛΑΙΟ 7οα, ΗΛΕΚΤΡΟΛΥΤΕΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -10590,7 +10590,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 677,
-    "sequence": 690,
+    "sequence": 677,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -10627,7 +10627,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 678,
-    "sequence": 691,
+    "sequence": 678,
     "chapter": "ΚΕΦΑΛΑΙΟ 8ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΠΕΠΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -10664,7 +10664,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 679,
-    "sequence": 692,
+    "sequence": 679,
     "chapter": "ΚΕΦΑΛΑΙΟ 3ο, ΛΟΙΜΩΔΗ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -10701,7 +10701,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 680,
-    "sequence": 693,
+    "sequence": 680,
     "chapter": "ΚΕΦΑΛΑΙΟ 2ο, ΔΙΑΤΑΡΑΧΕΣ ΤΟΥ ΑΝΟΣΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ - ΑΛΛΕΡΓΙΚΑ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -10739,7 +10739,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 681,
-    "sequence": 694,
+    "sequence": 681,
     "chapter": "ΚΕΦΑΛΑΙΟ 7οβ, ΟΞΕΟΒΑΣΙΚΗ ΙΣΟΡΡΟΠΙΑ - ΠΑΘΗΣΕΙΣ ΤΩΝ ΝΕΦΡΩΝ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -10776,7 +10776,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 682,
-    "sequence": 695,
+    "sequence": 682,
     "chapter": "ΚΕΦΑΛΑΙΟ 7οβ, ΟΞΕΟΒΑΣΙΚΗ ΙΣΟΡΡΟΠΙΑ - ΠΑΘΗΣΕΙΣ ΤΩΝ ΝΕΦΡΩΝ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -10813,7 +10813,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 683,
-    "sequence": 696,
+    "sequence": 683,
     "chapter": "ΚΕΦΑΛΑΙΟ 4ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΝΑΠΝΕΥΣΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -10851,7 +10851,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 684,
-    "sequence": 697,
+    "sequence": 684,
     "chapter": "ΚΕΦΑΛΑΙΟ 2ο, ΔΙΑΤΑΡΑΧΕΣ ΤΟΥ ΑΝΟΣΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ - ΑΛΛΕΡΓΙΚΑ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -10890,7 +10890,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 685,
-    "sequence": 698,
+    "sequence": 685,
     "chapter": "ΚΕΦΑΛΑΙΟ 4ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΝΑΠΝΕΥΣΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -10928,7 +10928,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 686,
-    "sequence": 699,
+    "sequence": 686,
     "chapter": "ΚΕΦΑΛΑΙΟ 4ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΝΑΠΝΕΥΣΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -10967,7 +10967,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 687,
-    "sequence": 700,
+    "sequence": 687,
     "chapter": "ΚΕΦΑΛΑΙΟ 10ο, ΠΑΘΗΣΕΙΣ ΤΩΝ ΕΝΔΟΚΡΙΝΩΝ ΑΔΕΝΩΝ – ΣΑΚΧΑΡΩΔΗΣ ΔΙΑΒΗΤΗΣ – ΔΥΣΛΙΠΙΔΑΙΜΙΕΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -11006,7 +11006,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 688,
-    "sequence": 701,
+    "sequence": 688,
     "chapter": "ΚΕΦΑΛΑΙΟ 10ο, ΠΑΘΗΣΕΙΣ ΤΩΝ ΕΝΔΟΚΡΙΝΩΝ ΑΔΕΝΩΝ – ΣΑΚΧΑΡΩΔΗΣ ΔΙΑΒΗΤΗΣ – ΔΥΣΛΙΠΙΔΑΙΜΙΕΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -11047,7 +11047,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 689,
-    "sequence": 702,
+    "sequence": 689,
     "chapter": "ΚΕΦΑΛΑΙΟ 10ο, ΠΑΘΗΣΕΙΣ ΤΩΝ ΕΝΔΟΚΡΙΝΩΝ ΑΔΕΝΩΝ – ΣΑΚΧΑΡΩΔΗΣ ΔΙΑΒΗΤΗΣ – ΔΥΣΛΙΠΙΔΑΙΜΙΕΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -11091,7 +11091,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 690,
-    "sequence": 703,
+    "sequence": 690,
     "chapter": "ΚΕΦΑΛΑΙΟ 4ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΝΑΠΝΕΥΣΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -11130,7 +11130,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 691,
-    "sequence": 704,
+    "sequence": 691,
     "chapter": "ΚΕΦΑΛΑΙΟ 11ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΜΥΟΣΚΕΛΕΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -11168,7 +11168,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 692,
-    "sequence": 705,
+    "sequence": 692,
     "chapter": "ΚΕΦΑΛΑΙΟ 10ο, ΠΑΘΗΣΕΙΣ ΤΩΝ ΕΝΔΟΚΡΙΝΩΝ ΑΔΕΝΩΝ – ΣΑΚΧΑΡΩΔΗΣ ΔΙΑΒΗΤΗΣ – ΔΥΣΛΙΠΙΔΑΙΜΙΕΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -11206,7 +11206,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 693,
-    "sequence": 706,
+    "sequence": 693,
     "chapter": "ΚΕΦΑΛΑΙΟ 8ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΠΕΠΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -11249,7 +11249,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 694,
-    "sequence": 707,
+    "sequence": 694,
     "chapter": "ΚΕΦΑΛΑΙΟ 8ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΠΕΠΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -11291,7 +11291,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 695,
-    "sequence": 708,
+    "sequence": 695,
     "chapter": "ΚΕΝΤΡΙΚΟ ΝΕΥΡΙΚΟ ΣΥΣΤΗΜΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -11338,7 +11338,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 696,
-    "sequence": 709,
+    "sequence": 696,
     "chapter": "ΚΕΝΤΡΙΚΟ ΝΕΥΡΙΚΟ ΣΥΣΤΗΜΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -11375,7 +11375,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 697,
-    "sequence": 710,
+    "sequence": 697,
     "chapter": "ΚΕΝΤΡΙΚΟ ΝΕΥΡΙΚΟ ΣΥΣΤΗΜΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -11413,7 +11413,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 698,
-    "sequence": 711,
+    "sequence": 698,
     "chapter": "ΚΕΦΑΛΑΙΟ 4ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΝΑΠΝΕΥΣΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -11449,7 +11449,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 699,
-    "sequence": 712,
+    "sequence": 699,
     "chapter": "ΚΕΦΑΛΑΙΟ 8ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΠΕΠΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -11486,7 +11486,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 700,
-    "sequence": 713,
+    "sequence": 700,
     "chapter": "ΚΕΦΑΛΑΙΟ 5ο, ΠΑΘΗΣΕΙΣ ΤΗΣ ΚΑΡΔΙΑΣ ΚΑΙ ΤΩΝ ΑΓΓΕΙΩΝ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -11523,7 +11523,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 701,
-    "sequence": 714,
+    "sequence": 701,
     "chapter": "ΚΕΦΑΛΑΙΟ 7οα, ΗΛΕΚΤΡΟΛΥΤΕΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -11561,7 +11561,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 702,
-    "sequence": 715,
+    "sequence": 702,
     "chapter": "ΚΕΦΑΛΑΙΟ 7οα, ΗΛΕΚΤΡΟΛΥΤΕΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -11598,7 +11598,7 @@ var larnakaPart2Questions = [
   },
   {
     "id": 703,
-    "sequence": 716,
+    "sequence": 703,
     "chapter": "ΚΕΦΑΛΑΙΟ 11ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΜΥΟΣΚΕΛΕΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -11635,8 +11635,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 11ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΜΥΟΣΚΕΛΕΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ"
   },
   {
-    "id": "704",
-    "sequence": 717,
+    "id": 704,
+    "sequence": 704,
     "chapter": "ΚΕΦΑΛΑΙΟ 7οβ, ΟΞΕΟΒΑΣΙΚΗ ΙΣΟΡΡΟΠΙΑ - ΠΑΘΗΣΕΙΣ ΤΩΝ ΝΕΦΡΩΝ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -11656,8 +11656,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 7οβ, ΟΞΕΟΒΑΣΙΚΗ ΙΣΟΡΡΟΠΙΑ - ΠΑΘΗΣΕΙΣ ΤΩΝ ΝΕΦΡΩΝ"
   },
   {
-    "id": "705",
-    "sequence": 718,
+    "id": 705,
+    "sequence": 705,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -11677,8 +11677,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ"
   },
   {
-    "id": "706",
-    "sequence": 719,
+    "id": 706,
+    "sequence": 706,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -11698,8 +11698,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ"
   },
   {
-    "id": "707",
-    "sequence": 720,
+    "id": 707,
+    "sequence": 707,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -11719,8 +11719,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ"
   },
   {
-    "id": "708",
-    "sequence": 721,
+    "id": 708,
+    "sequence": 708,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -11740,8 +11740,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ"
   },
   {
-    "id": "709",
-    "sequence": 722,
+    "id": 709,
+    "sequence": 709,
     "chapter": "ΚΕΦΑΛΑΙΟ 10ο, ΠΑΘΗΣΕΙΣ ΤΩΝ ΕΝΔΟΚΡΙΝΩΝ ΑΔΕΝΩΝ – ΣΑΚΧΑΡΩΔΗΣ ΔΙΑΒΗΤΗΣ – ΔΥΣΛΙΠΙΔΑΙΜΙΕΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -11761,8 +11761,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 10ο, ΠΑΘΗΣΕΙΣ ΤΩΝ ΕΝΔΟΚΡΙΝΩΝ ΑΔΕΝΩΝ – ΣΑΚΧΑΡΩΔΗΣ ΔΙΑΒΗΤΗΣ – ΔΥΣΛΙΠΙΔΑΙΜΙΕΣ"
   },
   {
-    "id": "710",
-    "sequence": 723,
+    "id": 710,
+    "sequence": 710,
     "chapter": "ΚΕΦΑΛΑΙΟ 2ο, ΔΙΑΤΑΡΑΧΕΣ ΤΟΥ ΑΝΟΣΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ - ΑΛΛΕΡΓΙΚΑ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -11782,8 +11782,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 2ο, ΔΙΑΤΑΡΑΧΕΣ ΤΟΥ ΑΝΟΣΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ - ΑΛΛΕΡΓΙΚΑ ΝΟΣΗΜΑΤΑ"
   },
   {
-    "id": "711",
-    "sequence": 724,
+    "id": 711,
+    "sequence": 711,
     "chapter": "ΚΕΦΑΛΑΙΟ 10ο, ΠΑΘΗΣΕΙΣ ΤΩΝ ΕΝΔΟΚΡΙΝΩΝ ΑΔΕΝΩΝ – ΣΑΚΧΑΡΩΔΗΣ ΔΙΑΒΗΤΗΣ – ΔΥΣΛΙΠΙΔΑΙΜΙΕΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -11803,8 +11803,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 10ο, ΠΑΘΗΣΕΙΣ ΤΩΝ ΕΝΔΟΚΡΙΝΩΝ ΑΔΕΝΩΝ – ΣΑΚΧΑΡΩΔΗΣ ΔΙΑΒΗΤΗΣ – ΔΥΣΛΙΠΙΔΑΙΜΙΕΣ"
   },
   {
-    "id": "712",
-    "sequence": 725,
+    "id": 712,
+    "sequence": 712,
     "chapter": "ΚΕΦΑΛΑΙΟ 10ο, ΠΑΘΗΣΕΙΣ ΤΩΝ ΕΝΔΟΚΡΙΝΩΝ ΑΔΕΝΩΝ – ΣΑΚΧΑΡΩΔΗΣ ΔΙΑΒΗΤΗΣ – ΔΥΣΛΙΠΙΔΑΙΜΙΕΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -11824,8 +11824,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 10ο, ΠΑΘΗΣΕΙΣ ΤΩΝ ΕΝΔΟΚΡΙΝΩΝ ΑΔΕΝΩΝ – ΣΑΚΧΑΡΩΔΗΣ ΔΙΑΒΗΤΗΣ – ΔΥΣΛΙΠΙΔΑΙΜΙΕΣ"
   },
   {
-    "id": "713",
-    "sequence": 726,
+    "id": 713,
+    "sequence": 713,
     "chapter": "ΚΕΦΑΛΑΙΟ 2ο, ΔΙΑΤΑΡΑΧΕΣ ΤΟΥ ΑΝΟΣΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ - ΑΛΛΕΡΓΙΚΑ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -11845,8 +11845,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 2ο, ΔΙΑΤΑΡΑΧΕΣ ΤΟΥ ΑΝΟΣΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ - ΑΛΛΕΡΓΙΚΑ ΝΟΣΗΜΑΤΑ"
   },
   {
-    "id": "714",
-    "sequence": 727,
+    "id": 714,
+    "sequence": 714,
     "chapter": "ΚΕΦΑΛΑΙΟ 10ο, ΠΑΘΗΣΕΙΣ ΤΩΝ ΕΝΔΟΚΡΙΝΩΝ ΑΔΕΝΩΝ – ΣΑΚΧΑΡΩΔΗΣ ΔΙΑΒΗΤΗΣ – ΔΥΣΛΙΠΙΔΑΙΜΙΕΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -11866,8 +11866,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 10ο, ΠΑΘΗΣΕΙΣ ΤΩΝ ΕΝΔΟΚΡΙΝΩΝ ΑΔΕΝΩΝ – ΣΑΚΧΑΡΩΔΗΣ ΔΙΑΒΗΤΗΣ – ΔΥΣΛΙΠΙΔΑΙΜΙΕΣ"
   },
   {
-    "id": "715",
-    "sequence": 728,
+    "id": 715,
+    "sequence": 715,
     "chapter": "ΚΕΦΑΛΑΙΟ 6ο, ΑΡΤΗΡΙΑΚΗ ΥΠΕΡΤΑΣΗ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -11887,8 +11887,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 6ο, ΑΡΤΗΡΙΑΚΗ ΥΠΕΡΤΑΣΗ"
   },
   {
-    "id": "716",
-    "sequence": 729,
+    "id": 716,
+    "sequence": 716,
     "chapter": "ΚΕΦΑΛΑΙΟ 2ο, ΔΙΑΤΑΡΑΧΕΣ ΤΟΥ ΑΝΟΣΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ - ΑΛΛΕΡΓΙΚΑ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -11908,8 +11908,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 2ο, ΔΙΑΤΑΡΑΧΕΣ ΤΟΥ ΑΝΟΣΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ - ΑΛΛΕΡΓΙΚΑ ΝΟΣΗΜΑΤΑ"
   },
   {
-    "id": "717",
-    "sequence": 730,
+    "id": 717,
+    "sequence": 717,
     "chapter": "ΚΕΦΑΛΑΙΟ 2ο, ΔΙΑΤΑΡΑΧΕΣ ΤΟΥ ΑΝΟΣΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ - ΑΛΛΕΡΓΙΚΑ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -11929,8 +11929,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 2ο, ΔΙΑΤΑΡΑΧΕΣ ΤΟΥ ΑΝΟΣΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ - ΑΛΛΕΡΓΙΚΑ ΝΟΣΗΜΑΤΑ"
   },
   {
-    "id": "718",
-    "sequence": 731,
+    "id": 718,
+    "sequence": 718,
     "chapter": "ΚΕΦΑΛΑΙΟ 5ο, ΠΑΘΗΣΕΙΣ ΤΗΣ ΚΑΡΔΙΑΣ ΚΑΙ ΤΩΝ ΑΓΓΕΙΩΝ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -11950,8 +11950,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 5ο, ΠΑΘΗΣΕΙΣ ΤΗΣ ΚΑΡΔΙΑΣ ΚΑΙ ΤΩΝ ΑΓΓΕΙΩΝ"
   },
   {
-    "id": "719",
-    "sequence": 732,
+    "id": 719,
+    "sequence": 719,
     "chapter": "ΚΕΦΑΛΑΙΟ 7οβ, ΟΞΕΟΒΑΣΙΚΗ ΙΣΟΡΡΟΠΙΑ - ΠΑΘΗΣΕΙΣ ΤΩΝ ΝΕΦΡΩΝ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -11971,8 +11971,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 7οβ, ΟΞΕΟΒΑΣΙΚΗ ΙΣΟΡΡΟΠΙΑ - ΠΑΘΗΣΕΙΣ ΤΩΝ ΝΕΦΡΩΝ"
   },
   {
-    "id": "720",
-    "sequence": 733,
+    "id": 720,
+    "sequence": 720,
     "chapter": "ΚΕΦΑΛΑΙΟ 10ο, ΠΑΘΗΣΕΙΣ ΤΩΝ ΕΝΔΟΚΡΙΝΩΝ ΑΔΕΝΩΝ – ΣΑΚΧΑΡΩΔΗΣ ΔΙΑΒΗΤΗΣ – ΔΥΣΛΙΠΙΔΑΙΜΙΕΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -11992,8 +11992,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 10ο, ΠΑΘΗΣΕΙΣ ΤΩΝ ΕΝΔΟΚΡΙΝΩΝ ΑΔΕΝΩΝ – ΣΑΚΧΑΡΩΔΗΣ ΔΙΑΒΗΤΗΣ – ΔΥΣΛΙΠΙΔΑΙΜΙΕΣ"
   },
   {
-    "id": "721",
-    "sequence": 734,
+    "id": 721,
+    "sequence": 721,
     "chapter": "ΚΕΦΑΛΑΙΟ 7οβ, ΟΞΕΟΒΑΣΙΚΗ ΙΣΟΡΡΟΠΙΑ - ΠΑΘΗΣΕΙΣ ΤΩΝ ΝΕΦΡΩΝ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -12013,8 +12013,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 7οβ, ΟΞΕΟΒΑΣΙΚΗ ΙΣΟΡΡΟΠΙΑ - ΠΑΘΗΣΕΙΣ ΤΩΝ ΝΕΦΡΩΝ"
   },
   {
-    "id": "722",
-    "sequence": 735,
+    "id": 722,
+    "sequence": 722,
     "chapter": "ΚΕΦΑΛΑΙΟ 2ο, ΔΙΑΤΑΡΑΧΕΣ ΤΟΥ ΑΝΟΣΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ - ΑΛΛΕΡΓΙΚΑ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -12034,8 +12034,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 2ο, ΔΙΑΤΑΡΑΧΕΣ ΤΟΥ ΑΝΟΣΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ - ΑΛΛΕΡΓΙΚΑ ΝΟΣΗΜΑΤΑ"
   },
   {
-    "id": "723",
-    "sequence": 736,
+    "id": 723,
+    "sequence": 723,
     "chapter": "ΚΕΦΑΛΑΙΟ 6ο, ΑΡΤΗΡΙΑΚΗ ΥΠΕΡΤΑΣΗ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -12055,8 +12055,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 6ο, ΑΡΤΗΡΙΑΚΗ ΥΠΕΡΤΑΣΗ"
   },
   {
-    "id": "724",
-    "sequence": 737,
+    "id": 724,
+    "sequence": 724,
     "chapter": "ΚΕΦΑΛΑΙΟ 6ο, ΑΡΤΗΡΙΑΚΗ ΥΠΕΡΤΑΣΗ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -12076,8 +12076,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 6ο, ΑΡΤΗΡΙΑΚΗ ΥΠΕΡΤΑΣΗ"
   },
   {
-    "id": "725",
-    "sequence": 738,
+    "id": 725,
+    "sequence": 725,
     "chapter": "ΚΕΦΑΛΑΙΟ 10ο, ΠΑΘΗΣΕΙΣ ΤΩΝ ΕΝΔΟΚΡΙΝΩΝ ΑΔΕΝΩΝ – ΣΑΚΧΑΡΩΔΗΣ ΔΙΑΒΗΤΗΣ – ΔΥΣΛΙΠΙΔΑΙΜΙΕΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -12097,8 +12097,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 10ο, ΠΑΘΗΣΕΙΣ ΤΩΝ ΕΝΔΟΚΡΙΝΩΝ ΑΔΕΝΩΝ – ΣΑΚΧΑΡΩΔΗΣ ΔΙΑΒΗΤΗΣ – ΔΥΣΛΙΠΙΔΑΙΜΙΕΣ"
   },
   {
-    "id": "726",
-    "sequence": 739,
+    "id": 726,
+    "sequence": 726,
     "chapter": "ΚΕΦΑΛΑΙΟ 6ο, ΑΡΤΗΡΙΑΚΗ ΥΠΕΡΤΑΣΗ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -12118,8 +12118,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 6ο, ΑΡΤΗΡΙΑΚΗ ΥΠΕΡΤΑΣΗ"
   },
   {
-    "id": "727",
-    "sequence": 740,
+    "id": 727,
+    "sequence": 727,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -12139,8 +12139,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ"
   },
   {
-    "id": "728",
-    "sequence": 741,
+    "id": 728,
+    "sequence": 728,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -12160,8 +12160,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ"
   },
   {
-    "id": "729",
-    "sequence": 742,
+    "id": 729,
+    "sequence": 729,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -12181,8 +12181,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ"
   },
   {
-    "id": "730",
-    "sequence": 743,
+    "id": 730,
+    "sequence": 730,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -12202,8 +12202,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ"
   },
   {
-    "id": "731",
-    "sequence": 744,
+    "id": 731,
+    "sequence": 731,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -12223,8 +12223,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ"
   },
   {
-    "id": "732",
-    "sequence": 745,
+    "id": 732,
+    "sequence": 732,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -12244,8 +12244,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ"
   },
   {
-    "id": "733",
-    "sequence": 746,
+    "id": 733,
+    "sequence": 733,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -12265,8 +12265,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ"
   },
   {
-    "id": "734",
-    "sequence": 747,
+    "id": 734,
+    "sequence": 734,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -12286,8 +12286,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ"
   },
   {
-    "id": "735",
-    "sequence": 748,
+    "id": 735,
+    "sequence": 735,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -12307,8 +12307,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ"
   },
   {
-    "id": "736",
-    "sequence": 749,
+    "id": 736,
+    "sequence": 736,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -12328,8 +12328,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ"
   },
   {
-    "id": "737",
-    "sequence": 750,
+    "id": 737,
+    "sequence": 737,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -12349,8 +12349,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ"
   },
   {
-    "id": "738",
-    "sequence": 751,
+    "id": 738,
+    "sequence": 738,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -12370,8 +12370,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ"
   },
   {
-    "id": "739",
-    "sequence": 752,
+    "id": 739,
+    "sequence": 739,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -12391,8 +12391,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ"
   },
   {
-    "id": "740",
-    "sequence": 753,
+    "id": 740,
+    "sequence": 740,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -12412,8 +12412,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ"
   },
   {
-    "id": "741",
-    "sequence": 754,
+    "id": 741,
+    "sequence": 741,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -12433,8 +12433,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ"
   },
   {
-    "id": "742",
-    "sequence": 755,
+    "id": 742,
+    "sequence": 742,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -12454,8 +12454,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ"
   },
   {
-    "id": "743",
-    "sequence": 756,
+    "id": 743,
+    "sequence": 743,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -12475,8 +12475,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ"
   },
   {
-    "id": "744",
-    "sequence": 757,
+    "id": 744,
+    "sequence": 744,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -12496,8 +12496,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ"
   },
   {
-    "id": "745",
-    "sequence": 758,
+    "id": 745,
+    "sequence": 745,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -12517,8 +12517,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ"
   },
   {
-    "id": "746",
-    "sequence": 759,
+    "id": 746,
+    "sequence": 746,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -12538,8 +12538,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ"
   },
   {
-    "id": "747",
-    "sequence": 760,
+    "id": 747,
+    "sequence": 747,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -12559,8 +12559,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ"
   },
   {
-    "id": "748",
-    "sequence": 761,
+    "id": 748,
+    "sequence": 748,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -12580,8 +12580,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ"
   },
   {
-    "id": "749",
-    "sequence": 762,
+    "id": 749,
+    "sequence": 749,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -12601,8 +12601,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ"
   },
   {
-    "id": "750",
-    "sequence": 763,
+    "id": 750,
+    "sequence": 750,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -12622,8 +12622,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ"
   },
   {
-    "id": "751",
-    "sequence": 764,
+    "id": 751,
+    "sequence": 751,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -12643,8 +12643,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ"
   },
   {
-    "id": "752",
-    "sequence": 765,
+    "id": 752,
+    "sequence": 752,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -12664,8 +12664,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ"
   },
   {
-    "id": "753",
-    "sequence": 766,
+    "id": 753,
+    "sequence": 753,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -12685,8 +12685,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ"
   },
   {
-    "id": "754",
-    "sequence": 767,
+    "id": 754,
+    "sequence": 754,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -12706,8 +12706,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ"
   },
   {
-    "id": "755",
-    "sequence": 768,
+    "id": 755,
+    "sequence": 755,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -12727,8 +12727,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ"
   },
   {
-    "id": "756",
-    "sequence": 769,
+    "id": 756,
+    "sequence": 756,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -12748,8 +12748,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ"
   },
   {
-    "id": "757",
-    "sequence": 770,
+    "id": 757,
+    "sequence": 757,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -12769,8 +12769,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ"
   },
   {
-    "id": "758",
-    "sequence": 771,
+    "id": 758,
+    "sequence": 758,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -12790,8 +12790,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ"
   },
   {
-    "id": "759",
-    "sequence": 772,
+    "id": 759,
+    "sequence": 759,
     "chapter": "ΚΕΦΑΛΑΙΟ 11ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΜΥΟΣΚΕΛΕΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -12811,8 +12811,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 11ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΜΥΟΣΚΕΛΕΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ"
   },
   {
-    "id": "760",
-    "sequence": 773,
+    "id": 760,
+    "sequence": 760,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -12833,8 +12833,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ"
   },
   {
-    "id": "761",
-    "sequence": 774,
+    "id": 761,
+    "sequence": 761,
     "chapter": "ΚΕΦΑΛΑΙΟ 2ο, ΔΙΑΤΑΡΑΧΕΣ ΤΟΥ ΑΝΟΣΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ - ΑΛΛΕΡΓΙΚΑ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -12854,8 +12854,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 2ο, ΔΙΑΤΑΡΑΧΕΣ ΤΟΥ ΑΝΟΣΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ - ΑΛΛΕΡΓΙΚΑ ΝΟΣΗΜΑΤΑ"
   },
   {
-    "id": "762",
-    "sequence": 775,
+    "id": 762,
+    "sequence": 762,
     "chapter": "ΚΕΦΑΛΑΙΟ 2ο, ΔΙΑΤΑΡΑΧΕΣ ΤΟΥ ΑΝΟΣΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ - ΑΛΛΕΡΓΙΚΑ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -12875,8 +12875,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 2ο, ΔΙΑΤΑΡΑΧΕΣ ΤΟΥ ΑΝΟΣΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ - ΑΛΛΕΡΓΙΚΑ ΝΟΣΗΜΑΤΑ"
   },
   {
-    "id": "763",
-    "sequence": 776,
+    "id": 763,
+    "sequence": 763,
     "chapter": "ΚΕΦΑΛΑΙΟ 2ο, ΔΙΑΤΑΡΑΧΕΣ ΤΟΥ ΑΝΟΣΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ - ΑΛΛΕΡΓΙΚΑ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -12896,8 +12896,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 2ο, ΔΙΑΤΑΡΑΧΕΣ ΤΟΥ ΑΝΟΣΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ - ΑΛΛΕΡΓΙΚΑ ΝΟΣΗΜΑΤΑ"
   },
   {
-    "id": "764",
-    "sequence": 777,
+    "id": 717,
+    "sequence": 717,
     "chapter": "ΚΕΦΑΛΑΙΟ 2ο, ΔΙΑΤΑΡΑΧΕΣ ΤΟΥ ΑΝΟΣΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ - ΑΛΛΕΡΓΙΚΑ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -12917,8 +12917,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 2ο, ΔΙΑΤΑΡΑΧΕΣ ΤΟΥ ΑΝΟΣΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ - ΑΛΛΕΡΓΙΚΑ ΝΟΣΗΜΑΤΑ"
   },
   {
-    "id": "765",
-    "sequence": 778,
+    "id": 765,
+    "sequence": 765,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -12938,8 +12938,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ"
   },
   {
-    "id": "766",
-    "sequence": 779,
+    "id": 766,
+    "sequence": 766,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -12959,8 +12959,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ"
   },
   {
-    "id": "767",
-    "sequence": 780,
+    "id": 767,
+    "sequence": 767,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -12980,8 +12980,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ"
   },
   {
-    "id": "768",
-    "sequence": 781,
+    "id": 768,
+    "sequence": 768,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -13001,8 +13001,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ"
   },
   {
-    "id": "769",
-    "sequence": 782,
+    "id": 769,
+    "sequence": 769,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -13022,8 +13022,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ"
   },
   {
-    "id": "770",
-    "sequence": 783,
+    "id": 770,
+    "sequence": 770,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -13043,8 +13043,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ"
   },
   {
-    "id": "771",
-    "sequence": 784,
+    "id": 771,
+    "sequence": 771,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -13064,8 +13064,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ"
   },
   {
-    "id": "772",
-    "sequence": 785,
+    "id": 772,
+    "sequence": 772,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -13085,8 +13085,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ"
   },
   {
-    "id": "773",
-    "sequence": 786,
+    "id": 773,
+    "sequence": 773,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -13106,8 +13106,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ"
   },
   {
-    "id": "774",
-    "sequence": 787,
+    "id": 774,
+    "sequence": 774,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -13127,8 +13127,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ"
   },
   {
-    "id": "775",
-    "sequence": 788,
+    "id": 775,
+    "sequence": 775,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -13148,8 +13148,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ"
   },
   {
-    "id": "776",
-    "sequence": 789,
+    "id": 776,
+    "sequence": 776,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -13169,8 +13169,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ"
   },
   {
-    "id": "777",
-    "sequence": 790,
+    "id": 777,
+    "sequence": 777,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -13190,8 +13190,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ"
   },
   {
-    "id": "778",
-    "sequence": 791,
+    "id": 778,
+    "sequence": 778,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -13211,8 +13211,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ"
   },
   {
-    "id": "779",
-    "sequence": 792,
+    "id": 779,
+    "sequence": 779,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -13232,8 +13232,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ"
   },
   {
-    "id": "780",
-    "sequence": 793,
+    "id": 780,
+    "sequence": 780,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -13252,8 +13252,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ"
   },
   {
-    "id": "781",
-    "sequence": 794,
+    "id": 781,
+    "sequence": 781,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -13273,8 +13273,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ"
   },
   {
-    "id": "782",
-    "sequence": 795,
+    "id": 782,
+    "sequence": 782,
     "chapter": "ΚΕΦΑΛΑΙΟ 11ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΜΥΟΣΚΕΛΕΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -13294,8 +13294,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 11ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΜΥΟΣΚΕΛΕΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ"
   },
   {
-    "id": "783",
-    "sequence": 796,
+    "id": 783,
+    "sequence": 783,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -13315,8 +13315,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ"
   },
   {
-    "id": "784",
-    "sequence": 797,
+    "id": 784,
+    "sequence": 784,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -13336,8 +13336,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ"
   },
   {
-    "id": "785",
-    "sequence": 798,
+    "id": 785,
+    "sequence": 785,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -13357,8 +13357,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ"
   },
   {
-    "id": "786",
-    "sequence": 799,
+    "id": 786,
+    "sequence": 786,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -13378,8 +13378,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ"
   },
   {
-    "id": "787",
-    "sequence": 800,
+    "id": 787,
+    "sequence": 787,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -13399,8 +13399,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ"
   },
   {
-    "id": "788",
-    "sequence": 801,
+    "id": 788,
+    "sequence": 788,
     "chapter": "ΚΕΦΑΛΑΙΟ 4ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΝΑΠΝΕΥΣΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -13420,8 +13420,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 4ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΝΑΠΝΕΥΣΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ"
   },
   {
-    "id": "789",
-    "sequence": 802,
+    "id": 789,
+    "sequence": 789,
     "chapter": "ΚΕΦΑΛΑΙΟ 4ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΝΑΠΝΕΥΣΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -13441,8 +13441,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 4ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΝΑΠΝΕΥΣΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ"
   },
   {
-    "id": "790",
-    "sequence": 803,
+    "id": 790,
+    "sequence": 790,
     "chapter": "ΚΕΦΑΛΑΙΟ 11ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΜΥΟΣΚΕΛΕΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -13462,8 +13462,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 11ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΜΥΟΣΚΕΛΕΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ"
   },
   {
-    "id": "791",
-    "sequence": 804,
+    "id": 791,
+    "sequence": 791,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -13483,8 +13483,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ"
   },
   {
-    "id": "792",
-    "sequence": 805,
+    "id": 792,
+    "sequence": 792,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -13504,8 +13504,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ"
   },
   {
-    "id": "793",
-    "sequence": 806,
+    "id": 793,
+    "sequence": 793,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -13525,8 +13525,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ"
   },
   {
-    "id": "794",
-    "sequence": 807,
+    "id": 794,
+    "sequence": 794,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -13546,8 +13546,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ"
   },
   {
-    "id": "795",
-    "sequence": 808,
+    "id": 795,
+    "sequence": 795,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -13567,8 +13567,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ"
   },
   {
-    "id": "796",
-    "sequence": 809,
+    "id": 796,
+    "sequence": 796,
     "chapter": "ΚΕΦΑΛΑΙΟ 2ο, ΔΙΑΤΑΡΑΧΕΣ ΤΟΥ ΑΝΟΣΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ - ΑΛΛΕΡΓΙΚΑ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -13588,8 +13588,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 2ο, ΔΙΑΤΑΡΑΧΕΣ ΤΟΥ ΑΝΟΣΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ - ΑΛΛΕΡΓΙΚΑ ΝΟΣΗΜΑΤΑ"
   },
   {
-    "id": "797",
-    "sequence": 810,
+    "id": 797,
+    "sequence": 797,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -13609,8 +13609,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ"
   },
   {
-    "id": "798",
-    "sequence": 811,
+    "id": 798,
+    "sequence": 798,
     "chapter": "ΚΕΦΑΛΑΙΟ 2ο, ΔΙΑΤΑΡΑΧΕΣ ΤΟΥ ΑΝΟΣΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ - ΑΛΛΕΡΓΙΚΑ ΝΟΣΗΜΑΤΑ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -13630,8 +13630,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 2ο, ΔΙΑΤΑΡΑΧΕΣ ΤΟΥ ΑΝΟΣΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ - ΑΛΛΕΡΓΙΚΑ ΝΟΣΗΜΑΤΑ"
   },
   {
-    "id": "799",
-    "sequence": 812,
+    "id": 799,
+    "sequence": 799,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -13651,8 +13651,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ"
   },
   {
-    "id": "800",
-    "sequence": 813,
+    "id": 800,
+    "sequence": 800,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -13672,8 +13672,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ"
   },
   {
-    "id": "801",
-    "sequence": 814,
+    "id": 801,
+    "sequence": 801,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -13693,8 +13693,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ"
   },
   {
-    "id": "802",
-    "sequence": 815,
+    "id": 802,
+    "sequence": 802,
     "chapter": "ΚΕΦΑΛΑΙΟ 11ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΜΥΟΣΚΕΛΕΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -13714,8 +13714,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 11ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΜΥΟΣΚΕΛΕΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ"
   },
   {
-    "id": "803",
-    "sequence": 816,
+    "id": 803,
+    "sequence": 803,
     "chapter": "ΚΕΦΑΛΑΙΟ 4ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΝΑΠΝΕΥΣΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -13735,8 +13735,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 4ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΝΑΠΝΕΥΣΤΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ"
   },
   {
-    "id": "804",
-    "sequence": 817,
+    "id": 804,
+    "sequence": 804,
     "chapter": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -13756,8 +13756,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 9ο, ΠΑΘΗΣΕΙΣ ΤΟΥ ΑΙΜΑΤΟΣ"
   },
   {
-    "id": "805",
-    "sequence": 818,
+    "id": 805,
+    "sequence": 805,
     "chapter": "ΚΕΦΑΛΑΙΟ 12ο, ΒΑΣΙΚΕΣ ΑΡΧΕΣ ΟΓΚΟΛΟΓΙΑΣ",
     "category": "Ερωτήσεις Ανάπτυξης",
     "subcategory": "Παθολογία",
@@ -13777,8 +13777,8 @@ var larnakaPart2Questions = [
     "chapterTitle": "ΚΕΦΑΛΑΙΟ 12ο, ΒΑΣΙΚΕΣ ΑΡΧΕΣ ΟΓΚΟΛΟΓΙΑΣ"
   },
   {
-    "id": "806",
-    "sequence": 819,
+    "id": 806,
+    "sequence": 806,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -13797,8 +13797,8 @@ var larnakaPart2Questions = [
     "correctAnswer": "Δ. Η σηπτική αρθρίτιδα"
   },
   {
-    "id": "807",
-    "sequence": 820,
+    "id": 807,
+    "sequence": 807,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -13817,8 +13817,8 @@ var larnakaPart2Questions = [
     "correctAnswer": "Β. Υπερασβεστιαιμία"
   },
   {
-    "id": "808",
-    "sequence": 821,
+    "id": 808,
+    "sequence": 808,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -13837,8 +13837,8 @@ var larnakaPart2Questions = [
     "correctAnswer": "Δ. Με το Fc τμήμα τους ενώνονται σε υποδοχείς της επιφάνειας των πολυμορφοπύρηνων κυττάρων"
   },
   {
-    "id": "809",
-    "sequence": 822,
+    "id": 809,
+    "sequence": 809,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -13857,8 +13857,8 @@ var larnakaPart2Questions = [
     "correctAnswer": "Ε. Έχει καθοριστικό ρόλο στην παρουσίαση του αντιγόνου"
   },
   {
-    "id": "810",
-    "sequence": 823,
+    "id": 810,
+    "sequence": 810,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -13877,8 +13877,8 @@ var larnakaPart2Questions = [
     "correctAnswer": "Ε. Όλα τα παραπάνω"
   },
   {
-    "id": "811",
-    "sequence": 824,
+    "id": 811,
+    "sequence": 811,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -13897,8 +13897,8 @@ var larnakaPart2Questions = [
     "correctAnswer": "Γ. Κληρονομείται με τον αυτοσωμικό επικρατή χαρακτήρα"
   },
   {
-    "id": "812",
-    "sequence": 825,
+    "id": 812,
+    "sequence": 812,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -13917,8 +13917,8 @@ var larnakaPart2Questions = [
     "correctAnswer": "Α. 1-2 ημέρες"
   },
   {
-    "id": "813",
-    "sequence": 826,
+    "id": 813,
+    "sequence": 813,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -13937,8 +13937,8 @@ var larnakaPart2Questions = [
     "correctAnswer": "Ε. Ελάχιστα β-λεμφοκύτταρα στο περιφερικό αίμα"
   },
   {
-    "id": "814",
-    "sequence": 827,
+    "id": 814,
+    "sequence": 814,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -13957,8 +13957,8 @@ var larnakaPart2Questions = [
     "correctAnswer": "Γ. Συμπαγείς όγκους"
   },
   {
-    "id": "815",
-    "sequence": 828,
+    "id": 815,
+    "sequence": 815,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -13977,8 +13977,8 @@ var larnakaPart2Questions = [
     "correctAnswer": "Α. Συχνά διαπιστώνεται σε τυχαίο αιματολογικό έλεγχο"
   },
   {
-    "id": "816",
-    "sequence": 829,
+    "id": 816,
+    "sequence": 816,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -13997,8 +13997,8 @@ var larnakaPart2Questions = [
     "correctAnswer": "Ε. Τα Α, Β και Γ"
   },
   {
-    "id": "817",
-    "sequence": 830,
+    "id": 817,
+    "sequence": 817,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -14017,8 +14017,8 @@ var larnakaPart2Questions = [
     "correctAnswer": "Β. Μονοκλωνική IgM παραπρωτεΐνη"
   },
   {
-    "id": "818",
-    "sequence": 831,
+    "id": 818,
+    "sequence": 818,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -14037,8 +14037,8 @@ var larnakaPart2Questions = [
     "correctAnswer": "Γ. Οφείλεται σε λοίμωξη από τον ιό Epstein-Barr"
   },
   {
-    "id": "819",
-    "sequence": 832,
+    "id": 819,
+    "sequence": 819,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -14057,8 +14057,8 @@ var larnakaPart2Questions = [
     "correctAnswer": "Ε. Όλα τα παραπάνω"
   },
   {
-    "id": "820",
-    "sequence": 833,
+    "id": 820,
+    "sequence": 820,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -14077,8 +14077,8 @@ var larnakaPart2Questions = [
     "correctAnswer": "Γ. Αυτοανοσία (κακοήθης αναιμία)"
   },
   {
-    "id": "821",
-    "sequence": 834,
+    "id": 821,
+    "sequence": 821,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -14097,8 +14097,8 @@ var larnakaPart2Questions = [
     "correctAnswer": "Β. Χρόνια μυελογενή λευχαιμία (CML - Chronic Myeloid Leukemia)"
   },
   {
-    "id": "822",
-    "sequence": 835,
+    "id": 822,
+    "sequence": 822,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -14117,8 +14117,8 @@ var larnakaPart2Questions = [
     "correctAnswer": "Γ. Αυτοάνοση αιμολυτική αναιμία (AIHA - Autoimmune Hemolytic Anemia)"
   },
   {
-    "id": "823",
-    "sequence": 836,
+    "id": 823,
+    "sequence": 823,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -14137,8 +14137,8 @@ var larnakaPart2Questions = [
     "correctAnswer": "Β. Κουμαρινικά παράγωγα"
   },
   {
-    "id": "824",
-    "sequence": 837,
+    "id": 824,
+    "sequence": 824,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -14157,8 +14157,8 @@ var larnakaPart2Questions = [
     "correctAnswer": "Ε. Συνδυασμός Α και Β"
   },
   {
-    "id": "825",
-    "sequence": 838,
+    "id": 825,
+    "sequence": 825,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -14177,8 +14177,8 @@ var larnakaPart2Questions = [
     "correctAnswer": "Β. Εμφανίζεται συχνότερα σε άτομα του άρρενος φύλου"
   },
   {
-    "id": "826",
-    "sequence": 839,
+    "id": 826,
+    "sequence": 826,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -14197,8 +14197,8 @@ var larnakaPart2Questions = [
     "correctAnswer": "Β. Πνευμονιόκοκκο"
   },
   {
-    "id": "827",
-    "sequence": 840,
+    "id": 827,
+    "sequence": 827,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -14217,8 +14217,8 @@ var larnakaPart2Questions = [
     "correctAnswer": "Γ. Πενικιλλίνη"
   },
   {
-    "id": "829",
-    "sequence": 841,
+    "id": 829,
+    "sequence": 829,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -14237,8 +14237,8 @@ var larnakaPart2Questions = [
     "correctAnswer": "Β. Χρόνια λοίμωξη"
   },
   {
-    "id": "830",
-    "sequence": 842,
+    "id": 830,
+    "sequence": 830,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -14257,8 +14257,8 @@ var larnakaPart2Questions = [
     "correctAnswer": "Ε. Όλα τα παραπάνω"
   },
   {
-    "id": "831",
-    "sequence": 843,
+    "id": 831,
+    "sequence": 831,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -14277,8 +14277,8 @@ var larnakaPart2Questions = [
     "correctAnswer": "Ε. Μπορεί να είναι και πολλαπλό"
   },
   {
-    "id": "832",
-    "sequence": 844,
+    "id": 832,
+    "sequence": 832,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -14297,8 +14297,8 @@ var larnakaPart2Questions = [
     "correctAnswer": "Α. Στο στομάχι"
   },
   {
-    "id": "833",
-    "sequence": 845,
+    "id": 833,
+    "sequence": 833,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -14317,8 +14317,8 @@ var larnakaPart2Questions = [
     "correctAnswer": "Γ. Αύξηση της αντιθρομβίνης ΙΙΙ"
   },
   {
-    "id": "834",
-    "sequence": 846,
+    "id": 834,
+    "sequence": 834,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -14337,8 +14337,8 @@ var larnakaPart2Questions = [
     "correctAnswer": "Δ. Υπερκατάτμηση του πυρήνα των πολυμορφοπυρήνων"
   },
   {
-    "id": "835",
-    "sequence": 847,
+    "id": 835,
+    "sequence": 835,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -14357,8 +14357,8 @@ var larnakaPart2Questions = [
     "correctAnswer": "Δ. Μειωμένη ερυθροποίηση"
   },
   {
-    "id": "836",
-    "sequence": 848,
+    "id": 836,
+    "sequence": 836,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -14377,8 +14377,8 @@ var larnakaPart2Questions = [
     "correctAnswer": "Ε. Η δοκιμασία Schilling"
   },
   {
-    "id": "837",
-    "sequence": 849,
+    "id": 837,
+    "sequence": 837,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -14397,8 +14397,8 @@ var larnakaPart2Questions = [
     "correctAnswer": "Α. Μυελοειδές καρκίνωμα"
   },
   {
-    "id": "838",
-    "sequence": 850,
+    "id": 838,
+    "sequence": 838,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -14417,8 +14417,8 @@ var larnakaPart2Questions = [
     "correctAnswer": "Δ. Ιδιοπαθής θρομβοπενική πορφύρα"
   },
   {
-    "id": "839",
-    "sequence": 851,
+    "id": 839,
+    "sequence": 839,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -14437,8 +14437,8 @@ var larnakaPart2Questions = [
     "correctAnswer": "Ε. Ανίχνευση της μετάλλαξης στο 30% του γενικού πληθυσμού"
   },
   {
-    "id": "840",
-    "sequence": 852,
+    "id": 840,
+    "sequence": 840,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -14457,8 +14457,8 @@ var larnakaPart2Questions = [
     "correctAnswer": "Γ. Χρόνια λοίμωξη"
   },
   {
-    "id": "841",
-    "sequence": 853,
+    "id": 841,
+    "sequence": 841,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -14477,8 +14477,8 @@ var larnakaPart2Questions = [
     "correctAnswer": "Γ. 50%"
   },
   {
-    "id": "842",
-    "sequence": 854,
+    "id": 842,
+    "sequence": 842,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -14497,8 +14497,8 @@ var larnakaPart2Questions = [
     "correctAnswer": "Γ. Μπορεί να έχει κοιλιακό άλγος"
   },
   {
-    "id": "843",
-    "sequence": 855,
+    "id": 843,
+    "sequence": 843,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -14517,8 +14517,8 @@ var larnakaPart2Questions = [
     "correctAnswer": "Β. Δεν υπάρχει ρευματοειδής παράγοντας στον ορό"
   },
   {
-    "id": "844",
-    "sequence": 856,
+    "id": 844,
+    "sequence": 844,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -14537,8 +14537,8 @@ var larnakaPart2Questions = [
     "correctAnswer": "Γ. Το CD4 είναι δείκτης Τ λεμφοκυττάρων"
   },
   {
-    "id": "845",
-    "sequence": 857,
+    "id": 845,
+    "sequence": 845,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -14557,8 +14557,8 @@ var larnakaPart2Questions = [
     "correctAnswer": "Δ. Όλα τα παραπάνω"
   },
   {
-    "id": "846",
-    "sequence": 858,
+    "id": 846,
+    "sequence": 846,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -14577,8 +14577,8 @@ var larnakaPart2Questions = [
     "correctAnswer": "Β. Η αδρεναλίνη"
   },
   {
-    "id": "847",
-    "sequence": 859,
+    "id": 847,
+    "sequence": 847,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -14597,8 +14597,8 @@ var larnakaPart2Questions = [
     "correctAnswer": "Α. 50%"
   },
   {
-    "id": "848",
-    "sequence": 860,
+    "id": 848,
+    "sequence": 848,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -14617,8 +14617,8 @@ var larnakaPart2Questions = [
     "correctAnswer": "Γ. LHRH και αντιανδρογόνο"
   },
   {
-    "id": "849",
-    "sequence": 861,
+    "id": 849,
+    "sequence": 849,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -14637,8 +14637,8 @@ var larnakaPart2Questions = [
     "correctAnswer": "Δ. Κυτταρολογική πτυέλων, αξονική τομογραφία θώρακος, και βρογχοσκόπηση"
   },
   {
-    "id": "850",
-    "sequence": 862,
+    "id": 850,
+    "sequence": 850,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -14657,8 +14657,8 @@ var larnakaPart2Questions = [
     "correctAnswer": "Α. Κολονοσκόπιση σε 6 μήνες και μετά κάθε 3 χρόνια"
   },
   {
-    "id": "851",
-    "sequence": 863,
+    "id": 851,
+    "sequence": 851,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -14677,8 +14677,8 @@ var larnakaPart2Questions = [
     "correctAnswer": "Β. Αδενοκαρκίνωμα"
   },
   {
-    "id": "852",
-    "sequence": 864,
+    "id": 852,
+    "sequence": 852,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -14697,8 +14697,8 @@ var larnakaPart2Questions = [
     "correctAnswer": "Ε. Καρκίνος όρχεως"
   },
   {
-    "id": "853",
-    "sequence": 865,
+    "id": 853,
+    "sequence": 853,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -14717,8 +14717,8 @@ var larnakaPart2Questions = [
     "correctAnswer": "Γ. Καρκίνος μαστού"
   },
   {
-    "id": "854",
-    "sequence": 866,
+    "id": 854,
+    "sequence": 854,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -14737,8 +14737,8 @@ var larnakaPart2Questions = [
     "correctAnswer": "Γ. Καρκίνος νεφρού"
   },
   {
-    "id": "855",
-    "sequence": 867,
+    "id": 855,
+    "sequence": 855,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -14757,8 +14757,8 @@ var larnakaPart2Questions = [
     "correctAnswer": "Γ. Υπερηχογράφημα μαστών"
   },
   {
-    "id": "856",
-    "sequence": 868,
+    "id": 856,
+    "sequence": 856,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -14777,8 +14777,8 @@ var larnakaPart2Questions = [
     "correctAnswer": "Β. Εισαγωγή στο νοσοκομείο και ενδοφλέβια αγωγή με κεφταζιδίμη"
   },
   {
-    "id": "857",
-    "sequence": 869,
+    "id": 857,
+    "sequence": 857,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -14797,8 +14797,8 @@ var larnakaPart2Questions = [
     "correctAnswer": "Γ. Υψηλή κατανάλωση φρούτων και λαχανικών"
   },
   {
-    "id": "858",
-    "sequence": 870,
+    "id": 858,
+    "sequence": 858,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -14817,8 +14817,8 @@ var larnakaPart2Questions = [
     "correctAnswer": "Γ. Χρόνια λοίμωξη με ιό ηπατίτιδας Α"
   },
   {
-    "id": "859",
-    "sequence": 871,
+    "id": 859,
+    "sequence": 859,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",

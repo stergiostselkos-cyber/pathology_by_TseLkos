@@ -2,7 +2,7 @@
 var larnakaPart3Questions = [
   {
     "id": 704,
-    "sequence": 717,
+    "sequence": 704,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -22,7 +22,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 705,
-    "sequence": 718,
+    "sequence": 705,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -42,7 +42,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 706,
-    "sequence": 719,
+    "sequence": 706,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -62,7 +62,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 707,
-    "sequence": 720,
+    "sequence": 707,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -82,7 +82,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 708,
-    "sequence": 721,
+    "sequence": 708,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -102,7 +102,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 709,
-    "sequence": 722,
+    "sequence": 709,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -122,7 +122,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 710,
-    "sequence": 723,
+    "sequence": 710,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -142,7 +142,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 711,
-    "sequence": 724,
+    "sequence": 711,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -162,7 +162,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 712,
-    "sequence": 725,
+    "sequence": 712,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -182,7 +182,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 713,
-    "sequence": 726,
+    "sequence": 713,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -202,7 +202,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 714,
-    "sequence": 727,
+    "sequence": 714,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -222,7 +222,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 715,
-    "sequence": 728,
+    "sequence": 715,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -242,7 +242,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 716,
-    "sequence": 729,
+    "sequence": 716,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -262,7 +262,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 717,
-    "sequence": 730,
+    "sequence": 717,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -282,7 +282,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 718,
-    "sequence": 731,
+    "sequence": 718,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -302,7 +302,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 719,
-    "sequence": 732,
+    "sequence": 719,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -322,7 +322,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 720,
-    "sequence": 733,
+    "sequence": 720,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -342,7 +342,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 721,
-    "sequence": 734,
+    "sequence": 721,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -362,7 +362,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 722,
-    "sequence": 735,
+    "sequence": 722,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -382,7 +382,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 723,
-    "sequence": 736,
+    "sequence": 723,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -402,7 +402,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 724,
-    "sequence": 737,
+    "sequence": 724,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -422,7 +422,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 725,
-    "sequence": 738,
+    "sequence": 725,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -442,7 +442,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 726,
-    "sequence": 739,
+    "sequence": 726,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -462,7 +462,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 727,
-    "sequence": 740,
+    "sequence": 727,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -482,7 +482,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 728,
-    "sequence": 741,
+    "sequence": 728,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -502,7 +502,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 729,
-    "sequence": 742,
+    "sequence": 729,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -522,7 +522,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 730,
-    "sequence": 743,
+    "sequence": 730,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -542,7 +542,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 731,
-    "sequence": 744,
+    "sequence": 731,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -562,7 +562,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 732,
-    "sequence": 745,
+    "sequence": 732,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -582,7 +582,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 733,
-    "sequence": 746,
+    "sequence": 733,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -602,7 +602,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 734,
-    "sequence": 747,
+    "sequence": 734,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -622,7 +622,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 735,
-    "sequence": 748,
+    "sequence": 735,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -642,7 +642,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 736,
-    "sequence": 749,
+    "sequence": 736,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -662,7 +662,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 737,
-    "sequence": 750,
+    "sequence": 737,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -682,7 +682,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 738,
-    "sequence": 751,
+    "sequence": 738,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -702,7 +702,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 739,
-    "sequence": 752,
+    "sequence": 739,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -722,7 +722,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 740,
-    "sequence": 753,
+    "sequence": 740,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -742,7 +742,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 741,
-    "sequence": 754,
+    "sequence": 741,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -762,7 +762,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 742,
-    "sequence": 755,
+    "sequence": 742,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -782,7 +782,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 743,
-    "sequence": 756,
+    "sequence": 743,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -802,7 +802,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 744,
-    "sequence": 757,
+    "sequence": 744,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -822,7 +822,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 745,
-    "sequence": 758,
+    "sequence": 745,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -842,7 +842,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 746,
-    "sequence": 759,
+    "sequence": 746,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -862,7 +862,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 747,
-    "sequence": 760,
+    "sequence": 747,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -882,7 +882,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 748,
-    "sequence": 761,
+    "sequence": 748,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -902,7 +902,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 749,
-    "sequence": 762,
+    "sequence": 749,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -922,7 +922,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 750,
-    "sequence": 763,
+    "sequence": 750,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -942,7 +942,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 751,
-    "sequence": 764,
+    "sequence": 751,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -962,7 +962,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 752,
-    "sequence": 765,
+    "sequence": 752,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -982,7 +982,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 753,
-    "sequence": 766,
+    "sequence": 753,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -1002,7 +1002,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 754,
-    "sequence": 767,
+    "sequence": 754,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -1022,7 +1022,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 755,
-    "sequence": 768,
+    "sequence": 755,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -1042,7 +1042,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 756,
-    "sequence": 769,
+    "sequence": 756,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -1062,7 +1062,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 757,
-    "sequence": 770,
+    "sequence": 757,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -1082,7 +1082,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 758,
-    "sequence": 771,
+    "sequence": 758,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -1102,7 +1102,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 759,
-    "sequence": 772,
+    "sequence": 759,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -1122,7 +1122,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 760,
-    "sequence": 773,
+    "sequence": 760,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -1143,7 +1143,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 761,
-    "sequence": 774,
+    "sequence": 761,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -1163,7 +1163,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 762,
-    "sequence": 775,
+    "sequence": 762,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -1183,7 +1183,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 763,
-    "sequence": 776,
+    "sequence": 763,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -1202,8 +1202,8 @@ var larnakaPart3Questions = [
     "correctAnswer": "Ε. Τρυπτάση"
   },
   {
-    "id": 764,
-    "sequence": 777,
+    "id": 717,
+    "sequence": 717,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -1223,7 +1223,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 765,
-    "sequence": 778,
+    "sequence": 765,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -1243,7 +1243,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 766,
-    "sequence": 779,
+    "sequence": 766,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -1263,7 +1263,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 767,
-    "sequence": 780,
+    "sequence": 767,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -1283,7 +1283,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 768,
-    "sequence": 781,
+    "sequence": 768,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -1303,7 +1303,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 769,
-    "sequence": 782,
+    "sequence": 769,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -1323,7 +1323,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 770,
-    "sequence": 783,
+    "sequence": 770,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -1343,7 +1343,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 771,
-    "sequence": 784,
+    "sequence": 771,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -1363,7 +1363,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 772,
-    "sequence": 785,
+    "sequence": 772,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -1383,7 +1383,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 773,
-    "sequence": 786,
+    "sequence": 773,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -1403,7 +1403,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 774,
-    "sequence": 787,
+    "sequence": 774,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -1423,7 +1423,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 775,
-    "sequence": 788,
+    "sequence": 775,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -1443,7 +1443,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 776,
-    "sequence": 789,
+    "sequence": 776,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -1463,7 +1463,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 777,
-    "sequence": 790,
+    "sequence": 777,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -1483,7 +1483,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 778,
-    "sequence": 791,
+    "sequence": 778,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -1503,7 +1503,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 779,
-    "sequence": 792,
+    "sequence": 779,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -1523,7 +1523,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 780,
-    "sequence": 793,
+    "sequence": 780,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -1542,7 +1542,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 781,
-    "sequence": 794,
+    "sequence": 781,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -1562,7 +1562,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 782,
-    "sequence": 795,
+    "sequence": 782,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -1582,7 +1582,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 783,
-    "sequence": 796,
+    "sequence": 783,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -1602,7 +1602,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 784,
-    "sequence": 797,
+    "sequence": 784,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -1622,7 +1622,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 785,
-    "sequence": 798,
+    "sequence": 785,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -1642,7 +1642,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 786,
-    "sequence": 799,
+    "sequence": 786,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -1662,7 +1662,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 787,
-    "sequence": 800,
+    "sequence": 787,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -1682,7 +1682,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 788,
-    "sequence": 801,
+    "sequence": 788,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -1702,7 +1702,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 789,
-    "sequence": 802,
+    "sequence": 789,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -1722,7 +1722,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 790,
-    "sequence": 803,
+    "sequence": 790,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -1742,7 +1742,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 791,
-    "sequence": 804,
+    "sequence": 791,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -1762,7 +1762,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 792,
-    "sequence": 805,
+    "sequence": 792,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -1782,7 +1782,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 793,
-    "sequence": 806,
+    "sequence": 793,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -1802,7 +1802,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 794,
-    "sequence": 807,
+    "sequence": 794,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -1822,7 +1822,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 795,
-    "sequence": 808,
+    "sequence": 795,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -1842,7 +1842,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 796,
-    "sequence": 809,
+    "sequence": 796,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -1862,7 +1862,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 797,
-    "sequence": 810,
+    "sequence": 797,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -1882,7 +1882,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 798,
-    "sequence": 811,
+    "sequence": 798,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -1902,7 +1902,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 799,
-    "sequence": 812,
+    "sequence": 799,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -1922,7 +1922,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 800,
-    "sequence": 813,
+    "sequence": 800,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -1942,7 +1942,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 801,
-    "sequence": 814,
+    "sequence": 801,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -1962,7 +1962,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 802,
-    "sequence": 815,
+    "sequence": 802,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -1982,7 +1982,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 803,
-    "sequence": 816,
+    "sequence": 803,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -2002,7 +2002,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 804,
-    "sequence": 817,
+    "sequence": 804,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -2022,7 +2022,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 805,
-    "sequence": 818,
+    "sequence": 805,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -2042,7 +2042,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 806,
-    "sequence": 819,
+    "sequence": 806,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -2062,7 +2062,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 807,
-    "sequence": 820,
+    "sequence": 807,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -2082,7 +2082,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 808,
-    "sequence": 821,
+    "sequence": 808,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -2102,7 +2102,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 809,
-    "sequence": 822,
+    "sequence": 809,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -2122,7 +2122,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 810,
-    "sequence": 823,
+    "sequence": 810,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -2142,7 +2142,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 811,
-    "sequence": 824,
+    "sequence": 811,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -2162,7 +2162,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 812,
-    "sequence": 825,
+    "sequence": 812,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -2182,7 +2182,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 813,
-    "sequence": 826,
+    "sequence": 813,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -2202,7 +2202,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 814,
-    "sequence": 827,
+    "sequence": 814,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -2222,7 +2222,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 815,
-    "sequence": 828,
+    "sequence": 815,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -2242,7 +2242,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 816,
-    "sequence": 829,
+    "sequence": 816,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -2262,7 +2262,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 817,
-    "sequence": 830,
+    "sequence": 817,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -2282,7 +2282,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 818,
-    "sequence": 831,
+    "sequence": 818,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -2302,7 +2302,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 819,
-    "sequence": 832,
+    "sequence": 819,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -2322,7 +2322,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 820,
-    "sequence": 833,
+    "sequence": 820,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -2342,7 +2342,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 821,
-    "sequence": 834,
+    "sequence": 821,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -2362,7 +2362,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 822,
-    "sequence": 835,
+    "sequence": 822,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -2382,7 +2382,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 823,
-    "sequence": 836,
+    "sequence": 823,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -2402,7 +2402,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 824,
-    "sequence": 837,
+    "sequence": 824,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -2422,7 +2422,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 825,
-    "sequence": 838,
+    "sequence": 825,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -2442,7 +2442,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 826,
-    "sequence": 839,
+    "sequence": 826,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -2462,7 +2462,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 827,
-    "sequence": 840,
+    "sequence": 827,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -2482,7 +2482,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 829,
-    "sequence": 841,
+    "sequence": 829,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -2502,7 +2502,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 830,
-    "sequence": 842,
+    "sequence": 830,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -2522,7 +2522,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 831,
-    "sequence": 843,
+    "sequence": 831,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -2542,7 +2542,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 832,
-    "sequence": 844,
+    "sequence": 832,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -2562,7 +2562,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 833,
-    "sequence": 845,
+    "sequence": 833,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -2582,7 +2582,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 834,
-    "sequence": 846,
+    "sequence": 834,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -2602,7 +2602,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 835,
-    "sequence": 847,
+    "sequence": 835,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -2622,7 +2622,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 836,
-    "sequence": 848,
+    "sequence": 836,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -2642,7 +2642,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 837,
-    "sequence": 849,
+    "sequence": 837,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -2662,7 +2662,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 838,
-    "sequence": 850,
+    "sequence": 838,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -2682,7 +2682,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 839,
-    "sequence": 851,
+    "sequence": 839,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -2702,7 +2702,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 840,
-    "sequence": 852,
+    "sequence": 840,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -2722,7 +2722,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 841,
-    "sequence": 853,
+    "sequence": 841,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -2742,7 +2742,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 842,
-    "sequence": 854,
+    "sequence": 842,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -2762,7 +2762,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 843,
-    "sequence": 855,
+    "sequence": 843,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -2782,7 +2782,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 844,
-    "sequence": 856,
+    "sequence": 844,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -2802,7 +2802,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 845,
-    "sequence": 857,
+    "sequence": 845,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -2822,7 +2822,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 846,
-    "sequence": 858,
+    "sequence": 846,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -2842,7 +2842,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 847,
-    "sequence": 859,
+    "sequence": 847,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -2862,7 +2862,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 848,
-    "sequence": 860,
+    "sequence": 848,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -2882,7 +2882,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 849,
-    "sequence": 861,
+    "sequence": 849,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -2902,7 +2902,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 850,
-    "sequence": 862,
+    "sequence": 850,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -2922,7 +2922,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 851,
-    "sequence": 863,
+    "sequence": 851,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -2942,7 +2942,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 852,
-    "sequence": 864,
+    "sequence": 852,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -2962,7 +2962,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 853,
-    "sequence": 865,
+    "sequence": 853,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -2982,7 +2982,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 854,
-    "sequence": 866,
+    "sequence": 854,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -3002,7 +3002,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 855,
-    "sequence": 867,
+    "sequence": 855,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -3022,7 +3022,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 856,
-    "sequence": 868,
+    "sequence": 856,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -3042,7 +3042,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 857,
-    "sequence": 869,
+    "sequence": 857,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -3062,7 +3062,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 858,
-    "sequence": 870,
+    "sequence": 858,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
@@ -3082,7 +3082,7 @@ var larnakaPart3Questions = [
   },
   {
     "id": 859,
-    "sequence": 871,
+    "sequence": 859,
     "chapter": "ΜΕΡΟΣ 14ο",
     "category": "ΜΕΡΟΣ 14ο",
     "subcategory": "",
