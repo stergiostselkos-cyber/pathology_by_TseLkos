@@ -1,6 +1,6 @@
 // LARNAKA PART 15 - (Q860 - Q878)
 // Total questions: 19
-var questionsData = [
+var larnakaPart15Questions = [
   {
     "id": 860,
     "sequence": 1,
@@ -1321,11 +1321,11 @@ var questionsData = [
 ];
 
 if (typeof window !== "undefined") {
-    window.larnakaPart15Questions = questionsData;
+    window.larnakaPart15Questions = larnakaPart15Questions;
     if (!window.larnakaAllQuestions || !Array.isArray(window.larnakaAllQuestions)) {
         window.larnakaAllQuestions = [];
     }
-    for (var i = 0; i < questionsData.length; i++) {
-        window.larnakaAllQuestions.push(questionsData[i]);
+    for (var i = 0; i < larnakaPart15Questions.length; i++) {
+        window.larnakaAllQuestions.push(larnakaPart15Questions[i]);
     }
 }
