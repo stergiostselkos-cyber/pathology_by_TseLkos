@@ -771,6 +771,18 @@
             <p class="subtitle">Όλα τα στοιχεία βρίσκονται κρυμμένα μέσα στο ιατρικό χάος. Παρατήρησε προσεκτικά… (ο κέρσορας δεν πρόκειται να σε βοηθήσει 😉)</p>
         </div>
 
+        <div id="expiredBanner" style="display:none; width:100%; max-width:960px; background:linear-gradient(135deg,#fff7ed,#fef2f2); border:2px solid #f59e0b; border-radius:16px; padding:16px 20px; box-shadow:0 8px 24px rgba(245,158,11,0.18); text-align:center;">
+            <div style="font-size:1.05rem; font-weight:900; color:#9a3412; margin-bottom:6px;">
+                ⏰ Ο χρόνος πρόσβασής σου (45 ημέρες) έληξε!
+            </div>
+            <div style="font-size:0.92rem; color:#7c2d12; font-weight:600; line-height:1.5; margin-bottom:12px;">
+                Για να συνεχίσεις να διαβάζεις στην πλατφόρμα, παρακαλούμε <strong>στείλε ξανά αίτημα ανανέωσης</strong> (με το όνομα, το email και την υπογραφή σου).
+            </div>
+            <button type="button" onclick="openPactModal()" style="background:linear-gradient(135deg,#f59e0b,#ea580c); color:#ffffff; border:none; border-radius:12px; padding:10px 20px; font-weight:800; font-size:0.92rem; cursor:pointer; box-shadow:0 4px 12px rgba(234,88,12,0.3);">
+                🔄 Ανανέωση Πρόσβασης — Στείλε Ξανά Αίτημα
+            </button>
+        </div>
+
         <div class="scene-frame" id="sceneFrame">
             <img src="assets/images/luxury_boy_scene2.jpg" alt="Το αγόρι στο πολυτελές δωμάτιο μελέτης" class="scene-bg">
 
@@ -1161,11 +1173,12 @@
             }
         })();
 
-        // If user already unlocked within the last 14 days, let them straight in; or if VIP approval link (?vip=...) is valid
-        const TWO_WEEKS_MS = 14 * 24 * 60 * 60 * 1000;
+        // If user already unlocked within the last 45 days, let them straight in; or if VIP approval link (?vip=...) is valid
+        const ACCESS_TTL_MS = 45 * 24 * 60 * 60 * 1000;
         const VIP_HASH = 0xbdf3c93a;
         (function checkExistingAccess() {
-            const urlVip = new URLSearchParams(window.location.search).get('vip');
+            const params = new URLSearchParams(window.location.search);
+            const urlVip = params.get('vip');
             if (urlVip && fnv1a(urlVip.trim().toUpperCase()) === VIP_HASH) {
                 localStorage.setItem('pathologia_access_granted', '888888');
                 localStorage.setItem('pathologia_access_ts', String(Date.now()));
@@ -1174,9 +1187,14 @@
             }
             const saved = localStorage.getItem('pathologia_access_granted');
             const ts = parseInt(localStorage.getItem('pathologia_access_ts') || '0', 10);
-            if (saved && ts && (Date.now() - ts <= TWO_WEEKS_MS) && fnv1a(saved) === TARGET_HASH) {
+            const isExpired = saved && ts && (Date.now() - ts > ACCESS_TTL_MS);
+            if (saved && ts && !isExpired && fnv1a(saved) === TARGET_HASH) {
                 window.location.replace('index.html');
                 return;
+            }
+            if (isExpired || params.get('expired') === '1') {
+                const expBanner = document.getElementById('expiredBanner');
+                if (expBanner) expBanner.style.display = 'block';
             }
             localStorage.removeItem('pathologia_access_granted');
             localStorage.removeItem('pathologia_access_ts');
